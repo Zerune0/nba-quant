@@ -12,6 +12,8 @@ from urllib.error import HTTPError
 from urllib.parse import urlencode, quote
 from urllib.request import Request, urlopen
 
+from nba_identity import identity, quote_issues
+
 # Some macOS Python installers omit their CA bundle; use the OS bundle, keeping TLS verification enabled.
 TLS = ssl.create_default_context(cafile='/etc/ssl/cert.pem') if sys.platform == 'darwin' and Path('/etc/ssl/cert.pem').is_file() else ssl.create_default_context()
 BASE = 'https://polymates-api-3px2gz5ida-ue.a.run.app'
@@ -46,7 +48,10 @@ def rows_for(event, fetched_at):
             continue
         if not market.get('active') or market.get('resolved') or market.get('settled') or market.get('enabled') is False:
             continue
-        rows.append(dict(fetched_at_utc=fetched_at, source='polymates_public_catalog',
+        checks = identity(event, market)
+        quote_problem = quote_issues(market)
+        rows.append(dict(**checks, quote_status='REVIEW' if quote_problem else 'PASS',
+            quote_issues=quote_problem, fetched_at_utc=fetched_at, source='polymates_public_catalog',
             event_slug=event['slug'], event_id=event['id'], game=event['title'],
             game_start_utc=game.get('startTime'), live=game.get('live'), period=game.get('period'),
             market_id=market['id'], outcome_0=outcomes[0], outcome_1=outcomes[1],
@@ -70,7 +75,9 @@ def main():
         batch = page['events']
         events.extend(batch)
         offset += len(batch)
-        if not batch or offset >= page['total']:
+        if not batch and offset < page['total']:
+            raise RuntimeError('Empty page before reported total; discovery may be incomplete')
+        if offset >= page['total']:
             break
     else:
         raise RuntimeError('Pagination limit reached; refusing to export an incomplete discovery')
@@ -101,7 +108,7 @@ def main():
             writer.writerows(rows)
     print(f'NBA events scanned: {len(events)}; active single games: {len(snapshots)}; full-game moneylines: {len(rows)}')
     for row in rows:
-        print(f"{row['game']} | {row['game_start_utc']} | {row['outcome_0']}: bid={row['outcome_0_bid']}, ask={row['outcome_0_ask']} | market={row['market_id']}")
+        print(f"{row['game']} | {row['game_start_utc']} | {row['outcome_0']}: bid={row['outcome_0_bid']}, ask={row['outcome_0_ask']} | market={row['market_id']} | identity={row['identity_status']}, quote={row['quote_status']}")
     print(f'Raw snapshot: {raw_path.resolve()}')
     if rows:
         print(f'Quotes CSV: {csv_path.resolve()}')
