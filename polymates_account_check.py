@@ -16,11 +16,24 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
+def normalize_key(value):
+    if not isinstance(value, str):
+        raise ValueError('密钥输入无效；内容未记录。')
+    key = value.strip()
+    if not key:
+        raise ValueError('没有收到密钥。请粘贴完整密钥，再按回车；输入不会显示。')
+    if key.lower().startswith('bearer '):
+        key = key[7:].strip()
+    if len(key) >= 2 and key[0] == key[-1] and key[0] in (chr(34), chr(39)):
+        key = key[1:-1].strip()
+    if not re.fullmatch(r'pm_[A-Za-z0-9_-]+', key):
+        raise ValueError('格式不符：请复制以 pm_ 开头的完整密钥，不是名称、编号或带省略号的前缀。内容未记录。')
+    return key
+
+
 class ReadOnlyClient:
     def __init__(self, key):
-        if not isinstance(key, str) or not re.fullmatch(r'pm_[A-Za-z0-9_-]+', key):
-            raise ValueError('Expected a Polymates pm_ API key (input is not logged).')
-        self._key = key
+        self._key = normalize_key(key)
         self._opener = build_opener(NoRedirect(), HTTPSHandler(context=TLS))
 
     def _get(self, path):
@@ -74,9 +87,17 @@ def main():
     args = parser.parse_args()
     if not sys.stdin.isatty():
         raise RuntimeError('Run interactively in a terminal; API key input must be hidden.')
-    key = getpass.getpass('Polymates API key (hidden; not saved): ')
-    client = ReadOnlyClient(key)
-    del key
+    for attempt in range(3):
+        key = getpass.getpass('粘贴完整 API key 后按回车（隐藏输入，不保存）: ')
+        try:
+            client = ReadOnlyClient(key)
+            break
+        except ValueError as exc:
+            print(str(exc), file=sys.stderr)
+            if attempt == 2:
+                raise RuntimeError('连续三次输入未通过本机格式检查；没有发送 API 请求。') from None
+        finally:
+            del key
     print(json.dumps(client.check(args.league, args.market), ensure_ascii=False, indent=2))
 
 

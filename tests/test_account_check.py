@@ -1,5 +1,5 @@
 import unittest
-from polymates_account_check import ReadOnlyClient, NoRedirect
+from polymates_account_check import ReadOnlyClient, NoRedirect, normalize_key
 
 
 class AccountCheckTests(unittest.TestCase):
@@ -45,6 +45,18 @@ class AccountCheckTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             client.check('lg_test&token=oops', '123')
         self.assertEqual(client.calls, [])
+
+    def test_copy_whitespace_and_header_wrapper(self):
+        key = 'pm_TEST_ONLY_NOT_A_REAL_KEY'
+        self.assertEqual(normalize_key(' \u00a0' + key + '\n'), key)
+        self.assertEqual(normalize_key('Bearer "' + key + '"'), key)
+
+    def test_empty_masked_or_wrong_input_does_not_echo(self):
+        for value in ('', '  ', 'nba-quant-local', 'pm_abc...', 'pm_bad secret'):
+            with self.assertRaises(ValueError) as result:
+                normalize_key(value)
+            if value.strip():
+                self.assertNotIn(value, str(result.exception))
 
     def test_redirect_is_not_followed(self):
         self.assertIsNone(NoRedirect().redirect_request(None, None, 302, '', {}, 'https://example.com'))
