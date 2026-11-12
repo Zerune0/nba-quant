@@ -65,3 +65,15 @@ python3 -m unittest discover -s tests -v
 - [REST / MCP / scripts 文档](https://github.com/acashmoney-aura/polymates/blob/main/docs/API.md)
 
 市场数据来自 Polymarket，经 Polymates 提供；本项目与两者无关联。运行产生的数据默认仅保存在本机。
+
+## 联赛身份与订单簿只读核验
+
+```bash
+python3 polymates_account_check.py --league YOUR_LEAGUE_ID --market YOUR_MARKET_ID
+```
+
+在本机终端交互运行，按提示隐藏输入自己通过网站官方页面创建的 API key。不要将密钥放进命令参数、聊天或仓库。工具不保存密钥，不读取浏览器登录凭证，只允许 GET `/api/me`、指定联赛详情、指定市场订单簿三个路由，并拒绝重定向。它要求显式指定联赛，确认成员身份和 mirror 模式。
+
+该密钥本身仍有网站赋予的完整权限，GET 限制仅由这个工具实施。工具还未用真实 API key 进行线上认证测试；离线测试使用虚构数据验证流程。网页已登录不等于本机 Python 已认证。
+
+返回成功也只证明认证与订单簿读取通过，不能识别网站后端隐藏的旧缓存或合成盘口。`execution_verified` 保持 False。公共采集 CSV 的 `price_kind=DISPLAY_ONLY`、`freshness_status=UNVERIFIED` 也不因格式检查通过而改变。

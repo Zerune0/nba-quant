@@ -68,3 +68,7 @@ python3 tools/audit_public_api.py
 - [序列化、结果顺序与订单簿联赛要求](https://github.com/acashmoney-aura/polymates/blob/308059aa7ce7db838fc369e54b46715b53377727/server/src/agent-api.ts)
 - [鉴权与 SSE 路由](https://github.com/acashmoney-aura/polymates/blob/308059aa7ce7db838fc369e54b46715b53377727/server/src/index.ts)
 - [模拟成交实现](https://github.com/acashmoney-aura/polymates/blob/308059aa7ce7db838fc369e54b46715b53377727/server/src/engine.ts)
+
+## 后续网页只读核验
+
+2026-11-12：已登录浏览器的联赛页面与比赛交易面板均显示 mirror 模式。猛龙对76人事件显示比赛时间及交易面板；深度面板部分最佳买卖价显示为横线，不能据此声称完整盘口健康。没有提交金额、订单或创建密钥；也未提取会话以调用认证 API。认证 Python 检查仍待用户在本机隐藏输入官方 API key 后运行。

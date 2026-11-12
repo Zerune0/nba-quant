@@ -58,7 +58,8 @@ def rows_for(event, fetched_at):
             outcome_0_price=market.get('price'), outcome_0_bid=market.get('bestBid'),
             outcome_0_ask=market.get('bestAsk'), last_trade=market.get('lastTrade'),
             tick=market.get('tick'), volume=market.get('volume'),
-            quote_timestamp_utc='', depth_verified=False, model_probability='', signal='NOT_EVALUATED'))
+            quote_timestamp_utc='', price_kind='DISPLAY_ONLY', freshness_status='UNVERIFIED',
+            depth_verified=False, model_probability='', signal='NOT_EVALUATED'))
     return rows
 
 
