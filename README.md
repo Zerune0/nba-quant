@@ -16,6 +16,8 @@ python3 nba_readonly.py
 
 输出保存在 `data/`：原始 JSON 快照和 UTF-8 CSV。每次运行生成独立快照。
 
+详细的认证要求、实测 HTTP 状态与成交限制见 [接口核查报告](docs/API_AUDIT.md)。
+
 ## 数据解释
 
 - `outcome_0` / `outcome_1` 保留接口返回的球队顺序；价格与买卖报价对应 `outcome_0`，不要假定它一定是主队或客队。

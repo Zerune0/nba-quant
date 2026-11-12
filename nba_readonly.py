@@ -86,7 +86,7 @@ def main():
         if not select_game(event) or event['id'] in seen:
             continue
         seen.add(event['id'])
-        # List results contain previews: hydrate the complete event before filtering.
+        # Request full detail: list views may filter inactive markets or compact descriptions.
         full = get_json('/api/events/' + quote(event['slug'], safe=''))
         if not isinstance(full, dict) or full.get('slug') != event['slug'] or not isinstance(full.get('markets'), list):
             raise RuntimeError('Unexpected event detail schema')
