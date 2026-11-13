@@ -20,7 +20,7 @@ python3 nba_cycle.py --refresh-data --shadow-calibration data/calibration/assess
 python3 run_nba.py --refresh-data
 ```
 
-使用有许可说明的 SportsDataverse 独立比赛文件，完成赛程匹配、Elo 赛前预测和公开报价比较。结果保存到本机 `data/runs/`；不下单。**113 项离线测试通过**，已用真实数据跑通；详见 [数据与评估结果](docs/SPORTSDATAVERSE.md) 和 [完整运行说明](docs/CURRENT_PIPELINE.md)。
+使用有许可说明的 SportsDataverse 独立比赛文件，完成赛程匹配、Elo 赛前预测和公开报价比较。结果保存到本机 `data/runs/`；不下单。**116 项离线测试通过**，已用真实数据跑通；详见 [数据与评估结果](docs/SPORTSDATAVERSE.md) 和 [完整运行说明](docs/CURRENT_PIPELINE.md)。
 
 当前基准没有阵容、伤病或比赛中途状态，不是收益策略。认证订单簿的只读检查保留为独立工具。
 
@@ -132,6 +132,8 @@ python3 nba_forward.py score
 只记录第一次合格赛前预测，不回填旧结果；赛果与预测分开追加，检查本机记录完整性。原始模型和校准影子并排观察，均不下单。具体统计口径与存证限制见 [前向验证协议](docs/FORWARD_PROTOCOL.md)。
 
 额外只读研究：[公开市场结算核验](docs/RESOLUTION_AUDIT.md)；[休息与近期分差的离线对照](docs/FEATURE_STUDY.md)。这些结果不自动替换默认模型。
+
+固定参数、聚合历史评估与远程摘要核对回执保存在 [研究产物目录](experiments/README.md)，便于检查后来运行是否改变了口径。
 
 ## 本机中文状态页
 

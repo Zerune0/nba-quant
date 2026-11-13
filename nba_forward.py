@@ -296,13 +296,38 @@ def anchor_ledger(directory, output):
             'file_sha256':hashlib.sha256(output.read_bytes()).hexdigest()}
 
 
+def verify_anchor(records, path):
+    """Compare a verified journal to an independently retained earlier commitment."""
+    raw=path.read_bytes();anchor=json.loads(raw)
+    if anchor.get('protocol')!=PROTOCOL or not isinstance(anchor.get('freezes'),list) or not anchor['freezes']:
+        raise ValueError('Invalid/empty anchor document')
+    indexed={record['entry']['sequence']:record for record in records}
+    seen=set();games=0
+    for frozen in anchor['freezes']:
+        sequence=frozen['sequence']
+        if sequence in seen:raise ValueError('Repeated anchor sequence')
+        seen.add(sequence);record=indexed.get(sequence)
+        if record is None:raise ValueError('Anchored record missing from local journal')
+        entry,payload=record['entry'],record['payload']
+        if (entry['kind']!='freeze' or entry['payload_sha256']!=frozen['payload_sha256']
+                or entry['entry_sha256']!=frozen['entry_sha256'] or not payload['eligible_for_primary']
+                or len(payload['forecasts'])!=frozen['games']
+                or payload['recorded_at_utc']!=frozen['recorded_at_utc']
+                or payload['provenance']['git_commit']!=frozen['git_commit_at_freeze']):
+            raise ValueError('Local record differs from retained anchor; stop before interpretation')
+        games+=len(payload['forecasts'])
+    return dict(anchored_freezes=len(seen),anchored_games=games,anchor_file_sha256=hashlib.sha256(raw).hexdigest(),
+                note='Matches this supplied anchor only; authenticity and external publication require separate verification.')
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--ledger',type=Path,default=Path('data/forward'))
     commands=parser.add_subparsers(dest='command',required=True)
     f=commands.add_parser('freeze');f.add_argument('--run',type=Path,required=True);f.add_argument('--shadow',type=Path)
     r=commands.add_parser('reconcile');r.add_argument('--games',type=Path,default=Path('data/sdv/games.json'));r.add_argument('--refresh-data',action='store_true')
-    commands.add_parser('score');commands.add_parser('verify')
+    commands.add_parser('score')
+    v=commands.add_parser('verify');v.add_argument('--anchor',type=Path,help='Optionally compare to a retained earlier hash commitment')
     a=commands.add_parser('anchor');a.add_argument('--output',type=Path,required=True)
     args=parser.parse_args()
     if args.command=='freeze': result=freeze_run(args.run,args.ledger,args.shadow)
@@ -317,7 +342,9 @@ def main():
     elif args.command=='score': result=score_ledger(args.ledger)
     elif args.command=='anchor': result=anchor_ledger(args.ledger,args.output)
     else:
-        with locked(args.ledger): result={'verified_entries':len(verified(args.ledger)),'integrity':'LOCAL_HASH_CHAIN_OK'}
+        with locked(args.ledger): records=verified(args.ledger)
+        result={'verified_entries':len(records),'integrity':'LOCAL_HASH_CHAIN_OK'}
+        if args.anchor:result['anchor_check']=verify_anchor(records,args.anchor)
     print(json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False))
 
 

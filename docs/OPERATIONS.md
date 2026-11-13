@@ -36,6 +36,8 @@ python3 nba_cycle.py --refresh-data --shadow-calibration data/calibration/assess
 
 **记录摘要链损坏、索引截断或孤立 payload**：停止核对、评分及新冻结，不自动删除文件。保留原始目录，并与外部摘要锚点及已有备份核对。不要通过清空 journal 让程序“恢复正常”。本机摘要链不是防恶意篡改系统。
 
+保留首批原始记录的本机可运行 `python3 nba_forward.py verify --anchor experiments/forward_anchors/2026-11-13-first-freeze.json`，确认旧记录仍与已保存的固定摘要一致。仅克隆代码仓库不包含 `data/forward/` 私有原始记录，不能重建首批预测；记录缺失时，这个核对会明确失败。
+
 **更新失败后看到旧页面**：先看页面的生成时间及最近一轮回执；失败不会把旧页面伪装成新成功运行。页面不能代替源文件和回执审计。
 
 ## 验证边界

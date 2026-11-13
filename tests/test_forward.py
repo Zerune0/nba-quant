@@ -4,7 +4,8 @@ import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from nba_forward import freeze_run, verified, reconcile, score_ledger, anchor_ledger
+from nba_forward import freeze_run, verified, reconcile, score_ledger, anchor_ledger, verify_anchor, digest, encoded
+import hashlib
 
 
 class ForwardTests(unittest.TestCase):
@@ -66,6 +67,28 @@ class ForwardTests(unittest.TestCase):
         self.assertNotIn('probability',path.read_text())
         self.assertNotIn('ask',path.read_text())
         with self.assertRaises(FileExistsError): anchor_ledger(self.ledger,path)
+
+    def test_anchor_accepts_later_result_append(self):
+        self.freeze();path=self.root/'anchor.json';anchor_ledger(self.ledger,path)
+        reconcile(self.result_file(),self.ledger,self.now+timedelta(days=1))
+        records=verified(self.ledger)
+        self.assertEqual(len(records),2)
+        self.assertEqual(verify_anchor(records,path)['anchored_games'],1)
+
+    def test_recomputed_local_chain_still_differs_from_prior_anchor(self):
+        self.freeze();path=self.root/'anchor.json';anchor_ledger(self.ledger,path)
+        payload_path=self.ledger/'00000001_freeze.json'
+        payload=json.loads(payload_path.read_text());payload['forecasts'][0]['probability']=.9
+        raw=encoded(payload);payload_path.write_bytes(raw)
+        index=self.ledger/'journal.jsonl';entry=json.loads(index.read_text())
+        del entry['entry_sha256'];entry['payload_sha256']=hashlib.sha256(raw).hexdigest()
+        entry['entry_sha256']=digest(entry);index.write_bytes(encoded(entry)+b'\n')
+        records=verified(self.ledger)  # A local hash chain alone is intentionally not tamperproof.
+        with self.assertRaises(ValueError):verify_anchor(records,path)
+
+    def test_anchor_does_not_allow_missing_original_record(self):
+        self.freeze();path=self.root/'anchor.json';anchor_ledger(self.ledger,path)
+        with self.assertRaises(ValueError):verify_anchor([],path)
 
     def test_final_snapshot_cannot_predate_game(self):
         self.freeze()

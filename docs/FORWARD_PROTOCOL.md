@@ -62,3 +62,11 @@ python3 nba_forward.py anchor --output experiments/forward_anchors/DATE.json
 首次真实冻结已于2026-11-13在本机记录13场尚未开赛的比赛。当前没有已完成的前向比赛结果，不报告前向命中率。
 
 已进一步核对指定远程提交中的锚点文件与本机字节一致，并保存 GitHub 服务端 Actions 创建时间回执；见 `experiments/forward_anchors/2026-11-13-first-freeze-receipt.json`。首批使用的校准参数源文件也按原始字节存入 `experiments/calibration/`，其摘要与冻结记录一致。这些补充产物没有修改任何既有预测。
+
+在保存原始本机记录的机器上，还可以明确比较固定锚点：
+
+```bash
+python3 nba_forward.py verify --anchor experiments/forward_anchors/2026-11-13-first-freeze.json
+```
+
+它允许正常追加后续赛果，但要求旧记录仍与锚点一致。测试专门验证：即使有人改写概率后重新计算整条本机摘要链，这一固定锚点比较也会失败。该保证以所提供锚点本身可信为前提；程序不会联网验证锚点来源，也不能阻止同时改写锚点、删除远程证据或重写仓库历史。
