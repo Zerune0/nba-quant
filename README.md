@@ -10,7 +10,7 @@ NBA 胜率研究与 Polymates 模拟交易接入项目。
 python3 run_nba.py --refresh-data
 ```
 
-使用有许可说明的 SportsDataverse 独立比赛文件，完成赛程匹配、Elo 赛前预测和公开报价比较。结果保存到本机 `data/runs/`；不下单。**59 项离线测试通过**，已用真实数据跑通；详见 [数据与评估结果](docs/SPORTSDATAVERSE.md) 和 [完整运行说明](docs/CURRENT_PIPELINE.md)。
+使用有许可说明的 SportsDataverse 独立比赛文件，完成赛程匹配、Elo 赛前预测和公开报价比较。结果保存到本机 `data/runs/`；不下单。**65 项离线测试通过**，已用真实数据跑通；详见 [数据与评估结果](docs/SPORTSDATAVERSE.md) 和 [完整运行说明](docs/CURRENT_PIPELINE.md)。
 
 当前基准没有阵容、伤病或比赛中途状态，不是收益策略。认证订单簿的只读检查保留为独立工具。
 
@@ -102,3 +102,11 @@ python3 nba_elo_baseline.py --games data/nbaallelo.csv
 ```
 
 已用 FiveThirtyEight 公开历史 NBA 比赛结果验证按时间前向评估：2013–2015 赛季 3,944 场，Elo 准确率 66.43%，主场基线 58.98%。数据只到 2015 年，**不能直接预测当前赛季**。数据来源、固定参数、概率误差和复现说明见 [历史基准说明](docs/ELO_BASELINE.md)。
+
+## 概率校准诊断
+
+```bash
+python3 nba_calibration.py
+```
+
+已完成独立时间段的探索性校准比较、概率分档和日期簇配对重抽样，见 [校准诊断说明](docs/CALIBRATION.md)。结果没有自动替换当前模型；不将已查看过的测试期当作新盲测。
