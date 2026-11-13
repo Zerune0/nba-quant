@@ -65,6 +65,8 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--games', type=Path, default=Path('data/sdv/games.json'))
     p.add_argument('--output', type=Path, default=Path('data/runs'))
+    p.add_argument('--record-forward',action='store_true',help='Freeze newly generated eligible pregame forecasts in the local journal')
+    p.add_argument('--shadow-calibration',type=Path,help='Optional frozen calibration assessment for shadow comparison only')
     p.add_argument('--refresh-data', action='store_true', help='Download verified SportsDataverse releases first; no key required')
     args = p.parse_args()
     if args.refresh_data:
@@ -74,7 +76,14 @@ def main():
         from nba_games import ET
         current = datetime.now(ET)
         collect(2023, current.year + (current.month >= 10), Path('data/sdv'))
+    if args.shadow_calibration and not args.record_forward:
+        p.error('--shadow-calibration requires --record-forward')
     directory, report = run(args.games, args.output)
+    if args.record_forward:
+        from nba_forward import freeze_run
+        frozen=freeze_run(directory,Path('data/forward'),args.shadow_calibration)
+        write_json(directory/'forward_receipt.json',frozen)
+        print(f'Pregame records frozen: {frozen["recorded"]}; primary eligible: {frozen.get("eligible_for_primary", False)}')
     print(f'Finished: {directory.resolve()}')
     print(f'Forecasts: {report["forecast_count"]}; comparisons: {report["comparison_count"]}; orders: 0')
 
