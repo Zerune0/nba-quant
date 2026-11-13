@@ -54,6 +54,14 @@ def compare(row, prediction, now, max_age_seconds=300):
             raise ValueError('PREGAME_MODEL_NOT_FOR_LIVE_GAME')
         if row.get('game_start_utc') and now >= timestamp(row['game_start_utc']):
             raise ValueError('PREGAME_MODEL_GAME_ALREADY_STARTED')
+        if prediction.get('schedule_verified') is True:
+            if not prediction.get('source_game_id') or not prediction.get('game_start_utc') or not row.get('game_start_utc'):
+                raise ValueError('VERIFIED_SCHEDULE_FIELDS_MISSING')
+            independent_start=timestamp(prediction['game_start_utc'])
+            if now>=independent_start:
+                raise ValueError('INDEPENDENT_GAME_ALREADY_STARTED')
+            if abs((independent_start-timestamp(row['game_start_utc'])).total_seconds())>900:
+                raise ValueError('SCHEDULE_CHANGED_AFTER_FORECAST')
         if not row['outcome_0_team'] or prediction['team'] != row['outcome_0_team']:
             raise ValueError('PREDICTED_TEAM_DOES_NOT_MATCH_OUTCOME_0')
         if prediction['event_slug'] != row['event_slug']:

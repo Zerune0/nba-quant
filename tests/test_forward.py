@@ -73,6 +73,12 @@ class ForwardTests(unittest.TestCase):
         self.assertEqual(result['new_results'],0)
         self.assertEqual(result['pending'][0]['reason'],'RESULT_SNAPSHOT_PREDATES_GAME')
 
+    def test_source_asset_cannot_have_future_update_time(self):
+        self.freeze()
+        result=reconcile(self.result_file(source_updated_at_utc='2026-11-16T00:00:00Z'),self.ledger,self.now+timedelta(days=1))
+        self.assertEqual(result['new_results'],0)
+        self.assertEqual(result['pending'][0]['reason'],'RESULT_ASSET_IN_FUTURE')
+
     def test_old_run_cannot_be_backfilled(self):
         self.report['created_at_utc']='2026-11-12T15:59:03Z';self.write_run()
         with self.assertRaises(ValueError): self.freeze()

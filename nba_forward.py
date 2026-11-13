@@ -101,7 +101,8 @@ def append(directory, kind, payload):
 
 def freeze_run(run_dir, directory, shadow_path=None, now=None, provenance_fn=provenance):
     now = now or datetime.now(timezone.utc)
-    report = json.loads((run_dir/'report.json').read_text(encoding='utf-8'))
+    report_bytes = (run_dir/'report.json').read_bytes()
+    report = json.loads(report_bytes)
     predictions = json.loads((run_dir/'predictions.json').read_text(encoding='utf-8'))
     if not 0 <= (now-parse_time(report['created_at_utc'])).total_seconds() <= 300:
         raise ValueError('Only a newly generated report may be recorded prospectively; old runs are not backfilled')
@@ -113,14 +114,15 @@ def freeze_run(run_dir, directory, shadow_path=None, now=None, provenance_fn=pro
     acceptable = {r['market_id'] for r in report['results'] if r['reason'] == 'INFORMATIONAL_ONLY'}
     shadow = None
     if shadow_path:
-        document = json.loads(shadow_path.read_text(encoding='utf-8'))
+        shadow_bytes = shadow_path.read_bytes()
+        document = json.loads(shadow_bytes)
         if document['parameters'].get('converged') is not True:
             raise ValueError('Shadow calibration must be converged')
         shadow = {k: document['parameters'][k] for k in ('intercept', 'slope', 'ridge')}
         if any(isinstance(v, bool) or not isinstance(v, (int, float)) or not math.isfinite(v) for v in shadow.values()):
             raise ValueError('Invalid frozen shadow parameters')
         shadow = {'parameters': shadow, 'calibration_end': document['calibration_end'],
-                  'fit_artifact_sha256': hashlib.sha256(shadow_path.read_bytes()).hexdigest(),
+                  'fit_artifact_sha256': hashlib.sha256(shadow_bytes).hexdigest(),
                   'calibration_season': document['calibration_season']}
         if document['calibration_end'] >= now.date().isoformat():
             raise ValueError('Shadow calibration must predate prospective recording')
@@ -167,7 +169,7 @@ def freeze_run(run_dir, directory, shadow_path=None, now=None, provenance_fn=pro
             return {'recorded':0,'skipped':skipped,'entry':None}
         payload = dict(protocol=PROTOCOL,recorded_at_utc=now.isoformat(),source=source,
                        source_dataset_sha256=report['independent_data_sha256'],
-                       run_report_sha256=hashlib.sha256((run_dir/'report.json').read_bytes()).hexdigest(),
+                       run_report_sha256=hashlib.sha256(report_bytes).hexdigest(),
                        provenance=code,eligible_for_primary=bool(code['working_tree_clean'] and code['git_commit']),
                        shadow=shadow,forecasts=chosen,skipped=skipped,orders_submitted=0)
         entry = append(directory,'freeze',payload)
@@ -177,11 +179,12 @@ def freeze_run(run_dir, directory, shadow_path=None, now=None, provenance_fn=pro
 
 def reconcile(games_path,directory,now=None):
     now = now or datetime.now(timezone.utc)
-    dataset = json.loads(games_path.read_text(encoding='utf-8'))
+    dataset_bytes=games_path.read_bytes()
+    dataset = json.loads(dataset_bytes)
     if dataset.get('pagination_complete') is not True:
         raise ValueError('Independent source ingestion incomplete')
     games = {g['game_id']:g for g in validate_games(dataset['games'])}
-    sha = hashlib.sha256(games_path.read_bytes()).hexdigest()
+    sha = hashlib.sha256(dataset_bytes).hexdigest()
     with locked(directory):
         records = verified(directory)
         resolved = {x['freeze_payload_sha256']+':'+x['source_game_id'] for r in records if r['entry']['kind']=='result'
@@ -208,6 +211,8 @@ def reconcile(games_path,directory,now=None):
                     reason='RESULT_SNAPSHOT_IN_FUTURE'
                 elif parse_time(game['fetched_at_utc']) < parse_time(game['start_utc']):
                     reason='RESULT_SNAPSHOT_PREDATES_GAME'
+                elif game.get('source_updated_at_utc') and parse_time(game['source_updated_at_utc']) > now:
+                    reason='RESULT_ASSET_IN_FUTURE'
                 elif game.get('source_updated_at_utc') and parse_time(game['source_updated_at_utc']) < parse_time(game['start_utc']):
                     reason='RESULT_ASSET_PREDATES_GAME'
                 if reason:

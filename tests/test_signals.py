@@ -56,6 +56,20 @@ class ComparisonTests(unittest.TestCase):
         self.row['identity_status'] = 'REVIEW'
         self.assertEqual(compare(self.row, self.prediction, self.now)['reason'], 'MARKET_REQUIRES_REVIEW')
 
+    def test_schedule_changed_between_discovery_and_quote(self):
+        self.prediction.update(schedule_verified=True,source_game_id='synthetic',game_start_utc='2026-11-13T00:00:00Z')
+        self.row['game_start_utc']='2026-11-14T00:00:00Z'
+        self.assertEqual(compare(self.row,self.prediction,self.now)['reason'],'SCHEDULE_CHANGED_AFTER_FORECAST')
+
+    def test_new_market_time_cannot_hide_started_independent_game(self):
+        self.prediction.update(schedule_verified=True,source_game_id='synthetic',game_start_utc='2026-11-12T15:59:00Z')
+        self.row['game_start_utc']='2026-11-13T00:00:00Z'
+        self.assertEqual(compare(self.row,self.prediction,self.now)['reason'],'INDEPENDENT_GAME_ALREADY_STARTED')
+
+    def test_verified_schedule_needs_both_start_times(self):
+        self.prediction.update(schedule_verified=True,source_game_id='synthetic',game_start_utc='2026-11-13T00:00:00Z')
+        self.assertEqual(compare(self.row,self.prediction,self.now)['reason'],'VERIFIED_SCHEDULE_FIELDS_MISSING')
+
 
 if __name__ == '__main__':
     unittest.main()

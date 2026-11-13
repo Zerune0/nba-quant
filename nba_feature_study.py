@@ -151,12 +151,12 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--games',type=Path,default=Path('data/sdv/games.json'))
     p.add_argument('--output',type=Path,default=Path('data/feature_study'))
-    args=p.parse_args();dataset=json.loads(args.games.read_text(encoding='utf-8'))
+    args=p.parse_args();dataset_bytes=args.games.read_bytes();dataset=json.loads(dataset_bytes)
     today=datetime.now(ET).date().isoformat()
     if dataset.get('pagination_complete') is not True:raise ValueError('Complete independent dataset required')
     games=[g for g in validate_games(dataset['games']) if g['status']=='final' and g['date']<today]
     result=assess(feature_stream(games))
-    result['provenance']=dict(input_sha256=hashlib.sha256(args.games.read_bytes()).hexdigest(),
+    result['provenance']=dict(input_sha256=hashlib.sha256(dataset_bytes).hexdigest(),
                               code_sha256={name:hashlib.sha256(Path(name).read_bytes()).hexdigest() for name in
                                            ('nba_feature_study.py','nba_forecast.py','nba_games.py','nba_calibration.py','nba_elo_baseline.py')},
                               generated_at_utc=datetime.now(timezone.utc).isoformat(),

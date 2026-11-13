@@ -14,7 +14,8 @@ from nba_signals import compare
 def run(games_path, output_root, fetch=collect_snapshot, clock=lambda: datetime.now(timezone.utc)):
     if not games_path.exists():
         raise ValueError('Independent game data missing. Run sdv_data.py (no key) or bdl_data.py with your own BDL key; no probabilities invented.')
-    dataset = json.loads(games_path.read_text(encoding='utf-8'))
+    dataset_bytes = games_path.read_bytes()
+    dataset = json.loads(dataset_bytes)
     run_dir = output_root / clock().strftime('run_%Y%m%dT%H%M%S%fZ')
     run_dir.mkdir(parents=True, exist_ok=False)
     discovery = fetch(run_dir / 'discovery')
@@ -37,7 +38,7 @@ def run(games_path, output_root, fetch=collect_snapshot, clock=lambda: datetime.
             result['reason'] = rejected[result['market_id']]
     removed = sorted(set(lookup) - {r['market_id'] for r in observed['rows']})
     report = dict(created_at_utc=now.isoformat(), orders_submitted=0, execution_allowed=False,
-                  independent_data_sha256=hashlib.sha256(games_path.read_bytes()).hexdigest(),
+                  independent_data_sha256=hashlib.sha256(dataset_bytes).hexdigest(),
                   dataset_completed_at_utc=dataset['completed_at_utc'], source=dataset['source'],
                   discovery_markets=len(discovery['rows']), forecast_count=len(preds),
                   comparison_count=len(results), no_longer_listed_market_ids=removed,
