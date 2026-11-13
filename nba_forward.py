@@ -267,6 +267,23 @@ def score_ledger(directory):
     return report
 
 
+def anchor_ledger(directory, output):
+    with locked(directory):
+        records=verified(directory)
+    freezes=[r for r in records if r['entry']['kind']=='freeze' and r['payload']['eligible_for_primary']]
+    if not freezes: raise ValueError('No qualified pregame record to anchor')
+    value=dict(protocol=PROTOCOL,created_at_utc=datetime.now(timezone.utc).isoformat(),
+               note='Hash commitments only. Local creation time is not a trusted external timestamp.',
+               freezes=[dict(sequence=r['entry']['sequence'],payload_sha256=r['entry']['payload_sha256'],
+                             entry_sha256=r['entry']['entry_sha256'],recorded_at_utc=r['payload']['recorded_at_utc'],
+                             git_commit_at_freeze=r['payload']['provenance']['git_commit'],
+                             games=len(r['payload']['forecasts'])) for r in freezes])
+    output.parent.mkdir(parents=True,exist_ok=True)
+    with output.open('xb') as handle: handle.write(encoded(value)+b'\n')
+    return {'anchor_file':str(output),'frozen_games':sum(x['games'] for x in value['freezes']),
+            'file_sha256':hashlib.sha256(output.read_bytes()).hexdigest()}
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--ledger',type=Path,default=Path('data/forward'))
@@ -274,6 +291,7 @@ def main():
     f=commands.add_parser('freeze');f.add_argument('--run',type=Path,required=True);f.add_argument('--shadow',type=Path)
     r=commands.add_parser('reconcile');r.add_argument('--games',type=Path,default=Path('data/sdv/games.json'));r.add_argument('--refresh-data',action='store_true')
     commands.add_parser('score');commands.add_parser('verify')
+    a=commands.add_parser('anchor');a.add_argument('--output',type=Path,required=True)
     args=parser.parse_args()
     if args.command=='freeze': result=freeze_run(args.run,args.ledger,args.shadow)
     elif args.command=='reconcile':
@@ -285,6 +303,7 @@ def main():
             collect(2023,current.year+(current.month>=10),Path('data/sdv'))
         result=reconcile(args.games,args.ledger)
     elif args.command=='score': result=score_ledger(args.ledger)
+    elif args.command=='anchor': result=anchor_ledger(args.ledger,args.output)
     else:
         with locked(args.ledger): result={'verified_entries':len(verified(args.ledger)),'integrity':'LOCAL_HASH_CHAIN_OK'}
     print(json.dumps(result,ensure_ascii=False,indent=2,allow_nan=False))

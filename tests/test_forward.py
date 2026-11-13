@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from nba_forward import freeze_run, verified, reconcile, score_ledger
+from nba_forward import freeze_run, verified, reconcile, score_ledger, anchor_ledger
 
 
 class ForwardTests(unittest.TestCase):
@@ -56,6 +56,22 @@ class ForwardTests(unittest.TestCase):
         self.freeze()
         (self.ledger/'journal.jsonl').write_text('')
         with self.assertRaises(ValueError): verified(self.ledger)
+
+    def test_hash_anchor_contains_no_probability_or_quote(self):
+        self.freeze()
+        path=self.root/'anchor.json'
+        anchor_ledger(self.ledger,path)
+        value=json.loads(path.read_text())
+        self.assertEqual(value['freezes'][0]['games'],1)
+        self.assertNotIn('probability',path.read_text())
+        self.assertNotIn('ask',path.read_text())
+        with self.assertRaises(FileExistsError): anchor_ledger(self.ledger,path)
+
+    def test_final_snapshot_cannot_predate_game(self):
+        self.freeze()
+        result=reconcile(self.result_file(fetched_at_utc='2026-11-13T15:00:00Z'),self.ledger,self.now+timedelta(days=1))
+        self.assertEqual(result['new_results'],0)
+        self.assertEqual(result['pending'][0]['reason'],'RESULT_SNAPSHOT_PREDATES_GAME')
 
     def test_old_run_cannot_be_backfilled(self):
         self.report['created_at_utc']='2026-11-12T15:59:03Z';self.write_run()
