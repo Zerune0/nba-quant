@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from nba_forward import locked, verified, score_records
 from nba_games import ET, parse_time
-from bdl_data import write_json
+from bdl_data import write_json, write_bytes
 
 
 def optional_json(path):
@@ -123,7 +123,7 @@ def main():
     args=parser.parse_args()
     snapshot=status_snapshot(args.data,datetime.now(timezone.utc))
     args.output.parent.mkdir(parents=True,exist_ok=True)
-    args.output.write_text(render(snapshot),encoding='utf-8')
+    write_bytes(args.output,render(snapshot).encode('utf-8'))
     write_json(args.output.with_suffix('.json'),snapshot)
     print('Local research status: '+str(args.output.resolve()))
 

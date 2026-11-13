@@ -5,7 +5,7 @@ import json
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
-from bdl_data import write_json
+from bdl_data import write_json, write_bytes
 from nba_readonly import collect_snapshot
 from nba_forecast import forecast, historical_report
 from nba_signals import compare
@@ -58,7 +58,7 @@ def run(games_path, output_root, fetch=collect_snapshot, clock=lambda: datetime.
     lines += ['', '盘口上游时间与合成回退无法确认；未建模手续费、滑点、伤病、阵容或取消结算条款。',
               '本工具只使用赛前 Elo。没有提供比赛中途胜率或盈利保证。',
               '', '详情见 report.json、schedule_checks.json；独立数据的当前性和模型泛化能力仍需验证。']
-    (run_dir / 'report.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+    write_bytes(run_dir/'report.md',('\n'.join(lines)+'\n').encode('utf-8'))
     return run_dir, report
 
 
@@ -84,7 +84,8 @@ def main():
         from nba_forward import freeze_run
         frozen=freeze_run(directory,Path('data/forward'),args.shadow_calibration)
         write_json(directory/'forward_receipt.json',frozen)
-        print(f'Pregame records frozen: {frozen["recorded"]}; primary eligible: {frozen.get("eligible_for_primary", False)}')
+        eligibility=str(frozen['eligible_for_primary']) if frozen.get('entry') else 'not applicable (no new record)'
+        print(f'Pregame records frozen: {frozen["recorded"]}; primary eligible: {eligibility}')
     print(f'Finished: {directory.resolve()}')
     print(f'Forecasts: {report["forecast_count"]}; comparisons: {report["comparison_count"]}; orders: 0')
 

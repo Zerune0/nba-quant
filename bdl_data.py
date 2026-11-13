@@ -6,6 +6,7 @@ import json
 import os
 import sys
 import time
+import tempfile
 from datetime import date, datetime, timezone, timedelta
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -57,11 +58,21 @@ class BDLClient:
         return data
 
 
-def write_json(path, value):
+def write_bytes(path, content):
+    """Publish a complete local snapshot; concurrent writers never share a temp file."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    temp = path.with_name(path.name + '.tmp')
-    temp.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False), encoding='utf-8')
-    os.replace(temp, path)
+    temp=None
+    try:
+        with tempfile.NamedTemporaryFile(dir=path.parent,prefix='.'+path.name+'.',suffix='.tmp',delete=False) as handle:
+            temp=Path(handle.name)
+            handle.write(content);handle.flush();os.fsync(handle.fileno())
+        os.replace(temp,path)
+    finally:
+        if temp is not None:temp.unlink(missing_ok=True)
+
+
+def write_json(path, value):
+    write_bytes(path,json.dumps(value,ensure_ascii=False,indent=2,allow_nan=False).encode('utf-8'))
 
 
 def collect(client, start_season, end_season, end_date, directory):

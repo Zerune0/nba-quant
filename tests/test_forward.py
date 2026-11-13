@@ -83,6 +83,13 @@ class ForwardTests(unittest.TestCase):
         self.report['created_at_utc']='2026-11-12T15:59:03Z';self.write_run()
         with self.assertRaises(ValueError): self.freeze()
 
+    def test_fresh_report_cannot_extend_prediction_age(self):
+        self.pred['generated_at_utc']='2026-11-13T15:50:00Z'
+        self.pred['data_cutoff_utc']='2026-11-13T15:49:00Z';self.write_run()
+        result=self.freeze()
+        self.assertEqual(result['recorded'],0)
+        self.assertEqual(result['skipped'][0]['reason'],'MODEL_OBSERVATION_TOO_OLD')
+
     def test_poststart_prediction_not_recorded(self):
         self.pred['game_start_utc']='2026-11-13T15:00:00Z';self.write_run()
         self.assertEqual(self.freeze()['recorded'],0)

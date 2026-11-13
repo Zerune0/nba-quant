@@ -20,7 +20,7 @@ from bdl_data import write_json
 
 PROTOCOL = 'pregame-first-valid-freeze-v1'
 CODE_FILES = ('nba_forward.py', 'nba_forecast.py', 'nba_games.py', 'nba_identity.py',
-              'nba_readonly.py', 'nba_signals.py', 'run_nba.py', 'sdv_data.py', 'nba_calibration.py', 'nba_elo_baseline.py')
+              'nba_readonly.py', 'nba_signals.py', 'run_nba.py', 'sdv_data.py', 'bdl_data.py', 'nba_calibration.py', 'nba_elo_baseline.py')
 
 
 def encoded(value):
@@ -148,6 +148,8 @@ def freeze_run(run_dir, directory, shadow_path=None, now=None, provenance_fn=pro
             generated, observed = parse_time(pred['generated_at_utc']), parse_time(q['fetched_at_utc'])
             if not parse_time(pred['data_cutoff_utc']) <= generated <= observed <= now < start:
                 skipped.append({'market_id':pred['market_id'],'reason':'NOT_A_VALID_PREGAME_RECORD'}); continue
+            if (now-generated).total_seconds() > 300:
+                skipped.append({'market_id':pred['market_id'],'reason':'MODEL_OBSERVATION_TOO_OLD'}); continue
             if (now-observed).total_seconds() > 300:
                 skipped.append({'market_id':pred['market_id'],'reason':'QUOTE_OBSERVATION_TOO_OLD'}); continue
             if pred['team'] not in (pred['home_team'],pred['away_team']) or q['outcome_0_team']!=pred['team']:

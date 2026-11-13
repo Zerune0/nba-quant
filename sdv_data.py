@@ -13,7 +13,7 @@ from urllib.request import Request, urlopen
 from nba_games import ET, parse_time, validate_games
 from nba_identity import team_code
 from nba_readonly import TLS
-from bdl_data import write_json
+from bdl_data import write_json, write_bytes
 
 API = 'https://api.github.com/repos/sportsdataverse/sportsdataverse-data/releases/tags/espn_nba_schedules'
 ROOT = 'https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/'
@@ -106,16 +106,14 @@ def collect(start_season, end_season, directory, reader=read_public):
         season, asset = item
         target = directory / 'raw' / asset['name']
         expected_hash = asset['digest'][7:]
-        if target.exists() and hashlib.sha256(target.read_bytes()).hexdigest() == expected_hash:
-            content = target.read_bytes()
+        cached=target.read_bytes() if target.exists() else None
+        if cached is not None and hashlib.sha256(cached).hexdigest()==expected_hash:
+            content=cached
         else:
-            content = reader(asset['browser_download_url'])
-            if len(content) != asset['size'] or hashlib.sha256(content).hexdigest() != expected_hash:
-                raise ValueError('Public data size/digest mismatch; do not use partial download')
-            target.parent.mkdir(parents=True, exist_ok=True)
-            temp = target.with_suffix('.csv.tmp')
-            temp.write_bytes(content)
-            temp.replace(target)
+            content=reader(asset['browser_download_url'])
+        if len(content)!=asset['size'] or hashlib.sha256(content).hexdigest()!=expected_hash:
+            raise ValueError('Public data size/digest mismatch; do not use partial download')
+        if content!=cached:write_bytes(target,content)
         print(f'Verified SportsDataverse {season}: {len(content):,} bytes', flush=True)
         return season, asset, content
     # Only independent public files; no authenticated traffic or rate-limit bypass.
