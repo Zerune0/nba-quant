@@ -30,6 +30,11 @@ class SDVTests(unittest.TestCase):
         self.assertEqual(g['status'], 'final')
         self.assertEqual(g['home_score'], 100)
 
+    def test_winner_flag_conflict_blocks_ingestion(self):
+        with self.assertRaisesRegex(ValueError,'WINNER_FLAG_SCORE_CONFLICT'):
+            normalize_sdv(row(status_type_name='STATUS_FINAL',status_type_completed='true',
+                              home_score='110',away_score='100',home_winner='false'),2027,'','')
+
     def test_tbd_teams_not_guessed(self):
         with self.assertRaises(ValueError):
             normalize_sdv(row(home_abbreviation='TBD'), 2027, '', '')

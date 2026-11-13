@@ -73,6 +73,11 @@ def normalize_sdv(row, season, fetched_at, updated_at):
     away_score = final_score(row['away_score']) if state == 'final' else None
     if state == 'final' and home_score == away_score:
         raise ValueError('TIED_FINAL_SCORE')
+    if state=='final':
+        home_winner,away_winner=boolean(row.get('home_winner')),boolean(row.get('away_winner'))
+        if ((home_winner is not None and home_winner!=(home_score>away_score)) or
+                (away_winner is not None and away_winner!=(away_score>home_score))):
+            raise ValueError('WINNER_FLAG_SCORE_CONFLICT')
     return dict(game_id=str(row['game_id']), source=SOURCE, season=season,
                 date=start.astimezone(ET).date().isoformat(), start_utc=start.isoformat(),
                 home=home, away=away, status=state, home_score=home_score, away_score=away_score,
