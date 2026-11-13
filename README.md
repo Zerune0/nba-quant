@@ -2,7 +2,17 @@
 
 NBA 胜率研究与 Polymates 模拟交易接入项目。
 
-当前阶段：**只读市场数据采集**。已提供外部模型与报价比较工具；已接通独立当前数据并运行 Elo 赛前研究基准，尚无下单功能。
+当前阶段：**只读赛前研究与前向观察**。已提供外部模型与报价比较工具；已接通独立当前数据并运行 Elo 赛前研究基准，尚无下单功能。
+
+## 一条命令更新研究状态
+
+```bash
+python3 nba_cycle.py --refresh-data --shadow-calibration data/calibration/assessment.json
+```
+
+依次检查记录完整性、刷新独立数据、核对赛果、获取赛前预测与报价、冻结首次合格记录并生成 `data/status.html`。无需 API key，不下单；没有已生成的校准研究文件时，省略 `--shadow-calibration ...`。这是一轮运行，不在后台持续轮询。
+
+运行回执保存到 `data/cycles/`。任一步失败均会明确标记，并以非零状态退出；市场读取失败时，仍可展示已经独立核对的赛果。记录损坏则停止读取市场和重新生成状态页，不静默修复。旧页面仍保留原有生成时间。详见 [运行与恢复说明](docs/OPERATIONS.md)。
 
 ## 当前赛季完整只读运行（无需 API key）
 
@@ -10,7 +20,7 @@ NBA 胜率研究与 Polymates 模拟交易接入项目。
 python3 run_nba.py --refresh-data
 ```
 
-使用有许可说明的 SportsDataverse 独立比赛文件，完成赛程匹配、Elo 赛前预测和公开报价比较。结果保存到本机 `data/runs/`；不下单。**105 项离线测试通过**，已用真实数据跑通；详见 [数据与评估结果](docs/SPORTSDATAVERSE.md) 和 [完整运行说明](docs/CURRENT_PIPELINE.md)。
+使用有许可说明的 SportsDataverse 独立比赛文件，完成赛程匹配、Elo 赛前预测和公开报价比较。结果保存到本机 `data/runs/`；不下单。**109 项离线测试通过**，已用真实数据跑通；详见 [数据与评估结果](docs/SPORTSDATAVERSE.md) 和 [完整运行说明](docs/CURRENT_PIPELINE.md)。
 
 当前基准没有阵容、伤病或比赛中途状态，不是收益策略。认证订单簿的只读检查保留为独立工具。
 

@@ -20,7 +20,7 @@ from bdl_data import write_json
 
 PROTOCOL = 'pregame-first-valid-freeze-v1'
 CODE_FILES = ('nba_forward.py', 'nba_forecast.py', 'nba_games.py', 'nba_identity.py',
-              'nba_readonly.py', 'nba_signals.py', 'run_nba.py', 'sdv_data.py', 'bdl_data.py', 'nba_calibration.py', 'nba_elo_baseline.py')
+              'nba_readonly.py', 'nba_signals.py', 'run_nba.py', 'nba_cycle.py', 'sdv_data.py', 'bdl_data.py', 'nba_calibration.py', 'nba_elo_baseline.py')
 
 
 def encoded(value):
