@@ -60,3 +60,5 @@ python3 nba_forward.py anchor --output experiments/forward_anchors/DATE.json
 锚点只包含冻结记录摘要、记录时间、代码提交和比赛数量，不包含预测概率、报价或密钥。将锚点随代码提交到私有 GitHub 仓库后，可以用远程提交及服务端 Actions 运行创建时间辅助核对“摘要已在何时存在”。这比仅保存本机文件更便于审计，但仍不等于可信第三方时间戳服务或不可删除的证据保全。
 
 首次真实冻结已于2026-11-13在本机记录13场尚未开赛的比赛。当前没有已完成的前向比赛结果，不报告前向命中率。
+
+已进一步核对指定远程提交中的锚点文件与本机字节一致，并保存 GitHub 服务端 Actions 创建时间回执；见 `experiments/forward_anchors/2026-11-13-first-freeze-receipt.json`。首批使用的校准参数源文件也按原始字节存入 `experiments/calibration/`，其摘要与冻结记录一致。这些补充产物没有修改任何既有预测。

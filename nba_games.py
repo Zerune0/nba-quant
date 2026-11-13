@@ -52,8 +52,12 @@ def normalize_bdl(raw):
 
 
 def validate_games(games):
+    if not isinstance(games,list):
+        raise ValueError('Canonical games must be a list')
     seen = set()
     for g in games:
+        if not isinstance(g,dict):
+            raise ValueError('Canonical game must be an object')
         if not isinstance(g.get('game_id'), str) or not g['game_id'].strip():
             raise ValueError('Missing canonical game ID')
         if g['game_id'] in seen:
@@ -61,6 +65,18 @@ def validate_games(games):
         seen.add(g['game_id'])
         if g['home'] == g['away'] or g['home'] not in TEAM_NAMES or g['away'] not in TEAM_NAMES:
             raise ValueError('Invalid canonical matchup')
+        if 'date' in g:
+            date.fromisoformat(g['date'])
+        if 'season' in g and (isinstance(g['season'],bool) or not isinstance(g['season'],int) or not 1947<=g['season']<=2101):
+            raise ValueError('Invalid canonical END-year season')
+        if g.get('start_utc') is not None:
+            parse_time(g['start_utc'])
+        if g.get('neutral') is not None and not isinstance(g['neutral'],bool):
+            raise ValueError('Invalid neutral-site flag')
+        if g.get('status')=='final':
+            scores=(g.get('home_score'),g.get('away_score'))
+            if any(isinstance(v,bool) or not isinstance(v,int) or v<0 for v in scores) or scores[0]==scores[1]:
+                raise ValueError('Invalid canonical final score')
     return games
 
 

@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-11-13T19:37:54.246475+00:00",
+  "anchor_commit": "a566a0a0fd7afb80e7b5b53bcfd262981648e759",
+  "anchor_path": "experiments/forward_anchors/2026-11-13-first-freeze.json",
+  "anchor_sha256": "57c62d34eb74da10673f36307af7cdc379bdb3d6ee94287b158f4a79f85f30b6",
+  "remote_content_matches_local": true,
+  "frozen_games": 13,
+  "workflow": {
+    "head_sha": "a566a0a0fd7afb80e7b5b53bcfd262981648e759",
+    "created_at": "2026-11-13T19:21:54Z",
+    "run_started_at": "2026-11-13T19:21:54Z",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/Zerune0/nba-quant/actions/runs/43491500656"
+  },
+  "note": "GitHub server workflow time is auxiliary evidence that this hash commitment existed; not a trusted timestamp service or immutable archival guarantee."
+}

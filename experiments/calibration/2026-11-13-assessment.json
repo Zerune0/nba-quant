@@ -1,0 +1,280 @@
+{
+  "calibration_season": 2025,
+  "calibration_games": 1321,
+  "calibration_end": "2025-06-22",
+  "test_start": "2025-10-21",
+  "test_end": "2026-11-11",
+  "parameters": {
+    "intercept": -0.3540534986516682,
+    "slope": 0.9667244246308211,
+    "ridge": 0.001,
+    "iterations": 5,
+    "converged": true
+  },
+  "raw": {
+    "games": 1492,
+    "accuracy": 0.6548257372654156,
+    "brier": 0.21559996202004014,
+    "log_loss": 0.6216754972681364
+  },
+  "calibrated": {
+    "games": 1492,
+    "accuracy": 0.6776139410187667,
+    "brier": 0.21041196906688006,
+    "log_loss": 0.608621634035279
+  },
+  "raw_reliability": {
+    "ece": 0.074000773018222,
+    "bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.1,
+        "games": 0
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "games": 9,
+        "mean_probability": 0.15381051413205032,
+        "observed_rate": 0.0,
+        "rate_wilson_95": [
+          0.0,
+          0.2991527535509594
+        ]
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.3,
+        "games": 70,
+        "mean_probability": 0.2603055479043783,
+        "observed_rate": 0.12857142857142856,
+        "rate_wilson_95": [
+          0.06914021991242263,
+          0.22664968713184502
+        ]
+      },
+      {
+        "lower": 0.3,
+        "upper": 0.4,
+        "games": 119,
+        "mean_probability": 0.356243505417632,
+        "observed_rate": 0.2857142857142857,
+        "rate_wilson_95": [
+          0.21224633789191133,
+          0.372584859357229
+        ]
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "games": 205,
+        "mean_probability": 0.455611325888692,
+        "observed_rate": 0.3902439024390244,
+        "rate_wilson_95": [
+          0.3260723191778915,
+          0.45845336919070945
+        ]
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6,
+        "games": 218,
+        "mean_probability": 0.5500091738846894,
+        "observed_rate": 0.43577981651376146,
+        "rate_wilson_95": [
+          0.37163064062763307,
+          0.5021531762939904
+        ]
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.7,
+        "games": 281,
+        "mean_probability": 0.6516699080528432,
+        "observed_rate": 0.6014234875444839,
+        "rate_wilson_95": [
+          0.5431800027855131,
+          0.6569312169239674
+        ]
+      },
+      {
+        "lower": 0.7,
+        "upper": 0.8,
+        "games": 318,
+        "mean_probability": 0.7495928771914228,
+        "observed_rate": 0.6729559748427673,
+        "rate_wilson_95": [
+          0.6195955282759888,
+          0.7221875103367945
+        ]
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "games": 226,
+        "mean_probability": 0.8462037320340846,
+        "observed_rate": 0.7831858407079646,
+        "rate_wilson_95": [
+          0.7249684604930017,
+          0.831936816880633
+        ]
+      },
+      {
+        "lower": 0.9,
+        "upper": 1.0,
+        "games": 46,
+        "mean_probability": 0.9212249772722914,
+        "observed_rate": 0.9130434782608695,
+        "rate_wilson_95": [
+          0.796750643647758,
+          0.9656646881232924
+        ]
+      }
+    ],
+    "note": "Wilson ranges assume independent games; descriptive only. ECE depends on binning."
+  },
+  "calibrated_reliability": {
+    "ece": 0.023495729417946188,
+    "bins": [
+      {
+        "lower": 0.0,
+        "upper": 0.1,
+        "games": 2,
+        "mean_probability": 0.09089281543399805,
+        "observed_rate": 0.0,
+        "rate_wilson_95": [
+          0.0,
+          0.6576280471103807
+        ]
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.2,
+        "games": 37,
+        "mean_probability": 0.17255791465446804,
+        "observed_rate": 0.02702702702702703,
+        "rate_wilson_95": [
+          0.004786851054907726,
+          0.13824378437563367
+        ]
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.3,
+        "games": 121,
+        "mean_probability": 0.2538677072263566,
+        "observed_rate": 0.2727272727272727,
+        "rate_wilson_95": [
+          0.2012835839658439,
+          0.35815814058751005
+        ]
+      },
+      {
+        "lower": 0.3,
+        "upper": 0.4,
+        "games": 206,
+        "mean_probability": 0.35453353942614885,
+        "observed_rate": 0.33495145631067963,
+        "rate_wilson_95": [
+          0.2740417310654894,
+          0.4019043158575229
+        ]
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.5,
+        "games": 235,
+        "mean_probability": 0.44792374577529476,
+        "observed_rate": 0.4340425531914894,
+        "rate_wilson_95": [
+          0.37223668757803624,
+          0.4979701775576855
+        ]
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.6,
+        "games": 263,
+        "mean_probability": 0.5520034813123832,
+        "observed_rate": 0.6007604562737643,
+        "rate_wilson_95": [
+          0.5405299263910864,
+          0.6580897790821231
+        ]
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.7,
+        "games": 293,
+        "mean_probability": 0.6522961785440264,
+        "observed_rate": 0.6621160409556314,
+        "rate_wilson_95": [
+          0.6061694029490555,
+          0.7138666027859896
+        ]
+      },
+      {
+        "lower": 0.7,
+        "upper": 0.8,
+        "games": 206,
+        "mean_probability": 0.7474079834212173,
+        "observed_rate": 0.7572815533980582,
+        "rate_wilson_95": [
+          0.6943722261424431,
+          0.8107707007128612
+        ]
+      },
+      {
+        "lower": 0.8,
+        "upper": 0.9,
+        "games": 120,
+        "mean_probability": 0.8413194828639897,
+        "observed_rate": 0.825,
+        "rate_wilson_95": [
+          0.7472413105195714,
+          0.8825955132940744
+        ]
+      },
+      {
+        "lower": 0.9,
+        "upper": 1.0,
+        "games": 9,
+        "mean_probability": 0.9131783948387935,
+        "observed_rate": 0.8888888888888888,
+        "rate_wilson_95": [
+          0.5649937852319399,
+          0.9801096286728695
+        ]
+      }
+    ],
+    "note": "Wilson ranges assume independent games; descriptive only. ECE depends on binning."
+  },
+  "paired_date_uncertainty": {
+    "repetitions": 1000,
+    "seed": 20261112,
+    "date_clusters": 234,
+    "metrics": {
+      "brier": {
+        "delta_calibrated_minus_raw": -0.00518799295316005,
+        "percentile_95": [
+          -0.00883987896446445,
+          -0.0016836015564477642
+        ]
+      },
+      "log_loss": {
+        "delta_calibrated_minus_raw": -0.013053863232857382,
+        "percentile_95": [
+          -0.021531765092130162,
+          -0.005016331730776
+        ]
+      }
+    },
+    "note": "Paired resampling of whole dates; no adjustment for between-date dependence or refitting uncertainty."
+  },
+  "exploratory": true,
+  "prior_test_results_already_viewed": true,
+  "live_model_changed": false,
+  "orders_submitted": 0,
+  "input_sha256": "090a85948576f23b13a20251eb293f76ea0ad869a58c7707d2d0155d73c18c1a",
+  "generated_at_utc": "2026-11-13T04:11:35.689789+00:00"
+}

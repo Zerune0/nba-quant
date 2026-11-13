@@ -20,7 +20,7 @@ python3 nba_cycle.py --refresh-data --shadow-calibration data/calibration/assess
 python3 run_nba.py --refresh-data
 ```
 
-使用有许可说明的 SportsDataverse 独立比赛文件，完成赛程匹配、Elo 赛前预测和公开报价比较。结果保存到本机 `data/runs/`；不下单。**109 项离线测试通过**，已用真实数据跑通；详见 [数据与评估结果](docs/SPORTSDATAVERSE.md) 和 [完整运行说明](docs/CURRENT_PIPELINE.md)。
+使用有许可说明的 SportsDataverse 独立比赛文件，完成赛程匹配、Elo 赛前预测和公开报价比较。结果保存到本机 `data/runs/`；不下单。**113 项离线测试通过**，已用真实数据跑通；详见 [数据与评估结果](docs/SPORTSDATAVERSE.md) 和 [完整运行说明](docs/CURRENT_PIPELINE.md)。
 
 当前基准没有阵容、伤病或比赛中途状态，不是收益策略。认证订单簿的只读检查保留为独立工具。
 

@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
 from bdl_data import BDLClient, collect
-from nba_games import normalize_bdl, match_market
+from nba_games import normalize_bdl, match_market, validate_games
 
 
 def raw_game(identifier=1, state='final', season=2025):
@@ -46,6 +46,25 @@ class GamesTests(unittest.TestCase):
         g = normalize_bdl(raw_game(state='scheduled'))
         row = dict(outcome_0_team='PHI', outcome_1_team='TOR', game_start_utc='2026-01-07T00:00:00Z')
         self.assertEqual(match_market(row, [g])[1], 'NO_SCHEDULE_MATCH')
+
+    def test_cached_final_score_is_revalidated(self):
+        for value in (True,110.5,float('nan'),-1,None):
+            with self.subTest(value=value):
+                g=normalize_bdl(raw_game());g['home_score']=value
+                with self.assertRaises(ValueError):validate_games([g])
+
+    def test_cached_season_and_neutral_types_are_not_coerced(self):
+        for extra in ({'season':True},{'season':'2026'},{'neutral':'false'}):
+            g=normalize_bdl(raw_game());g.update(extra)
+            with self.assertRaises(ValueError):validate_games([g])
+
+    def test_cached_calendar_and_timezone_must_be_valid(self):
+        for extra in ({'date':'2026-02-30'},{'start_utc':'2026-01-05T19:00:00'}):
+            g=normalize_bdl(raw_game());g.update(extra)
+            with self.assertRaises(ValueError):validate_games([g])
+
+    def test_non_list_cache_rejected(self):
+        with self.assertRaises(ValueError):validate_games({'games':[]})
 
 
 class BDLClientTests(unittest.TestCase):

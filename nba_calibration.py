@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from bdl_data import write_json
 from nba_forecast import historical_report
-from nba_games import ET
+from nba_games import ET, validate_games
 from nba_elo_baseline import metrics
 
 
@@ -141,7 +141,8 @@ def main():
     args=parser.parse_args()
     dataset_bytes=args.games.read_bytes();dataset=json.loads(dataset_bytes)
     today=datetime.now(ET).date().isoformat()
-    games=[g for g in dataset['games'] if g['status']=='final' and g['date'] < today]
+    if dataset.get('pagination_complete') is not True:raise ValueError('Complete independent dataset required')
+    games=[g for g in validate_games(dataset['games']) if g['status']=='final' and g['date'] < today]
     _, rows=historical_report(games,source=dataset['source'])
     report=assess(rows)
     report['input_sha256']=hashlib.sha256(dataset_bytes).hexdigest()

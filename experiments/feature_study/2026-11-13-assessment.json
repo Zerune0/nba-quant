@@ -1,0 +1,170 @@
+{
+  "exploratory": true,
+  "prior_test_results_already_viewed": true,
+  "train_games": 2640,
+  "fit_start": "2023-10-24",
+  "fit_end": "2025-06-22",
+  "test_start": "2025-10-21",
+  "test_end": "2026-11-12",
+  "raw_elo": {
+    "games": 1496,
+    "accuracy": 0.6557486631016043,
+    "brier": 0.21522786399243557,
+    "log_loss": 0.6208581118532428
+  },
+  "same_window_logistic_control": {
+    "games": 1496,
+    "accuracy": 0.6778074866310161,
+    "brier": 0.21005416431885568,
+    "log_loss": 0.6077977554882593
+  },
+  "rest_form_candidate": {
+    "games": 1496,
+    "accuracy": 0.6751336898395722,
+    "brier": 0.20751784431480202,
+    "log_loss": 0.6015272277505116
+  },
+  "control_parameters": {
+    "indices": [
+      0,
+      1
+    ],
+    "features": [
+      "intercept",
+      "elo_logit"
+    ],
+    "means": [
+      0.0,
+      0.5811744159568664
+    ],
+    "scales": [
+      1.0,
+      0.8665866937295368
+    ],
+    "coefficients": [
+      0.21615460673328601,
+      0.8668501238717189
+    ],
+    "ridge": 0.001,
+    "iterations": 3,
+    "converged": true,
+    "fit_games": 2640,
+    "maximum_absolute_gradient": 7.105472209581205e-09,
+    "gradient_tolerance": 1e-08
+  },
+  "candidate_parameters": {
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "features": [
+      "intercept",
+      "elo_logit",
+      "rest_difference_capped",
+      "last10_margin_difference",
+      "back_to_back_difference",
+      "neutral"
+    ],
+    "means": [
+      0.0,
+      0.5811744159568664,
+      0.013257575757575758,
+      -0.007978031806156806,
+      -0.00909090909090909,
+      0.003409090909090909
+    ],
+    "scales": [
+      1.0,
+      0.8665866937295368,
+      0.2807535452729825,
+      0.543241273925955,
+      0.4829603386461813,
+      0.05828781183287345
+    ],
+    "coefficients": [
+      0.22005662036918072,
+      0.7315838737980451,
+      0.05045558042527938,
+      0.2069641834626689,
+      -0.15765418680762025,
+      -0.011711781535141512
+    ],
+    "ridge": 0.001,
+    "iterations": 4,
+    "converged": true,
+    "fit_games": 2640,
+    "maximum_absolute_gradient": 1.4654076563314078e-15,
+    "gradient_tolerance": 1e-08
+  },
+  "paired_uncertainty": {
+    "repetitions": 1000,
+    "seed": 20261113,
+    "date_clusters": 235,
+    "metrics": {
+      "brier": {
+        "delta_candidate_minus_control": -0.002536320004053643,
+        "percentile_95": [
+          -0.005020474663055741,
+          -2.309854208630407e-06
+        ]
+      },
+      "log_loss": {
+        "delta_candidate_minus_control": -0.0062705277377477124,
+        "percentile_95": [
+          -0.012252739786693648,
+          -0.0006081318518994969
+        ]
+      }
+    },
+    "note": "Exploratory paired dates; no between-date dependence, model selection or refitting adjustment."
+  },
+  "default_model_changed": false,
+  "orders_submitted": 0,
+  "by_season": {
+    "2026": {
+      "control": {
+        "games": 1322,
+        "accuracy": 0.6739788199697428,
+        "brier": 0.21158401343041103,
+        "log_loss": 0.6115845882720788
+      },
+      "candidate": {
+        "games": 1322,
+        "accuracy": 0.6717095310136157,
+        "brier": 0.20918691201327047,
+        "log_loss": 0.6056398790593835
+      }
+    },
+    "2027": {
+      "control": {
+        "games": 174,
+        "accuracy": 0.7068965517241379,
+        "brier": 0.19843082796554418,
+        "log_loss": 0.5790265316939519
+      },
+      "candidate": {
+        "games": 174,
+        "accuracy": 0.7011494252873564,
+        "brier": 0.1948367667436797,
+        "log_loss": 0.5702805321739092
+      }
+    }
+  },
+  "provenance": {
+    "input_sha256": "ce54049a129b6b3dac0db9821f6adf47f0b0f48fdb513aa586d975fda1361d75",
+    "code_sha256": {
+      "nba_feature_study.py": "34ef94820e8b0da2b83ace9b82bfa8014d2b40b25912ff2af97de17b29f84127",
+      "nba_forecast.py": "5c2ba66fe2cd01b1d87c51ce1883186c2d1850fa798cc98d9391c1947e5141e0",
+      "nba_games.py": "8d306f80b175a3290b5fb15d8c16e68db9f396e4789366d4a44e6aa7d9b11ee0",
+      "nba_calibration.py": "46dc946c0979e7793d889bfb54dc615db831f497c46d998004b52e141d6e8fa3",
+      "nba_elo_baseline.py": "95abd7ab86b9f1bff33c2c39566443a48e9d657fb1e6c6b68ff730a11a6392a6"
+    },
+    "generated_at_utc": "2026-11-13T19:39:00.575521+00:00",
+    "source": "sportsdataverse_espn",
+    "final_games_used": 5456
+  }
+}
