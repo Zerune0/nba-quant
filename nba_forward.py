@@ -229,6 +229,11 @@ def reconcile(games_path,directory,now=None):
 
 def score_ledger(directory):
     with locked(directory): records=verified(directory)
+    return score_records(records)
+
+
+def score_records(records):
+    """Score one already-verified immutable snapshot of journal records."""
     outcomes = {x['freeze_payload_sha256']+':'+x['source_game_id']:x for r in records if r['entry']['kind']=='result' for x in r['payload']['outcomes']}
     rows=[]; unqualified=0; primary=0
     for record in records:

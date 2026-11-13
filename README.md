@@ -10,7 +10,7 @@ NBA 胜率研究与 Polymates 模拟交易接入项目。
 python3 run_nba.py --refresh-data
 ```
 
-使用有许可说明的 SportsDataverse 独立比赛文件，完成赛程匹配、Elo 赛前预测和公开报价比较。结果保存到本机 `data/runs/`；不下单。**91 项离线测试通过**，已用真实数据跑通；详见 [数据与评估结果](docs/SPORTSDATAVERSE.md) 和 [完整运行说明](docs/CURRENT_PIPELINE.md)。
+使用有许可说明的 SportsDataverse 独立比赛文件，完成赛程匹配、Elo 赛前预测和公开报价比较。结果保存到本机 `data/runs/`；不下单。**96 项离线测试通过**，已用真实数据跑通；详见 [数据与评估结果](docs/SPORTSDATAVERSE.md) 和 [完整运行说明](docs/CURRENT_PIPELINE.md)。
 
 当前基准没有阵容、伤病或比赛中途状态，不是收益策略。认证订单簿的只读检查保留为独立工具。
 
@@ -122,3 +122,12 @@ python3 nba_forward.py score
 只记录第一次合格赛前预测，不回填旧结果；赛果与预测分开追加，检查本机记录完整性。原始模型和校准影子并排观察，均不下单。具体统计口径与存证限制见 [前向验证协议](docs/FORWARD_PROTOCOL.md)。
 
 额外只读研究：[公开市场结算核验](docs/RESOLUTION_AUDIT.md)；[休息与近期分差的离线对照](docs/FEATURE_STUDY.md)。这些结果不自动替换默认模型。
+
+## 本机中文状态页
+
+```bash
+python3 nba_status.py
+open data/status.html
+```
+
+从已有本机文件生成页面；生成与查看均无需服务端或密钥。集中展示合格冻结数、待核对场次、计划开赛、原始和影子概率，以及历史冻结卖价。它是带生成时间的静态快照，不会自动抓取或刷新报价。记录完整性异常时停止生成，重新核对数据后再生成页面。`data/` 不提交到 GitHub。
