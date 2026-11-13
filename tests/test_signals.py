@@ -40,6 +40,18 @@ class ComparisonTests(unittest.TestCase):
             self.prediction['probability'] = p
             self.assertEqual(compare(self.row, self.prediction, self.now)['comparison'], 'NOT_EVALUATED')
 
+    def test_live_game_is_rejected(self):
+        self.row['live'] = 'True'
+        self.assertEqual(compare(self.row, self.prediction, self.now)['reason'], 'PREGAME_MODEL_NOT_FOR_LIVE_GAME')
+
+    def test_wrong_market_id_is_rejected(self):
+        self.prediction['market_id'] = 'different'
+        self.assertEqual(compare(self.row, self.prediction, self.now)['reason'], 'MARKET_ID_MISMATCH')
+
+    def test_started_game_is_rejected(self):
+        self.row['game_start_utc'] = '2026-11-12T15:00:00Z'
+        self.assertEqual(compare(self.row, self.prediction, self.now)['reason'], 'PREGAME_MODEL_GAME_ALREADY_STARTED')
+
     def test_review_market_is_not_used(self):
         self.row['identity_status'] = 'REVIEW'
         self.assertEqual(compare(self.row, self.prediction, self.now)['reason'], 'MARKET_REQUIRES_REVIEW')

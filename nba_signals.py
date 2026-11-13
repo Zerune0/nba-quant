@@ -48,6 +48,12 @@ def compare(row, prediction, now, max_age_seconds=300):
     try:
         if row['identity_status'] != 'PASS' or row['quote_status'] != 'PASS':
             raise ValueError('MARKET_REQUIRES_REVIEW')
+        if str(prediction.get('market_id')) != str(row['market_id']):
+            raise ValueError('MARKET_ID_MISMATCH')
+        if row.get('live') in (True, 'True', 'true', '1'):
+            raise ValueError('PREGAME_MODEL_NOT_FOR_LIVE_GAME')
+        if row.get('game_start_utc') and now >= timestamp(row['game_start_utc']):
+            raise ValueError('PREGAME_MODEL_GAME_ALREADY_STARTED')
         if not row['outcome_0_team'] or prediction['team'] != row['outcome_0_team']:
             raise ValueError('PREDICTED_TEAM_DOES_NOT_MATCH_OUTCOME_0')
         if prediction['event_slug'] != row['event_slug']:
@@ -68,6 +74,12 @@ def compare(row, prediction, now, max_age_seconds=300):
                       gross_edge_per_share=edge,
                       comparison='MODEL_ABOVE_ASK' if edge > 0 else 'MODEL_NOT_ABOVE_ASK',
                       reason='INFORMATIONAL_ONLY')
+        if prediction.get('schedule_verified') is True and prediction.get('source_game_id'):
+            result['limitations'].remove('SCHEDULE_UNVERIFIED')
+        if prediction.get('venue_assumption') == 'NAMED_HOME_ASSUMED':
+            result['limitations'].append('NEUTRAL_VENUE_UNVERIFIED')
+        if prediction.get('validation'):
+            result['limitations'].append(prediction['validation'])
     except (ValueError, KeyError, TypeError) as exc:
         result['reason'] = str(exc)
     return result

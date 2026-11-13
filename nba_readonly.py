@@ -63,10 +63,7 @@ def rows_for(event, fetched_at):
     return rows
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output', type=Path, default=Path('data'))
-    args = parser.parse_args()
+def collect_snapshot(output=Path('data')):
     observed = datetime.now(timezone.utc)
     events, offset = [], 0
     for _ in range(20):
@@ -95,13 +92,13 @@ def main():
         if select_game(full):
             snapshots.append({'fetched_at_utc': fetched_at, 'event': full})
             rows.extend(rows_for(full, fetched_at))
-    stamp = observed.strftime('%Y%m%dT%H%M%SZ')
-    args.output.mkdir(parents=True, exist_ok=True)
-    raw_path = args.output / f'nba_snapshot_{stamp}.json'
+    stamp = observed.strftime('%Y%m%dT%H%M%S%fZ')
+    output.mkdir(parents=True, exist_ok=True)
+    raw_path = output / f'nba_snapshot_{stamp}.json'
     raw_path.write_text(json.dumps({'base_url': BASE, 'run_started_at_utc': observed.isoformat(),
         'note': 'Fetch times are not exchange quote timestamps. Quotes are catalog snapshots, not verified executable depth. No model or orders.',
         'discovered_events': len(events), 'games': snapshots}, ensure_ascii=False, indent=2), encoding='utf-8')
-    csv_path = args.output / f'nba_moneyline_{stamp}.csv'
+    csv_path = output / f'nba_moneyline_{stamp}.csv'
     if rows:
         with csv_path.open('w', encoding='utf-8-sig', newline='') as f:
             writer = csv.DictWriter(f, fieldnames=list(rows[0]))
@@ -113,6 +110,14 @@ def main():
     print(f'Raw snapshot: {raw_path.resolve()}')
     if rows:
         print(f'Quotes CSV: {csv_path.resolve()}')
+    return {'rows': rows, 'raw_path': raw_path, 'csv_path': csv_path if rows else None}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path, default=Path('data'))
+    args = parser.parse_args()
+    collect_snapshot(args.output)
 
 
 if __name__ == '__main__':

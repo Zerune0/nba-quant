@@ -1,0 +1,86 @@
+"""Run a read-only research pass: independent games -> forecast -> fresh quote comparison."""
+import argparse
+import hashlib
+import json
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+from bdl_data import write_json
+from nba_readonly import collect_snapshot
+from nba_forecast import forecast, historical_report
+from nba_signals import compare
+
+
+def run(games_path, output_root, fetch=collect_snapshot, clock=lambda: datetime.now(timezone.utc)):
+    if not games_path.exists():
+        raise ValueError('Independent game data missing. Run sdv_data.py (no key) or bdl_data.py with your own BDL key; no probabilities invented.')
+    dataset = json.loads(games_path.read_text(encoding='utf-8'))
+    run_dir = output_root / clock().strftime('run_%Y%m%dT%H%M%S%fZ')
+    run_dir.mkdir(parents=True, exist_ok=False)
+    discovery = fetch(run_dir / 'discovery')
+    generated_at = clock()
+    preds, checks, history = forecast(discovery['rows'], dataset, generated_at)
+    write_json(run_dir / 'predictions.json', preds)
+    write_json(run_dir / 'schedule_checks.json', checks)
+    validation = None
+    if any(g['season'] < 2025 for g in history) and any(g['season'] >= 2025 for g in history):
+        validation, _ = historical_report(history, source=dataset['source'])
+        write_json(run_dir / 'validation.json', validation)
+    # Always acquire fresh quotes AFTER predictions. Do not backdate model timestamps.
+    observed = fetch(run_dir / 'quotes')
+    now = clock()
+    lookup = {p['market_id']: p for p in preds}
+    results = [compare(row, lookup.get(row['market_id']), now) for row in observed['rows']]
+    rejected = {c['market_id']: c['reason'] for c in checks if c['status'] != 'PREDICTED'}
+    for result in results:
+        if result['reason'] == 'NO_MODEL_PREDICTION' and result['market_id'] in rejected:
+            result['reason'] = rejected[result['market_id']]
+    removed = sorted(set(lookup) - {r['market_id'] for r in observed['rows']})
+    report = dict(created_at_utc=now.isoformat(), orders_submitted=0, execution_allowed=False,
+                  independent_data_sha256=hashlib.sha256(games_path.read_bytes()).hexdigest(),
+                  dataset_completed_at_utc=dataset['completed_at_utc'], source=dataset['source'],
+                  discovery_markets=len(discovery['rows']), forecast_count=len(preds),
+                  comparison_count=len(results), no_longer_listed_market_ids=removed,
+                  statuses=dict(Counter(r['comparison'] for r in results)),
+                  results=results, validation_available=validation is not None)
+    write_json(run_dir / 'report.json', report)
+    lines = ['# NBA Quant 只读研究结果', '', f'生成时间（UTC）：{now.isoformat()}',
+             '', '订单数：0。所有结果仅用于研究，禁止自动执行。', '',
+             '| 比赛 | 第一个结果球队 | 模型概率 | 卖价 | 每份毛差值 | 状态 |',
+             '|---|---|---:|---:|---:|---|']
+    def val(x):
+        return '—' if x is None else f'{x:.4f}'
+    for r in results:
+        # Keep website text from injecting Markdown structure into the local report.
+        title = str(r['game']).replace('|', '/').replace('\n', ' ')
+        lines.append(f"| {title} | {r['team']} | {val(r['model_probability'])} | {val(r['ask'])} | {val(r['gross_edge_per_share'])} | {r['comparison']}: {r['reason']} |")
+    lines += ['', '盘口上游时间与合成回退无法确认；未建模手续费、滑点、伤病、阵容或取消结算条款。',
+              '本工具只使用赛前 Elo。没有提供比赛中途胜率或盈利保证。',
+              '', '详情见 report.json、schedule_checks.json；独立数据的当前性和模型泛化能力仍需验证。']
+    (run_dir / 'report.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+    return run_dir, report
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--games', type=Path, default=Path('data/sdv/games.json'))
+    p.add_argument('--output', type=Path, default=Path('data/runs'))
+    p.add_argument('--refresh-data', action='store_true', help='Download verified SportsDataverse releases first; no key required')
+    args = p.parse_args()
+    if args.refresh_data:
+        if args.games != Path('data/sdv/games.json'):
+            p.error('--refresh-data uses data/sdv/games.json; omit --games')
+        from sdv_data import collect
+        from nba_games import ET
+        current = datetime.now(ET)
+        collect(2023, current.year + (current.month >= 10), Path('data/sdv'))
+    directory, report = run(args.games, args.output)
+    print(f'Finished: {directory.resolve()}')
+    print(f'Forecasts: {report["forecast_count"]}; comparisons: {report["comparison_count"]}; orders: 0')
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except (ValueError, RuntimeError, OSError, KeyError, TypeError) as exc:
+        raise SystemExit('Read-only pipeline stopped: ' + str(exc))

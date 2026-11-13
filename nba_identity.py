@@ -17,7 +17,7 @@ TEAM_NAMES = {
 ALIASES = {name.casefold(): abbr for abbr, name in TEAM_NAMES.items()}
 ALIASES.update({abbr.casefold(): abbr for abbr in TEAM_NAMES})
 ALIASES.update({'gs': 'GSW', 'ny': 'NYK', 'no': 'NOP', 'sa': 'SAS',
-                'pho': 'PHX', 'utah': 'UTA', 'sixers': 'PHI',
+                'pho': 'PHX', 'wsh': 'WAS', 'utah': 'UTA', 'sixers': 'PHI',
                 'philadelphia 76ers': 'PHI', 'portland trail blazers': 'POR'})
 
 
