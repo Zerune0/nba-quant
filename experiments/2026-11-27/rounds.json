@@ -1,0 +1,152 @@
+[
+  {
+    "experiment": "接手与基线",
+    "scope": "截至 2026-11-13 的原始仓库",
+    "parameters": "基线 e76da69；原有三处未提交变更保留",
+    "output": "原有 experiments/ 与 data/forward/",
+    "result": "原有 116 项测试通过",
+    "error": null,
+    "reproduce": "python3 -m unittest discover -s tests -q"
+  },
+  {
+    "experiment": "获取赛程与球员",
+    "scope": "2021–2027 结束年赛季",
+    "parameters": "SportsDataverse 发布清单、大小与 SHA-256",
+    "output": "sources.json",
+    "result": "9031 条规范赛程、17 条排除；7 个球员包",
+    "error": "第一次停止：401306581 和 401410564 属 Durant / LeBron 全明星队；补充球队识别后重跑",
+    "reproduce": "参见 docs/RESEARCH_RUNBOOK.md 采集命令"
+  },
+  {
+    "experiment": "平台匿名读取",
+    "scope": "当地 2026-11-27 晚",
+    "parameters": "使用旧连接器 GET，当前网站公开前端核实同一 API 域名",
+    "output": "sources.json / online_observation",
+    "result": "首页 200、已知 API 503；未认证、未下单",
+    "error": "HTTP 503 Service is disabled；直接请求开发者深链 404，网站返回 SPA 回退页面",
+    "reproduce": "python3 study_sources.py observe <新目录>"
+  },
+  {
+    "experiment": "第一次开发运行",
+    "scope": "开发数据截止 2026-11-12",
+    "parameters": "protocol.json",
+    "output": "data/study-20261127/develop-01/failure.json",
+    "result": "未产生候选或留出评分",
+    "error": "2026 球员表内 33 行空身份、无有效分钟/得分，最先触发 401810785；对已核实的空行作窄排除",
+    "reproduce": "原错误证据留存；当前代码按下一步复现"
+  },
+  {
+    "experiment": "滚动选模与消融",
+    "scope": "训练最早 2020-12-22；2023、2024、2025 验证；校准至 2026-11-12",
+    "parameters": "protocol.json、validation-trials.json、development-lock.json",
+    "output": "validation-trials.json",
+    "result": "51 配置、153 个逐折拟合/评分；锁定 Logistic；完整逐场滚动结果在 full-replay/development/rolling.csv.gz",
+    "error": null,
+    "reproduce": [
+      ".venv/bin/python",
+      "nba_study.py",
+      "develop",
+      "--data",
+      "data/study-20261127",
+      "--out",
+      "data/study-20261127/full-replay/development"
+    ]
+  },
+  {
+    "experiment": "锁定评估",
+    "scope": "2026-11-14 至 2026-11-26",
+    "parameters": "固定胜者、每家族滚动优胜者、Platt、2000 次按日 bootstrap",
+    "output": "holdout-scores.json",
+    "result": "87 场；节末 261 个相关观察；主要候选 Log Loss 0.65859",
+    "error": null,
+    "reproduce": [
+      ".venv/bin/python",
+      "nba_study.py",
+      "evaluate",
+      "--data",
+      "data/study-20261127",
+      "--out",
+      "data/study-20261127/full-replay/test-development",
+      "--frozen",
+      "data/study-20261127/full-replay/development"
+    ]
+  },
+  {
+    "experiment": "真实盘口回放",
+    "scope": "2026-11-14、18、22、25 各 22:00–23:00 UTC",
+    "parameters": "market_protocol.json；本金 1000",
+    "output": "paper-scenarios.json / paper-models.json",
+    "result": "31 场，102 个决策快照，32 条策略账本和 8 条家族比较账本；主情景 −51.2232 单位",
+    "error": "首次逐日 SHA256SUMS 链接返回 404，改用 manifest 的 sha256；早期数据合并在 sports 分区；PyArrow 19 读取新归档报 repetition level histogram，改用 26.0.1",
+    "reproduce": [
+      ".venv-books/bin/python",
+      "nba_paper.py",
+      "--data",
+      "data/study-20261127",
+      "--predictions",
+      "data/study-20261127/full-replay/test-development/pregame.csv.gz",
+      "--out",
+      "data/study-20261127/full-replay/market"
+    ]
+  },
+  {
+    "experiment": "补充伤病轮换",
+    "scope": "2026-27 本季至 2026-11-12；验证 11/1–6 与 11/7–12",
+    "parameters": "两日前首位深度球员的伤病计数，Logistic C=1",
+    "output": "injury-ablation.json",
+    "result": "174 场开发资料，两个窗口表现方向不一；不调整主研究模型",
+    "error": null,
+    "reproduce": [
+      ".venv/bin/python",
+      "nba_injury_study.py",
+      "--data",
+      "data/study-20261127",
+      "--out",
+      "data/study-20261127/full-replay/injury-study"
+    ]
+  },
+  {
+    "experiment": "比赛内时钟",
+    "scope": "2021–2025 训练与验证，另用至 2026-11-12 的校准样本",
+    "parameters": "clock_protocol.json",
+    "output": "clock-model.json",
+    "result": "103260 个训练状态、23920 个校准状态；主留出集不参与此扩展的评估",
+    "error": null,
+    "reproduce": [
+      ".venv/bin/python",
+      "nba_clock.py",
+      "train",
+      "--data",
+      "data/study-20261127",
+      "--out",
+      "data/study-20261127/full-replay/clock"
+    ]
+  },
+  {
+    "experiment": "新前向观察",
+    "scope": "当地 2026-11-27，当晚窗口",
+    "parameters": "现场 ESPN 比分；冻结模型；独立签出时间",
+    "output": "data/study-20261127/issued-01/issued.json、issued-02/issued.json",
+    "result": "两个单独观察批次；第一批 7 场赛前、4 场赛中，计算时均无独立终场；不合并重复观测",
+    "error": null,
+    "reproduce": "参见运行说明 nba_clock.py now 与 nba_issued_score.py；旧现场快照保留，重新联网将生成不同观测。"
+  },
+  {
+    "experiment": "已有锚点对账",
+    "scope": "原有 2026-11-13 的 13 场首次有效冻结",
+    "parameters": "原协议与外部锚点",
+    "output": "legacy-forward-score.json",
+    "result": "13/13 匹配独立终场，追加结果，无覆盖",
+    "error": null,
+    "reproduce": "python3 nba_forward.py verify --anchor experiments/forward_anchors/2026-11-13-first-freeze.json ; python3 nba_forward.py score"
+  },
+  {
+    "experiment": "独立复现和账本复算",
+    "scope": "冻结输入全部研究日期",
+    "parameters": "code 和 input digest、双精度绝对容差 1e-12、XGBoost 原 float32 聚合容差 1e-7",
+    "output": "verification.json / replay-receipt.json",
+    "result": "8 个核心文件逐字节一致；独立核对 51 个配置、87 场、261 个节末状态、32+8 条账本",
+    "error": "最初独立复算要求 float32 和 float64 差小于 1e-12，在 XGBoost Log Loss 差约 1.2e-8；分别记录容差，预测和选模不变。",
+    "reproduce": " .venv/bin/python reproduce_nba.py --out <新目录>"
+  }
+]

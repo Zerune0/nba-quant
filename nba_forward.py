@@ -1,6 +1,5 @@
 """Local pregame freeze journal and independent-result evaluation. No trading endpoints."""
 import argparse
-import csv
 import fcntl
 import hashlib
 import json
@@ -103,14 +102,28 @@ def freeze_run(run_dir, directory, shadow_path=None, now=None, provenance_fn=pro
     now = now or datetime.now(timezone.utc)
     report_bytes = (run_dir/'report.json').read_bytes()
     report = json.loads(report_bytes)
-    predictions = json.loads((run_dir/'predictions.json').read_text(encoding='utf-8'))
     if not 0 <= (now-parse_time(report['created_at_utc'])).total_seconds() <= 300:
         raise ValueError('Only a newly generated report may be recorded prospectively; old runs are not backfilled')
-    quote_files = sorted((run_dir/'quotes').glob('nba_moneyline_*.csv'))
-    if len(quote_files) != 1:
-        raise ValueError('Exactly one final quote snapshot required')
-    with quote_files[0].open(encoding='utf-8-sig', newline='') as handle:
-        quotes = {r['market_id']: r for r in csv.DictReader(handle)}
+    if report.get('independent_data_file')!='independent_games.json':
+        raise ValueError('Retained independent input required for new freeze; generate a new run, never backfill an old run')
+    if hashlib.sha256((run_dir/'independent_games.json').read_bytes()).hexdigest()!=report['independent_data_sha256']:
+        raise ValueError('Retained independent input differs from consumed source digest')
+    required = {'independent_games.json', 'discovery_rows.json', 'quote_rows.json', 'predictions.json', 'schedule_checks.json'}
+    hashes = report.get('artifacts_sha256')
+    if not isinstance(hashes, dict) or set(hashes) not in (required, required | {'validation.json'}):
+        raise ValueError('Incomplete or unexpected retained artifact manifest')
+    retained = {}
+    for name, expected in hashes.items():
+        content = (run_dir / name).read_bytes()
+        if hashlib.sha256(content).hexdigest() != expected:
+            raise ValueError('Retained run artifact changed before freeze')
+        if name in ('quote_rows.json', 'predictions.json'):
+            retained[name] = json.loads(content)
+    predictions = retained['predictions.json']
+    quote_rows = retained['quote_rows.json']
+    quotes = {str(row['market_id']): row for row in quote_rows}
+    if len(quotes) != len(quote_rows):
+        raise ValueError('Duplicate retained market quotes')
     acceptable = {r['market_id'] for r in report['results'] if r['reason'] == 'INFORMATIONAL_ONLY'}
     shadow = None
     if shadow_path:
@@ -172,6 +185,7 @@ def freeze_run(run_dir, directory, shadow_path=None, now=None, provenance_fn=pro
         payload = dict(protocol=PROTOCOL,recorded_at_utc=now.isoformat(),source=source,
                        source_dataset_sha256=report['independent_data_sha256'],
                        run_report_sha256=hashlib.sha256(report_bytes).hexdigest(),
+                       retained_input_file='independent_games.json',
                        provenance=code,eligible_for_primary=bool(code['working_tree_clean'] and code['git_commit']),
                        shadow=shadow,forecasts=chosen,skipped=skipped,orders_submitted=0)
         entry = append(directory,'freeze',payload)

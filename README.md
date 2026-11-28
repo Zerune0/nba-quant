@@ -2,7 +2,13 @@
 
 NBA 胜率研究与 Polymates 模拟交易接入项目。
 
-当前阶段：**只读赛前研究与前向观察**。已提供外部模型与报价比较工具；已接通独立当前数据并运行 Elo 赛前研究基准，尚无下单功能。
+2026-11-27 已增加多模型滚动回测、隔离校准与留出检验、逐回合动态胜率、伤病与轮换研究，以及基于真实订单簿的本地 dry-run。运行结果见[中文研究报告](experiments/2026-11-27/REPORT.md)，复现与最新比分预测见[运行说明](docs/RESEARCH_RUNBOOK.md)。
+
+```bash
+.venv/bin/python reproduce_nba.py --out "data/replay-$(date -u +%Y%m%dT%H%M%SZ)"
+```
+
+以下保留原有 Elo 与 Polymates 只读管线的说明和历史验证记录。
 
 ## 一条命令更新研究状态
 

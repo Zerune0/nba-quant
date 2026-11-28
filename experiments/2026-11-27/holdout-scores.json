@@ -1,0 +1,1242 @@
+{
+  "lock_sha256": "3c382892d1145d249c008206f1d446405a5d6c919458db87e36d0cf0d174ba79",
+  "holdout": {
+    "n": 87,
+    "first": "2026-11-14",
+    "last": "2026-11-25"
+  },
+  "candidate": "logistic",
+  "pregame": {
+    "logistic": {
+      "n": 87,
+      "accuracy": 0.632183908045977,
+      "brier": 0.22760954398109587,
+      "log_loss": 0.6514112489388194,
+      "auc": 0.6902748414376321,
+      "ece": 0.11021690065119819,
+      "bins": [
+        {
+          "lower": 0.1,
+          "n": 4,
+          "mean_probability": 0.14141024520556444,
+          "observed_rate": 0.25
+        },
+        {
+          "lower": 0.2,
+          "n": 11,
+          "mean_probability": 0.25735485023718596,
+          "observed_rate": 0.18181818181818182
+        },
+        {
+          "lower": 0.3,
+          "n": 11,
+          "mean_probability": 0.3299436089235669,
+          "observed_rate": 0.2727272727272727
+        },
+        {
+          "lower": 0.4,
+          "n": 9,
+          "mean_probability": 0.44911074004810153,
+          "observed_rate": 0.6666666666666666
+        },
+        {
+          "lower": 0.5,
+          "n": 12,
+          "mean_probability": 0.5502284688896744,
+          "observed_rate": 0.5833333333333334
+        },
+        {
+          "lower": 0.6,
+          "n": 15,
+          "mean_probability": 0.654490830148167,
+          "observed_rate": 0.5333333333333333
+        },
+        {
+          "lower": 0.7,
+          "n": 14,
+          "mean_probability": 0.7601734872414652,
+          "observed_rate": 0.5714285714285714
+        },
+        {
+          "lower": 0.8,
+          "n": 9,
+          "mean_probability": 0.8562861284486328,
+          "observed_rate": 0.7777777777777778
+        },
+        {
+          "lower": 0.9,
+          "n": 2,
+          "mean_probability": 0.9136999279117443,
+          "observed_rate": 1.0
+        }
+      ]
+    },
+    "blend": {
+      "n": 87,
+      "accuracy": 0.6436781609195402,
+      "brier": 0.23259926198130423,
+      "log_loss": 0.6635602891510268,
+      "auc": 0.6849894291754757,
+      "ece": 0.13723816754048196,
+      "bins": [
+        {
+          "lower": 0.1,
+          "n": 4,
+          "mean_probability": 0.16284685709841312,
+          "observed_rate": 0.25
+        },
+        {
+          "lower": 0.2,
+          "n": 5,
+          "mean_probability": 0.2543938602524155,
+          "observed_rate": 0.2
+        },
+        {
+          "lower": 0.3,
+          "n": 15,
+          "mean_probability": 0.3487861261894575,
+          "observed_rate": 0.2
+        },
+        {
+          "lower": 0.4,
+          "n": 8,
+          "mean_probability": 0.44970945603285417,
+          "observed_rate": 0.625
+        },
+        {
+          "lower": 0.5,
+          "n": 11,
+          "mean_probability": 0.5507566669354278,
+          "observed_rate": 0.6363636363636364
+        },
+        {
+          "lower": 0.6,
+          "n": 10,
+          "mean_probability": 0.647139640044627,
+          "observed_rate": 0.6
+        },
+        {
+          "lower": 0.7,
+          "n": 18,
+          "mean_probability": 0.7496953533782421,
+          "observed_rate": 0.4444444444444444
+        },
+        {
+          "lower": 0.8,
+          "n": 13,
+          "mean_probability": 0.8485786232785788,
+          "observed_rate": 0.8461538461538461
+        },
+        {
+          "lower": 0.9,
+          "n": 3,
+          "mean_probability": 0.9153036436626762,
+          "observed_rate": 0.6666666666666666
+        }
+      ]
+    },
+    "xgboost": {
+      "n": 87,
+      "accuracy": 0.6206896551724138,
+      "brier": 0.2264355829197888,
+      "log_loss": 0.6453849673271179,
+      "auc": 0.6913319238900634,
+      "ece": 0.09869166009727566,
+      "bins": [
+        {
+          "lower": 0.2,
+          "n": 14,
+          "mean_probability": 0.25527423620224,
+          "observed_rate": 0.21428571428571427
+        },
+        {
+          "lower": 0.3,
+          "n": 12,
+          "mean_probability": 0.34018421173095703,
+          "observed_rate": 0.25
+        },
+        {
+          "lower": 0.4,
+          "n": 8,
+          "mean_probability": 0.4414219260215759,
+          "observed_rate": 0.75
+        },
+        {
+          "lower": 0.5,
+          "n": 15,
+          "mean_probability": 0.5552407503128052,
+          "observed_rate": 0.5333333333333333
+        },
+        {
+          "lower": 0.6,
+          "n": 11,
+          "mean_probability": 0.6543090343475342,
+          "observed_rate": 0.6363636363636364
+        },
+        {
+          "lower": 0.7,
+          "n": 16,
+          "mean_probability": 0.7404506206512451,
+          "observed_rate": 0.5
+        },
+        {
+          "lower": 0.8,
+          "n": 11,
+          "mean_probability": 0.8262072205543518,
+          "observed_rate": 0.8181818181818182
+        }
+      ]
+    },
+    "lightgbm": {
+      "n": 87,
+      "accuracy": 0.632183908045977,
+      "brier": 0.22490713642412688,
+      "log_loss": 0.6419979850558144,
+      "auc": 0.6926532769556025,
+      "ece": 0.09298367156818037,
+      "bins": [
+        {
+          "lower": 0.2,
+          "n": 13,
+          "mean_probability": 0.25357234871248174,
+          "observed_rate": 0.23076923076923078
+        },
+        {
+          "lower": 0.3,
+          "n": 13,
+          "mean_probability": 0.3434836778291471,
+          "observed_rate": 0.23076923076923078
+        },
+        {
+          "lower": 0.4,
+          "n": 9,
+          "mean_probability": 0.44692527436438084,
+          "observed_rate": 0.6666666666666666
+        },
+        {
+          "lower": 0.5,
+          "n": 14,
+          "mean_probability": 0.5560789105572348,
+          "observed_rate": 0.5714285714285714
+        },
+        {
+          "lower": 0.6,
+          "n": 11,
+          "mean_probability": 0.6581667957273226,
+          "observed_rate": 0.6363636363636364
+        },
+        {
+          "lower": 0.7,
+          "n": 16,
+          "mean_probability": 0.7377711736317798,
+          "observed_rate": 0.5
+        },
+        {
+          "lower": 0.8,
+          "n": 11,
+          "mean_probability": 0.8264645243056553,
+          "observed_rate": 0.8181818181818182
+        }
+      ]
+    },
+    "random_forest": {
+      "n": 87,
+      "accuracy": 0.6206896551724138,
+      "brier": 0.22883233044668075,
+      "log_loss": 0.6528172709458547,
+      "auc": 0.6849894291754757,
+      "ece": 0.07934929812052365,
+      "bins": [
+        {
+          "lower": 0.1,
+          "n": 4,
+          "mean_probability": 0.17788523797299347,
+          "observed_rate": 0.25
+        },
+        {
+          "lower": 0.2,
+          "n": 12,
+          "mean_probability": 0.25470982879236953,
+          "observed_rate": 0.25
+        },
+        {
+          "lower": 0.3,
+          "n": 12,
+          "mean_probability": 0.33533075368127446,
+          "observed_rate": 0.3333333333333333
+        },
+        {
+          "lower": 0.4,
+          "n": 6,
+          "mean_probability": 0.4570938908328792,
+          "observed_rate": 0.6666666666666666
+        },
+        {
+          "lower": 0.5,
+          "n": 13,
+          "mean_probability": 0.5516938577698209,
+          "observed_rate": 0.5384615384615384
+        },
+        {
+          "lower": 0.6,
+          "n": 12,
+          "mean_probability": 0.6554185634343123,
+          "observed_rate": 0.5833333333333334
+        },
+        {
+          "lower": 0.7,
+          "n": 14,
+          "mean_probability": 0.7415681607362581,
+          "observed_rate": 0.5
+        },
+        {
+          "lower": 0.8,
+          "n": 14,
+          "mean_probability": 0.8470006486545747,
+          "observed_rate": 0.7857142857142857
+        }
+      ]
+    },
+    "elo": {
+      "n": 87,
+      "accuracy": 0.6551724137931034,
+      "brier": 0.24047667114277227,
+      "log_loss": 0.6854185122779063,
+      "auc": 0.6839323467230444,
+      "ece": 0.13989447489080592,
+      "bins": [
+        {
+          "lower": 0.1,
+          "n": 3,
+          "mean_probability": 0.17905160995266703,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.2,
+          "n": 6,
+          "mean_probability": 0.2664692000259818,
+          "observed_rate": 0.3333333333333333
+        },
+        {
+          "lower": 0.3,
+          "n": 9,
+          "mean_probability": 0.35942541458844635,
+          "observed_rate": 0.2222222222222222
+        },
+        {
+          "lower": 0.4,
+          "n": 11,
+          "mean_probability": 0.4471172913835609,
+          "observed_rate": 0.36363636363636365
+        },
+        {
+          "lower": 0.5,
+          "n": 11,
+          "mean_probability": 0.5521766605874551,
+          "observed_rate": 0.6363636363636364
+        },
+        {
+          "lower": 0.6,
+          "n": 9,
+          "mean_probability": 0.6643463147812869,
+          "observed_rate": 0.5555555555555556
+        },
+        {
+          "lower": 0.7,
+          "n": 13,
+          "mean_probability": 0.7519073528586985,
+          "observed_rate": 0.6153846153846154
+        },
+        {
+          "lower": 0.8,
+          "n": 18,
+          "mean_probability": 0.8332168372778291,
+          "observed_rate": 0.5555555555555556
+        },
+        {
+          "lower": 0.9,
+          "n": 7,
+          "mean_probability": 0.914498360649891,
+          "observed_rate": 0.8571428571428571
+        }
+      ]
+    },
+    "home_prior": {
+      "n": 87,
+      "accuracy": 0.5057471264367817,
+      "brier": 0.2522726969864886,
+      "log_loss": 0.6977214616206189,
+      "auc": 0.5,
+      "ece": 0.04801798047366124,
+      "bins": [
+        {
+          "lower": 0.5,
+          "n": 87,
+          "mean_probability": 0.5537651069104429,
+          "observed_rate": 0.5057471264367817
+        }
+      ]
+    },
+    "selected_platt": {
+      "n": 87,
+      "accuracy": 0.6436781609195402,
+      "brier": 0.22965480250053724,
+      "log_loss": 0.658589711235361,
+      "auc": 0.6902748414376321,
+      "ece": 0.12409808320582844,
+      "bins": [
+        {
+          "lower": 0.0,
+          "n": 2,
+          "mean_probability": 0.09429642142553593,
+          "observed_rate": 0.5
+        },
+        {
+          "lower": 0.1,
+          "n": 6,
+          "mean_probability": 0.17313096363022715,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.2,
+          "n": 13,
+          "mean_probability": 0.2728546393952577,
+          "observed_rate": 0.23076923076923078
+        },
+        {
+          "lower": 0.3,
+          "n": 5,
+          "mean_probability": 0.3311676182020973,
+          "observed_rate": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 10,
+          "mean_probability": 0.44449701218915527,
+          "observed_rate": 0.6
+        },
+        {
+          "lower": 0.5,
+          "n": 11,
+          "mean_probability": 0.5548122018602297,
+          "observed_rate": 0.6363636363636364
+        },
+        {
+          "lower": 0.6,
+          "n": 12,
+          "mean_probability": 0.653505437161806,
+          "observed_rate": 0.5833333333333334
+        },
+        {
+          "lower": 0.7,
+          "n": 13,
+          "mean_probability": 0.7518108462574371,
+          "observed_rate": 0.46153846153846156
+        },
+        {
+          "lower": 0.8,
+          "n": 11,
+          "mean_probability": 0.846401425041183,
+          "observed_rate": 0.8181818181818182
+        },
+        {
+          "lower": 0.9,
+          "n": 4,
+          "mean_probability": 0.9192376246154081,
+          "observed_rate": 0.75
+        }
+      ]
+    }
+  },
+  "live": {
+    "1": {
+      "n": 87,
+      "accuracy": 0.6436781609195402,
+      "brier": 0.20990524957229162,
+      "log_loss": 0.6013479438502142,
+      "auc": 0.735200845665962,
+      "ece": 0.12051389553971985,
+      "bins": [
+        {
+          "lower": 0.0,
+          "n": 1,
+          "mean_probability": 0.09867770181862837,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.1,
+          "n": 9,
+          "mean_probability": 0.1627670585540656,
+          "observed_rate": 0.1111111111111111
+        },
+        {
+          "lower": 0.2,
+          "n": 9,
+          "mean_probability": 0.2554847230798978,
+          "observed_rate": 0.2222222222222222
+        },
+        {
+          "lower": 0.3,
+          "n": 5,
+          "mean_probability": 0.35253908915212573,
+          "observed_rate": 0.4
+        },
+        {
+          "lower": 0.4,
+          "n": 8,
+          "mean_probability": 0.45883023700256187,
+          "observed_rate": 0.625
+        },
+        {
+          "lower": 0.5,
+          "n": 12,
+          "mean_probability": 0.5472804838928823,
+          "observed_rate": 0.5833333333333334
+        },
+        {
+          "lower": 0.6,
+          "n": 15,
+          "mean_probability": 0.6535639679344579,
+          "observed_rate": 0.4666666666666667
+        },
+        {
+          "lower": 0.7,
+          "n": 11,
+          "mean_probability": 0.7531268980871763,
+          "observed_rate": 0.45454545454545453
+        },
+        {
+          "lower": 0.8,
+          "n": 12,
+          "mean_probability": 0.8502707952827092,
+          "observed_rate": 0.9166666666666666
+        },
+        {
+          "lower": 0.9,
+          "n": 5,
+          "mean_probability": 0.9475724938687486,
+          "observed_rate": 0.8
+        }
+      ]
+    },
+    "2": {
+      "n": 87,
+      "accuracy": 0.7701149425287356,
+      "brier": 0.15935542743375128,
+      "log_loss": 0.48187892138648525,
+      "auc": 0.8493657505285411,
+      "ece": 0.07887513203155956,
+      "bins": [
+        {
+          "lower": 0.0,
+          "n": 8,
+          "mean_probability": 0.04574580004545049,
+          "observed_rate": 0.125
+        },
+        {
+          "lower": 0.1,
+          "n": 8,
+          "mean_probability": 0.14645120596798553,
+          "observed_rate": 0.125
+        },
+        {
+          "lower": 0.2,
+          "n": 6,
+          "mean_probability": 0.2483382455675565,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.3,
+          "n": 7,
+          "mean_probability": 0.3363084252972252,
+          "observed_rate": 0.14285714285714285
+        },
+        {
+          "lower": 0.4,
+          "n": 4,
+          "mean_probability": 0.45233588151071025,
+          "observed_rate": 0.5
+        },
+        {
+          "lower": 0.5,
+          "n": 11,
+          "mean_probability": 0.553457844434153,
+          "observed_rate": 0.5454545454545454
+        },
+        {
+          "lower": 0.6,
+          "n": 7,
+          "mean_probability": 0.6439015658459295,
+          "observed_rate": 0.5714285714285714
+        },
+        {
+          "lower": 0.7,
+          "n": 13,
+          "mean_probability": 0.756023809013867,
+          "observed_rate": 0.6923076923076923
+        },
+        {
+          "lower": 0.8,
+          "n": 12,
+          "mean_probability": 0.8437309940593902,
+          "observed_rate": 0.75
+        },
+        {
+          "lower": 0.9,
+          "n": 11,
+          "mean_probability": 0.9569800346061652,
+          "observed_rate": 1.0
+        }
+      ]
+    },
+    "3": {
+      "n": 87,
+      "accuracy": 0.8045977011494253,
+      "brier": 0.12899944958673273,
+      "log_loss": 0.3837519930098286,
+      "auc": 0.8958773784355181,
+      "ece": 0.14788749689917963,
+      "bins": [
+        {
+          "lower": 0.0,
+          "n": 14,
+          "mean_probability": 0.040348006905037086,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.1,
+          "n": 6,
+          "mean_probability": 0.14775697564752,
+          "observed_rate": 0.5
+        },
+        {
+          "lower": 0.2,
+          "n": 7,
+          "mean_probability": 0.24178154311995123,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.3,
+          "n": 8,
+          "mean_probability": 0.3503570013931236,
+          "observed_rate": 0.25
+        },
+        {
+          "lower": 0.4,
+          "n": 5,
+          "mean_probability": 0.4708673577637678,
+          "observed_rate": 0.4
+        },
+        {
+          "lower": 0.5,
+          "n": 7,
+          "mean_probability": 0.5582221033986988,
+          "observed_rate": 0.7142857142857143
+        },
+        {
+          "lower": 0.6,
+          "n": 6,
+          "mean_probability": 0.6530549271390961,
+          "observed_rate": 0.5
+        },
+        {
+          "lower": 0.7,
+          "n": 5,
+          "mean_probability": 0.717955185952033,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.8,
+          "n": 5,
+          "mean_probability": 0.8542841469746547,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.9,
+          "n": 24,
+          "mean_probability": 0.957954652012118,
+          "observed_rate": 1.0
+        }
+      ]
+    }
+  },
+  "live_matched_pregame": {
+    "n": 87,
+    "accuracy": 0.6551724137931034,
+    "brier": 0.24047667114277227,
+    "log_loss": 0.6854185122779063,
+    "auc": 0.6839323467230444,
+    "ece": 0.13989447489080592,
+    "bins": [
+      {
+        "lower": 0.1,
+        "n": 3,
+        "mean_probability": 0.17905160995266703,
+        "observed_rate": 0.0
+      },
+      {
+        "lower": 0.2,
+        "n": 6,
+        "mean_probability": 0.2664692000259818,
+        "observed_rate": 0.3333333333333333
+      },
+      {
+        "lower": 0.3,
+        "n": 9,
+        "mean_probability": 0.35942541458844635,
+        "observed_rate": 0.2222222222222222
+      },
+      {
+        "lower": 0.4,
+        "n": 11,
+        "mean_probability": 0.4471172913835609,
+        "observed_rate": 0.36363636363636365
+      },
+      {
+        "lower": 0.5,
+        "n": 11,
+        "mean_probability": 0.5521766605874551,
+        "observed_rate": 0.6363636363636364
+      },
+      {
+        "lower": 0.6,
+        "n": 9,
+        "mean_probability": 0.6643463147812869,
+        "observed_rate": 0.5555555555555556
+      },
+      {
+        "lower": 0.7,
+        "n": 13,
+        "mean_probability": 0.7519073528586985,
+        "observed_rate": 0.6153846153846154
+      },
+      {
+        "lower": 0.8,
+        "n": 18,
+        "mean_probability": 0.8332168372778291,
+        "observed_rate": 0.5555555555555556
+      },
+      {
+        "lower": 0.9,
+        "n": 7,
+        "mean_probability": 0.914498360649891,
+        "observed_rate": 0.8571428571428571
+      }
+    ]
+  },
+  "interval": {
+    "dates": 12,
+    "draws": 2000,
+    "seed": 2711,
+    "intervals": {
+      "log_loss": [
+        0.5473593638920825,
+        0.7570916706810277
+      ],
+      "log_loss_minus_elo": [
+        -0.0719064986909766,
+        0.028930364696041957
+      ],
+      "brier": [
+        0.1825788115159405,
+        0.2701286366162512
+      ]
+    }
+  },
+  "stable_by_date": {
+    "2026-11-14": {
+      "n": 5,
+      "accuracy": 0.6,
+      "brier": 0.317165380443061,
+      "log_loss": 0.9115622611146247,
+      "auc": 0.5,
+      "ece": 0.5010465770985831,
+      "bins": [
+        {
+          "lower": 0.1,
+          "n": 1,
+          "mean_probability": 0.18599410346088574,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.3,
+          "n": 1,
+          "mean_probability": 0.3031787527535374,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.6,
+          "n": 2,
+          "mean_probability": 0.6363288086255499,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.8,
+          "n": 1,
+          "mean_probability": 0.895075152036667,
+          "observed_rate": 0.0
+        }
+      ]
+    },
+    "2026-11-15": {
+      "n": 9,
+      "accuracy": 1.0,
+      "brier": 0.07026369891010334,
+      "log_loss": 0.28650046767875,
+      "auc": 1.0,
+      "ece": 0.24058893343524032,
+      "bins": [
+        {
+          "lower": 0.0,
+          "n": 1,
+          "mean_probability": 0.08949208068579635,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.1,
+          "n": 2,
+          "mean_probability": 0.17349299508001223,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.2,
+          "n": 1,
+          "mean_probability": 0.2938307816581967,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.3,
+          "n": 2,
+          "mean_probability": 0.34266264807708013,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.5,
+          "n": 1,
+          "mean_probability": 0.5666139135904416,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.8,
+          "n": 2,
+          "mean_probability": 0.8418599170752867,
+          "observed_rate": 1.0
+        }
+      ]
+    },
+    "2026-11-16": {
+      "n": 8,
+      "accuracy": 0.625,
+      "brier": 0.27454349687305507,
+      "log_loss": 0.7515642247999248,
+      "auc": 0.5625,
+      "ece": 0.42875180735638685,
+      "bins": [
+        {
+          "lower": 0.2,
+          "n": 2,
+          "mean_probability": 0.28428981827004574,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.3,
+          "n": 1,
+          "mean_probability": 0.32621055684594025,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.5,
+          "n": 2,
+          "mean_probability": 0.5373723695733545,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.6,
+          "n": 1,
+          "mean_probability": 0.6988109438962402,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.7,
+          "n": 2,
+          "mean_probability": 0.7817895872037063,
+          "observed_rate": 0.5
+        }
+      ]
+    },
+    "2026-11-17": {
+      "n": 5,
+      "accuracy": 0.6,
+      "brier": 0.2859094233082025,
+      "log_loss": 0.7869245755435633,
+      "auc": 0.6666666666666667,
+      "ece": 0.2569619016183545,
+      "bins": [
+        {
+          "lower": 0.3,
+          "n": 1,
+          "mean_probability": 0.34112348525684855,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.6,
+          "n": 2,
+          "mean_probability": 0.6590376902420352,
+          "observed_rate": 0.5
+        },
+        {
+          "lower": 0.8,
+          "n": 2,
+          "mean_probability": 0.8128053211754269,
+          "observed_rate": 0.5
+        }
+      ]
+    },
+    "2026-11-18": {
+      "n": 12,
+      "accuracy": 0.4166666666666667,
+      "brier": 0.3115824999373648,
+      "log_loss": 0.8663337829957526,
+      "auc": 0.5555555555555556,
+      "ece": 0.4382796489563501,
+      "bins": [
+        {
+          "lower": 0.2,
+          "n": 3,
+          "mean_probability": 0.2823083903908966,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.4,
+          "n": 3,
+          "mean_probability": 0.4485730577966524,
+          "observed_rate": 0.6666666666666666
+        },
+        {
+          "lower": 0.5,
+          "n": 1,
+          "mean_probability": 0.5130674881898791,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.7,
+          "n": 3,
+          "mean_probability": 0.7169761782829048,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.8,
+          "n": 1,
+          "mean_probability": 0.8207055736887912,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.9,
+          "n": 1,
+          "mean_probability": 0.9148593403436657,
+          "observed_rate": 0.0
+        }
+      ]
+    },
+    "2026-11-19": {
+      "n": 4,
+      "accuracy": 0.75,
+      "brier": 0.13015453145726907,
+      "log_loss": 0.4195169707725558,
+      "auc": 1.0,
+      "ece": 0.10449976936880691,
+      "bins": [
+        {
+          "lower": 0.1,
+          "n": 1,
+          "mean_probability": 0.1783800593536909,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.5,
+          "n": 2,
+          "mean_probability": 0.5441464925852684,
+          "observed_rate": 0.5
+        },
+        {
+          "lower": 0.8,
+          "n": 1,
+          "mean_probability": 0.848673967049,
+          "observed_rate": 1.0
+        }
+      ]
+    },
+    "2026-11-20": {
+      "n": 9,
+      "accuracy": 0.7777777777777778,
+      "brier": 0.17931993217790432,
+      "log_loss": 0.5315252041185453,
+      "auc": 0.85,
+      "ece": 0.24429694803860663,
+      "bins": [
+        {
+          "lower": 0.2,
+          "n": 2,
+          "mean_probability": 0.2830486487144106,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.5,
+          "n": 1,
+          "mean_probability": 0.5329127063369273,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.6,
+          "n": 2,
+          "mean_probability": 0.6916306656479043,
+          "observed_rate": 0.5
+        },
+        {
+          "lower": 0.7,
+          "n": 2,
+          "mean_probability": 0.7863260096056639,
+          "observed_rate": 0.5
+        },
+        {
+          "lower": 0.8,
+          "n": 1,
+          "mean_probability": 0.8887342640319212,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.9,
+          "n": 1,
+          "mean_probability": 0.9016911452196497,
+          "observed_rate": 1.0
+        }
+      ]
+    },
+    "2026-11-21": {
+      "n": 6,
+      "accuracy": 0.8333333333333334,
+      "brier": 0.20023904169158765,
+      "log_loss": 0.6340186613717008,
+      "auc": null,
+      "ece": 0.3555180436116039,
+      "bins": [
+        {
+          "lower": 0.0,
+          "n": 1,
+          "mean_probability": 0.09910076216527551,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.5,
+          "n": 1,
+          "mean_probability": 0.5673581823928487,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.6,
+          "n": 1,
+          "mean_probability": 0.6750464133859458,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.7,
+          "n": 1,
+          "mean_probability": 0.7258241106654452,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.8,
+          "n": 1,
+          "mean_probability": 0.8699400769832305,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.9,
+          "n": 1,
+          "mean_probability": 0.9296221927376308,
+          "observed_rate": 1.0
+        }
+      ]
+    },
+    "2026-11-22": {
+      "n": 7,
+      "accuracy": 0.42857142857142855,
+      "brier": 0.2534664730678007,
+      "log_loss": 0.6945511290838076,
+      "auc": 0.7,
+      "ece": 0.26518464010224285,
+      "bins": [
+        {
+          "lower": 0.2,
+          "n": 2,
+          "mean_probability": 0.279399009608324,
+          "observed_rate": 0.5
+        },
+        {
+          "lower": 0.4,
+          "n": 4,
+          "mean_probability": 0.44141850012690925,
+          "observed_rate": 0.75
+        },
+        {
+          "lower": 0.8,
+          "n": 1,
+          "mean_probability": 0.8192354995600151,
+          "observed_rate": 1.0
+        }
+      ]
+    },
+    "2026-11-23": {
+      "n": 10,
+      "accuracy": 0.6,
+      "brier": 0.2550270353787406,
+      "log_loss": 0.6935824555580765,
+      "auc": 0.6799999999999999,
+      "ece": 0.32633238936456355,
+      "bins": [
+        {
+          "lower": 0.1,
+          "n": 1,
+          "mean_probability": 0.12805927026271133,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.2,
+          "n": 3,
+          "mean_probability": 0.23762646870730122,
+          "observed_rate": 0.6666666666666666
+        },
+        {
+          "lower": 0.4,
+          "n": 1,
+          "mean_probability": 0.499179186090679,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.6,
+          "n": 1,
+          "mean_probability": 0.6091858031055519,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.7,
+          "n": 2,
+          "mean_probability": 0.7646387630356224,
+          "observed_rate": 0.5
+        },
+        {
+          "lower": 0.8,
+          "n": 1,
+          "mean_probability": 0.8587206656019616,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.9,
+          "n": 1,
+          "mean_probability": 0.9307778201606863,
+          "observed_rate": 1.0
+        }
+      ]
+    },
+    "2026-11-24": {
+      "n": 3,
+      "accuracy": 0.6666666666666666,
+      "brier": 0.2616044129220056,
+      "log_loss": 0.7238625008529471,
+      "auc": null,
+      "ece": 0.4573619312238509,
+      "bins": [
+        {
+          "lower": 0.1,
+          "n": 1,
+          "mean_probability": 0.1993663585440503,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.4,
+          "n": 1,
+          "mean_probability": 0.41690344431897297,
+          "observed_rate": 0.0
+        },
+        {
+          "lower": 0.7,
+          "n": 1,
+          "mean_probability": 0.7558159908085293,
+          "observed_rate": 0.0
+        }
+      ]
+    },
+    "2026-11-25": {
+      "n": 9,
+      "accuracy": 0.5555555555555556,
+      "brier": 0.21684465163987818,
+      "log_loss": 0.6202967378460755,
+      "auc": 0.7222222222222223,
+      "ece": 0.22021760957710165,
+      "bins": [
+        {
+          "lower": 0.4,
+          "n": 1,
+          "mean_probability": 0.417494317584306,
+          "observed_rate": 1.0
+        },
+        {
+          "lower": 0.5,
+          "n": 3,
+          "mean_probability": 0.5866480685450609,
+          "observed_rate": 0.3333333333333333
+        },
+        {
+          "lower": 0.6,
+          "n": 3,
+          "mean_probability": 0.6283425855076518,
+          "observed_rate": 0.6666666666666666
+        },
+        {
+          "lower": 0.7,
+          "n": 2,
+          "mean_probability": 0.7377318226670033,
+          "observed_rate": 1.0
+        }
+      ]
+    }
+  },
+  "coverage": {
+    "2021": {
+      "games": 1171,
+      "with_periods": 1171,
+      "projected_rosters": 1133
+    },
+    "2022": {
+      "games": 1323,
+      "with_periods": 1323,
+      "projected_rosters": 1273
+    },
+    "2023": {
+      "games": 1320,
+      "with_periods": 1320,
+      "projected_rosters": 1281
+    },
+    "2024": {
+      "games": 1319,
+      "with_periods": 1319,
+      "projected_rosters": 1298
+    },
+    "2025": {
+      "games": 1321,
+      "with_periods": 1321,
+      "projected_rosters": 1286
+    },
+    "2026": {
+      "games": 1322,
+      "with_periods": 1322,
+      "projected_rosters": 1291
+    },
+    "2027": {
+      "games": 270,
+      "with_periods": 270,
+      "projected_rosters": 254
+    }
+  },
+  "orders_submitted": 0
+}

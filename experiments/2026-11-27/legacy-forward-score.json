@@ -1,0 +1,48 @@
+{
+  "protocol": "pregame-first-valid-freeze-v1",
+  "qualified_scored_games": 13,
+  "qualified_frozen_games": 13,
+  "pending_games": 0,
+  "unqualified_records": 0,
+  "orders_submitted": 0,
+  "market_settlement_or_profit_verified": false,
+  "note": "First valid clean-code freeze per independent game. Display reference is not executable price; model versions are not pooled.",
+  "model_versions": {
+    "d1d81197d90582b598b221f11c652eeb0878b2c872ea53b4945e2d4a9ae3f6d2": {
+      "raw_model": {
+        "games": 13,
+        "accuracy": 0.6153846153846154,
+        "brier": 0.24478394495401026,
+        "log_loss": 0.6909781494858466
+      },
+      "displayed_market_reference": {
+        "games": 13,
+        "accuracy": 0.6923076923076923,
+        "brier": 0.23654807692307692,
+        "log_loss": 0.6777934362535146
+      },
+      "shadow_versions": {
+        "506109e9bdab67b07877a37e0eb34db6a607d8171f13758df3bbdcd289903940": {
+          "calibrated": {
+            "games": 13,
+            "accuracy": 0.5384615384615384,
+            "brier": 0.26508842157666784,
+            "log_loss": 0.7340035436451561
+          },
+          "paired_raw": {
+            "games": 13,
+            "accuracy": 0.6153846153846154,
+            "brier": 0.24478394495401026,
+            "log_loss": 0.6909781494858466
+          }
+        }
+      }
+    }
+  },
+  "evidence_status": "INSUFFICIENT_SAMPLE",
+  "lead_time_buckets": {
+    "under_6h": 5,
+    "6_to_24h": 4,
+    "24h_plus": 4
+  }
+}

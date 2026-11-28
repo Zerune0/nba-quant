@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "timezone": "America/New_York",
+  "target": "全场含加时主胜；单场为赛前单位，节末为赛中单位",
+  "source_seasons": [2021,2022,2023,2024,2025,2026,2027],
+  "rolling_validation_end_years": [2023,2024,2025],
+  "calibration_start": "2025-07-01",
+  "selection_training_end": "2025-07-01",
+  "calibration_end_exclusive": "2026-11-13",
+  "holdout_start": "2026-11-14",
+  "holdout_end_inclusive": "2026-11-26",
+  "model_selection": "按三个扩展窗口验证期合并的逐场 log loss 最小选择；并列按名字排序。校准期单独拟合固定 Platt scaling，仅对胜出模型拟合；同时展示原概率。留出期仅评估，历史赛果可按日期更新球队状态，禁止重新拟合。之后只复算同一冻结方案。",
+  "pregame_candidates": ["home_prior","elo","logistic","random_forest","xgboost","lightgbm","equal_logistic_elo_blend"],
+  "planned_sensitivities": "训练赛季权重 1 / 0.70；近期分差 3 / 10 场；球员及球队信号 0 / 0.35 / 0.70；预计分钟由上场或过去三场估算；位置分组开关；主要模型固定设置再用训练窗比较第二组树复杂度。",
+  "live": "同日赛前 Elo，加比分差和已结束节数。分节训练模型，共用赛前拆分。历史数据为终版比分回放，实时时间戳单独存证。",
+  "trading": "只在带时间、可用双边或单侧深度和来源的真实报价上做本地 dry-run。按观察时间处理、资金占用到结算；无合格输入输出空值。预注册不同提前量、优势、定额/分数Kelly、费用及滑点。展示价只做信号研究。",
+  "acceptance": ["原始文件独立保存并校验","模型比较及消融均有逐折记录","先选择、冻结、再开启独立时段；旧历史数据仅用于开发","提供节末模型和离线预测入口","主要指标可从逐场预测独立重算并用相同输入复跑","记录未覆盖场次、外部失败、报价质量及未成交原因；不要求正收益或击败基线"],
+  "seed": 2711
+}

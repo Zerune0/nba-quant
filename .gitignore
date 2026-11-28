@@ -8,3 +8,4 @@ __pycache__/
 data/
 repository-created.png
 api-key-confirmation.png
+.venv-books/

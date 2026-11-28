@@ -1,0 +1,15 @@
+{
+  "research_only": true,
+  "archive": "PendulumFlow v3.1, CC BY-NC 4.0, Polymarket public CLOB; distinct from Polymates league",
+  "dates": ["2026-11-14","2026-11-18","2026-11-22","2026-11-25"],
+  "hour_utc": "22",
+  "timing": ["first_half_hour","second_half_hour"],
+  "decision": "每窗口每场每侧首个合格的赛前原生 book 快照；同一场最多成交一次。逐档吃卖盘，每档仍须满足净优势阈值。",
+  "edge": [0.03,0.07],
+  "stake": ["fixed_10","quarter_kelly_max_2pct"],
+  "fee_fraction_of_notional": [0,0.01],
+  "slippage_absolute": [0,0.01],
+  "starting_cash": 1000,
+  "primary": ["first_half_hour",0.03,"fixed_10",0.01,0.01],
+  "settlement": "官方 market/token 与全场赛果一致，按市场关闭时间及归档数据约束清算；缺失或不清晰排除。手续费为情景假设。回撤按持仓成本及结算时点计。"
+}

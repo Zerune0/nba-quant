@@ -1,0 +1,216 @@
+{
+  "signature": {
+    "protocol": "daec1e2c9651844367dfcf5a48fd39ed6ad4a7eebc2232015ae896c8e0a41a9a",
+    "code": {
+      "nba_study.py": "44c4d184bf0bf1818958357834e4cf7f1b14c979906cdf824bce1cbe6a0979d9",
+      "study_sources.py": "2ff463ccb0b6847b5f14634fb2f21fa2d282f8e967b75b6075256b97bdd83f04",
+      "study_features.py": "e965f19e7b92d76f40aa349fc4b3db1c6ea572e0537e86bc2829ec524d09a8f4",
+      "study_models.py": "558a0c3cd24eab0f5af136ae53849873ffc9296c02609c226d2003d28bdb2926",
+      "sdv_data.py": "d164154395ba8dcc6f22a9b425e523a203ee67ac17807215a672aedb86f55afd",
+      "nba_forecast.py": "5c2ba66fe2cd01b1d87c51ce1883186c2d1850fa798cc98d9391c1947e5141e0",
+      "nba_calibration.py": "46dc946c0979e7793d889bfb54dc615db831f497c46d998004b52e141d6e8fa3",
+      "nba_elo_baseline.py": "95abd7ab86b9f1bff33c2c39566443a48e9d657fb1e6c6b68ff730a11a6392a6",
+      "nba_games.py": "8d306f80b175a3290b5fb15d8c16e68db9f396e4789366d4a44e6aa7d9b11ee0",
+      "nba_identity.py": "41de32298abea82928004655307bd2573c9929c912b236b56e7102325ad2e41d"
+    },
+    "inputs": {
+      "schedule/games.json": "aacd3ad81d47872a6bd05b2ea73b0cf52c5bc88530bd824672f6ba55f03f2560",
+      "players/manifest.json": "fc7850ea7e8b012cf4ac492e0e446ed11a156e3ed50a3e86ca8b33256f397598"
+    },
+    "python": "3.13.5",
+    "packages": {
+      "numpy": "2.1.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "joblib": "1.4.2",
+      "pyarrow": "19.0.0",
+      "xgboost": "3.1.2",
+      "lightgbm": "4.6.0",
+      "threadpoolctl": "3.5.0"
+    }
+  },
+  "winner": {
+    "family": "logistic",
+    "decay": 1.0,
+    "recent": 10,
+    "player_weight": 0.35,
+    "minutes": 1,
+    "position": false,
+    "depth": 3
+  },
+  "family_finalists": {
+    "logistic": {
+      "family": "logistic",
+      "decay": 1.0,
+      "recent": 10,
+      "player_weight": 0.35,
+      "minutes": 1,
+      "position": false,
+      "depth": 3
+    },
+    "blend": {
+      "family": "blend",
+      "decay": 1.0,
+      "recent": 10,
+      "player_weight": 0.35,
+      "minutes": 3,
+      "position": false,
+      "depth": 3
+    },
+    "xgboost": {
+      "family": "xgboost",
+      "decay": 1.0,
+      "recent": 10,
+      "player_weight": 0.35,
+      "minutes": 3,
+      "position": false,
+      "depth": 2
+    },
+    "lightgbm": {
+      "family": "lightgbm",
+      "decay": 1.0,
+      "recent": 10,
+      "player_weight": 0.35,
+      "minutes": 3,
+      "position": false,
+      "depth": 2
+    },
+    "random_forest": {
+      "family": "random_forest",
+      "decay": 1.0,
+      "recent": 10,
+      "player_weight": 0.35,
+      "minutes": 3,
+      "position": false,
+      "depth": 4
+    },
+    "elo": {
+      "family": "elo",
+      "decay": 1.0,
+      "recent": 10,
+      "player_weight": 0.35,
+      "minutes": 3,
+      "position": false,
+      "depth": 3
+    },
+    "home_prior": {
+      "family": "home_prior",
+      "decay": 1.0,
+      "recent": 10,
+      "player_weight": 0.35,
+      "minutes": 3,
+      "position": false,
+      "depth": 3
+    }
+  },
+  "estimator_parameters": {
+    "logistic": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": null,
+      "max_iter": 500,
+      "multi_class": "deprecated",
+      "n_jobs": null,
+      "penalty": "l2",
+      "random_state": 2711,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "blend": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": null,
+      "max_iter": 500,
+      "multi_class": "deprecated",
+      "n_jobs": null,
+      "penalty": "l2",
+      "random_state": 2711,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "lightgbm": {
+      "boosting_type": "gbdt",
+      "class_weight": null,
+      "colsample_bytree": 1.0,
+      "importance_type": "split",
+      "learning_rate": 0.04,
+      "max_depth": 2,
+      "min_child_samples": 30,
+      "min_child_weight": 0.001,
+      "min_split_gain": 0.0,
+      "n_estimators": 90,
+      "n_jobs": 1,
+      "num_leaves": 4,
+      "objective": null,
+      "random_state": 2711,
+      "reg_alpha": 0.0,
+      "reg_lambda": 0.0,
+      "subsample": 1.0,
+      "subsample_for_bin": 200000,
+      "subsample_freq": 0,
+      "verbosity": -1,
+      "deterministic": true,
+      "force_col_wise": true
+    },
+    "random_forest": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 4,
+      "max_features": 1.0,
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 25,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 90,
+      "n_jobs": 1,
+      "oob_score": false,
+      "random_state": 2711,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "training": {
+    "n": 6454,
+    "first": "2020-12-22",
+    "last": "2025-06-22"
+  },
+  "calibration": {
+    "n": 1496,
+    "first": "2025-10-21",
+    "last": "2026-11-12"
+  },
+  "live_calibration": {
+    "n": 1496,
+    "first": "2025-10-21",
+    "last": "2026-11-12"
+  },
+  "calibration_coefficients": {
+    "slope": [
+      [
+        1.1066842170154247
+      ]
+    ],
+    "intercept": [
+      -0.021641342062486732
+    ]
+  },
+  "models_sha256": "21b201df22caec864c7127187a182400f514f82e9755df5a133bb221f0dd5e90",
+  "trials_sha256": "000d1b163592988a296057be033cd27e55755eac140fe6778830b82d38d9becd",
+  "study_command": "nba_study.py develop",
+  "failure": null
+}

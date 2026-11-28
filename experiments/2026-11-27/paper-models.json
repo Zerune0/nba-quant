@@ -1,0 +1,170 @@
+{
+  "home_prior": {
+    "timing": "first_half_hour",
+    "edge": 0.03,
+    "stake": "fixed_10",
+    "fee": 0.01,
+    "slip": 0.01,
+    "quotes": 52,
+    "orders": 22,
+    "unsettled": 0,
+    "profit": 114.88707525775862,
+    "return_fraction": 0.11488707525775865,
+    "max_realized_drawdown": 0.0482656027467987,
+    "daily_settled_equity": {
+      "2026-11-15": 1087.8129689141522,
+      "2026-11-19": 1150.4051002686597,
+      "2026-11-23": 1127.1645329686864,
+      "2026-11-26": 1114.8870752577586
+    },
+    "orders_submitted": 0,
+    "ledger": "model-ledgers/home_prior.json"
+  },
+  "elo": {
+    "timing": "first_half_hour",
+    "edge": 0.03,
+    "stake": "fixed_10",
+    "fee": 0.01,
+    "slip": 0.01,
+    "quotes": 52,
+    "orders": 18,
+    "unsettled": 0,
+    "profit": -43.50063974573061,
+    "return_fraction": -0.043500639745730596,
+    "max_realized_drawdown": 0.08366790839610938,
+    "daily_settled_equity": {
+      "2026-11-15": 1029.0216646825145,
+      "2026-11-19": 994.2539571425298,
+      "2026-11-23": 977.4552772745429,
+      "2026-11-26": 956.4993602542694
+    },
+    "orders_submitted": 0,
+    "ledger": "model-ledgers/elo.json"
+  },
+  "logistic": {
+    "timing": "first_half_hour",
+    "edge": 0.03,
+    "stake": "fixed_10",
+    "fee": 0.01,
+    "slip": 0.01,
+    "quotes": 52,
+    "orders": 13,
+    "unsettled": 0,
+    "profit": -56.45547449481796,
+    "return_fraction": -0.056455474494817914,
+    "max_realized_drawdown": 0.07028306919209248,
+    "daily_settled_equity": {
+      "2026-11-15": 1004.872908343466,
+      "2026-11-19": 984.872908343466,
+      "2026-11-23": 968.0742284754791,
+      "2026-11-26": 943.544525505182
+    },
+    "orders_submitted": 0,
+    "ledger": "model-ledgers/logistic.json"
+  },
+  "random_forest": {
+    "timing": "first_half_hour",
+    "edge": 0.03,
+    "stake": "fixed_10",
+    "fee": 0.01,
+    "slip": 0.01,
+    "quotes": 52,
+    "orders": 17,
+    "unsettled": 0,
+    "profit": -37.66071961926423,
+    "return_fraction": -0.037660719619264205,
+    "max_realized_drawdown": 0.06047851564896267,
+    "daily_settled_equity": {
+      "2026-11-15": 1014.872908343466,
+      "2026-11-19": 1009.5189068799712,
+      "2026-11-23": 972.7202270119843,
+      "2026-11-26": 962.3392803807358
+    },
+    "orders_submitted": 0,
+    "ledger": "model-ledgers/random_forest.json"
+  },
+  "xgboost": {
+    "timing": "first_half_hour",
+    "edge": 0.03,
+    "stake": "fixed_10",
+    "fee": 0.01,
+    "slip": 0.01,
+    "quotes": 52,
+    "orders": 16,
+    "unsettled": 0,
+    "profit": 29.087036604322293,
+    "return_fraction": 0.029087036604322325,
+    "max_realized_drawdown": 0.04805336023524909,
+    "daily_settled_equity": {
+      "2026-11-15": 1081.0343706435422,
+      "2026-11-19": 1056.2666631035574,
+      "2026-11-23": 1039.4679832355707,
+      "2026-11-26": 1029.0870366043223
+    },
+    "orders_submitted": 0,
+    "ledger": "model-ledgers/xgboost.json"
+  },
+  "lightgbm": {
+    "timing": "first_half_hour",
+    "edge": 0.03,
+    "stake": "fixed_10",
+    "fee": 0.01,
+    "slip": 0.01,
+    "quotes": 52,
+    "orders": 17,
+    "unsettled": 0,
+    "profit": 19.08703660432218,
+    "return_fraction": 0.019087036604322094,
+    "max_realized_drawdown": 0.057303759918699515,
+    "daily_settled_equity": {
+      "2026-11-15": 1081.0343706435422,
+      "2026-11-19": 1046.2666631035574,
+      "2026-11-23": 1029.4679832355707,
+      "2026-11-26": 1019.0870366043222
+    },
+    "orders_submitted": 0,
+    "ledger": "model-ledgers/lightgbm.json"
+  },
+  "blend": {
+    "timing": "first_half_hour",
+    "edge": 0.03,
+    "stake": "fixed_10",
+    "fee": 0.01,
+    "slip": 0.01,
+    "quotes": 52,
+    "orders": 17,
+    "unsettled": 0,
+    "profit": -57.64939608477914,
+    "return_fraction": -0.05764939608477915,
+    "max_realized_drawdown": 0.08483435676571527,
+    "daily_settled_equity": {
+      "2026-11-15": 1014.872908343466,
+      "2026-11-19": 980.1052008034812,
+      "2026-11-23": 963.3065209354944,
+      "2026-11-26": 942.3506039152209
+    },
+    "orders_submitted": 0,
+    "ledger": "model-ledgers/blend.json"
+  },
+  "selected_platt": {
+    "timing": "first_half_hour",
+    "edge": 0.03,
+    "stake": "fixed_10",
+    "fee": 0.01,
+    "slip": 0.01,
+    "quotes": 52,
+    "orders": 14,
+    "unsettled": 0,
+    "profit": -51.223182034802676,
+    "return_fraction": -0.051223182034802694,
+    "max_realized_drawdown": 0.07424929448204964,
+    "daily_settled_equity": {
+      "2026-11-15": 1014.872908343466,
+      "2026-11-19": 1000.1052008034812,
+      "2026-11-23": 973.3065209354944,
+      "2026-11-26": 948.7768179651973
+    },
+    "orders_submitted": 0,
+    "ledger": "model-ledgers/selected_platt.json"
+  }
+}

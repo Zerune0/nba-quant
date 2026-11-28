@@ -1,0 +1,555 @@
+{
+  "scope": "本机冻结输入；转移时复制运行说明所列数据子目录。",
+  "sources": {
+    "schedule": [
+      {
+        "file": "nba_schedule_2021.csv",
+        "bytes": 1615095,
+        "sha256": "1857bb44da8458a6e9205ffb57ed87e43a35ad4cdbab6ee7752684bb8f7744bf",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2021.csv"
+      },
+      {
+        "file": "nba_schedule_2022.csv",
+        "bytes": 1791225,
+        "sha256": "8cd13a11b16aa49f26e766e7af1d674aecb96ef427bfe1655740b7fd252b24ed",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2022.csv"
+      },
+      {
+        "file": "nba_schedule_2023.csv",
+        "bytes": 1776788,
+        "sha256": "71aad62f4c082455ba7659b5cc900745a72b113b85bc22727ac04a603a9b5dca",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2023.csv"
+      },
+      {
+        "file": "nba_schedule_2024.csv",
+        "bytes": 1813321,
+        "sha256": "ae89a6e51dec1817b41e457d02ffc4cfc26d25b411d318906c1ec5f39a6c5527",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2024.csv"
+      },
+      {
+        "file": "nba_schedule_2025.csv",
+        "bytes": 2216279,
+        "sha256": "a7a5b6607a256c84a324f819e4461248bdff90a78b1ddb675a5a117a9a94e74f",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2025.csv"
+      },
+      {
+        "file": "nba_schedule_2026.csv",
+        "bytes": 9153001,
+        "sha256": "5a4a7473fce1c49d56382211c5955ad405f421d59869143b1d501e997e79223e",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2026.csv"
+      },
+      {
+        "file": "nba_schedule_2027.csv",
+        "bytes": 3569713,
+        "sha256": "3e81c84be584e0a747e32ab1e4f664b9275c8745a29776a908bab4e7096c04ec",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2027.csv"
+      }
+    ],
+    "players": [
+      {
+        "file": "player_box_2021.parquet",
+        "bytes": 546479,
+        "sha256": "50133d2a044dd9736e05b2c779e3faa3f0a03ed5f18219cf9f44962427c421c8",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2021.parquet"
+      },
+      {
+        "file": "player_box_2022.parquet",
+        "bytes": 605985,
+        "sha256": "474d15255f2a908f2c0ac0f7104b504c3cf2815b02dd0b0097c69cb634fe4395",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2022.parquet"
+      },
+      {
+        "file": "player_box_2023.parquet",
+        "bytes": 595949,
+        "sha256": "968d835cd04b10533c5b5af8c0e41bf0154a73782e9446c76f765109223e8679",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2023.parquet"
+      },
+      {
+        "file": "player_box_2024.parquet",
+        "bytes": 610610,
+        "sha256": "1e500a538ec45ddbcb58d9789b5494f8db4f25658eafd01d90f2d09600921665",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2024.parquet"
+      },
+      {
+        "file": "player_box_2025.parquet",
+        "bytes": 610289,
+        "sha256": "e89f7fbc1124092c715b722e6d72d9dd1b9d28776ca6888b508fd2831cd705e2",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2025.parquet"
+      },
+      {
+        "file": "player_box_2026.parquet",
+        "bytes": 606444,
+        "sha256": "29a29dc9efd055a93e069a0382ac830d98a13274bee655beba69d95cff099713",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2026.parquet"
+      },
+      {
+        "file": "player_box_2027.parquet",
+        "bytes": 159039,
+        "sha256": "a5eaa2eacdbb0515320c7ac11eae3877a5922adb1f80278d38f44931e1c00ac9",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet"
+      }
+    ],
+    "context": [
+      {
+        "file": "play_by_play_2021.parquet",
+        "bytes": 18649937,
+        "sha256": "ed5e89e6acc90e4c4e88dbe54d57477e1abb7f6e0380ebbbf94fa72c805fd51a",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2021.parquet"
+      },
+      {
+        "file": "play_by_play_2022.parquet",
+        "bytes": 21189481,
+        "sha256": "0fe5435bdd30187b8d8c5eb27bdf187821274a231f04608f15a46b5b59035f82",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2022.parquet"
+      },
+      {
+        "file": "play_by_play_2023.parquet",
+        "bytes": 20987371,
+        "sha256": "f3fac3a58cf1be8813f1f4332edb7fc8d83936df703892a700095d62f71da886",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2023.parquet"
+      },
+      {
+        "file": "play_by_play_2024.parquet",
+        "bytes": 20598361,
+        "sha256": "bda57bcb4f8aae57428979ac4a0f766f67c52c770d85b0e7fcf7237a333704b0",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2024.parquet"
+      },
+      {
+        "file": "play_by_play_2025.parquet",
+        "bytes": 21409425,
+        "sha256": "71d7d02671268f793f13a13d1a8a271cba1241cd9ba28c3a363a3f16ad56acc7",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2025.parquet"
+      },
+      {
+        "file": "play_by_play_2026.parquet",
+        "bytes": 22274408,
+        "sha256": "f7051c5c0c5b605419fcc0e0c13dd90df7803f96dab290554c1ef737433a98b2",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2026.parquet"
+      },
+      {
+        "file": "play_by_play_2027.parquet",
+        "bytes": 4668200,
+        "sha256": "d73d557d8b43cf00c01314fe7de9b6377ee3922b86db9b98f61f1d11b69091ec",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2027.parquet"
+      },
+      {
+        "file": "injuries_2027.parquet",
+        "bytes": 293443,
+        "sha256": "b1d7319c6fc014d70d172406ca4f7c1c0952935d5cec97a089ee3016e1647fbd",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_injuries/injuries_2027.parquet"
+      },
+      {
+        "file": "game_rosters_2021.parquet",
+        "bytes": 369119,
+        "sha256": "b7a912d4b1bcf7e3ea9c71238188997c9fa437b76c9c503da2bc64cd9a4ffb08",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2021.parquet"
+      },
+      {
+        "file": "game_rosters_2022.parquet",
+        "bytes": 362467,
+        "sha256": "50814fd5b907a33615a44201520d693e45dc6aac39e011b68d8668f4afa9267c",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2022.parquet"
+      },
+      {
+        "file": "game_rosters_2023.parquet",
+        "bytes": 283794,
+        "sha256": "3a3c9212f3efd478911fca2e150ae51e8fcf400e7f6d353c14eff8695cb94a7b",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2023.parquet"
+      },
+      {
+        "file": "game_rosters_2024.parquet",
+        "bytes": 360630,
+        "sha256": "f9e48a0280cd217d100b6de1112d38a95209b08683c42bf77bf6c658b7fd8303",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2024.parquet"
+      },
+      {
+        "file": "game_rosters_2025.parquet",
+        "bytes": 299211,
+        "sha256": "2cbd73b08fd3f6e3e1e886859cab3a1927b8afe37a9e59210e8aa59b23e747ee",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2025.parquet"
+      },
+      {
+        "file": "game_rosters_2026.parquet",
+        "bytes": 299095,
+        "sha256": "efd137f95a41633d944ef13a78b5442560165eefc99e4d325901134bce11ce2f",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2026.parquet"
+      },
+      {
+        "file": "game_rosters_2027.parquet",
+        "bytes": 88950,
+        "sha256": "9cc5978de8c0abf76a245690c4e3c8df485265b65cfa10a8b54639046c3a5686",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2027.parquet"
+      },
+      {
+        "file": "depthcharts_2027.parquet",
+        "bytes": 96483,
+        "sha256": "d349fccd645e0d8c92fce3b9a148d1d3c011fed64cc3d81c3852667882d5ec5a",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_depthcharts/depthcharts_2027.parquet"
+      },
+      {
+        "file": "team_box_2021.parquet",
+        "bytes": 123317,
+        "sha256": "56e59fe9062942933c708ae4ba2172ec4dda055de9c6a3409f0816ac363fdd58",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2021.parquet"
+      },
+      {
+        "file": "team_box_2022.parquet",
+        "bytes": 136075,
+        "sha256": "f8185936836a81240d6f170ec7afeab47e3e736a718fe2c9f72999e681434b7f",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2022.parquet"
+      },
+      {
+        "file": "team_box_2023.parquet",
+        "bytes": 136082,
+        "sha256": "b86bb087fe57eeeacead4e27965a20d1e67fdb39a3ee2ca36294a0b7d014e9b6",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2023.parquet"
+      },
+      {
+        "file": "team_box_2024.parquet",
+        "bytes": 135889,
+        "sha256": "5e4d1b7a2ccc287f212f65888dcd674e370adec8a0e32d7ae0825eecacaaa8a9",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2024.parquet"
+      },
+      {
+        "file": "team_box_2025.parquet",
+        "bytes": 136502,
+        "sha256": "f735bf3b743618e50987f3e3e296734e1dba43c450a21af848d7c34f23bf2aee",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2025.parquet"
+      },
+      {
+        "file": "team_box_2026.parquet",
+        "bytes": 140628,
+        "sha256": "db846dfb39b0f75eee50ad91b1b5b7a7a62dd31d3ec0bb066a0a3bb08e366f7e",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2026.parquet"
+      },
+      {
+        "file": "team_box_2027.parquet",
+        "bytes": 51042,
+        "sha256": "9f16a453ce9132eaa0fafb0395245c366ba9b01f0cf5eb396ff74d3e096638aa",
+        "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2027.parquet"
+      }
+    ],
+    "books": [
+      {
+        "file": "2026-11-14T22.sports.p1.parquet",
+        "bytes": 122281192,
+        "sha256": "a80b81b26dd0d7e9a5a417e52a9e331fac11d755bf3db87852be71c4ba2d2262",
+        "url": "https://dl.pendulumflow.com/v3.1/2026-11-14/22/2026-11-14T22.sports.p1.parquet"
+      },
+      {
+        "file": "2026-11-14T22.sports.p2.parquet",
+        "bytes": 170456182,
+        "sha256": "8ab1f46cfcc76f732c3fb4acc7d5b048c610453c3ce1337ffe9eb716e9bbc02a",
+        "url": "https://dl.pendulumflow.com/v3.1/2026-11-14/22/2026-11-14T22.sports.p2.parquet"
+      },
+      {
+        "file": "2026-11-18T22.sports.parquet",
+        "bytes": 123346053,
+        "sha256": "b66f31a295aec3efd90bc02f01a1479cf050f418f3b00d819e6eccd7eecc2753",
+        "url": "https://dl.pendulumflow.com/v3.1/2026-11-18/22/2026-11-18T22.sports.parquet"
+      },
+      {
+        "file": "2026-11-22T22.sports.parquet",
+        "bytes": 234344878,
+        "sha256": "a55e95ce6a979225dc7bc70fb6347b16a1a02832d52c5eb9bea15f6ee731a5e4",
+        "url": "https://dl.pendulumflow.com/v3.1/2026-11-22/22/2026-11-22T22.sports.parquet"
+      },
+      {
+        "file": "2026-11-25T22.sports.nba.parquet",
+        "bytes": 47858691,
+        "sha256": "90dc54f76b3ef6c536fe6d41b5f16df27e970ecba44c1340e5f2a0c4e0c39056",
+        "url": "https://dl.pendulumflow.com/v3.1/2026-11-25/22/2026-11-25T22.sports.nba.parquet"
+      }
+    ]
+  },
+  "online_observation": {
+    "platform": {
+      "url": "https://poly.floatingkeys.com/",
+      "method": "GET",
+      "requested_at": "2026-11-28T00:39:04.263639+00:00",
+      "status": 200,
+      "sha256": "89f380877bff40aa6d6c4f21abb659b1898fd78ef3a148e46973bf9d8d3f9640",
+      "bytes": 3108,
+      "received_at": "2026-11-28T00:39:04.561989+00:00"
+    },
+    "platform_docs": {
+      "url": "https://poly.floatingkeys.com/developers",
+      "method": "GET",
+      "requested_at": "2026-11-28T00:39:04.562017+00:00",
+      "status": 404,
+      "failure": "HTTP Error 404: Not Found",
+      "received_at": "2026-11-28T00:39:04.760262+00:00"
+    },
+    "markets": {
+      "url": "https://polymates-api-3px2gz5ida-ue.a.run.app/api/events?tag=nba&limit=1",
+      "method": "GET",
+      "requested_at": "2026-11-28T00:39:04.760303+00:00",
+      "status": 503,
+      "failure": "HTTP Error 503: Service Unavailable",
+      "received_at": "2026-11-28T00:39:04.899469+00:00"
+    },
+    "scoreboard": {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard",
+      "method": "GET",
+      "requested_at": "2026-11-28T00:39:04.899499+00:00",
+      "status": 200,
+      "sha256": "15b21fdcb36cd2bb0a8693c22f6adcf234701c4cf38cf9e1df637c794b0b34a6",
+      "bytes": 212199,
+      "received_at": "2026-11-28T00:39:05.226873+00:00"
+    },
+    "injuries": {
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
+      "method": "GET",
+      "requested_at": "2026-11-28T00:39:05.226900+00:00",
+      "status": 200,
+      "sha256": "67f535d85801c099c165951adc791552ad96c57fe0f30be82b84698772c5216e",
+      "bytes": 1122484,
+      "received_at": "2026-11-28T00:39:05.832903+00:00"
+    },
+    "official_injuries": {
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-26_06_00PM.pdf",
+      "method": "GET",
+      "requested_at": "2026-11-28T00:39:05.832931+00:00",
+      "status": 200,
+      "sha256": "429d70425b14120287c15bc6fb445efe9e4cfd44e092f60dc0bba4aca8c11a68",
+      "bytes": 93743,
+      "received_at": "2026-11-28T00:39:06.451027+00:00"
+    }
+  },
+  "missing_context": [
+    {
+      "table": "injuries",
+      "season": 2021,
+      "state": "not_published"
+    },
+    {
+      "table": "injuries",
+      "season": 2022,
+      "state": "not_published"
+    },
+    {
+      "table": "injuries",
+      "season": 2023,
+      "state": "not_published"
+    },
+    {
+      "table": "injuries",
+      "season": 2024,
+      "state": "not_published"
+    },
+    {
+      "table": "injuries",
+      "season": 2025,
+      "state": "not_published"
+    },
+    {
+      "table": "injuries",
+      "season": 2026,
+      "state": "not_published"
+    },
+    {
+      "table": "depthcharts",
+      "season": 2021,
+      "state": "not_published"
+    },
+    {
+      "table": "depthcharts",
+      "season": 2022,
+      "state": "not_published"
+    },
+    {
+      "table": "depthcharts",
+      "season": 2023,
+      "state": "not_published"
+    },
+    {
+      "table": "depthcharts",
+      "season": 2024,
+      "state": "not_published"
+    },
+    {
+      "table": "depthcharts",
+      "season": 2025,
+      "state": "not_published"
+    },
+    {
+      "table": "depthcharts",
+      "season": 2026,
+      "state": "not_published"
+    }
+  ],
+  "market_metadata": [
+    {
+      "game_id": "401909980",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-den-nop-2026-11-14",
+      "sha256": "1a105795e36addd06010aac15bc27b2b21e2004e9db4b68273dc72992c67811c"
+    },
+    {
+      "game_id": "401909981",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-dal-cle-2026-11-14",
+      "sha256": "d954f9273e79699b51d94f0ba7f33f019ce1c62956a63f3b910f89c8f804345c"
+    },
+    {
+      "game_id": "401909982",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-det-mia-2026-11-14",
+      "sha256": "998f37ad93be89ba7bcc4a12fb94b3e97ae4a160f55e11507ed0d11f32d09ce9"
+    },
+    {
+      "game_id": "401909983",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-bkn-mem-2026-11-14",
+      "sha256": "ec442e2a40277130d846cd207cc56e7e6aae2d5d0b49bc04d1c78a01e2e21647"
+    },
+    {
+      "game_id": "401909984",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-chi-min-2026-11-14",
+      "sha256": "a942880f3f5769d2f5b1bfd1dcdeb4c3d3ea8ad77d8decd967422c97221d73b3"
+    },
+    {
+      "game_id": "401910007",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-mem-cle-2026-11-18",
+      "sha256": "be043716edf6cb93d1df1bb4fe018da78e7b640e2751e98f82b9900af6a10eb5"
+    },
+    {
+      "game_id": "401910008",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-hou-ind-2026-11-18",
+      "sha256": "09128416781d5bc976c64321bfe2461d0da6264b561e2ca6332a86d86bff0472"
+    },
+    {
+      "game_id": "401910009",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-mil-mia-2026-11-18",
+      "sha256": "8b24079812400735d4f3ab36785c98a1b5f10383d85deee569a00a3a18ecf558"
+    },
+    {
+      "game_id": "401910010",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-phi-orl-2026-11-18",
+      "sha256": "9011fba501aca065d6cce45409a889df3091ab5b690d1d468295062cd1d40f0b"
+    },
+    {
+      "game_id": "401910011",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-chi-bkn-2026-11-18",
+      "sha256": "dd2c6a28a79785907cea3ccc216521962a60b73ed53a6545071ad981bf87a7e7"
+    },
+    {
+      "game_id": "401910012",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-was-tor-2026-11-18",
+      "sha256": "358bb66da7772bc28c5d37ae66994b96d5901858b360aa38ebff6c425bb83dbd"
+    },
+    {
+      "game_id": "401910013",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-det-nop-2026-11-18",
+      "sha256": "48b471952e6fa2fcbe8ab6cc465a9ecbdbe9f051db118dada758cae4cab7839a"
+    },
+    {
+      "game_id": "401910014",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-atl-okc-2026-11-18",
+      "sha256": "03c379cf93a707381455b482bbf1545e72fbf6c1f4bcc05515b7e00bd74ea429"
+    },
+    {
+      "game_id": "401910015",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-bos-den-2026-11-18",
+      "sha256": "b54cdb771a2b9356255fd3c83b6e336e9bd13ec62f3288e28db1ed49f852b380"
+    },
+    {
+      "game_id": "401910016",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-gsw-dal-2026-11-18",
+      "sha256": "3e2ae31e57deb3525430a3bfc321967e52d64853e56f8358bafb6133123e76ea"
+    },
+    {
+      "game_id": "401910017",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-uta-lal-2026-11-18",
+      "sha256": "513590649b943c6bf0e5946abaedf6a889609095624f0b5e3039d98b07a7a7c9"
+    },
+    {
+      "game_id": "401910018",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-phx-sac-2026-11-18",
+      "sha256": "c6a8ca0a0262e6e9d2bf12d8e44bdb4100de2cd06a4ea6977f558b6675c681d5"
+    },
+    {
+      "game_id": "401910029",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-det-atl-2026-11-22",
+      "sha256": "1cfe883d331ea7d958103f0068354e485c798e1c5faec21caa661828d13eb367"
+    },
+    {
+      "game_id": "401910030",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-okc-mia-2026-11-22",
+      "sha256": "809da601d97378413e0fd57db2c1cea1e0e9cdc977febe39179188acaa172376"
+    },
+    {
+      "game_id": "401910031",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-orl-was-2026-11-22",
+      "sha256": "9a2bc38c284b7e8571c713755c4b98a04173ff07743797fe44499c31e3994555"
+    },
+    {
+      "game_id": "401910032",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-den-chi-2026-11-22",
+      "sha256": "81674ff449477e82186bd901de1934b1c0e5c663aadc80de8ff4a20355f7c899"
+    },
+    {
+      "game_id": "401910033",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-dal-uta-2026-11-22",
+      "sha256": "19b1d1c9c4ae7d9d51ed66cc2fdfb9775391495fe4540a72b58e43cfcb17361b"
+    },
+    {
+      "game_id": "401910034",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-ind-nyk-2026-11-22",
+      "sha256": "dff14182ca7f2aa88e6afcf250ac5bd9b44346775a50881c59b8496ee5d529aa"
+    },
+    {
+      "game_id": "401910035",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-bos-gsw-2026-11-22",
+      "sha256": "ded7243d6581a580314d69e095956f17c16bc8df089c5ecda7316dd062a12683"
+    },
+    {
+      "game_id": "401909317",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-mia-phi-2026-11-25",
+      "sha256": "230142ada822e31e78f01b4d4c24848df50b643d26bfea1b33670728e828e3de"
+    },
+    {
+      "game_id": "401909318",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-chi-cha-2026-11-25",
+      "sha256": "5ec659a7df37011a40ac61134f097c99fab5f8621f8662897f17e9100b78833d"
+    },
+    {
+      "game_id": "401909319",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-cle-nyk-2026-11-25",
+      "sha256": "e9ed166fea706fbbc4f976938dc858589ab207e38dbd3d7791061a1e82b110dd"
+    },
+    {
+      "game_id": "401909320",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-min-okc-2026-11-25",
+      "sha256": "a8e4659afc24d2144e6650879ba57564a25900dc1ffdc3d8e4310f0baecf227e"
+    },
+    {
+      "game_id": "401909321",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-lac-mem-2026-11-25",
+      "sha256": "a71829d12f485227fa805bc35767ad7324ba81291bea07ca6dc5b396b2599b68"
+    },
+    {
+      "game_id": "401909322",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-bkn-mil-2026-11-25",
+      "sha256": "ff54ed54807f8979b679eedefe1a18c41cfcdfa300011b474c2ae7706184f8a0"
+    },
+    {
+      "game_id": "401909323",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-phx-hou-2026-11-25",
+      "sha256": "eefdcfadbe257bca8870b589b882ea0cdd17c11aa28b4165c0a7e4c5343f304d"
+    },
+    {
+      "game_id": "401909324",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-sac-gsw-2026-11-25",
+      "sha256": "f7f88e0f3575b1de96f3225f8c086ee8ab8e20537bbec2a207fbdf15371aa1bc"
+    },
+    {
+      "game_id": "401909325",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-sas-por-2026-11-25",
+      "sha256": "29cee316395c49455ab3b88c8febbe2d4a4c3f57d63b64a10992b70cd8306e3a"
+    }
+  ],
+  "manifests_sha256": {
+    "schedule/games.json": "aacd3ad81d47872a6bd05b2ea73b0cf52c5bc88530bd824672f6ba55f03f2560",
+    "players/manifest.json": "fc7850ea7e8b012cf4ac492e0e446ed11a156e3ed50a3e86ca8b33256f397598",
+    "context/manifest.json": "14806472f003d4b2983c76041bc5ce9eed1caa47d6766dc0b1106aaf47345ff8",
+    "market-books/manifest.json": "9005f7dd9ae8eda2ba239d7e1648ab691108e8f061bd0ded50a38bf5cf8bac95",
+    "events/manifest.json": "5615548d338e5fa5da891a4571709f0d4e37ac224a75bdbf09800c1e55063642"
+  }
+}

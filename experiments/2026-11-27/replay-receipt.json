@@ -1,0 +1,174 @@
+{
+  "status": "passed",
+  "steps": [
+    {
+      "step": "development",
+      "command": [
+        ".venv/bin/python",
+        "nba_study.py",
+        "develop",
+        "--data",
+        "data/study-20261127",
+        "--out",
+        "data/study-20261127/full-replay/development"
+      ],
+      "start": "2026-11-28T00:53:37.437491+00:00",
+      "end": "2026-11-28T00:54:16.507391+00:00",
+      "exit": 0
+    },
+    {
+      "step": "test-development",
+      "command": [
+        ".venv/bin/python",
+        "nba_study.py",
+        "evaluate",
+        "--data",
+        "data/study-20261127",
+        "--out",
+        "data/study-20261127/full-replay/test-development",
+        "--frozen",
+        "data/study-20261127/full-replay/development"
+      ],
+      "start": "2026-11-28T00:54:16.507719+00:00",
+      "end": "2026-11-28T00:54:30.621223+00:00",
+      "exit": 0
+    },
+    {
+      "step": "replica",
+      "command": [
+        ".venv/bin/python",
+        "nba_study.py",
+        "develop",
+        "--data",
+        "data/study-20261127",
+        "--out",
+        "data/study-20261127/full-replay/replica"
+      ],
+      "start": "2026-11-28T00:54:30.621581+00:00",
+      "end": "2026-11-28T00:55:07.418579+00:00",
+      "exit": 0
+    },
+    {
+      "step": "test-replica",
+      "command": [
+        ".venv/bin/python",
+        "nba_study.py",
+        "evaluate",
+        "--data",
+        "data/study-20261127",
+        "--out",
+        "data/study-20261127/full-replay/test-replica",
+        "--frozen",
+        "data/study-20261127/full-replay/replica"
+      ],
+      "start": "2026-11-28T00:55:07.418754+00:00",
+      "end": "2026-11-28T00:55:22.445860+00:00",
+      "exit": 0
+    },
+    {
+      "step": "injury-study",
+      "command": [
+        ".venv/bin/python",
+        "nba_injury_study.py",
+        "--data",
+        "data/study-20261127",
+        "--out",
+        "data/study-20261127/full-replay/injury-study"
+      ],
+      "start": "2026-11-28T00:55:22.446202+00:00",
+      "end": "2026-11-28T00:55:30.816116+00:00",
+      "exit": 0
+    },
+    {
+      "step": "clock",
+      "command": [
+        ".venv/bin/python",
+        "nba_clock.py",
+        "train",
+        "--data",
+        "data/study-20261127",
+        "--out",
+        "data/study-20261127/full-replay/clock"
+      ],
+      "start": "2026-11-28T00:55:30.816269+00:00",
+      "end": "2026-11-28T00:55:48.328570+00:00",
+      "exit": 0
+    },
+    {
+      "step": "availability",
+      "command": [
+        ".venv/bin/python",
+        "nba_availability.py",
+        "--data",
+        "data/study-20261127",
+        "--snapshot",
+        "data/study-20261127/observation",
+        "--out",
+        "data/study-20261127/full-replay/availability"
+      ],
+      "start": "2026-11-28T00:55:48.328981+00:00",
+      "end": "2026-11-28T00:55:50.592303+00:00",
+      "exit": 0
+    },
+    {
+      "step": "snapshot",
+      "command": [
+        ".venv/bin/python",
+        "nba_study.py",
+        "snapshot",
+        "--data",
+        "data/study-20261127",
+        "--snapshot",
+        "data/study-20261127/observation",
+        "--frozen",
+        "data/study-20261127/full-replay/development",
+        "--out",
+        "data/study-20261127/full-replay/snapshot"
+      ],
+      "start": "2026-11-28T00:55:50.592491+00:00",
+      "end": "2026-11-28T00:56:04.540471+00:00",
+      "exit": 0
+    },
+    {
+      "step": "market",
+      "command": [
+        ".venv-books/bin/python",
+        "nba_paper.py",
+        "--data",
+        "data/study-20261127",
+        "--predictions",
+        "data/study-20261127/full-replay/test-development/pregame.csv.gz",
+        "--out",
+        "data/study-20261127/full-replay/market"
+      ],
+      "start": "2026-11-28T00:56:04.540746+00:00",
+      "end": "2026-11-28T00:56:23.150112+00:00",
+      "exit": 0
+    },
+    {
+      "step": "verification",
+      "command": [
+        ".venv/bin/python",
+        "verify_study.py",
+        "--data",
+        "data/study-20261127",
+        "--frozen",
+        "data/study-20261127/full-replay/development",
+        "--repeat",
+        "data/study-20261127/full-replay/replica",
+        "--evaluation",
+        "data/study-20261127/full-replay/test-development",
+        "--test-repeat",
+        "data/study-20261127/full-replay/test-replica",
+        "--paper",
+        "data/study-20261127/full-replay/market",
+        "--out",
+        "data/study-20261127/full-replay/verification.json"
+      ],
+      "start": "2026-11-28T00:56:23.150403+00:00",
+      "end": "2026-11-28T00:56:24.549570+00:00",
+      "exit": 0
+    }
+  ],
+  "verification_sha256": "28fc6f25a9b9eaea2aa16403e2bae6b1e29c7baa52be7fde9cc07adc9c95176c"
+}

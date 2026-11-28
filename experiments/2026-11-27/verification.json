@@ -1,0 +1,21 @@
+{
+  "double_tolerance": 1e-12,
+  "xgboost_float32_aggregation_tolerance": 1e-07,
+  "exact_replay": {
+    "models.joblib": "21b201df22caec864c7127187a182400f514f82e9755df5a133bb221f0dd5e90",
+    "lock.json": "3c382892d1145d249c008206f1d446405a5d6c919458db87e36d0cf0d174ba79",
+    "rolling.csv.gz": "1101e389da21852431dae9f54526041b0cb87e72eb8d0a96900038e9dc4bdfa8",
+    "trials.json": "000d1b163592988a296057be033cd27e55755eac140fe6778830b82d38d9becd",
+    "live_rolling.json": "f483adbb2f096a92d12b2cd3989dfbbbecd4e1e15597adb388a02c53971d8c7a",
+    "pregame.csv.gz": "c97d89ab32a7b720a32147bd703f6a798177628f85ef03f60ad2e357b97408f7",
+    "in_game.csv.gz": "08b5b2e1bc982ae616cb00c5c9ab0e5de231063cc7fa80ebfe45dfc32bff1158",
+    "scores.json": "c8f34a6dd5ec95df6cf26592830f589046c6ecf6354a7b0f85c9008bbc65e86d"
+  },
+  "rolling_configurations": 51,
+  "holdout": 87,
+  "live_game_checkpoints": 261,
+  "cache_dir": "study-20261127",
+  "orders_submitted": 0,
+  "market_scenarios_checked": 32,
+  "market_model_ledgers_checked": 8
+}

@@ -26,11 +26,29 @@ class ForwardTests(unittest.TestCase):
     def tearDown(self): self.temp.cleanup()
 
     def write_run(self):
-        (self.run/'report.json').write_text(json.dumps(self.report))
+        raw=b'{"synthetic_test_input":true}'
+        (self.run/'independent_games.json').write_bytes(raw)
+        self.report.update(independent_data_file='independent_games.json',independent_data_sha256=hashlib.sha256(raw).hexdigest())
         (self.run/'predictions.json').write_text(json.dumps([self.pred]))
         row=dict(market_id='m1',outcome_0_team='PHI',outcome_0_price='.31',outcome_0_ask='.32',fetched_at_utc='2026-11-13T15:59:02Z')
         with (self.run/'quotes'/'nba_moneyline_test.csv').open('w',newline='') as f:
             writer=csv.DictWriter(f,fieldnames=list(row));writer.writeheader();writer.writerow(row)
+
+        for name, value in [('discovery_rows.json', [row]), ('quote_rows.json', [row]), ('schedule_checks.json', [])]:
+            (self.run/name).write_text(json.dumps(value))
+        names = ('independent_games.json','predictions.json','discovery_rows.json','quote_rows.json','schedule_checks.json')
+        self.report['artifacts_sha256'] = {name:hashlib.sha256((self.run/name).read_bytes()).hexdigest() for name in names}
+        (self.run/'report.json').write_text(json.dumps(self.report))
+
+    def test_missing_or_tampered_retained_quotes_block_freeze(self):
+        (self.run/'quote_rows.json').write_text('[]')
+        with self.assertRaisesRegex(ValueError, 'changed'):
+            self.freeze()
+        self.write_run()
+        del self.report['artifacts_sha256']['quote_rows.json']
+        (self.run/'report.json').write_text(json.dumps(self.report))
+        with self.assertRaisesRegex(ValueError, 'manifest'):
+            self.freeze()
 
     def freeze(self,**kwargs):
         return freeze_run(self.run,self.ledger,now=self.now,provenance_fn=self.provenance,**kwargs)

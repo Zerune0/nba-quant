@@ -10,3 +10,5 @@
 校准和特征研究来源为 SportsDataverse / hoopR.nba authors（上游 ESPN）的 NBA 比赛结果与赛程，按 [CC BY 4.0](https://github.com/sportsdataverse/hoopR-nba-data/blob/main/LICENSE.md) 说明使用。处理包括规范化赛程、排除季前赛和特殊球队条目、按时间构造 Elo 和赛前特征，再输出参数及聚合误差。详见数据许可与转换说明 `docs/SPORTSDATAVERSE.md`。
 
 本机 `data/` 的原始快照仍不提交。重新抓取的来源文件可能被修正，因此运行结果应核对输入 SHA-256；仅用最新下载文件重跑，不一定逐字重现这里的旧快照。所有测试期已经查看，不能把这些历史结果称为新的盲测或盈利验证。
+
+2026-11-27 的多模型滚动开发、留出测试、逐回合预测、真实盘口回放、复现回执与验收结果见[本轮研究报告](2026-11-27/REPORT.md)。

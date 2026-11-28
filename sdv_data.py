@@ -43,7 +43,7 @@ def final_score(value):
 
 def normalize_sdv(row, season, fetched_at, updated_at):
     # Only read scalar fields. Never eval the source's nested repr-style columns.
-    all_star_codes = {'LEB', 'GIA', 'EAST', 'WEST', 'CHK', 'SHQ', 'CAN', 'KEN', 'STRIPES', 'STARS', 'WORLD'}
+    all_star_codes = {'LEB', 'DUR', 'GIA', 'EAST', 'WEST', 'CHK', 'SHQ', 'CAN', 'KEN', 'STRIPES', 'STARS', 'WORLD'}
     if all(row[k] in all_star_codes for k in ('home_abbreviation', 'away_abbreviation')):
         raise ValueError('ALL_STAR_EXCLUDED')
     home, away = team_code(row['home_abbreviation']), team_code(row['away_abbreviation'])
