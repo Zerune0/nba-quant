@@ -1,0 +1,1022 @@
+{
+  "source": "SportsDataverse / hoopR; upstream ESPN",
+  "license": "https://github.com/sportsdataverse/hoopR-nba-data/blob/main/LICENSE.md",
+  "parent_manifests": {
+    "study-history-2009-2014/schedule/games.json": "4cec3181115410c812676b7a3a2a91ca6c8a2830cf687e285b5528face3b0291",
+    "study-expanded-2015-2027/schedule/games.json": "2a22d95fc156b45400ead400f33846f1cf53d655683e8224a63c35964a50d39d",
+    "study-history-2009-2014/players/manifest.json": "484b661ee2f8d5af6ec8697fd0167a34dd1129679e4f74506bd21e66d4a674fd",
+    "study-expanded-2015-2027/players/manifest.json": "6194645bec4e3732e806d710b8b76bab889f702909208d83736c41f47875ce88",
+    "study-history-2009-2014/context/manifest.json": "fb7033d46d3af5b17d23e8bfb70570a44c4b5d214e757d7360487a7b08343203",
+    "study-expanded-2015-2027/context/manifest.json": "bd42970934cb174199cd830b56a22b2d36a10fdcbc381d1030be159e20650890"
+  },
+  "counts_by_end_year": {
+    "2009": {
+      "schedule": 1316,
+      "players_covered_final_games": 1315,
+      "players": 37453,
+      "pbp_covered_final_games": 1312,
+      "pbp": 582144,
+      "game_rosters_covered_final_games": 1315,
+      "game_rosters": 37479,
+      "team_boxscores_covered_final_games": 1315,
+      "team_boxscores": 2630,
+      "final_games": 1315
+    },
+    "2010": {
+      "schedule": 1313,
+      "players_covered_final_games": 1312,
+      "players": 37079,
+      "pbp_covered_final_games": 1307,
+      "pbp": 583489,
+      "game_rosters_covered_final_games": 1312,
+      "game_rosters": 37103,
+      "team_boxscores_covered_final_games": 1312,
+      "team_boxscores": 2624,
+      "final_games": 1312
+    },
+    "2011": {
+      "schedule": 1312,
+      "players_covered_final_games": 1310,
+      "players": 37717,
+      "pbp_covered_final_games": 1306,
+      "pbp": 583384,
+      "game_rosters_covered_final_games": 1311,
+      "game_rosters": 37771,
+      "team_boxscores_covered_final_games": 1311,
+      "team_boxscores": 2622,
+      "final_games": 1311
+    },
+    "2012": {
+      "schedule": 1075,
+      "players_covered_final_games": 1074,
+      "players": 31014,
+      "pbp_covered_final_games": 1074,
+      "pbp": 476417,
+      "game_rosters_covered_final_games": 1074,
+      "game_rosters": 31038,
+      "team_boxscores_covered_final_games": 1074,
+      "team_boxscores": 2148,
+      "final_games": 1074
+    },
+    "2013": {
+      "schedule": 1315,
+      "players_covered_final_games": 1309,
+      "players": 33448,
+      "pbp_covered_final_games": 1311,
+      "pbp": 577054,
+      "game_rosters_covered_final_games": 1314,
+      "game_rosters": 33578,
+      "team_boxscores_covered_final_games": 1309,
+      "team_boxscores": 2620,
+      "final_games": 1314
+    },
+    "2014": {
+      "schedule": 1320,
+      "players_covered_final_games": 1318,
+      "players": 33730,
+      "pbp_covered_final_games": 1314,
+      "pbp": 591570,
+      "game_rosters_covered_final_games": 1319,
+      "game_rosters": 33756,
+      "team_boxscores_covered_final_games": 1318,
+      "team_boxscores": 2638,
+      "final_games": 1319
+    },
+    "2015": {
+      "schedule": 1312,
+      "players_covered_final_games": 1311,
+      "players": 33578,
+      "game_rosters_covered_final_games": 1311,
+      "game_rosters": 33578,
+      "pbp_covered_final_games": 1307,
+      "pbp": 592731,
+      "team_boxscores_covered_final_games": 1311,
+      "team_boxscores": 2624,
+      "final_games": 1311
+    },
+    "2016": {
+      "schedule": 1317,
+      "players_covered_final_games": 1316,
+      "players": 33715,
+      "game_rosters_covered_final_games": 1316,
+      "game_rosters": 33715,
+      "pbp_covered_final_games": 1313,
+      "pbp": 595518,
+      "team_boxscores_covered_final_games": 1316,
+      "team_boxscores": 2634,
+      "final_games": 1316
+    },
+    "2017": {
+      "schedule": 1310,
+      "players_covered_final_games": 1308,
+      "players": 33631,
+      "game_rosters_covered_final_games": 1309,
+      "game_rosters": 33657,
+      "pbp_covered_final_games": 1309,
+      "pbp": 596910,
+      "team_boxscores_covered_final_games": 1308,
+      "team_boxscores": 2618,
+      "final_games": 1309
+    },
+    "2018": {
+      "schedule": 1314,
+      "players_covered_final_games": 1311,
+      "players": 33119,
+      "game_rosters_covered_final_games": 1312,
+      "game_rosters": 33144,
+      "pbp_covered_final_games": 1308,
+      "pbp": 601641,
+      "team_boxscores_covered_final_games": 1311,
+      "team_boxscores": 2626,
+      "final_games": 1312
+    },
+    "2019": {
+      "schedule": 1314,
+      "players_covered_final_games": 1311,
+      "players": 32985,
+      "game_rosters_covered_final_games": 1312,
+      "game_rosters": 33010,
+      "pbp_covered_final_games": 1312,
+      "pbp": 626302,
+      "team_boxscores_covered_final_games": 1312,
+      "team_boxscores": 2628,
+      "final_games": 1312
+    },
+    "2020": {
+      "schedule": 1157,
+      "players_covered_final_games": 1143,
+      "players": 28764,
+      "game_rosters_covered_final_games": 1143,
+      "game_rosters": 28764,
+      "pbp_covered_final_games": 1137,
+      "pbp": 545584,
+      "team_boxscores_covered_final_games": 1143,
+      "team_boxscores": 2290,
+      "final_games": 1143
+    },
+    "2021": {
+      "schedule": 1204,
+      "players_covered_final_games": 1171,
+      "players": 31593,
+      "game_rosters_covered_final_games": 1171,
+      "game_rosters": 31593,
+      "pbp_covered_final_games": 1171,
+      "pbp": 545461,
+      "team_boxscores_covered_final_games": 1165,
+      "team_boxscores": 2332,
+      "final_games": 1171
+    },
+    "2022": {
+      "schedule": 1335,
+      "players_covered_final_games": 1323,
+      "players": 33880,
+      "game_rosters_covered_final_games": 1323,
+      "game_rosters": 33880,
+      "pbp_covered_final_games": 1323,
+      "pbp": 617779,
+      "team_boxscores_covered_final_games": 1323,
+      "team_boxscores": 2648,
+      "final_games": 1323
+    },
+    "2023": {
+      "schedule": 1322,
+      "players_covered_final_games": 1320,
+      "players": 34057,
+      "game_rosters_covered_final_games": 1320,
+      "game_rosters": 34057,
+      "pbp_covered_final_games": 1320,
+      "pbp": 620855,
+      "team_boxscores_covered_final_games": 1320,
+      "team_boxscores": 2642,
+      "final_games": 1320
+    },
+    "2024": {
+      "schedule": 1322,
+      "players_covered_final_games": 1319,
+      "players": 35028,
+      "game_rosters_covered_final_games": 1319,
+      "game_rosters": 35028,
+      "pbp_covered_final_games": 1319,
+      "pbp": 614447,
+      "team_boxscores_covered_final_games": 1319,
+      "team_boxscores": 2640,
+      "final_games": 1319
+    },
+    "2025": {
+      "schedule": 1329,
+      "players_covered_final_games": 1321,
+      "players": 35250,
+      "game_rosters_covered_final_games": 1321,
+      "game_rosters": 35250,
+      "pbp_covered_final_games": 1321,
+      "pbp": 624997,
+      "team_boxscores_covered_final_games": 1321,
+      "team_boxscores": 2648,
+      "final_games": 1321
+    },
+    "2026": {
+      "schedule": 1330,
+      "players_covered_final_games": 1322,
+      "players": 34883,
+      "game_rosters_covered_final_games": 1322,
+      "game_rosters": 34883,
+      "pbp_covered_final_games": 1321,
+      "pbp": 642472,
+      "team_boxscores_covered_final_games": 1322,
+      "team_boxscores": 2652,
+      "final_games": 1322
+    },
+    "2027": {
+      "schedule": 1206,
+      "players_covered_final_games": 270,
+      "players": 7157,
+      "depthcharts": 79069,
+      "game_rosters_covered_final_games": 270,
+      "game_rosters": 7157,
+      "injuries": 7143,
+      "pbp_covered_final_games": 270,
+      "pbp": 134320,
+      "team_boxscores_covered_final_games": 270,
+      "team_boxscores": 540,
+      "final_games": 270
+    }
+  },
+  "files": [
+    {
+      "path": "schedule/raw/nba_schedule_2009.csv",
+      "season": 2009,
+      "sha256": "b5b5a297ce3cee185620db0d66f70fd0095835a8dd78bf159380fc9d5de1f7fc",
+      "bytes": 927956,
+      "rows": 1316,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2009.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2010.csv",
+      "season": 2010,
+      "sha256": "610bf83866ca017fe35d02a51270c87a83b1cefd01402deaf94b1552ce02a4c1",
+      "bytes": 938452,
+      "rows": 1313,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2010.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2011.csv",
+      "season": 2011,
+      "sha256": "3c51b3cd37d7d33dfff0dfeb4c3567605e9e485c85b8fe3e48ada46342d35353",
+      "bytes": 937318,
+      "rows": 1312,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2011.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2012.csv",
+      "season": 2012,
+      "sha256": "4b3e9e614ee753aa043039422a93241405d3e45d4862ff97997749fbc5c75044",
+      "bytes": 769414,
+      "rows": 1075,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2012.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2013.csv",
+      "season": 2013,
+      "sha256": "93849ee704addd697ea4c97da807241742a985783cef59b3d3738635b235c66d",
+      "bytes": 942372,
+      "rows": 1315,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2013.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2014.csv",
+      "season": 2014,
+      "sha256": "2a0313da0565ab676470d96f47e89d9a1404c8669023822f8f77725adc5aaa69",
+      "bytes": 951679,
+      "rows": 1320,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2014.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2015.csv",
+      "season": 2015,
+      "sha256": "64a72fad4ab41a36429d2bd3f822cf37e03b85bb7c2bbcbc9161bc4c94e6bbfa",
+      "bytes": 950818,
+      "rows": 1312,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2015.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2016.csv",
+      "season": 2016,
+      "sha256": "3373fb4ade99e7056228a4dfaa1c2128f7a255672e09c27dd3cab731edb53a9c",
+      "bytes": 954991,
+      "rows": 1317,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2016.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2017.csv",
+      "season": 2017,
+      "sha256": "d17829cbcaaa5fee9f3cbb73289357e702786b02f5bc08ea9eb9b4ab4c718f03",
+      "bytes": 949421,
+      "rows": 1310,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2017.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2018.csv",
+      "season": 2018,
+      "sha256": "ce772be7fc1627c0be22d5d18a65eef3dc699683738538d922320e4546ad12aa",
+      "bytes": 951431,
+      "rows": 1314,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2018.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2019.csv",
+      "season": 2019,
+      "sha256": "b99913f6167a59d52150ab69fcc59df2fd588b8d255c2e5d4d3e0f8828c6c084",
+      "bytes": 950828,
+      "rows": 1314,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2019.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2020.csv",
+      "season": 2020,
+      "sha256": "af35fed1dc55add0425f5b0f1a332fcbc433ff8f44265224107c8d46fd90bce7",
+      "bytes": 1648408,
+      "rows": 1157,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2020.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2021.csv",
+      "season": 2021,
+      "sha256": "1857bb44da8458a6e9205ffb57ed87e43a35ad4cdbab6ee7752684bb8f7744bf",
+      "bytes": 1615095,
+      "rows": 1204,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2021.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2022.csv",
+      "season": 2022,
+      "sha256": "8cd13a11b16aa49f26e766e7af1d674aecb96ef427bfe1655740b7fd252b24ed",
+      "bytes": 1791225,
+      "rows": 1335,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2022.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2023.csv",
+      "season": 2023,
+      "sha256": "71aad62f4c082455ba7659b5cc900745a72b113b85bc22727ac04a603a9b5dca",
+      "bytes": 1776788,
+      "rows": 1322,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2023.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2024.csv",
+      "season": 2024,
+      "sha256": "ae89a6e51dec1817b41e457d02ffc4cfc26d25b411d318906c1ec5f39a6c5527",
+      "bytes": 1813321,
+      "rows": 1322,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2024.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2025.csv",
+      "season": 2025,
+      "sha256": "a7a5b6607a256c84a324f819e4461248bdff90a78b1ddb675a5a117a9a94e74f",
+      "bytes": 2216279,
+      "rows": 1329,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2025.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2026.csv",
+      "season": 2026,
+      "sha256": "5a4a7473fce1c49d56382211c5955ad405f421d59869143b1d501e997e79223e",
+      "bytes": 9153001,
+      "rows": 1330,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2026.csv"
+    },
+    {
+      "path": "schedule/raw/nba_schedule_2027.csv",
+      "season": 2027,
+      "sha256": "3e81c84be584e0a747e32ab1e4f664b9275c8745a29776a908bab4e7096c04ec",
+      "bytes": 3569713,
+      "rows": 1206,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2027.csv"
+    },
+    {
+      "path": "players/player_box_2009.parquet",
+      "season": 2009,
+      "sha256": "c5b5ba836c1dad922df4a8a69ad147c32a4966dfe8a5f2ef36900f84eb422d74",
+      "bytes": 727965,
+      "rows": 37453,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2009.parquet"
+    },
+    {
+      "path": "players/player_box_2010.parquet",
+      "season": 2010,
+      "sha256": "7348037e2eecf56e404a9e9cab1e57ff7e323f0f880012efde08f032fa089b28",
+      "bytes": 724995,
+      "rows": 37079,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2010.parquet"
+    },
+    {
+      "path": "players/player_box_2011.parquet",
+      "season": 2011,
+      "sha256": "e39dbca5de9de0147b72fdf46e11d2df4f54c834a1da05334d268825a5750214",
+      "bytes": 713756,
+      "rows": 37717,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2011.parquet"
+    },
+    {
+      "path": "players/player_box_2012.parquet",
+      "season": 2012,
+      "sha256": "bd1409a0379717c88580e262ea89be4ddda3fcf985de6366f6eae1daff1bd1f5",
+      "bytes": 608340,
+      "rows": 31014,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2012.parquet"
+    },
+    {
+      "path": "players/player_box_2013.parquet",
+      "season": 2013,
+      "sha256": "411477c53159f1234e7655ae1f6e40c4f3a8c39077443095f1f423630e84bd80",
+      "bytes": 711104,
+      "rows": 33448,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2013.parquet"
+    },
+    {
+      "path": "players/player_box_2014.parquet",
+      "season": 2014,
+      "sha256": "7c91f80eb2ecc67a5ac2ea55aa3b65bf0d1509c6d9420b5929c9f63fdfffb559",
+      "bytes": 712064,
+      "rows": 33730,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2014.parquet"
+    },
+    {
+      "path": "players/player_box_2015.parquet",
+      "season": 2015,
+      "sha256": "1138c91bf6c1a47065add90725337b23a30aafdfff9c3d8f898d8e73d8b88238",
+      "bytes": 711239,
+      "rows": 33578,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2015.parquet"
+    },
+    {
+      "path": "players/player_box_2016.parquet",
+      "season": 2016,
+      "sha256": "89dcf2e4a86fd71b11e2b60b1a6cef91ea6c3080c500d571b4295cf396b37336",
+      "bytes": 717997,
+      "rows": 33715,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2016.parquet"
+    },
+    {
+      "path": "players/player_box_2017.parquet",
+      "season": 2017,
+      "sha256": "c11d6a2d8dc9946ed4f0f2f9584c5e8e20b4fd4cc8c2ebcc3809a163b6605388",
+      "bytes": 721623,
+      "rows": 33631,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2017.parquet"
+    },
+    {
+      "path": "players/player_box_2018.parquet",
+      "season": 2018,
+      "sha256": "0345e02855da65ed7fa9536fe195ef592356c5d74e8c2745721b79fd9dc261e4",
+      "bytes": 724896,
+      "rows": 33119,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2018.parquet"
+    },
+    {
+      "path": "players/player_box_2019.parquet",
+      "season": 2019,
+      "sha256": "dbdf7f55fc5b3929c48f56ee2e962c0e3b7b503a7cf1be916e8efbf444dd4dbe",
+      "bytes": 721558,
+      "rows": 32985,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2019.parquet"
+    },
+    {
+      "path": "players/player_box_2020.parquet",
+      "season": 2020,
+      "sha256": "9d9cb6be4517107d48745270102557b719f052b1dcc3cc90e3b8a3594e6b1eaa",
+      "bytes": 635116,
+      "rows": 28764,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2020.parquet"
+    },
+    {
+      "path": "players/player_box_2021.parquet",
+      "season": 2021,
+      "sha256": "50133d2a044dd9736e05b2c779e3faa3f0a03ed5f18219cf9f44962427c421c8",
+      "bytes": 546479,
+      "rows": 31593,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2021.parquet"
+    },
+    {
+      "path": "players/player_box_2022.parquet",
+      "season": 2022,
+      "sha256": "474d15255f2a908f2c0ac0f7104b504c3cf2815b02dd0b0097c69cb634fe4395",
+      "bytes": 605985,
+      "rows": 33880,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2022.parquet"
+    },
+    {
+      "path": "players/player_box_2023.parquet",
+      "season": 2023,
+      "sha256": "968d835cd04b10533c5b5af8c0e41bf0154a73782e9446c76f765109223e8679",
+      "bytes": 595949,
+      "rows": 34057,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2023.parquet"
+    },
+    {
+      "path": "players/player_box_2024.parquet",
+      "season": 2024,
+      "sha256": "1e500a538ec45ddbcb58d9789b5494f8db4f25658eafd01d90f2d09600921665",
+      "bytes": 610610,
+      "rows": 35028,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2024.parquet"
+    },
+    {
+      "path": "players/player_box_2025.parquet",
+      "season": 2025,
+      "sha256": "e89f7fbc1124092c715b722e6d72d9dd1b9d28776ca6888b508fd2831cd705e2",
+      "bytes": 610289,
+      "rows": 35250,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2025.parquet"
+    },
+    {
+      "path": "players/player_box_2026.parquet",
+      "season": 2026,
+      "sha256": "29a29dc9efd055a93e069a0382ac830d98a13274bee655beba69d95cff099713",
+      "bytes": 606444,
+      "rows": 34883,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2026.parquet"
+    },
+    {
+      "path": "players/player_box_2027.parquet",
+      "season": 2027,
+      "sha256": "a5eaa2eacdbb0515320c7ac11eae3877a5922adb1f80278d38f44931e1c00ac9",
+      "bytes": 159039,
+      "rows": 7157,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet"
+    },
+    {
+      "path": "context/play_by_play_2009.parquet",
+      "season": 2009,
+      "sha256": "fc2ae32462cf9f57e0bc3ee6575161425766aee75efb9fed9e9deed982a36bdc",
+      "bytes": 16149105,
+      "rows": 582144,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2009.parquet"
+    },
+    {
+      "path": "context/play_by_play_2010.parquet",
+      "season": 2010,
+      "sha256": "c545610283cc14104b72474f254807d066c655957bee4b9fa8bd7910aab92573",
+      "bytes": 16200279,
+      "rows": 583489,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2010.parquet"
+    },
+    {
+      "path": "context/play_by_play_2011.parquet",
+      "season": 2011,
+      "sha256": "34f7bc9155986e6d25b4fb0bbd23597d4cf5332e993326b76fd8c67a308fe617",
+      "bytes": 16445112,
+      "rows": 583384,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2011.parquet"
+    },
+    {
+      "path": "context/play_by_play_2012.parquet",
+      "season": 2012,
+      "sha256": "c6af921cf378cfd65986b56ffef6df66796b1ed00777f196d44e64f7e1a8173e",
+      "bytes": 13466767,
+      "rows": 476417,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2012.parquet"
+    },
+    {
+      "path": "context/play_by_play_2013.parquet",
+      "season": 2013,
+      "sha256": "8f53daf89790bfb88e4d624aaeab97f09df287b3258efe45a2c458e534febb54",
+      "bytes": 17528316,
+      "rows": 577054,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2013.parquet"
+    },
+    {
+      "path": "context/play_by_play_2014.parquet",
+      "season": 2014,
+      "sha256": "9b54dd08a285b2fb6ef58b2fb19b6cadf5ac8317ca923fb651f4bc51cf80ad65",
+      "bytes": 18865857,
+      "rows": 591570,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2014.parquet"
+    },
+    {
+      "path": "context/game_rosters_2009.parquet",
+      "season": 2009,
+      "sha256": "7455aa9ff190c2055675f208106469815c9e3be83597374bf035f086d3a0e2cf",
+      "bytes": 279858,
+      "rows": 37479,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2009.parquet"
+    },
+    {
+      "path": "context/game_rosters_2010.parquet",
+      "season": 2010,
+      "sha256": "31eb0b169b19d24bea85c2aaa705b70390fa4903380cf71b25be05cfdd2a8762",
+      "bytes": 267330,
+      "rows": 37103,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2010.parquet"
+    },
+    {
+      "path": "context/game_rosters_2011.parquet",
+      "season": 2011,
+      "sha256": "fabb43c35ea1ecfe4af7e41f3c0179ca1cb0c7e9c53549f007f967c19a1e3115",
+      "bytes": 270960,
+      "rows": 37771,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2011.parquet"
+    },
+    {
+      "path": "context/game_rosters_2012.parquet",
+      "season": 2012,
+      "sha256": "948c3b32820e1de66c21e87e9ba32f787bdf6f25831490fd2f6b62497ee1ba7e",
+      "bytes": 245560,
+      "rows": 31038,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2012.parquet"
+    },
+    {
+      "path": "context/game_rosters_2013.parquet",
+      "season": 2013,
+      "sha256": "7d8a0ee6f8fe2f1d26b317afc55e5d45a439d8daef9e8cc42915611fb88df42b",
+      "bytes": 352293,
+      "rows": 33578,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2013.parquet"
+    },
+    {
+      "path": "context/game_rosters_2014.parquet",
+      "season": 2014,
+      "sha256": "28ba79550d2e7ecacb1ef6f1b91fd31824682d3632b5779316aa0fc067ad19c7",
+      "bytes": 360500,
+      "rows": 33756,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2014.parquet"
+    },
+    {
+      "path": "context/team_box_2009.parquet",
+      "season": 2009,
+      "sha256": "454d93b1c6147410153abb9c513d238f5747c62b1c4e167e8db317f479c84d93",
+      "bytes": 145305,
+      "rows": 2630,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2009.parquet"
+    },
+    {
+      "path": "context/team_box_2010.parquet",
+      "season": 2010,
+      "sha256": "0094345142b2487440062e896c8a6bdf0ae7a6d4b93be9d4f8c359d06f603053",
+      "bytes": 145527,
+      "rows": 2624,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2010.parquet"
+    },
+    {
+      "path": "context/team_box_2011.parquet",
+      "season": 2011,
+      "sha256": "31a38e205883fedab615d9bf2cfc46a88eb5b04b5110502ce9e8162dbd50efc0",
+      "bytes": 144814,
+      "rows": 2622,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2011.parquet"
+    },
+    {
+      "path": "context/team_box_2012.parquet",
+      "season": 2012,
+      "sha256": "d317026a0e20f483e9857a964910230b2877c0dcd50ee6c8d8d4a7c7116e0086",
+      "bytes": 125230,
+      "rows": 2148,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2012.parquet"
+    },
+    {
+      "path": "context/team_box_2013.parquet",
+      "season": 2013,
+      "sha256": "0543f6014cda5d92bb4b76cd6b854a72ddee4d7a00b4720b51fde6e6a5ac4b42",
+      "bytes": 143034,
+      "rows": 2620,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2013.parquet"
+    },
+    {
+      "path": "context/team_box_2014.parquet",
+      "season": 2014,
+      "sha256": "37ffb708c361ef57c985089fd45cd7ba7bc51b503e049f0dac0296af45b9b1ee",
+      "bytes": 143752,
+      "rows": 2638,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2014.parquet"
+    },
+    {
+      "path": "context/game_rosters_2015.parquet",
+      "season": 2015,
+      "sha256": "32f15931989acec6507e98e14e038fffdd49581d2d3f65e28a486d76bf83fb47",
+      "bytes": 335321,
+      "rows": 33578,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2015.parquet"
+    },
+    {
+      "path": "context/play_by_play_2015.parquet",
+      "season": 2015,
+      "sha256": "77ab13ce10c3dd2c589c40b1bc0192637e06eb31e1f381debdace3b960ebbbd9",
+      "bytes": 18869124,
+      "rows": 592731,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2015.parquet"
+    },
+    {
+      "path": "context/team_box_2015.parquet",
+      "season": 2015,
+      "sha256": "2d977cd788ca91c5eb9027fc8661afc8b488fde04ad7131421ede0e5f96f3576",
+      "bytes": 143234,
+      "rows": 2624,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2015.parquet"
+    },
+    {
+      "path": "context/game_rosters_2016.parquet",
+      "season": 2016,
+      "sha256": "942126b14ddaa7b359e8af4f06fb252ecd45b07b87a2cfb1f093a3017d9424ce",
+      "bytes": 351382,
+      "rows": 33715,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2016.parquet"
+    },
+    {
+      "path": "context/play_by_play_2016.parquet",
+      "season": 2016,
+      "sha256": "bf1e228b5e6be203916c8a0aac459d632e8887ce2d79717c0f593d9102b70334",
+      "bytes": 19031936,
+      "rows": 595518,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2016.parquet"
+    },
+    {
+      "path": "context/team_box_2016.parquet",
+      "season": 2016,
+      "sha256": "a5bf9e3fab17f26fe34623b42688674f817df0a19a6026ee0728cae7e942917f",
+      "bytes": 145763,
+      "rows": 2634,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2016.parquet"
+    },
+    {
+      "path": "context/game_rosters_2017.parquet",
+      "season": 2017,
+      "sha256": "9e9182d8091551cc8005c4ab7dee99d40e842c1c7b6be48d99e44de345fde3f5",
+      "bytes": 334166,
+      "rows": 33657,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2017.parquet"
+    },
+    {
+      "path": "context/play_by_play_2017.parquet",
+      "season": 2017,
+      "sha256": "77c190d60a232ded5b9b6487bbbce1790dce903690de90d9505b3546ef0d7b74",
+      "bytes": 19118857,
+      "rows": 596910,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2017.parquet"
+    },
+    {
+      "path": "context/team_box_2017.parquet",
+      "season": 2017,
+      "sha256": "c296120a0c98238ee23cc83d7ffe849e2ce87fcdd85a82721a24d3ca469783ea",
+      "bytes": 144516,
+      "rows": 2618,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2017.parquet"
+    },
+    {
+      "path": "context/game_rosters_2018.parquet",
+      "season": 2018,
+      "sha256": "35695fcce70ad5dd04e62485f460ece832ef1dbfd2be74bfe2cadeab8b49ad51",
+      "bytes": 347508,
+      "rows": 33144,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2018.parquet"
+    },
+    {
+      "path": "context/play_by_play_2018.parquet",
+      "season": 2018,
+      "sha256": "ee5dfc44cd53785d75a8dc872dd26fe2307df268fabe997cf5e1ee6e85856214",
+      "bytes": 19558107,
+      "rows": 601641,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2018.parquet"
+    },
+    {
+      "path": "context/team_box_2018.parquet",
+      "season": 2018,
+      "sha256": "9e58866f324bb49c880db4b57e323d0bb5c3d94f9006f55e63d5337cbbcdd4ca",
+      "bytes": 127967,
+      "rows": 2626,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2018.parquet"
+    },
+    {
+      "path": "context/game_rosters_2019.parquet",
+      "season": 2019,
+      "sha256": "fc45e5b8466e51f4a1866baadb4774dec85fd924ee68d0f6ce77ac03bdf268ec",
+      "bytes": 332177,
+      "rows": 33010,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2019.parquet"
+    },
+    {
+      "path": "context/play_by_play_2019.parquet",
+      "season": 2019,
+      "sha256": "f274dcbe357c4d37b5cf971376ec6f13fcc841c791319d81d7024343e2ebbc55",
+      "bytes": 20828660,
+      "rows": 626302,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2019.parquet"
+    },
+    {
+      "path": "context/team_box_2019.parquet",
+      "season": 2019,
+      "sha256": "3f3f15ccfd1f676e0aaf5bfbdb8fd5cd69f9a21a4961cd4f6337d857593c788a",
+      "bytes": 152257,
+      "rows": 2628,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2019.parquet"
+    },
+    {
+      "path": "context/game_rosters_2020.parquet",
+      "season": 2020,
+      "sha256": "7654cf5e2d8f02d13a3e00836c43186a99d082c68a0ebe6fc4469426ab07c05c",
+      "bytes": 315231,
+      "rows": 28764,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2020.parquet"
+    },
+    {
+      "path": "context/play_by_play_2020.parquet",
+      "season": 2020,
+      "sha256": "6838152bd3fd629ec3c019be925ae43d7e3b9c47e0acb78431bcf7a5c3e64646",
+      "bytes": 18496624,
+      "rows": 545584,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2020.parquet"
+    },
+    {
+      "path": "context/team_box_2020.parquet",
+      "season": 2020,
+      "sha256": "e96bec73056f08ce21bce63ca6d329fc1cf62d7229608d949bfce102df01b56a",
+      "bytes": 136914,
+      "rows": 2290,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2020.parquet"
+    },
+    {
+      "path": "context/game_rosters_2021.parquet",
+      "season": 2021,
+      "sha256": "b7a912d4b1bcf7e3ea9c71238188997c9fa437b76c9c503da2bc64cd9a4ffb08",
+      "bytes": 369119,
+      "rows": 31593,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2021.parquet"
+    },
+    {
+      "path": "context/play_by_play_2021.parquet",
+      "season": 2021,
+      "sha256": "ed5e89e6acc90e4c4e88dbe54d57477e1abb7f6e0380ebbbf94fa72c805fd51a",
+      "bytes": 18649937,
+      "rows": 545461,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2021.parquet"
+    },
+    {
+      "path": "context/team_box_2021.parquet",
+      "season": 2021,
+      "sha256": "56e59fe9062942933c708ae4ba2172ec4dda055de9c6a3409f0816ac363fdd58",
+      "bytes": 123317,
+      "rows": 2332,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2021.parquet"
+    },
+    {
+      "path": "context/game_rosters_2022.parquet",
+      "season": 2022,
+      "sha256": "50814fd5b907a33615a44201520d693e45dc6aac39e011b68d8668f4afa9267c",
+      "bytes": 362467,
+      "rows": 33880,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2022.parquet"
+    },
+    {
+      "path": "context/play_by_play_2022.parquet",
+      "season": 2022,
+      "sha256": "0fe5435bdd30187b8d8c5eb27bdf187821274a231f04608f15a46b5b59035f82",
+      "bytes": 21189481,
+      "rows": 617779,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2022.parquet"
+    },
+    {
+      "path": "context/team_box_2022.parquet",
+      "season": 2022,
+      "sha256": "f8185936836a81240d6f170ec7afeab47e3e736a718fe2c9f72999e681434b7f",
+      "bytes": 136075,
+      "rows": 2648,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2022.parquet"
+    },
+    {
+      "path": "context/game_rosters_2023.parquet",
+      "season": 2023,
+      "sha256": "3a3c9212f3efd478911fca2e150ae51e8fcf400e7f6d353c14eff8695cb94a7b",
+      "bytes": 283794,
+      "rows": 34057,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2023.parquet"
+    },
+    {
+      "path": "context/play_by_play_2023.parquet",
+      "season": 2023,
+      "sha256": "f3fac3a58cf1be8813f1f4332edb7fc8d83936df703892a700095d62f71da886",
+      "bytes": 20987371,
+      "rows": 620855,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2023.parquet"
+    },
+    {
+      "path": "context/team_box_2023.parquet",
+      "season": 2023,
+      "sha256": "b86bb087fe57eeeacead4e27965a20d1e67fdb39a3ee2ca36294a0b7d014e9b6",
+      "bytes": 136082,
+      "rows": 2642,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2023.parquet"
+    },
+    {
+      "path": "context/game_rosters_2024.parquet",
+      "season": 2024,
+      "sha256": "f9e48a0280cd217d100b6de1112d38a95209b08683c42bf77bf6c658b7fd8303",
+      "bytes": 360630,
+      "rows": 35028,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2024.parquet"
+    },
+    {
+      "path": "context/play_by_play_2024.parquet",
+      "season": 2024,
+      "sha256": "bda57bcb4f8aae57428979ac4a0f766f67c52c770d85b0e7fcf7237a333704b0",
+      "bytes": 20598361,
+      "rows": 614447,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2024.parquet"
+    },
+    {
+      "path": "context/team_box_2024.parquet",
+      "season": 2024,
+      "sha256": "5e4d1b7a2ccc287f212f65888dcd674e370adec8a0e32d7ae0825eecacaaa8a9",
+      "bytes": 135889,
+      "rows": 2640,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2024.parquet"
+    },
+    {
+      "path": "context/game_rosters_2025.parquet",
+      "season": 2025,
+      "sha256": "2cbd73b08fd3f6e3e1e886859cab3a1927b8afe37a9e59210e8aa59b23e747ee",
+      "bytes": 299211,
+      "rows": 35250,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2025.parquet"
+    },
+    {
+      "path": "context/play_by_play_2025.parquet",
+      "season": 2025,
+      "sha256": "71d7d02671268f793f13a13d1a8a271cba1241cd9ba28c3a363a3f16ad56acc7",
+      "bytes": 21409425,
+      "rows": 624997,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2025.parquet"
+    },
+    {
+      "path": "context/team_box_2025.parquet",
+      "season": 2025,
+      "sha256": "f735bf3b743618e50987f3e3e296734e1dba43c450a21af848d7c34f23bf2aee",
+      "bytes": 136502,
+      "rows": 2648,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2025.parquet"
+    },
+    {
+      "path": "context/game_rosters_2026.parquet",
+      "season": 2026,
+      "sha256": "efd137f95a41633d944ef13a78b5442560165eefc99e4d325901134bce11ce2f",
+      "bytes": 299095,
+      "rows": 34883,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2026.parquet"
+    },
+    {
+      "path": "context/play_by_play_2026.parquet",
+      "season": 2026,
+      "sha256": "f7051c5c0c5b605419fcc0e0c13dd90df7803f96dab290554c1ef737433a98b2",
+      "bytes": 22274408,
+      "rows": 642472,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2026.parquet"
+    },
+    {
+      "path": "context/team_box_2026.parquet",
+      "season": 2026,
+      "sha256": "db846dfb39b0f75eee50ad91b1b5b7a7a62dd31d3ec0bb066a0a3bb08e366f7e",
+      "bytes": 140628,
+      "rows": 2652,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2026.parquet"
+    },
+    {
+      "path": "context/depthcharts_2027.parquet",
+      "season": 2027,
+      "sha256": "d349fccd645e0d8c92fce3b9a148d1d3c011fed64cc3d81c3852667882d5ec5a",
+      "bytes": 96483,
+      "rows": 79069,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_depthcharts/depthcharts_2027.parquet"
+    },
+    {
+      "path": "context/game_rosters_2027.parquet",
+      "season": 2027,
+      "sha256": "9cc5978de8c0abf76a245690c4e3c8df485265b65cfa10a8b54639046c3a5686",
+      "bytes": 88950,
+      "rows": 7157,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_game_rosters/game_rosters_2027.parquet"
+    },
+    {
+      "path": "context/injuries_2027.parquet",
+      "season": 2027,
+      "sha256": "b1d7319c6fc014d70d172406ca4f7c1c0952935d5cec97a089ee3016e1647fbd",
+      "bytes": 293443,
+      "rows": 7143,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_injuries/injuries_2027.parquet"
+    },
+    {
+      "path": "context/play_by_play_2027.parquet",
+      "season": 2027,
+      "sha256": "d73d557d8b43cf00c01314fe7de9b6377ee3922b86db9b98f61f1d11b69091ec",
+      "bytes": 4668200,
+      "rows": 134320,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_pbp/play_by_play_2027.parquet"
+    },
+    {
+      "path": "context/team_box_2027.parquet",
+      "season": 2027,
+      "sha256": "9f16a453ce9132eaa0fafb0395245c366ba9b01f0cf5eb396ff74d3e096638aa",
+      "bytes": 51042,
+      "rows": 540,
+      "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_team_boxscores/team_box_2027.parquet"
+    }
+  ]
+}

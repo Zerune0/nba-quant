@@ -1,0 +1,4411 @@
+[
+  {
+    "game_id": "401809510",
+    "team": "BOS",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T00:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401809510",
+    "team": "ORL",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T00:00:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401809511",
+    "team": "CLE",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T00:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401809511",
+    "team": "WAS",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T00:00:00+00:00",
+    "counts": {
+      "Out": 1,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809512",
+    "team": "ATL",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T00:30:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809512",
+    "team": "TOR",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T00:30:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401809773",
+    "team": "BKN",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T00:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 2
+    }
+  },
+  {
+    "game_id": "401809773",
+    "team": "DET",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T00:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809774",
+    "team": "HOU",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T00:30:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401809774",
+    "team": "SAS",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T00:30:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 4
+    }
+  },
+  {
+    "game_id": "401809775",
+    "team": "CHA",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T01:00:00+00:00",
+    "counts": {
+      "Doubtful": 2,
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401809775",
+    "team": "MIA",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809776",
+    "team": "DAL",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T01:00:00+00:00",
+    "counts": {
+      "Doubtful": 1,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401809776",
+    "team": "MEM",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T01:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401809777",
+    "team": "CHI",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T01:00:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809777",
+    "team": "MIL",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T01:00:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401809778",
+    "team": "MIN",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T01:00:00+00:00",
+    "counts": {
+      "Available": 3,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401809778",
+    "team": "UTA",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T01:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401809779",
+    "team": "DEN",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T03:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401809779",
+    "team": "GSW",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T03:00:00+00:00",
+    "counts": {
+      "Questionable": 3,
+      "Out": 2,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401809780",
+    "team": "OKC",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T03:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401809780",
+    "team": "SAC",
+    "published_at": "2025-11-07T17:30:00-05:00",
+    "tipoff": "2025-11-08T03:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401809781",
+    "team": "MIA",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T00:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 5
+    }
+  },
+  {
+    "game_id": "401809781",
+    "team": "NYK",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T00:00:00+00:00",
+    "counts": {
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401809782",
+    "team": "BKN",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T00:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401809782",
+    "team": "ORL",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T00:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401809783",
+    "team": "DET",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T00:30:00+00:00",
+    "counts": {
+      "Questionable": 3,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401809783",
+    "team": "PHI",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T00:30:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 3,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401809784",
+    "team": "HOU",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T01:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401809784",
+    "team": "POR",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T01:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401809785",
+    "team": "CHA",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T01:00:00+00:00",
+    "counts": {
+      "Probable": 2,
+      "Out": 6,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809785",
+    "team": "MIL",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401809786",
+    "team": "MIN",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T01:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401809786",
+    "team": "SAC",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401809787",
+    "team": "LAL",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T01:00:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401809787",
+    "team": "NOP",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T01:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401809788",
+    "team": "DAL",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T01:30:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 2,
+      "Available": 1,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401809788",
+    "team": "LAC",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T01:30:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401809789",
+    "team": "GSW",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T02:30:00+00:00",
+    "counts": {
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401809789",
+    "team": "SAS",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T02:30:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401809790",
+    "team": "CLE",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T00:00:00+00:00",
+    "counts": {
+      "Questionable": 3,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401809790",
+    "team": "IND",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T00:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401809791",
+    "team": "BKN",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T00:30:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401809791",
+    "team": "BOS",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T00:30:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401809792",
+    "team": "TOR",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T00:30:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401809792",
+    "team": "WAS",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T00:30:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401809793",
+    "team": "CHI",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 2,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401809793",
+    "team": "MIA",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T01:00:00+00:00",
+    "counts": {
+      "Available": 2,
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401809794",
+    "team": "DAL",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T01:30:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809794",
+    "team": "NOP",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T01:30:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401809795",
+    "team": "MIN",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T02:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401809795",
+    "team": "PHX",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T02:00:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401809796",
+    "team": "DEN",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T02:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401809796",
+    "team": "HOU",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T02:30:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401809797",
+    "team": "OKC",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T03:00:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401809797",
+    "team": "UTA",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T03:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401809798",
+    "team": "GSW",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T03:00:00+00:00",
+    "counts": {
+      "Probable": 3,
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401809798",
+    "team": "POR",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T03:00:00+00:00",
+    "counts": {
+      "Probable": 1,
+      "Out": 6,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809799",
+    "team": "ATL",
+    "published_at": "2025-11-25T17:30:00-05:00",
+    "tipoff": "2025-11-26T00:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401809799",
+    "team": "WAS",
+    "published_at": "2025-11-25T17:30:00-05:00",
+    "tipoff": "2025-11-26T00:00:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401809800",
+    "team": "ORL",
+    "published_at": "2025-11-25T17:30:00-05:00",
+    "tipoff": "2025-11-26T01:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401809800",
+    "team": "PHI",
+    "published_at": "2025-11-25T17:30:00-05:00",
+    "tipoff": "2025-11-26T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 2
+    }
+  },
+  {
+    "game_id": "401809801",
+    "team": "LAC",
+    "published_at": "2025-11-25T17:30:00-05:00",
+    "tipoff": "2025-11-26T04:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809801",
+    "team": "LAL",
+    "published_at": "2025-11-25T17:30:00-05:00",
+    "tipoff": "2025-11-26T04:00:00+00:00",
+    "counts": {
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401809802",
+    "team": "BOS",
+    "published_at": "2025-11-25T17:30:00-05:00",
+    "tipoff": "2025-11-26T22:00:00+00:00",
+    "counts": {
+      "Available": 2,
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401809802",
+    "team": "DET",
+    "published_at": "2025-11-25T17:30:00-05:00",
+    "tipoff": "2025-11-26T22:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401809803",
+    "team": "CHA",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T00:00:00+00:00",
+    "counts": {
+      "Out": 7
+    }
+  },
+  {
+    "game_id": "401809803",
+    "team": "NYK",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T00:00:00+00:00",
+    "counts": {
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401809804",
+    "team": "MIA",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T00:30:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Available": 6
+    }
+  },
+  {
+    "game_id": "401809804",
+    "team": "MIL",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T00:30:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809805",
+    "team": "IND",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T00:30:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401809805",
+    "team": "TOR",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T00:30:00+00:00",
+    "counts": {
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401809806",
+    "team": "MIN",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T00:30:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401809806",
+    "team": "OKC",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T00:30:00+00:00",
+    "counts": {
+      "Probable": 1,
+      "Out": 5,
+      "Questionable": 1,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401809807",
+    "team": "MEM",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809807",
+    "team": "NOP",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T01:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401809808",
+    "team": "GSW",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T03:00:00+00:00",
+    "counts": {
+      "Probable": 1,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401809808",
+    "team": "HOU",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T03:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401809809",
+    "team": "POR",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T03:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809809",
+    "team": "SAS",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T03:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809810",
+    "team": "PHX",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T03:00:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401809810",
+    "team": "SAC",
+    "published_at": "2025-11-26T17:30:00-05:00",
+    "tipoff": "2025-11-27T03:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809811",
+    "team": "ATL",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T00:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809811",
+    "team": "CLE",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T00:30:00+00:00",
+    "counts": {
+      "Probable": 1,
+      "Out": 4,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401809812",
+    "team": "BKN",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T00:30:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 2
+    }
+  },
+  {
+    "game_id": "401809812",
+    "team": "PHI",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T00:30:00+00:00",
+    "counts": {
+      "Probable": 1,
+      "Out": 4,
+      "Questionable": 1,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401809813",
+    "team": "CHA",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T00:30:00+00:00",
+    "counts": {
+      "Out": 7
+    }
+  },
+  {
+    "game_id": "401809813",
+    "team": "CHI",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T00:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 3,
+      "Doubtful": 2,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401809814",
+    "team": "DET",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T00:30:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401809814",
+    "team": "ORL",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T00:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401809815",
+    "team": "IND",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T00:30:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809815",
+    "team": "WAS",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T00:30:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401809816",
+    "team": "MIL",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T00:30:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809816",
+    "team": "NYK",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T00:30:00+00:00",
+    "counts": {
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401809817",
+    "team": "OKC",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T02:30:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401809817",
+    "team": "PHX",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T02:30:00+00:00",
+    "counts": {
+      "Doubtful": 1,
+      "Out": 2,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809818",
+    "team": "DEN",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T02:30:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401809818",
+    "team": "SAS",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T02:30:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401809819",
+    "team": "SAC",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T02:30:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401809819",
+    "team": "UTA",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T02:30:00+00:00",
+    "counts": {
+      "Out": 7
+    }
+  },
+  {
+    "game_id": "401809820",
+    "team": "DAL",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T03:00:00+00:00",
+    "counts": {
+      "Probable": 1,
+      "Out": 3,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401809820",
+    "team": "LAL",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T03:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Doubtful": 1
+    }
+  },
+  {
+    "game_id": "401809821",
+    "team": "LAC",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T03:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401809821",
+    "team": "MEM",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T03:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401809999",
+    "team": "GSW",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-01T23:00:00+00:00",
+    "counts": {
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401809999",
+    "team": "IND",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-01T23:00:00+00:00",
+    "counts": {
+      "Probable": 2,
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810000",
+    "team": "ORL",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-01T23:00:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810001",
+    "team": "BOS",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T00:00:00+00:00",
+    "counts": {
+      "Probable": 2,
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401810001",
+    "team": "HOU",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T00:00:00+00:00",
+    "counts": {
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810002",
+    "team": "DAL",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T02:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810002",
+    "team": "DET",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T02:00:00+00:00",
+    "counts": {
+      "Out": 1,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810003",
+    "team": "NOP",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T20:30:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810003",
+    "team": "OKC",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T20:30:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810004",
+    "team": "BKN",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T23:00:00+00:00",
+    "counts": {
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810004",
+    "team": "PHI",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T23:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810005",
+    "team": "CHA",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T23:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810005",
+    "team": "UTA",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T23:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810006",
+    "team": "ATL",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T23:00:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810006",
+    "team": "CLE",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T23:00:00+00:00",
+    "counts": {
+      "Questionable": 3,
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810007",
+    "team": "MEM",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T23:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810007",
+    "team": "TOR",
+    "published_at": "2025-11-01T17:30:00-04:00",
+    "tipoff": "2025-11-02T23:00:00+00:00",
+    "counts": {
+      "Out": 1,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810008",
+    "team": "CHI",
+    "published_at": "2025-11-02T17:30:00-05:00",
+    "tipoff": "2025-11-03T00:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810008",
+    "team": "NYK",
+    "published_at": "2025-11-02T17:30:00-05:00",
+    "tipoff": "2025-11-03T00:00:00+00:00",
+    "counts": {
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810009",
+    "team": "PHX",
+    "published_at": "2025-11-02T17:30:00-05:00",
+    "tipoff": "2025-11-03T01:00:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Doubtful": 1
+    }
+  },
+  {
+    "game_id": "401810009",
+    "team": "SAS",
+    "published_at": "2025-11-02T17:30:00-05:00",
+    "tipoff": "2025-11-03T01:00:00+00:00",
+    "counts": {
+      "Out": 7
+    }
+  },
+  {
+    "game_id": "401810010",
+    "team": "LAL",
+    "published_at": "2025-11-02T17:30:00-05:00",
+    "tipoff": "2025-11-03T02:30:00+00:00",
+    "counts": {
+      "Probable": 1,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810010",
+    "team": "MIA",
+    "published_at": "2025-11-02T17:30:00-05:00",
+    "tipoff": "2025-11-03T02:30:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810011",
+    "team": "BKN",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T00:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810011",
+    "team": "MIN",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T00:00:00+00:00",
+    "counts": {
+      "Available": 2,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810012",
+    "team": "IND",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T00:00:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Probable": 1,
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810012",
+    "team": "MIL",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T00:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810013",
+    "team": "BOS",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T00:30:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810013",
+    "team": "UTA",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T00:30:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810014",
+    "team": "NYK",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T00:30:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401810014",
+    "team": "WAS",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T00:30:00+00:00",
+    "counts": {
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810015",
+    "team": "DAL",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T01:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810015",
+    "team": "HOU",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810016",
+    "team": "DET",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T01:00:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810016",
+    "team": "MEM",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T01:00:00+00:00",
+    "counts": {
+      "Out": 7
+    }
+  },
+  {
+    "game_id": "401810017",
+    "team": "DEN",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T02:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Probable": 2
+    }
+  },
+  {
+    "game_id": "401810017",
+    "team": "SAC",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T02:00:00+00:00",
+    "counts": {
+      "Available": 3,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810018",
+    "team": "LAL",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T03:00:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810018",
+    "team": "POR",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T03:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810019",
+    "team": "LAC",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T03:30:00+00:00",
+    "counts": {
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810019",
+    "team": "MIA",
+    "published_at": "2025-11-03T17:30:00-05:00",
+    "tipoff": "2025-11-04T03:30:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810020",
+    "team": "MIL",
+    "published_at": "2025-11-04T17:30:00-05:00",
+    "tipoff": "2025-11-05T00:30:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810020",
+    "team": "TOR",
+    "published_at": "2025-11-04T17:30:00-05:00",
+    "tipoff": "2025-11-05T00:30:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810021",
+    "team": "ATL",
+    "published_at": "2025-11-04T17:30:00-05:00",
+    "tipoff": "2025-11-05T01:00:00+00:00",
+    "counts": {
+      "Questionable": 4,
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401810021",
+    "team": "ORL",
+    "published_at": "2025-11-04T17:30:00-05:00",
+    "tipoff": "2025-11-05T01:00:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810022",
+    "team": "CHI",
+    "published_at": "2025-11-04T17:30:00-05:00",
+    "tipoff": "2025-11-05T01:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810022",
+    "team": "PHI",
+    "published_at": "2025-11-04T17:30:00-05:00",
+    "tipoff": "2025-11-05T01:00:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810023",
+    "team": "CHA",
+    "published_at": "2025-11-04T17:30:00-05:00",
+    "tipoff": "2025-11-05T01:00:00+00:00",
+    "counts": {
+      "Out": 7
+    }
+  },
+  {
+    "game_id": "401810023",
+    "team": "NOP",
+    "published_at": "2025-11-04T17:30:00-05:00",
+    "tipoff": "2025-11-05T01:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810024",
+    "team": "GSW",
+    "published_at": "2025-11-04T17:30:00-05:00",
+    "tipoff": "2025-11-05T03:00:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810024",
+    "team": "PHX",
+    "published_at": "2025-11-04T17:30:00-05:00",
+    "tipoff": "2025-11-05T03:00:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Available": 2
+    }
+  },
+  {
+    "game_id": "401810025",
+    "team": "LAC",
+    "published_at": "2025-11-04T17:30:00-05:00",
+    "tipoff": "2025-11-05T04:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810025",
+    "team": "OKC",
+    "published_at": "2025-11-04T17:30:00-05:00",
+    "tipoff": "2025-11-05T04:00:00+00:00",
+    "counts": {
+      "Available": 2,
+      "Questionable": 1,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810026",
+    "team": "CLE",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T00:00:00+00:00",
+    "counts": {
+      "Questionable": 4,
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810026",
+    "team": "PHI",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T00:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810027",
+    "team": "DET",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T00:00:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810027",
+    "team": "UTA",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T00:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810028",
+    "team": "BKN",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T00:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810028",
+    "team": "IND",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T00:00:00+00:00",
+    "counts": {
+      "Probable": 1,
+      "Out": 8
+    }
+  },
+  {
+    "game_id": "401810029",
+    "team": "BOS",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T00:30:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810029",
+    "team": "WAS",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T00:30:00+00:00",
+    "counts": {
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401810030",
+    "team": "MIN",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T00:30:00+00:00",
+    "counts": {
+      "Available": 2,
+      "Questionable": 2,
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810030",
+    "team": "NYK",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T00:30:00+00:00",
+    "counts": {
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810031",
+    "team": "HOU",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T01:00:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810031",
+    "team": "MEM",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 4
+    }
+  },
+  {
+    "game_id": "401810032",
+    "team": "DAL",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T01:30:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810032",
+    "team": "NOP",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T01:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810033",
+    "team": "DEN",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T02:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Probable": 2
+    }
+  },
+  {
+    "game_id": "401810033",
+    "team": "MIA",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T02:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1,
+      "Available": 2
+    }
+  },
+  {
+    "game_id": "401810034",
+    "team": "LAL",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T03:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810034",
+    "team": "SAS",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T03:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 5
+    }
+  },
+  {
+    "game_id": "401810035",
+    "team": "OKC",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T03:00:00+00:00",
+    "counts": {
+      "Out": 7
+    }
+  },
+  {
+    "game_id": "401810035",
+    "team": "POR",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T03:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810036",
+    "team": "GSW",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T03:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810036",
+    "team": "SAC",
+    "published_at": "2025-11-05T17:30:00-05:00",
+    "tipoff": "2025-11-06T03:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810037",
+    "team": "LAC",
+    "published_at": "2025-11-06T17:30:00-05:00",
+    "tipoff": "2025-11-07T02:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810037",
+    "team": "PHX",
+    "published_at": "2025-11-06T17:30:00-05:00",
+    "tipoff": "2025-11-07T02:00:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 1,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810038",
+    "team": "DAL",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T00:00:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810038",
+    "team": "WAS",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T00:00:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810039",
+    "team": "PHI",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T00:30:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Doubtful": 1,
+      "Available": 2
+    }
+  },
+  {
+    "game_id": "401810039",
+    "team": "TOR",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T00:30:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810040",
+    "team": "ATL",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T01:00:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810040",
+    "team": "LAL",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810041",
+    "team": "CHI",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T01:00:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810041",
+    "team": "CLE",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T01:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810042",
+    "team": "MIA",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 2,
+      "Questionable": 1,
+      "Probable": 2
+    }
+  },
+  {
+    "game_id": "401810042",
+    "team": "POR",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810043",
+    "team": "NOP",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T01:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810043",
+    "team": "SAS",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T01:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 3
+    }
+  },
+  {
+    "game_id": "401810044",
+    "team": "DEN",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T02:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 2,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810044",
+    "team": "IND",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T02:00:00+00:00",
+    "counts": {
+      "Out": 7,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810045",
+    "team": "LAC",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T03:30:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810045",
+    "team": "PHX",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T03:30:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810046",
+    "team": "HOU",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T20:30:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810046",
+    "team": "MIL",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T20:30:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810047",
+    "team": "BKN",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T23:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810048",
+    "team": "BOS",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T23:00:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810048",
+    "team": "ORL",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T23:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810049",
+    "team": "MEM",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T23:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810049",
+    "team": "OKC",
+    "published_at": "2025-11-08T17:30:00-05:00",
+    "tipoff": "2025-11-09T23:00:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810050",
+    "team": "DET",
+    "published_at": "2025-11-09T17:30:00-05:00",
+    "tipoff": "2025-11-10T00:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810050",
+    "team": "PHI",
+    "published_at": "2025-11-09T17:30:00-05:00",
+    "tipoff": "2025-11-10T00:30:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810051",
+    "team": "GSW",
+    "published_at": "2025-11-09T17:30:00-05:00",
+    "tipoff": "2025-11-10T01:30:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401810051",
+    "team": "IND",
+    "published_at": "2025-11-09T17:30:00-05:00",
+    "tipoff": "2025-11-10T01:30:00+00:00",
+    "counts": {
+      "Out": 9,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810052",
+    "team": "MIN",
+    "published_at": "2025-11-09T17:30:00-05:00",
+    "tipoff": "2025-11-10T02:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810052",
+    "team": "SAC",
+    "published_at": "2025-11-09T17:30:00-05:00",
+    "tipoff": "2025-11-10T02:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810053",
+    "team": "CHA",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T00:00:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810053",
+    "team": "LAL",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T00:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810054",
+    "team": "DET",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T00:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810054",
+    "team": "WAS",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T00:00:00+00:00",
+    "counts": {
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401810055",
+    "team": "ORL",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T00:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810055",
+    "team": "POR",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T00:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810056",
+    "team": "CLE",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T00:30:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810056",
+    "team": "MIA",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T00:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 4,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810057",
+    "team": "CHI",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T01:00:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Questionable": 1,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810057",
+    "team": "SAS",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T01:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810058",
+    "team": "DAL",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T01:30:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 2,
+      "Doubtful": 1
+    }
+  },
+  {
+    "game_id": "401810058",
+    "team": "MIL",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T01:30:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810059",
+    "team": "NOP",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T02:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810059",
+    "team": "PHX",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T02:00:00+00:00",
+    "counts": {
+      "Out": 1,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810060",
+    "team": "MIN",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T02:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810060",
+    "team": "UTA",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T02:00:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810061",
+    "team": "ATL",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T03:30:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810061",
+    "team": "LAC",
+    "published_at": "2025-11-10T17:30:00-05:00",
+    "tipoff": "2025-11-11T03:30:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 2,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810062",
+    "team": "BKN",
+    "published_at": "2025-11-11T17:30:00-05:00",
+    "tipoff": "2025-11-12T00:30:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810062",
+    "team": "TOR",
+    "published_at": "2025-11-11T17:30:00-05:00",
+    "tipoff": "2025-11-12T00:30:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810063",
+    "team": "MEM",
+    "published_at": "2025-11-11T17:30:00-05:00",
+    "tipoff": "2025-11-12T00:30:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810063",
+    "team": "NYK",
+    "published_at": "2025-11-11T17:30:00-05:00",
+    "tipoff": "2025-11-12T00:30:00+00:00",
+    "counts": {
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810064",
+    "team": "BOS",
+    "published_at": "2025-11-11T17:30:00-05:00",
+    "tipoff": "2025-11-12T01:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810064",
+    "team": "PHI",
+    "published_at": "2025-11-11T17:30:00-05:00",
+    "tipoff": "2025-11-12T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810065",
+    "team": "GSW",
+    "published_at": "2025-11-11T17:30:00-05:00",
+    "tipoff": "2025-11-12T01:00:00+00:00",
+    "counts": {
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810065",
+    "team": "OKC",
+    "published_at": "2025-11-11T17:30:00-05:00",
+    "tipoff": "2025-11-12T01:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810066",
+    "team": "IND",
+    "published_at": "2025-11-11T17:30:00-05:00",
+    "tipoff": "2025-11-12T02:00:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810066",
+    "team": "UTA",
+    "published_at": "2025-11-11T17:30:00-05:00",
+    "tipoff": "2025-11-12T02:00:00+00:00",
+    "counts": {
+      "Out": 7
+    }
+  },
+  {
+    "game_id": "401810067",
+    "team": "DEN",
+    "published_at": "2025-11-11T17:30:00-05:00",
+    "tipoff": "2025-11-12T04:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Probable": 2
+    }
+  },
+  {
+    "game_id": "401810067",
+    "team": "SAC",
+    "published_at": "2025-11-11T17:30:00-05:00",
+    "tipoff": "2025-11-12T04:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810068",
+    "team": "CHA",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T00:00:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Available": 4
+    }
+  },
+  {
+    "game_id": "401810068",
+    "team": "MIL",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T00:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810069",
+    "team": "CHI",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T00:00:00+00:00",
+    "counts": {
+      "Out": 7
+    }
+  },
+  {
+    "game_id": "401810069",
+    "team": "DET",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T00:00:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 4,
+      "Doubtful": 1
+    }
+  },
+  {
+    "game_id": "401810070",
+    "team": "NYK",
+    "published_at": "2025-11-11T17:30:00-05:00",
+    "tipoff": "2025-11-13T00:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810070",
+    "team": "ORL",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T00:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810071",
+    "team": "BOS",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T00:30:00+00:00",
+    "counts": {
+      "Probable": 1,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810071",
+    "team": "MEM",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T00:30:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Doubtful": 1,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810072",
+    "team": "CLE",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T00:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810072",
+    "team": "MIA",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T00:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 4
+    }
+  },
+  {
+    "game_id": "401810073",
+    "team": "HOU",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T01:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810073",
+    "team": "WAS",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T01:00:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810074",
+    "team": "NOP",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T01:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810074",
+    "team": "POR",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T01:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810075",
+    "team": "GSW",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T01:00:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 1,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810075",
+    "team": "SAS",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T01:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810076",
+    "team": "DAL",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T01:30:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 2,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810076",
+    "team": "PHX",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T01:30:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810077",
+    "team": "LAL",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T02:47:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810077",
+    "team": "OKC",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T02:47:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810078",
+    "team": "ATL",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T03:00:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810078",
+    "team": "SAC",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T03:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810079",
+    "team": "DEN",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T03:30:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Probable": 2
+    }
+  },
+  {
+    "game_id": "401810079",
+    "team": "LAC",
+    "published_at": "2025-11-12T17:30:00-05:00",
+    "tipoff": "2025-11-13T03:30:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810080",
+    "team": "CLE",
+    "published_at": "2025-11-13T17:30:00-05:00",
+    "tipoff": "2025-11-14T00:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810080",
+    "team": "TOR",
+    "published_at": "2025-11-13T17:30:00-05:00",
+    "tipoff": "2025-11-14T00:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810081",
+    "team": "IND",
+    "published_at": "2025-11-13T17:30:00-05:00",
+    "tipoff": "2025-11-14T02:00:00+00:00",
+    "counts": {
+      "Out": 7
+    }
+  },
+  {
+    "game_id": "401810081",
+    "team": "PHX",
+    "published_at": "2025-11-13T17:30:00-05:00",
+    "tipoff": "2025-11-14T02:00:00+00:00",
+    "counts": {
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810082",
+    "team": "ATL",
+    "published_at": "2025-11-13T17:30:00-05:00",
+    "tipoff": "2025-11-14T02:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810082",
+    "team": "UTA",
+    "published_at": "2025-11-13T17:30:00-05:00",
+    "tipoff": "2025-11-14T02:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810083",
+    "team": "CLE",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T22:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810083",
+    "team": "MEM",
+    "published_at": "2025-11-14T17:30:00-05:00",
+    "tipoff": "2025-11-15T22:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Doubtful": 1,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810084",
+    "team": "CHA",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T00:00:00+00:00",
+    "counts": {
+      "Out": 7,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810084",
+    "team": "OKC",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T00:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810085",
+    "team": "IND",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T00:00:00+00:00",
+    "counts": {
+      "Out": 7
+    }
+  },
+  {
+    "game_id": "401810085",
+    "team": "TOR",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T00:00:00+00:00",
+    "counts": {
+      "Questionable": 3,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810086",
+    "team": "LAL",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T01:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810086",
+    "team": "MIL",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810087",
+    "team": "DEN",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810087",
+    "team": "MIN",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T01:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810088",
+    "team": "BOS",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T20:30:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810088",
+    "team": "LAC",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T20:30:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810089",
+    "team": "SAC",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T21:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810089",
+    "team": "SAS",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T21:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810090",
+    "team": "BKN",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T23:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810090",
+    "team": "WAS",
+    "published_at": "2025-11-15T17:30:00-05:00",
+    "tipoff": "2025-11-16T23:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810091",
+    "team": "HOU",
+    "published_at": "2025-11-16T17:30:00-05:00",
+    "tipoff": "2025-11-17T00:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810091",
+    "team": "ORL",
+    "published_at": "2025-11-16T17:30:00-05:00",
+    "tipoff": "2025-11-17T00:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810092",
+    "team": "GSW",
+    "published_at": "2025-11-16T17:30:00-05:00",
+    "tipoff": "2025-11-17T00:00:00+00:00",
+    "counts": {
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810092",
+    "team": "NOP",
+    "published_at": "2025-11-16T17:30:00-05:00",
+    "tipoff": "2025-11-17T00:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810093",
+    "team": "DAL",
+    "published_at": "2025-11-16T17:30:00-05:00",
+    "tipoff": "2025-11-17T00:30:00+00:00",
+    "counts": {
+      "Doubtful": 1,
+      "Out": 3,
+      "Available": 1,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810093",
+    "team": "POR",
+    "published_at": "2025-11-16T17:30:00-05:00",
+    "tipoff": "2025-11-17T00:30:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810094",
+    "team": "ATL",
+    "published_at": "2025-11-16T17:30:00-05:00",
+    "tipoff": "2025-11-17T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810094",
+    "team": "PHX",
+    "published_at": "2025-11-16T17:30:00-05:00",
+    "tipoff": "2025-11-17T01:00:00+00:00",
+    "counts": {
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810095",
+    "team": "CHI",
+    "published_at": "2025-11-16T17:30:00-05:00",
+    "tipoff": "2025-11-17T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Probable": 2,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810095",
+    "team": "UTA",
+    "published_at": "2025-11-16T17:30:00-05:00",
+    "tipoff": "2025-11-17T01:00:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810096",
+    "team": "CLE",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T00:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810096",
+    "team": "MIL",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T00:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810097",
+    "team": "DET",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T00:00:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Probable": 1,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810097",
+    "team": "IND",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T00:00:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810098",
+    "team": "LAC",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T00:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810098",
+    "team": "PHI",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T00:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810099",
+    "team": "MIA",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T00:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810099",
+    "team": "NYK",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T00:30:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810100",
+    "team": "CHA",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T00:30:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810100",
+    "team": "TOR",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T00:30:00+00:00",
+    "counts": {
+      "Doubtful": 1,
+      "Questionable": 1,
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810101",
+    "team": "DAL",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T01:00:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810101",
+    "team": "MIN",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T01:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810102",
+    "team": "NOP",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810102",
+    "team": "OKC",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T01:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810103",
+    "team": "CHI",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T02:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Probable": 1,
+      "Doubtful": 1
+    }
+  },
+  {
+    "game_id": "401810103",
+    "team": "DEN",
+    "published_at": "2025-11-17T17:30:00-05:00",
+    "tipoff": "2025-11-18T02:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 2,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810104",
+    "team": "GSW",
+    "published_at": "2025-11-18T17:30:00-05:00",
+    "tipoff": "2025-11-19T00:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810104",
+    "team": "ORL",
+    "published_at": "2025-11-18T17:30:00-05:00",
+    "tipoff": "2025-11-19T00:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 2,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810105",
+    "team": "BKN",
+    "published_at": "2025-11-18T17:30:00-05:00",
+    "tipoff": "2025-11-19T00:30:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810105",
+    "team": "BOS",
+    "published_at": "2025-11-18T17:30:00-05:00",
+    "tipoff": "2025-11-19T00:30:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810106",
+    "team": "ATL",
+    "published_at": "2025-11-18T17:30:00-05:00",
+    "tipoff": "2025-11-19T00:30:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 3,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810106",
+    "team": "DET",
+    "published_at": "2025-11-18T17:30:00-05:00",
+    "tipoff": "2025-11-19T00:30:00+00:00",
+    "counts": {
+      "Questionable": 3,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810107",
+    "team": "MEM",
+    "published_at": "2025-11-18T17:30:00-05:00",
+    "tipoff": "2025-11-19T01:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810107",
+    "team": "SAS",
+    "published_at": "2025-11-18T17:30:00-05:00",
+    "tipoff": "2025-11-19T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 2
+    }
+  },
+  {
+    "game_id": "401810108",
+    "team": "LAL",
+    "published_at": "2025-11-18T17:30:00-05:00",
+    "tipoff": "2025-11-19T03:30:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810108",
+    "team": "UTA",
+    "published_at": "2025-11-18T17:30:00-05:00",
+    "tipoff": "2025-11-19T03:30:00+00:00",
+    "counts": {
+      "Questionable": 3,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810109",
+    "team": "PHX",
+    "published_at": "2025-11-18T17:30:00-05:00",
+    "tipoff": "2025-11-19T04:00:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810109",
+    "team": "POR",
+    "published_at": "2025-11-18T17:30:00-05:00",
+    "tipoff": "2025-11-19T04:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Doubtful": 1
+    }
+  },
+  {
+    "game_id": "401810110",
+    "team": "CLE",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T00:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810110",
+    "team": "HOU",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T00:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810111",
+    "team": "CHA",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T00:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Doubtful": 1
+    }
+  },
+  {
+    "game_id": "401810111",
+    "team": "IND",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T00:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810112",
+    "team": "GSW",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T00:30:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810112",
+    "team": "MIA",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T00:30:00+00:00",
+    "counts": {
+      "Available": 2,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810113",
+    "team": "PHI",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T00:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810113",
+    "team": "TOR",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T00:00:00+00:00",
+    "counts": {
+      "Probable": 1,
+      "Out": 4,
+      "Doubtful": 1
+    }
+  },
+  {
+    "game_id": "401810114",
+    "team": "MIN",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T01:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810114",
+    "team": "WAS",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T01:00:00+00:00",
+    "counts": {
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401810115",
+    "team": "DEN",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810115",
+    "team": "NOP",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810116",
+    "team": "OKC",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T01:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810116",
+    "team": "SAC",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T01:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810117",
+    "team": "DAL",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T02:30:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 2,
+      "Probable": 2
+    }
+  },
+  {
+    "game_id": "401810117",
+    "team": "NYK",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T02:30:00+00:00",
+    "counts": {
+      "Out": 1,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810118",
+    "team": "CHI",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T03:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810118",
+    "team": "POR",
+    "published_at": "2025-11-19T17:30:00-05:00",
+    "tipoff": "2025-11-20T03:00:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 6,
+      "Doubtful": 1
+    }
+  },
+  {
+    "game_id": "401810119",
+    "team": "LAC",
+    "published_at": "2025-11-20T17:30:00-05:00",
+    "tipoff": "2025-11-21T00:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810119",
+    "team": "ORL",
+    "published_at": "2025-11-20T17:30:00-05:00",
+    "tipoff": "2025-11-21T00:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810120",
+    "team": "MEM",
+    "published_at": "2025-11-20T17:30:00-05:00",
+    "tipoff": "2025-11-21T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Doubtful": 1
+    }
+  },
+  {
+    "game_id": "401810120",
+    "team": "SAC",
+    "published_at": "2025-11-20T17:30:00-05:00",
+    "tipoff": "2025-11-21T01:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810121",
+    "team": "MIL",
+    "published_at": "2025-11-20T17:30:00-05:00",
+    "tipoff": "2025-11-21T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810121",
+    "team": "PHI",
+    "published_at": "2025-11-20T17:30:00-05:00",
+    "tipoff": "2025-11-21T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Probable": 1,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810122",
+    "team": "ATL",
+    "published_at": "2025-11-20T17:30:00-05:00",
+    "tipoff": "2025-11-21T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810122",
+    "team": "SAS",
+    "published_at": "2025-11-20T17:30:00-05:00",
+    "tipoff": "2025-11-21T01:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810123",
+    "team": "CHA",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T18:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Probable": 1,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810123",
+    "team": "LAC",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T18:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810124",
+    "team": "NYK",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T22:00:00+00:00",
+    "counts": {
+      "Out": 1,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810124",
+    "team": "ORL",
+    "published_at": "2025-11-21T17:30:00-05:00",
+    "tipoff": "2025-11-22T22:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810125",
+    "team": "ATL",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T00:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810125",
+    "team": "NOP",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T00:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810126",
+    "team": "CHI",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T01:00:00+00:00",
+    "counts": {
+      "Questionable": 4,
+      "Out": 2,
+      "Probable": 1,
+      "Doubtful": 1
+    }
+  },
+  {
+    "game_id": "401810126",
+    "team": "WAS",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T01:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810127",
+    "team": "DET",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T01:00:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810127",
+    "team": "MIL",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810128",
+    "team": "DAL",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T01:30:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Available": 1,
+      "Doubtful": 1,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810128",
+    "team": "MEM",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T01:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Doubtful": 1
+    }
+  },
+  {
+    "game_id": "401810129",
+    "team": "DEN",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T03:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810129",
+    "team": "SAC",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T03:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810130",
+    "team": "MIA",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T18:00:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Probable": 1,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810130",
+    "team": "PHI",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T18:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810131",
+    "team": "ATL",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T23:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810131",
+    "team": "CHA",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T23:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810132",
+    "team": "BOS",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T23:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810132",
+    "team": "ORL",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T23:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810133",
+    "team": "CLE",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T23:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810133",
+    "team": "LAC",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T23:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810134",
+    "team": "BKN",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T23:00:00+00:00",
+    "counts": {
+      "Probable": 2,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810134",
+    "team": "TOR",
+    "published_at": "2025-11-22T17:30:00-05:00",
+    "tipoff": "2025-11-23T23:00:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401810135",
+    "team": "OKC",
+    "published_at": "2025-11-23T17:30:00-05:00",
+    "tipoff": "2025-11-24T00:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810135",
+    "team": "POR",
+    "published_at": "2025-11-23T17:30:00-05:00",
+    "tipoff": "2025-11-24T00:00:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810136",
+    "team": "PHX",
+    "published_at": "2025-11-23T17:30:00-05:00",
+    "tipoff": "2025-11-24T01:00:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810136",
+    "team": "SAS",
+    "published_at": "2025-11-23T17:30:00-05:00",
+    "tipoff": "2025-11-24T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810137",
+    "team": "LAL",
+    "published_at": "2025-11-23T17:30:00-05:00",
+    "tipoff": "2025-11-24T01:00:00+00:00",
+    "counts": {
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810137",
+    "team": "UTA",
+    "published_at": "2025-11-23T17:30:00-05:00",
+    "tipoff": "2025-11-24T01:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810138",
+    "team": "DET",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T00:00:00+00:00",
+    "counts": {
+      "Probable": 2,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810138",
+    "team": "IND",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T00:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810139",
+    "team": "CLE",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T00:00:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810139",
+    "team": "TOR",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T00:00:00+00:00",
+    "counts": {
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401810140",
+    "team": "BKN",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T00:30:00+00:00",
+    "counts": {
+      "Probable": 1,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810140",
+    "team": "NYK",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T00:30:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810141",
+    "team": "DAL",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T00:30:00+00:00",
+    "counts": {
+      "Doubtful": 1,
+      "Out": 3,
+      "Available": 1,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810141",
+    "team": "MIA",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T00:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810142",
+    "team": "DEN",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T01:00:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810142",
+    "team": "MEM",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810143",
+    "team": "MIL",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T01:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810143",
+    "team": "POR",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T01:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810144",
+    "team": "CHI",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T01:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 3
+    }
+  },
+  {
+    "game_id": "401810144",
+    "team": "NOP",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T01:00:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810145",
+    "team": "HOU",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T02:30:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Available": 2,
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810145",
+    "team": "PHX",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T02:30:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810146",
+    "team": "GSW",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T03:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810146",
+    "team": "UTA",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T03:00:00+00:00",
+    "counts": {
+      "Out": 7
+    }
+  },
+  {
+    "game_id": "401810147",
+    "team": "MIN",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T03:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Questionable": 1,
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401810147",
+    "team": "SAC",
+    "published_at": "2025-11-24T17:30:00-05:00",
+    "tipoff": "2025-11-25T03:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810148",
+    "team": "BOS",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T22:00:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 3,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810148",
+    "team": "MIN",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T22:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401810149",
+    "team": "CHA",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T23:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810149",
+    "team": "TOR",
+    "published_at": "2025-11-28T17:30:00-05:00",
+    "tipoff": "2025-11-29T23:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810150",
+    "team": "CHI",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T00:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Probable": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810150",
+    "team": "IND",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T00:30:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810151",
+    "team": "DET",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T01:00:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810151",
+    "team": "MIA",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 2,
+      "Questionable": 1,
+      "Probable": 2
+    }
+  },
+  {
+    "game_id": "401810152",
+    "team": "BKN",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T01:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810152",
+    "team": "MIL",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T01:00:00+00:00",
+    "counts": {
+      "Out": 2,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810153",
+    "team": "GSW",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T01:30:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810153",
+    "team": "NOP",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T01:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810154",
+    "team": "DEN",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T02:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 2
+    }
+  },
+  {
+    "game_id": "401810154",
+    "team": "PHX",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T02:00:00+00:00",
+    "counts": {
+      "Questionable": 4,
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810155",
+    "team": "DAL",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T03:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 2
+    }
+  },
+  {
+    "game_id": "401810155",
+    "team": "LAC",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T03:00:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810156",
+    "team": "HOU",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T20:00:00+00:00",
+    "counts": {
+      "Questionable": 1,
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810156",
+    "team": "UTA",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T20:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810157",
+    "team": "BOS",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T23:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810157",
+    "team": "CLE",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T23:00:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810158",
+    "team": "NYK",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T23:00:00+00:00",
+    "counts": {
+      "Out": 2
+    }
+  },
+  {
+    "game_id": "401810158",
+    "team": "TOR",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T23:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810159",
+    "team": "ATL",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T23:00:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Questionable": 3
+    }
+  },
+  {
+    "game_id": "401810159",
+    "team": "PHI",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T23:00:00+00:00",
+    "counts": {
+      "Questionable": 2,
+      "Out": 3,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810160",
+    "team": "OKC",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T23:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810160",
+    "team": "POR",
+    "published_at": "2025-11-29T17:30:00-05:00",
+    "tipoff": "2025-11-30T23:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810161",
+    "team": "MIN",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-01T00:00:00+00:00",
+    "counts": {
+      "Available": 1,
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401810161",
+    "team": "SAS",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-01T00:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810162",
+    "team": "MEM",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-01T02:00:00+00:00",
+    "counts": {
+      "Out": 5
+    }
+  },
+  {
+    "game_id": "401810162",
+    "team": "SAC",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-01T02:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810163",
+    "team": "LAL",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-01T02:30:00+00:00",
+    "counts": {
+      "Out": 3
+    }
+  },
+  {
+    "game_id": "401810163",
+    "team": "NOP",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-01T02:30:00+00:00",
+    "counts": {
+      "Out": 7
+    }
+  },
+  {
+    "game_id": "401810164",
+    "team": "ATL",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T00:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810164",
+    "team": "DET",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T00:00:00+00:00",
+    "counts": {
+      "Probable": 2,
+      "Out": 5,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810165",
+    "team": "CLE",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T00:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810165",
+    "team": "IND",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T00:00:00+00:00",
+    "counts": {
+      "Out": 6
+    }
+  },
+  {
+    "game_id": "401810166",
+    "team": "MIL",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T00:00:00+00:00",
+    "counts": {
+      "Out": 4,
+      "Probable": 1
+    }
+  },
+  {
+    "game_id": "401810166",
+    "team": "WAS",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T00:00:00+00:00",
+    "counts": {
+      "Out": 3,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810167",
+    "team": "BKN",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T00:30:00+00:00",
+    "counts": {
+      "Probable": 2,
+      "Out": 3,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810167",
+    "team": "CHA",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T00:30:00+00:00",
+    "counts": {
+      "Out": 6,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810168",
+    "team": "LAC",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T00:30:00+00:00",
+    "counts": {
+      "Out": 4
+    }
+  },
+  {
+    "game_id": "401810168",
+    "team": "MIA",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T00:30:00+00:00",
+    "counts": {
+      "Questionable": 6,
+      "Available": 4,
+      "Out": 1
+    }
+  },
+  {
+    "game_id": "401810169",
+    "team": "CHI",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T00:30:00+00:00",
+    "counts": {
+      "Doubtful": 2,
+      "Out": 3,
+      "Probable": 1,
+      "Questionable": 1
+    }
+  },
+  {
+    "game_id": "401810169",
+    "team": "ORL",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T00:30:00+00:00",
+    "counts": {
+      "Out": 5,
+      "Available": 1
+    }
+  },
+  {
+    "game_id": "401810170",
+    "team": "DAL",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T02:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810170",
+    "team": "DEN",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T02:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810171",
+    "team": "HOU",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T02:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810171",
+    "team": "UTA",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T02:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810172",
+    "team": "LAL",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T03:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  },
+  {
+    "game_id": "401810172",
+    "team": "PHX",
+    "published_at": "2025-11-30T17:30:00-05:00",
+    "tipoff": "2025-12-02T03:00:00+00:00",
+    "counts": {
+      "NOT_YET_SUBMITTED": 1
+    }
+  }
+]

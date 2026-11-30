@@ -1,0 +1,6 @@
+# Evidence files are hashed as bytes. Preserve publisher line endings and model serialization.
+* -text
+*.parquet binary
+*.gz binary
+forward-inputs/schedule/raw/*.csv binary
+model/lightgbm.txt -diff

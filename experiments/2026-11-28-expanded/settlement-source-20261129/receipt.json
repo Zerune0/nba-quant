@@ -1,0 +1,8 @@
+{
+  "source": "espn_scoreboard",
+  "date": "2026-11-29",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261129&limit=100",
+  "sha256": "f0fa602087f76a8df1148307ac53c3808395eaf4620943489cefcd8c530db993",
+  "requested_at": "2026-11-30T04:41:48.386388+00:00",
+  "received_at": "2026-11-30T04:41:48.544567+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "reports": 30,
+  "attempted": 30,
+  "player_status_rows": 3330,
+  "no_submission_rows": 228,
+  "unlinked_rows": 0,
+  "linked_after_cutoff_rows": 303,
+  "eligible_rows": 3255,
+  "eligible_games": 226,
+  "games_both_teams_submitted": 206,
+  "report_manifest_sha256": "8b19e72c88483468c878bcd591f5b36f07b7825cf6b928dd5762342018564142",
+  "schedule_sha256": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+  "parser_sha256": "585a804cabf565db91e7cdc656b3462a4f1358c249e7151b65c5769fcce976dc"
+}

@@ -1,0 +1,15 @@
+{
+  "source": "SportsDataverse / hoopR; upstream ESPN",
+  "license_url": "https://github.com/sportsdataverse/hoopR-nba-data/blob/main/LICENSE.md",
+  "files": [
+    {
+      "season": 2027,
+      "name": "player_box_2027.parquet",
+      "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
+      "sha256": "0355c5eaf22bc8db8833531f044de09c46a0b5d4661238e6c6aab7f90f3b44df",
+      "bytes": 163479,
+      "updated_at": "2026-11-28T12:22:02Z"
+    }
+  ],
+  "fetched_at": "2026-11-29T04:07:28.505389+00:00"
+}

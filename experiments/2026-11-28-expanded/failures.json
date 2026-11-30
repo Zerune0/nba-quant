@@ -1,0 +1,32 @@
+{
+  "early_failures": {
+    "expanded-walkforward-v1": {
+      "error": "'home_linescores'",
+      "type": "KeyError",
+      "data": "data/study-expanded-2009-2026-pregame",
+      "protocol_sha256": "d759515deb56192e023c24c231274692ee34cec93b883e2ef2783ea058078b18"
+    },
+    "expanded-walkforward-v2": {
+      "error": "Duplicate team on game day: 2020-03-01",
+      "type": "ValueError",
+      "data": "data/study-pregame-2009-2026-v2",
+      "protocol_sha256": "d759515deb56192e023c24c231274692ee34cec93b883e2ef2783ea058078b18"
+    },
+    "injury-index-2025-11-v1": {
+      "error": "Team mismatch ('2025-11-01', 'MIN', 'CHA')/Page 1",
+      "type": "ValueError"
+    },
+    "injury-index-2025-11-v2": {
+      "error": "Team mismatch ('2025-11-01', 'MIN', 'CHA')/Charlotte Hornets",
+      "type": "ValueError"
+    }
+  },
+  "collection_failures": [
+    {
+      "feed": "2009 schedule",
+      "failure": "Unrecognized NJ abbreviation for team ID 17",
+      "fix": "Validate team ID 17 and full name before canonicalizing"
+    }
+  ],
+  "test_count": 135
+}

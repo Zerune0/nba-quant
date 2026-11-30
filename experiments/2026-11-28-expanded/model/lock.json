@@ -1,0 +1,48 @@
+{
+  "model": "all_lightgbm",
+  "season": 2027,
+  "trained": {
+    "n": 23124,
+    "first": "2008-10-28",
+    "last": "2026-06-13"
+  },
+  "logistic_coef": [
+    0.7891944386773148,
+    0.09150646910776813,
+    -0.22311439996526097,
+    9.817281851405514e-05,
+    0.5590000955779963,
+    -0.07143576531993845
+  ],
+  "logistic_intercept": -0.04380450934781668,
+  "platt_slope": 1.0535049187355967,
+  "platt_intercept": -0.14681607580354133,
+  "results_sha256": "5aa1ef34810f42c43398e4224d2fd60faab739f1603720377b4e5c686a4f03b4",
+  "decision_sha256": "2555952750c3719549eaecfe8a50a1767f982a0be9a4ce6bf7453845fa0dd6c6",
+  "lightgbm_sha256": "03d836df93182526e60cffd836d53d303bf0f677917af97f7e1449dcee2ee7ef",
+  "history": {
+    "derivation.json": "5b5208ee6f28a61c61da495a8e15c51ce64a045837f27595f2773132f56814f2",
+    "schedule/games.json": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+    "players/manifest.json": "ed2a7516ad9240b89589b8079c383fabf6f598bbaa1357e76e2602cfced5ce78",
+    "context/manifest.json": "22588aa1bd7e706fd092396050dd2fe2b2b613f087959881ae6498aa3673c678"
+  },
+  "code": {
+    "nba_study.py": "44c4d184bf0bf1818958357834e4cf7f1b14c979906cdf824bce1cbe6a0979d9",
+    "study_sources.py": "2ff463ccb0b6847b5f14634fb2f21fa2d282f8e967b75b6075256b97bdd83f04",
+    "study_features.py": "e965f19e7b92d76f40aa349fc4b3db1c6ea572e0537e86bc2829ec524d09a8f4",
+    "study_models.py": "558a0c3cd24eab0f5af136ae53849873ffc9296c02609c226d2003d28bdb2926",
+    "sdv_data.py": "d164154395ba8dcc6f22a9b425e523a203ee67ac17807215a672aedb86f55afd",
+    "nba_forecast.py": "5c2ba66fe2cd01b1d87c51ce1883186c2d1850fa798cc98d9391c1947e5141e0",
+    "nba_calibration.py": "46dc946c0979e7793d889bfb54dc615db831f497c46d998004b52e141d6e8fa3",
+    "nba_elo_baseline.py": "95abd7ab86b9f1bff33c2c39566443a48e9d657fb1e6c6b68ff730a11a6392a6",
+    "nba_games.py": "8d306f80b175a3290b5fb15d8c16e68db9f396e4789366d4a44e6aa7d9b11ee0",
+    "nba_identity.py": "41de32298abea82928004655307bd2573c9929c912b236b56e7102325ad2e41d",
+    "nba_history_data.py": "fe496db1516c7adee57442d24f1927eeddece2d4769ea1b0fc9e7371fbd25fd5",
+    "nba_walkforward.py": "4316638e00a161cea8c591b630421b32ebab3343aaf26014070c86bd91b9d371",
+    "nba_accuracy_study.py": "5193d2df42524a927c4bba610eef087d51262c81224dd1d9337fa449d9f8bd96",
+    "requirements-history.txt": "e2db7b4a002f17ebbe473771c9c5ed09ce9e9e6f880658a0c4e9ad926d6b7d22",
+    "nba_expanded_forecast.py": "7e03a9f9afff78093740592128721e06b989c9fd93770caaf5ef1501499bd902",
+    "nba_turnover_view.py": "1e793f99e45fb5c75faa57acca80c7c997b6eb14f82e494aa6fc8f31227d3aec"
+  },
+  "frozen_at": "2026-11-29T04:39:00.992773+00:00"
+}

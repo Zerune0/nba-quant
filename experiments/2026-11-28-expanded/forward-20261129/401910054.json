@@ -1,0 +1,18 @@
+{
+  "game_id": "401910054",
+  "date": "2026-11-29",
+  "home": "CLE",
+  "away": "MIA",
+  "start_utc": "2026-11-29T20:30:00+00:00",
+  "issued_at": "2026-11-29T04:39:10.835678+00:00",
+  "history_through": "2026-11-27",
+  "lock_sha256": "6b94514ea8359009aac97e65df2120a30aad2efd7d8755d44f6e9e5bfd86eb5e",
+  "lightgbm": 0.5398570740347983,
+  "logistic": 0.5391225119608024,
+  "lightgbm_platt": 0.5053746770574107,
+  "sources": {
+    "schedule/games.json": "6962ba39f6e92ddd0fb7920279a6c0eda7c5ef88a08a63deb0ed530af8dadef8",
+    "context/manifest.json": "ea808d191ba2111b0fe724345d523292852a5f12cd378d124b4ed73dd90e8852",
+    "players/manifest.json": "f2d183d05b30a02c5ea1bd4711ee8f93ea6ba72b245c3b34b5a4331c38e70670"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sha256": {
+    "discovery.csv.gz": "33b2e02fbc35b23145166df6c3a15843e36508bfbdaf67d660fbec20f5d85ac0",
+    "selection.json": "23752c1c4f0d084f66bb850eee4c818f207d22e3a498ba6821930b2246434fc9",
+    "transfer.csv.gz": "d868c6b0dcdf05ec95850e8709bdc7ac3e4a8dfc3adcb62c0a13bdcdc3f97843",
+    "results.json": "5cb07e830be0b7559c480669f93e13bc44eddc6ca4f7a2a3871dfd85001b55d9"
+  },
+  "independently_recomputed": {
+    "discovery": {
+      "n": 3960,
+      "models": 8
+    },
+    "transfer": {
+      "n": 1322,
+      "models": 2
+    }
+  },
+  "independent_log_loss_tolerance": 1e-12,
+  "tests_passed": 129
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "data_first_season": 2009,
+  "data_through": "2026-06-30",
+  "first_inner_season": 2016,
+  "first_outer_season": 2019,
+  "last_outer_season": 2026,
+  "window_years": {"all": null, "recent5": 5},
+  "selection_years": 3,
+  "models": ["reference","rating_logistic","box_logistic","margin_ridge","random_forest","xgboost","lightgbm","mlp","blend"],
+  "extra_baseline": "elo",
+  "lightgbm_depth": 3,
+  "selection": "全部比赛等权。只从此前三个完整赛季的逐年样本外预测中选命中数最高者，平局先选 Log Loss 更低者，再按名称排序。Elo 也可入选。两种窗口共用同一份严格滞后的球队状态。",
+  "calibration": "主指标使用原始概率。另以所选方法在此前三个赛季的样本外预测拟合 Platt，独立记录下一季的校准概率。",
+  "baseline": "以同场的全历史原始 Logistic 为配对基准，按周重采样 2000 次。另比较固定模型全历史训练与近五季训练。",
+  "sample": "常规赛、附加赛和季后赛已完赛且对阵和标签有效的记录，含加时，按东部比赛日排序。预测输入按字段白名单，剔除当日全部比赛结果和技术统计。11月旧测试和正在进行的整个赛季均排除。",
+  "prospective": "下一期只锁定候选方法、训练范围与校准参数。历史滚动测试不计作实时前向记录。历史赛果和技术统计来自事后归档。",
+  "completion": "匹配输入哈希和赛季覆盖；反事实遮蔽同日全部技术统计和赛果后的特征一致；每折拟合和选模在评估季前截止；全候选逐场、配对评估、独立复算和重复运行通过。"
+}

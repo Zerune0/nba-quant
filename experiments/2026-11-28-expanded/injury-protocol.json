@@ -1,0 +1,12 @@
+{
+  "fit_from": "2025-11-01",
+  "fit_to": "2025-11-15",
+  "eval_from": "2025-11-16",
+  "eval_to": "2025-11-30",
+  "cutoff_minutes": 60,
+  "baseline": "当季开始前已经按历史折选定的 selected_raw 概率，作为固定 logit offset。两组均在同一批前半月比赛拟合截距。",
+  "covariates": ["Out", "Doubtful+Questionable"],
+  "direction": "主队人数减客队人数。仅纳入两队在开赛前 60 分钟均已提交报告的比赛。",
+  "l2_penalty": 5,
+  "rule": "只作预定日期、同场对照的一次历史消融，结果独立报告，禁止进入 2026-27 候选排名。"
+}

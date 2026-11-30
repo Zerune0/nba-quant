@@ -1,0 +1,101 @@
+{
+  "n_issued": 9,
+  "n_scored": 9,
+  "unresolved": {},
+  "scores": {
+    "lightgbm": {
+      "n": 9,
+      "hits": 5,
+      "accuracy": 0.5555555555555556,
+      "brier": 0.2199225160641772,
+      "log_loss": 0.6215532497075563,
+      "ece": 0.32009871579650484
+    },
+    "logistic": {
+      "n": 9,
+      "hits": 5,
+      "accuracy": 0.5555555555555556,
+      "brier": 0.22536897910341447,
+      "log_loss": 0.6320996607668539,
+      "ece": 0.19071301783752537
+    },
+    "lightgbm_platt": {
+      "n": 9,
+      "hits": 5,
+      "accuracy": 0.5555555555555556,
+      "brier": 0.22129966068503426,
+      "log_loss": 0.6231237001502391,
+      "ece": 0.32546844120338525
+    }
+  },
+  "rows": [
+    {
+      "game_id": "401910051",
+      "result": 0,
+      "lightgbm": 0.5112975963367888,
+      "logistic": 0.43544621933239414,
+      "lightgbm_platt": 0.47522039761784085
+    },
+    {
+      "game_id": "401910052",
+      "result": 1,
+      "lightgbm": 0.6928437275029261,
+      "logistic": 0.6960718476445553,
+      "lightgbm_platt": 0.6704354540172132
+    },
+    {
+      "game_id": "401910053",
+      "result": 1,
+      "lightgbm": 0.38413525766041173,
+      "logistic": 0.3274182289383664,
+      "lightgbm_platt": 0.3443192374523735
+    },
+    {
+      "game_id": "401910054",
+      "result": 0,
+      "lightgbm": 0.5398570740347983,
+      "logistic": 0.5391225119608024,
+      "lightgbm_platt": 0.5053746770574107
+    },
+    {
+      "game_id": "401910056",
+      "result": 0,
+      "lightgbm": 0.7325802423822289,
+      "logistic": 0.6764991895372278,
+      "lightgbm_platt": 0.7139930291901948
+    },
+    {
+      "game_id": "401910057",
+      "result": 1,
+      "lightgbm": 0.5050956414788347,
+      "logistic": 0.4210305743702431,
+      "lightgbm_platt": 0.4687054111241891
+    },
+    {
+      "game_id": "401910058",
+      "result": 1,
+      "lightgbm": 0.8603476604834358,
+      "logistic": 0.8601605297093954,
+      "lightgbm_platt": 0.8542892126096119
+    },
+    {
+      "game_id": "401910059",
+      "result": 1,
+      "lightgbm": 0.6592600776289929,
+      "logistic": 0.61779645370198,
+      "lightgbm_platt": 0.6337865145260987
+    },
+    {
+      "game_id": "401910060",
+      "result": 0,
+      "lightgbm": 0.18864461121165946,
+      "logistic": 0.21171769181108818,
+      "lightgbm_platt": 0.15660449193018916
+    }
+  ],
+  "lock_sha256": "6b94514ea8359009aac97e65df2120a30aad2efd7d8755d44f6e9e5bfd86eb5e",
+  "anchor_sha256": "ce634b3669ba0942a5ac010bb951ded303f94cf006398a1fe89a6c7b137641e0",
+  "results_sha256": "2d27a431be65800f46ae4364f70316a25db806e4d827cfe13c55241f679645a8",
+  "source": "espn_scoreboard",
+  "checked_at": "2026-11-30T04:41:59.265622+00:00"
+}

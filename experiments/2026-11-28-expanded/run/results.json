@@ -1,0 +1,737 @@
+{
+  "protocol_sha256": "d759515deb56192e023c24c231274692ee34cec93b883e2ef2783ea058078b18",
+  "code": {
+    "nba_study.py": "44c4d184bf0bf1818958357834e4cf7f1b14c979906cdf824bce1cbe6a0979d9",
+    "study_sources.py": "2ff463ccb0b6847b5f14634fb2f21fa2d282f8e967b75b6075256b97bdd83f04",
+    "study_features.py": "e965f19e7b92d76f40aa349fc4b3db1c6ea572e0537e86bc2829ec524d09a8f4",
+    "study_models.py": "558a0c3cd24eab0f5af136ae53849873ffc9296c02609c226d2003d28bdb2926",
+    "sdv_data.py": "d164154395ba8dcc6f22a9b425e523a203ee67ac17807215a672aedb86f55afd",
+    "nba_forecast.py": "5c2ba66fe2cd01b1d87c51ce1883186c2d1850fa798cc98d9391c1947e5141e0",
+    "nba_calibration.py": "46dc946c0979e7793d889bfb54dc615db831f497c46d998004b52e141d6e8fa3",
+    "nba_elo_baseline.py": "95abd7ab86b9f1bff33c2c39566443a48e9d657fb1e6c6b68ff730a11a6392a6",
+    "nba_games.py": "8d306f80b175a3290b5fb15d8c16e68db9f396e4789366d4a44e6aa7d9b11ee0",
+    "nba_identity.py": "41de32298abea82928004655307bd2573c9929c912b236b56e7102325ad2e41d",
+    "nba_history_data.py": "fe496db1516c7adee57442d24f1927eeddece2d4769ea1b0fc9e7371fbd25fd5",
+    "nba_walkforward.py": "4316638e00a161cea8c591b630421b32ebab3343aaf26014070c86bd91b9d371",
+    "nba_accuracy_study.py": "5193d2df42524a927c4bba610eef087d51262c81224dd1d9337fa449d9f8bd96",
+    "requirements-history.txt": "e2db7b4a002f17ebbe473771c9c5ed09ce9e9e6f880658a0c4e9ad926d6b7d22"
+  },
+  "manifests": {
+    "derivation.json": "5b5208ee6f28a61c61da495a8e15c51ce64a045837f27595f2773132f56814f2",
+    "schedule/games.json": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+    "players/manifest.json": "ed2a7516ad9240b89589b8079c383fabf6f598bbaa1357e76e2602cfced5ce78",
+    "context/manifest.json": "22588aa1bd7e706fd092396050dd2fe2b2b613f087959881ae6498aa3673c678"
+  },
+  "python": "3.13.5",
+  "packages": {
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.4.2",
+    "pyarrow": "26.0.1",
+    "xgboost": "3.1.2",
+    "lightgbm": "4.6.0",
+    "threadpoolctl": "3.5.0"
+  },
+  "fixed_parameters": {
+    "logistic": {
+      "C": 1.0,
+      "max_iter": 500
+    },
+    "margin_ridge": {
+      "alpha": 50.0
+    },
+    "random_forest": {
+      "n_estimators": 250,
+      "min_samples_leaf": 30,
+      "max_depth": 6,
+      "max_features": 0.8,
+      "n_jobs": 1,
+      "random_state": 2711
+    },
+    "xgboost": {
+      "n_estimators": 120,
+      "max_depth": 2,
+      "learning_rate": 0.035,
+      "min_child_weight": 15,
+      "tree_method": "hist",
+      "objective": "binary:logistic",
+      "n_jobs": 1,
+      "random_state": 2711
+    },
+    "mlp": {
+      "hidden_layer_sizes": [
+        8
+      ],
+      "activation": "tanh",
+      "alpha": 25.0,
+      "solver": "lbfgs",
+      "max_iter": 800,
+      "random_state": 2711
+    },
+    "blend": {
+      "box_logistic": 0.3333333333333333,
+      "margin_ridge": 0.3333333333333333,
+      "mlp": 0.3333333333333333
+    }
+  },
+  "lightgbm": {
+    "boosting_type": "gbdt",
+    "class_weight": null,
+    "colsample_bytree": 1.0,
+    "importance_type": "split",
+    "learning_rate": 0.04,
+    "max_depth": 3,
+    "min_child_samples": 30,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "n_estimators": 90,
+    "n_jobs": 1,
+    "num_leaves": 8,
+    "objective": null,
+    "random_state": 2711,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.0,
+    "subsample": 1.0,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 0,
+    "verbosity": -1,
+    "deterministic": true,
+    "force_col_wise": true
+  },
+  "coverage": {
+    "matched_box": 23055,
+    "missing_or_inconsistent_box": 69
+  },
+  "history": {
+    "n": 23124,
+    "first": "2008-10-28",
+    "last": "2026-06-13"
+  },
+  "folds": [
+    {
+      "season": 2016,
+      "training": {
+        "all": {
+          "n": 8956,
+          "first": "2008-10-28",
+          "last": "2015-06-16"
+        },
+        "recent5": {
+          "n": 6329,
+          "first": "2010-10-26",
+          "last": "2015-06-16"
+        }
+      },
+      "test": {
+        "n": 1316,
+        "first": "2015-10-27",
+        "last": "2016-06-19"
+      }
+    },
+    {
+      "season": 2017,
+      "training": {
+        "all": {
+          "n": 10272,
+          "first": "2008-10-28",
+          "last": "2016-06-19"
+        },
+        "recent5": {
+          "n": 6334,
+          "first": "2011-12-25",
+          "last": "2016-06-19"
+        }
+      },
+      "test": {
+        "n": 1309,
+        "first": "2016-10-25",
+        "last": "2017-06-12"
+      }
+    },
+    {
+      "season": 2018,
+      "training": {
+        "all": {
+          "n": 11581,
+          "first": "2008-10-28",
+          "last": "2017-06-12"
+        },
+        "recent5": {
+          "n": 6569,
+          "first": "2012-10-30",
+          "last": "2017-06-12"
+        }
+      },
+      "test": {
+        "n": 1312,
+        "first": "2017-10-17",
+        "last": "2018-06-08"
+      }
+    },
+    {
+      "season": 2019,
+      "training": {
+        "all": {
+          "n": 12893,
+          "first": "2008-10-28",
+          "last": "2018-06-08"
+        },
+        "recent5": {
+          "n": 6567,
+          "first": "2013-10-29",
+          "last": "2018-06-08"
+        }
+      },
+      "test": {
+        "n": 1312,
+        "first": "2018-10-16",
+        "last": "2019-06-13"
+      }
+    },
+    {
+      "season": 2020,
+      "training": {
+        "all": {
+          "n": 14205,
+          "first": "2008-10-28",
+          "last": "2019-06-13"
+        },
+        "recent5": {
+          "n": 6560,
+          "first": "2014-10-28",
+          "last": "2019-06-13"
+        }
+      },
+      "test": {
+        "n": 1143,
+        "first": "2019-10-22",
+        "last": "2020-10-11"
+      }
+    },
+    {
+      "season": 2021,
+      "training": {
+        "all": {
+          "n": 15348,
+          "first": "2008-10-28",
+          "last": "2020-10-11"
+        },
+        "recent5": {
+          "n": 6392,
+          "first": "2015-10-27",
+          "last": "2020-10-11"
+        }
+      },
+      "test": {
+        "n": 1171,
+        "first": "2020-12-22",
+        "last": "2021-07-20"
+      }
+    },
+    {
+      "season": 2022,
+      "training": {
+        "all": {
+          "n": 16519,
+          "first": "2008-10-28",
+          "last": "2021-07-20"
+        },
+        "recent5": {
+          "n": 6247,
+          "first": "2016-10-25",
+          "last": "2021-07-20"
+        }
+      },
+      "test": {
+        "n": 1323,
+        "first": "2021-10-19",
+        "last": "2022-06-16"
+      }
+    },
+    {
+      "season": 2023,
+      "training": {
+        "all": {
+          "n": 17842,
+          "first": "2008-10-28",
+          "last": "2022-06-16"
+        },
+        "recent5": {
+          "n": 6261,
+          "first": "2017-10-17",
+          "last": "2022-06-16"
+        }
+      },
+      "test": {
+        "n": 1320,
+        "first": "2022-10-18",
+        "last": "2023-06-12"
+      }
+    },
+    {
+      "season": 2024,
+      "training": {
+        "all": {
+          "n": 19162,
+          "first": "2008-10-28",
+          "last": "2023-06-12"
+        },
+        "recent5": {
+          "n": 6269,
+          "first": "2018-10-16",
+          "last": "2023-06-12"
+        }
+      },
+      "test": {
+        "n": 1319,
+        "first": "2023-10-24",
+        "last": "2024-06-17"
+      }
+    },
+    {
+      "season": 2025,
+      "training": {
+        "all": {
+          "n": 20481,
+          "first": "2008-10-28",
+          "last": "2024-06-17"
+        },
+        "recent5": {
+          "n": 6276,
+          "first": "2019-10-22",
+          "last": "2024-06-17"
+        }
+      },
+      "test": {
+        "n": 1321,
+        "first": "2024-10-22",
+        "last": "2025-06-22"
+      }
+    },
+    {
+      "season": 2026,
+      "training": {
+        "all": {
+          "n": 21802,
+          "first": "2008-10-28",
+          "last": "2025-06-22"
+        },
+        "recent5": {
+          "n": 6454,
+          "first": "2020-12-22",
+          "last": "2025-06-22"
+        }
+      },
+      "test": {
+        "n": 1322,
+        "first": "2025-10-21",
+        "last": "2026-06-13"
+      }
+    }
+  ],
+  "outer_population": {
+    "n": 10231,
+    "first": "2018-10-16",
+    "last": "2026-06-13"
+  },
+  "scores": {
+    "elo": {
+      "n": 10231,
+      "accuracy": 0.6338578829048969,
+      "brier": 0.22433236599865908,
+      "log_loss": 0.6402226029781479,
+      "ece": 0.06612827536554695,
+      "hits": 6485
+    },
+    "all_reference": {
+      "n": 10231,
+      "accuracy": 0.6491056592708435,
+      "brier": 0.21793839071482923,
+      "log_loss": 0.6254787986162633,
+      "ece": 0.024622737919278753,
+      "hits": 6641
+    },
+    "all_rating_logistic": {
+      "n": 10231,
+      "accuracy": 0.6530153455185221,
+      "brier": 0.21707918390644318,
+      "log_loss": 0.6235921377725524,
+      "ece": 0.024906624767640016,
+      "hits": 6681
+    },
+    "all_box_logistic": {
+      "n": 10231,
+      "accuracy": 0.6518424396442185,
+      "brier": 0.2170583106449063,
+      "log_loss": 0.6235225021640978,
+      "ece": 0.02476400378913797,
+      "hits": 6669
+    },
+    "all_margin_ridge": {
+      "n": 10231,
+      "accuracy": 0.65340631414329,
+      "brier": 0.21663394864572214,
+      "log_loss": 0.622377213073544,
+      "ece": 0.01970383194566749,
+      "hits": 6685
+    },
+    "all_random_forest": {
+      "n": 10231,
+      "accuracy": 0.6524288925813704,
+      "brier": 0.21850360914302921,
+      "log_loss": 0.6271768350351574,
+      "ece": 0.028089044150087374,
+      "hits": 6675
+    },
+    "all_xgboost": {
+      "n": 10231,
+      "accuracy": 0.653308571987098,
+      "brier": 0.2178846684833736,
+      "log_loss": 0.6254342075252147,
+      "ece": 0.026306534025247547,
+      "hits": 6684
+    },
+    "all_lightgbm": {
+      "n": 10231,
+      "accuracy": 0.6527221190499463,
+      "brier": 0.2180766525066139,
+      "log_loss": 0.6258924066358956,
+      "ece": 0.025820948201875547,
+      "hits": 6678
+    },
+    "all_mlp": {
+      "n": 10231,
+      "accuracy": 0.6508650180822989,
+      "brier": 0.21739128191134913,
+      "log_loss": 0.6242560481542976,
+      "ece": 0.024080669659066866,
+      "hits": 6659
+    },
+    "all_blend": {
+      "n": 10231,
+      "accuracy": 0.6522334082689865,
+      "brier": 0.21684275775073583,
+      "log_loss": 0.6229024542621604,
+      "ece": 0.02143726039044052,
+      "hits": 6673
+    },
+    "recent5_reference": {
+      "n": 10231,
+      "accuracy": 0.6481282377089238,
+      "brier": 0.21751597373121337,
+      "log_loss": 0.6243807198889685,
+      "ece": 0.009412243619606265,
+      "hits": 6631
+    },
+    "recent5_rating_logistic": {
+      "n": 10231,
+      "accuracy": 0.6493988857394194,
+      "brier": 0.21670663279347097,
+      "log_loss": 0.6225436619119546,
+      "ece": 0.012533678184195056,
+      "hits": 6644
+    },
+    "recent5_box_logistic": {
+      "n": 10231,
+      "accuracy": 0.6519401818004105,
+      "brier": 0.21670085273917336,
+      "log_loss": 0.6225178685055525,
+      "ece": 0.010135564498965736,
+      "hits": 6670
+    },
+    "recent5_margin_ridge": {
+      "n": 10231,
+      "accuracy": 0.6526243768937543,
+      "brier": 0.21675552732869915,
+      "log_loss": 0.6226269883853429,
+      "ece": 0.012788839899637897,
+      "hits": 6677
+    },
+    "recent5_random_forest": {
+      "n": 10231,
+      "accuracy": 0.6469553318346203,
+      "brier": 0.218921801218705,
+      "log_loss": 0.6278076463509229,
+      "ece": 0.012874602893269381,
+      "hits": 6619
+    },
+    "recent5_xgboost": {
+      "n": 10231,
+      "accuracy": 0.647639526927964,
+      "brier": 0.2179633370687815,
+      "log_loss": 0.6254819029852541,
+      "ece": 0.011814224161881307,
+      "hits": 6626
+    },
+    "recent5_lightgbm": {
+      "n": 10231,
+      "accuracy": 0.6486169484898837,
+      "brier": 0.21872115377483672,
+      "log_loss": 0.6272485703800252,
+      "ece": 0.01133385848987113,
+      "hits": 6636
+    },
+    "recent5_mlp": {
+      "n": 10231,
+      "accuracy": 0.6524288925813704,
+      "brier": 0.21688284240032887,
+      "log_loss": 0.6230423913703502,
+      "ece": 0.011972300507128407,
+      "hits": 6675
+    },
+    "recent5_blend": {
+      "n": 10231,
+      "accuracy": 0.6528198612061382,
+      "brier": 0.21664645155552303,
+      "log_loss": 0.6223949846636878,
+      "ece": 0.00887885332362441,
+      "hits": 6679
+    },
+    "selected_raw": {
+      "n": 10231,
+      "accuracy": 0.6489101749584596,
+      "brier": 0.2174738447907515,
+      "log_loss": 0.6241517783288774,
+      "ece": 0.01508540293227112,
+      "hits": 6639
+    },
+    "selected_platt": {
+      "n": 10231,
+      "accuracy": 0.6482259798651159,
+      "brier": 0.2172323887099649,
+      "log_loss": 0.623568020632119,
+      "ece": 0.007767149198049396,
+      "hits": 6632
+    }
+  },
+  "selection_by_season": [
+    {
+      "season": 2019,
+      "chosen": "recent5_margin_ridge",
+      "score": {
+        "n": 1312,
+        "accuracy": 0.6585365853658537,
+        "brier": 0.21264538281065248,
+        "log_loss": 0.6137388054325089,
+        "ece": 0.025718695496486525,
+        "hits": 864
+      }
+    },
+    {
+      "season": 2020,
+      "chosen": "recent5_reference",
+      "score": {
+        "n": 1143,
+        "accuracy": 0.6395450568678915,
+        "brier": 0.22062689443891237,
+        "log_loss": 0.631543563396098,
+        "ece": 0.03441712859113028,
+        "hits": 731
+      }
+    },
+    {
+      "season": 2021,
+      "chosen": "all_lightgbm",
+      "score": {
+        "n": 1171,
+        "accuracy": 0.6122971818958155,
+        "brier": 0.22729031880294742,
+        "log_loss": 0.6459082106792604,
+        "ece": 0.0484284110680508,
+        "hits": 717
+      }
+    },
+    {
+      "season": 2022,
+      "chosen": "recent5_mlp",
+      "score": {
+        "n": 1323,
+        "accuracy": 0.6530612244897959,
+        "brier": 0.2212197265762138,
+        "log_loss": 0.633511212196992,
+        "ece": 0.028112203794538933,
+        "hits": 864
+      }
+    },
+    {
+      "season": 2023,
+      "chosen": "recent5_mlp",
+      "score": {
+        "n": 1320,
+        "accuracy": 0.6272727272727273,
+        "brier": 0.22731914320017899,
+        "log_loss": 0.6463005565225739,
+        "ece": 0.0221688530665111,
+        "hits": 828
+      }
+    },
+    {
+      "season": 2024,
+      "chosen": "all_random_forest",
+      "score": {
+        "n": 1319,
+        "accuracy": 0.6504927975739196,
+        "brier": 0.21425539817271122,
+        "log_loss": 0.6159264092384992,
+        "ece": 0.04433723807452783,
+        "hits": 858
+      }
+    },
+    {
+      "season": 2025,
+      "chosen": "all_rating_logistic",
+      "score": {
+        "n": 1321,
+        "accuracy": 0.6646479939439819,
+        "brier": 0.2107950980235369,
+        "log_loss": 0.6083900229448244,
+        "ece": 0.03311460775910234,
+        "hits": 878
+      }
+    },
+    {
+      "season": 2026,
+      "chosen": "recent5_margin_ridge",
+      "score": {
+        "n": 1322,
+        "accuracy": 0.6800302571860817,
+        "brier": 0.2071501499101429,
+        "log_loss": 0.6012984124402623,
+        "ece": 0.027122779229629426,
+        "hits": 899
+      }
+    }
+  ],
+  "paired_vs_logistic": {
+    "gained": 267,
+    "lost": 269,
+    "weeks": 272,
+    "bootstrap_draws": 2000,
+    "accuracy_difference_95": [
+      -0.00460736208487517,
+      0.004183768830564067
+    ]
+  },
+  "paired_full_vs_recent5_rating": {
+    "gained": 159,
+    "lost": 122,
+    "weeks": 272,
+    "bootstrap_draws": 2000,
+    "accuracy_difference_95": [
+      0.00030231043579635595,
+      0.006984305071987617
+    ]
+  },
+  "last_season_scores": {
+    "selected_raw": {
+      "n": 1322,
+      "accuracy": 0.6800302571860817,
+      "brier": 0.2071501499101429,
+      "log_loss": 0.6012984124402623,
+      "ece": 0.027122779229629426,
+      "hits": 899
+    },
+    "selected_platt": {
+      "n": 1322,
+      "accuracy": 0.6822995461422088,
+      "brier": 0.20666731592017235,
+      "log_loss": 0.6000956414652074,
+      "ece": 0.020417395504123994,
+      "hits": 902
+    },
+    "all_rating_logistic": {
+      "n": 1322,
+      "accuracy": 0.680786686838124,
+      "brier": 0.20655231521001682,
+      "log_loss": 0.6005651387344254,
+      "ece": 0.021766104382811326,
+      "hits": 900
+    },
+    "all_reference": {
+      "n": 1322,
+      "accuracy": 0.6739788199697428,
+      "brier": 0.20866598823672,
+      "log_loss": 0.6048501847310952,
+      "ece": 0.027313665756112125,
+      "hits": 891
+    },
+    "elo": {
+      "n": 1322,
+      "accuracy": 0.6550680786686838,
+      "brier": 0.21592248906990066,
+      "log_loss": 0.6230332155615312,
+      "ece": 0.06902967280527403,
+      "hits": 866
+    }
+  },
+  "future_candidate": "all_lightgbm",
+  "future_train": {
+    "n": 23124,
+    "first": "2008-10-28",
+    "last": "2026-06-13"
+  },
+  "calibration_bins": [
+    {
+      "lower": 0.0,
+      "n": 12,
+      "mean_probability": 0.07965129144687089,
+      "observed_rate": 0.0
+    },
+    {
+      "lower": 0.1,
+      "n": 139,
+      "mean_probability": 0.17115525617004365,
+      "observed_rate": 0.11510791366906475
+    },
+    {
+      "lower": 0.2,
+      "n": 604,
+      "mean_probability": 0.2590145292762115,
+      "observed_rate": 0.2533112582781457
+    },
+    {
+      "lower": 0.3,
+      "n": 1208,
+      "mean_probability": 0.35295074783956837,
+      "observed_rate": 0.3394039735099338
+    },
+    {
+      "lower": 0.4,
+      "n": 1683,
+      "mean_probability": 0.4529861806811409,
+      "observed_rate": 0.46464646464646464
+    },
+    {
+      "lower": 0.5,
+      "n": 2269,
+      "mean_probability": 0.548900677868608,
+      "observed_rate": 0.5447333627148524
+    },
+    {
+      "lower": 0.6,
+      "n": 1952,
+      "mean_probability": 0.6492969667714688,
+      "observed_rate": 0.6475409836065574
+    },
+    {
+      "lower": 0.7,
+      "n": 1585,
+      "mean_probability": 0.7447179736020858,
+      "observed_rate": 0.7526813880126183
+    },
+    {
+      "lower": 0.8,
+      "n": 700,
+      "mean_probability": 0.8387163669488216,
+      "observed_rate": 0.8314285714285714
+    },
+    {
+      "lower": 0.9,
+      "n": 79,
+      "mean_probability": 0.9199871446446487,
+      "observed_rate": 0.9113924050632911
+    }
+  ],
+  "failure": null
+}

@@ -1,0 +1,159 @@
+{
+  "source_inventory_sha256": "69ccf2b93aff718b37cf7842b0681b59962ac68ab956fa2c423f85881fd97588",
+  "change": "Canonical franchise ID 17 and explicit missing historical quarter columns",
+  "assets": [
+    {
+      "game_id": "401161536",
+      "old_tip": "2020-03-01T12:30:00+00:00",
+      "corrected_actual_tip": "2020-03-01T02:10:00+00:00",
+      "evidence": "https://statsdmz.nba.com/pdfs/20200229/20200229_GSWPHX_book.pdf"
+    },
+    {
+      "file": "nba_schedule_2009.csv",
+      "added_empty_columns": [
+        "home_linescores",
+        "away_linescores"
+      ],
+      "source_sha256": "b5b5a297ce3cee185620db0d66f70fd0095835a8dd78bf159380fc9d5de1f7fc",
+      "derived_sha256": "2ae541a648ab5145dce9003454abcbf7c56df1b6da6e92d43d68b59729dc2bcf"
+    },
+    {
+      "file": "nba_schedule_2010.csv",
+      "added_empty_columns": [
+        "home_linescores",
+        "away_linescores"
+      ],
+      "source_sha256": "610bf83866ca017fe35d02a51270c87a83b1cefd01402deaf94b1552ce02a4c1",
+      "derived_sha256": "5a82093d2ebd5070b5f6b9ecb1429f9aab3e416f0e10d46b1c8532e54ba019ef"
+    },
+    {
+      "file": "nba_schedule_2011.csv",
+      "added_empty_columns": [
+        "home_linescores",
+        "away_linescores"
+      ],
+      "source_sha256": "3c51b3cd37d7d33dfff0dfeb4c3567605e9e485c85b8fe3e48ada46342d35353",
+      "derived_sha256": "da4841e5497df0230165f84d3f37611ee4bc5b9348868c62d99b78092cb9e53a"
+    },
+    {
+      "file": "nba_schedule_2012.csv",
+      "added_empty_columns": [
+        "home_linescores",
+        "away_linescores"
+      ],
+      "source_sha256": "4b3e9e614ee753aa043039422a93241405d3e45d4862ff97997749fbc5c75044",
+      "derived_sha256": "e4bacb54a3c8a39d95e008eb80197483ac88f2460c33e7e0384177866f009982"
+    },
+    {
+      "file": "nba_schedule_2013.csv",
+      "added_empty_columns": [
+        "home_linescores",
+        "away_linescores"
+      ],
+      "source_sha256": "93849ee704addd697ea4c97da807241742a985783cef59b3d3738635b235c66d",
+      "derived_sha256": "72a1b1c21076ea992db1bc2dc8c64df9d9c906c8e3dddf7c2e5509aba86380b0"
+    },
+    {
+      "file": "nba_schedule_2014.csv",
+      "added_empty_columns": [
+        "home_linescores",
+        "away_linescores"
+      ],
+      "source_sha256": "2a0313da0565ab676470d96f47e89d9a1404c8669023822f8f77725adc5aaa69",
+      "derived_sha256": "6b326bca328317cbf7239376158af0e29370ad17f96d5b9ef4f0cbb901f132ad"
+    },
+    {
+      "file": "nba_schedule_2015.csv",
+      "added_empty_columns": [
+        "home_linescores",
+        "away_linescores"
+      ],
+      "source_sha256": "64a72fad4ab41a36429d2bd3f822cf37e03b85bb7c2bbcbc9161bc4c94e6bbfa",
+      "derived_sha256": "7df7d72cc7bf016fed5ef8906a375a22b4b658f8d2d5da193572d81eddc88e8d"
+    },
+    {
+      "file": "nba_schedule_2016.csv",
+      "added_empty_columns": [
+        "home_linescores",
+        "away_linescores"
+      ],
+      "source_sha256": "3373fb4ade99e7056228a4dfaa1c2128f7a255672e09c27dd3cab731edb53a9c",
+      "derived_sha256": "3ce565e1b83cae3a8aae4368c8b05bd9b6f7298058f92c84ce54298693b886fc"
+    },
+    {
+      "file": "nba_schedule_2017.csv",
+      "added_empty_columns": [
+        "home_linescores",
+        "away_linescores"
+      ],
+      "source_sha256": "d17829cbcaaa5fee9f3cbb73289357e702786b02f5bc08ea9eb9b4ab4c718f03",
+      "derived_sha256": "e0bbd29e20df98b59378e42cc62a08dc2926478750028f4c0fb9ab2119a821f3"
+    },
+    {
+      "file": "nba_schedule_2018.csv",
+      "added_empty_columns": [
+        "home_linescores",
+        "away_linescores"
+      ],
+      "source_sha256": "ce772be7fc1627c0be22d5d18a65eef3dc699683738538d922320e4546ad12aa",
+      "derived_sha256": "d92f3abc97403e310f26d4846c05e5c6e8a5799023893773da3cb19072e333c0"
+    },
+    {
+      "file": "nba_schedule_2019.csv",
+      "added_empty_columns": [
+        "home_linescores",
+        "away_linescores"
+      ],
+      "source_sha256": "b99913f6167a59d52150ab69fcc59df2fd588b8d255c2e5d4d3e0f8828c6c084",
+      "derived_sha256": "f1df9c653edd29cf198a94ea194130e8be68a8b0dc5955ea15b4a33085c01e6a"
+    },
+    {
+      "file": "player_box_2009.parquet",
+      "rows": 1195,
+      "source_sha256": "c5b5ba836c1dad922df4a8a69ad147c32a4966dfe8a5f2ef36900f84eb422d74",
+      "derived_sha256": "8d9ae91fdfa66f1832d7f6d7e1f3175481dfbfca71f7687addbd998926fe5a2e"
+    },
+    {
+      "file": "player_box_2010.parquet",
+      "rows": 1187,
+      "source_sha256": "7348037e2eecf56e404a9e9cab1e57ff7e323f0f880012efde08f032fa089b28",
+      "derived_sha256": "dc7a4723a0a4e4e0b22f3d8f3df19226b0269e9feaececa2df598008c307e6f0"
+    },
+    {
+      "file": "player_box_2011.parquet",
+      "rows": 1193,
+      "source_sha256": "e39dbca5de9de0147b72fdf46e11d2df4f54c834a1da05334d268825a5750214",
+      "derived_sha256": "7deb7d49da9e677d1be61a9084631d50a43894ca987e6dd068a05ada02e16f58"
+    },
+    {
+      "file": "player_box_2012.parquet",
+      "rows": 989,
+      "source_sha256": "bd1409a0379717c88580e262ea89be4ddda3fcf985de6366f6eae1daff1bd1f5",
+      "derived_sha256": "6a0973cf3f0de7711d1fec31b2cb961aef91fd36eafa244ea465b9dcb0b986db"
+    },
+    {
+      "file": "team_box_2009.parquet",
+      "rows": 82,
+      "source_sha256": "454d93b1c6147410153abb9c513d238f5747c62b1c4e167e8db317f479c84d93",
+      "derived_sha256": "c95a5fefe1bf1d116d9f486de3e02c4e1145722f6859a0c511ad2525b7e23568"
+    },
+    {
+      "file": "team_box_2010.parquet",
+      "rows": 82,
+      "source_sha256": "0094345142b2487440062e896c8a6bdf0ae7a6d4b93be9d4f8c359d06f603053",
+      "derived_sha256": "0501921baa992f28540bbc3eacaae5165d67c16de528e79d63e2c01d281ec29a"
+    },
+    {
+      "file": "team_box_2011.parquet",
+      "rows": 82,
+      "source_sha256": "31a38e205883fedab615d9bf2cfc46a88eb5b04b5110502ce9e8162dbd50efc0",
+      "derived_sha256": "da7c116b0f4d35770ad0b6b879402c79f2076818bd151514f2d26b974d4ea786"
+    },
+    {
+      "file": "team_box_2012.parquet",
+      "rows": 66,
+      "source_sha256": "d317026a0e20f483e9857a964910230b2877c0dcd50ee6c8d8d4a7c7116e0086",
+      "derived_sha256": "01557db21835c51ba351e9dd1bab19fae0edcdf22ee40853b422c99336ca8193"
+    }
+  ]
+}

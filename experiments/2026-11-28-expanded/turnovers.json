@@ -1,0 +1,151 @@
+{
+  "definition": "The team-box total_turnovers slot in this derived view contains only the sum of recorded individual player turnovers. Team-only turnovers are excluded. Require complete active rows and point totals matching the team box.",
+  "years": {
+    "2009": {
+      "team_rows": 2630,
+      "source_total_missing": 0,
+      "player_sum_available": 2627,
+      "recovered_previously_missing": 0,
+      "original_sha256": "c95a5fefe1bf1d116d9f486de3e02c4e1145722f6859a0c511ad2525b7e23568",
+      "derived_sha256": "098d9e354797d149389f533116106089a008fa089d1442799a5a961af628fbaa"
+    },
+    "2010": {
+      "team_rows": 2624,
+      "source_total_missing": 0,
+      "player_sum_available": 2621,
+      "recovered_previously_missing": 0,
+      "original_sha256": "0501921baa992f28540bbc3eacaae5165d67c16de528e79d63e2c01d281ec29a",
+      "derived_sha256": "0cb15058ba42a06731184e8255e134d09ffab1b3a030669d22c81d2f03e224fd"
+    },
+    "2011": {
+      "team_rows": 2622,
+      "source_total_missing": 0,
+      "player_sum_available": 2615,
+      "recovered_previously_missing": 0,
+      "original_sha256": "da7c116b0f4d35770ad0b6b879402c79f2076818bd151514f2d26b974d4ea786",
+      "derived_sha256": "2e42144600e73a8d1f5c2bb18726a664d184579b9d82de04ca906d9583eb05ec"
+    },
+    "2012": {
+      "team_rows": 2148,
+      "source_total_missing": 0,
+      "player_sum_available": 2145,
+      "recovered_previously_missing": 0,
+      "original_sha256": "01557db21835c51ba351e9dd1bab19fae0edcdf22ee40853b422c99336ca8193",
+      "derived_sha256": "cc7abade417675fd0fa0f9b8cec0a79338a62cc458f7b9eb91e325a6afc5ac25"
+    },
+    "2013": {
+      "team_rows": 2620,
+      "source_total_missing": 0,
+      "player_sum_available": 2619,
+      "recovered_previously_missing": 0,
+      "original_sha256": "0543f6014cda5d92bb4b76cd6b854a72ddee4d7a00b4720b51fde6e6a5ac4b42",
+      "derived_sha256": "565b2b434e7497db57caec882116bf259976ba7e5fef22dd9781f5ca8fd6ffe9"
+    },
+    "2014": {
+      "team_rows": 2638,
+      "source_total_missing": 0,
+      "player_sum_available": 2638,
+      "recovered_previously_missing": 0,
+      "original_sha256": "37ffb708c361ef57c985089fd45cd7ba7bc51b503e049f0dac0296af45b9b1ee",
+      "derived_sha256": "926c2eeaace67e0d72f6f5572ebd313fd80ef6df2c6db874788dedc688111ea2"
+    },
+    "2015": {
+      "team_rows": 2624,
+      "source_total_missing": 0,
+      "player_sum_available": 2622,
+      "recovered_previously_missing": 0,
+      "original_sha256": "2d977cd788ca91c5eb9027fc8661afc8b488fde04ad7131421ede0e5f96f3576",
+      "derived_sha256": "49a5277491b279f399906a92b21c4783b217535d0c51ea5245476540404b21b1"
+    },
+    "2016": {
+      "team_rows": 2634,
+      "source_total_missing": 0,
+      "player_sum_available": 2633,
+      "recovered_previously_missing": 0,
+      "original_sha256": "a5bf9e3fab17f26fe34623b42688674f817df0a19a6026ee0728cae7e942917f",
+      "derived_sha256": "757e89384413e2aa3fa2ca34845035b87d76853fc72b00a2b28da4b7984cfaf9"
+    },
+    "2017": {
+      "team_rows": 2618,
+      "source_total_missing": 0,
+      "player_sum_available": 2618,
+      "recovered_previously_missing": 0,
+      "original_sha256": "c296120a0c98238ee23cc83d7ffe849e2ce87fcdd85a82721a24d3ca469783ea",
+      "derived_sha256": "62311c62031f17f82c7798637b54a0ae43ae581fc97072abb402275df8ace71d"
+    },
+    "2018": {
+      "team_rows": 2626,
+      "source_total_missing": 2624,
+      "player_sum_available": 2626,
+      "recovered_previously_missing": 2624,
+      "original_sha256": "9e58866f324bb49c880db4b57e323d0bb5c3d94f9006f55e63d5337cbbcdd4ca",
+      "derived_sha256": "b974a72884de1b951d6093699658378104e5121d5b9504766d0b8dec94548dcb"
+    },
+    "2019": {
+      "team_rows": 2628,
+      "source_total_missing": 0,
+      "player_sum_available": 2601,
+      "recovered_previously_missing": 0,
+      "original_sha256": "3f3f15ccfd1f676e0aaf5bfbdb8fd5cd69f9a21a4961cd4f6337d857593c788a",
+      "derived_sha256": "b48b33ed1f9ca008bc0ca0accb43ac463cfec73417a4772e42b7c17ef57609d4"
+    },
+    "2020": {
+      "team_rows": 2290,
+      "source_total_missing": 0,
+      "player_sum_available": 2288,
+      "recovered_previously_missing": 0,
+      "original_sha256": "e96bec73056f08ce21bce63ca6d329fc1cf62d7229608d949bfce102df01b56a",
+      "derived_sha256": "dcd4ec7913c812679c63223d805a09d5071eca88395cdb275424aaf8946478d0"
+    },
+    "2021": {
+      "team_rows": 2332,
+      "source_total_missing": 0,
+      "player_sum_available": 2331,
+      "recovered_previously_missing": 0,
+      "original_sha256": "56e59fe9062942933c708ae4ba2172ec4dda055de9c6a3409f0816ac363fdd58",
+      "derived_sha256": "fef4e8131dc773e77dc726155afd586577492b5348f9bb1fff3d5912f7077a45"
+    },
+    "2022": {
+      "team_rows": 2648,
+      "source_total_missing": 0,
+      "player_sum_available": 2648,
+      "recovered_previously_missing": 0,
+      "original_sha256": "f8185936836a81240d6f170ec7afeab47e3e736a718fe2c9f72999e681434b7f",
+      "derived_sha256": "d7a6aef8fe2b20c1ed5727573bfec01a4cf6ac823ec5fa25c6e440e5f2fb41e0"
+    },
+    "2023": {
+      "team_rows": 2642,
+      "source_total_missing": 0,
+      "player_sum_available": 2642,
+      "recovered_previously_missing": 0,
+      "original_sha256": "b86bb087fe57eeeacead4e27965a20d1e67fdb39a3ee2ca36294a0b7d014e9b6",
+      "derived_sha256": "689cf5477979e1dac39bbe83f34623625f03557ab8b29e954df9972b6c411591"
+    },
+    "2024": {
+      "team_rows": 2640,
+      "source_total_missing": 0,
+      "player_sum_available": 2640,
+      "recovered_previously_missing": 0,
+      "original_sha256": "5e4d1b7a2ccc287f212f65888dcd674e370adec8a0e32d7ae0825eecacaaa8a9",
+      "derived_sha256": "a5b9dfeb2230edc837f0e07cc4c18521c8ad9ef31315bd34d42a2a7cf1cee55e"
+    },
+    "2025": {
+      "team_rows": 2648,
+      "source_total_missing": 0,
+      "player_sum_available": 2648,
+      "recovered_previously_missing": 0,
+      "original_sha256": "f735bf3b743618e50987f3e3e296734e1dba43c450a21af848d7c34f23bf2aee",
+      "derived_sha256": "5235948933995ac9bde028988b2f6ee91a9d97c8c645084e502ae8d31b96bca8"
+    },
+    "2026": {
+      "team_rows": 2652,
+      "source_total_missing": 1,
+      "player_sum_available": 2645,
+      "recovered_previously_missing": 1,
+      "original_sha256": "db846dfb39b0f75eee50ad91b1b5b7a7a62dd31d3ec0bb066a0a3bb08e366f7e",
+      "derived_sha256": "94c710038a42342a2af61f524d0c34ba4e00e9badc73849343044459f3752aca"
+    }
+  },
+  "parent_view_sha256": "7d4aa30ec774773baa4174dc7f4fe57634c2ec1139a55c95a5effec99d568024",
+  "code_sha256": "1e793f99e45fb5c75faa57acca80c7c997b6eb14f82e494aa6fc8f31227d3aec"
+}

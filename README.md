@@ -2,6 +2,12 @@
 
 NBA 胜率研究与 Polymates 模拟交易接入项目。
 
+最新赛前研究覆盖 **18 个完整赛季、23,124 场**。在八季滚动检验的 10,231 场中，按前序赛季选模的命中率为 **64.89%**，固定逻辑回归为 **64.91%**。2026–27 已锁定 LightGBM 与逻辑回归同场记录。数据包、逐场概率、模型权重和核验步骤见[扩展研究报告](experiments/2026-11-28-expanded/REPORT.md)。
+
+```bash
+data/nba-extended-venv/bin/python reproduce_expanded.py --out "data/expanded-replay-$(date -u +%Y%m%dT%H%M%SZ)"
+```
+
 2026-11-27 已增加多模型滚动回测、隔离校准与留出检验、逐回合动态胜率、伤病与轮换研究，以及基于真实订单簿的本地 dry-run。运行结果见[中文研究报告](experiments/2026-11-27/REPORT.md)，复现与最新比分预测见[运行说明](docs/RESEARCH_RUNBOOK.md)。
 
 ```bash

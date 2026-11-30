@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "target": "赛前预测全场胜方，包含加时；覆盖所有合格比赛，阈值固定主胜概率 0.5",
+  "selection_seasons": [2023, 2024, 2025],
+  "transfer_season": 2026,
+  "data_through": "2026-06-30",
+  "reference": "先前选出的 Logistic 原始版本；每折同一训练集重新拟合，避免使用后来校准的参数",
+  "models": ["reference", "rating_logistic", "box_logistic", "margin_ridge", "random_forest", "xgboost", "mlp", "blend"],
+  "rating": "按赛前两队强弱和主场 2.4 分校正已完成比赛每百回合分差；残差限 ±35，步长 0.055。跨季保留 60%。",
+  "factors": "有效命中率、失误率、前场篮板率和罚球出手率；统计每队近况的攻守差，指数更新步长 0.07，跨季保留 60%。",
+  "decision": "三折合并命中数最高者优先，平局选 Log Loss 较低者，再以名称确定；只将胜者和 reference 带到下一赛季，同场按周配对 bootstrap 2000 次。下一赛季曾在旧项目使用，属于历史迁移检查。旧 87 场完全排除。",
+  "random_seed": 2711
+}

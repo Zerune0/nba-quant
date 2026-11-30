@@ -1,0 +1,275 @@
+{
+  "source": "NBA Official Injury Report",
+  "entries": [
+    {
+      "day": "2025-11-01",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-01_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-01_05PM.pdf",
+      "sha256": "8f98f898291ed9c199867c534972729bfd40b59bc0e1243796194ca1e9e53e89",
+      "bytes": 78771,
+      "fetched_at": "2026-11-28T13:26:17.547349+00:00"
+    },
+    {
+      "day": "2025-11-02",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-02_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-02_05PM.pdf",
+      "sha256": "6245f696d9a7dd8bec40c3f561dbb2330ea73e23ed4158e7655eee78fb05c15a",
+      "bytes": 82829,
+      "fetched_at": "2026-11-28T13:26:17.554736+00:00"
+    },
+    {
+      "day": "2025-11-03",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-03_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-03_05PM.pdf",
+      "sha256": "8d101a7b7627dba67a5848a0ad1124b3e14b257631581c3f483e80327b67feef",
+      "bytes": 80773,
+      "fetched_at": "2026-11-28T13:26:17.943854+00:00"
+    },
+    {
+      "day": "2025-11-04",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-04_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-04_05PM.pdf",
+      "sha256": "8a3990abe086b6480d97f4dcd80c040f76349919b626e120235988b3737af0e0",
+      "bytes": 81535,
+      "fetched_at": "2026-11-28T13:26:17.944038+00:00"
+    },
+    {
+      "day": "2025-11-05",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-05_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-05_05PM.pdf",
+      "sha256": "fefefc9d1f953b6a9971bec6336b8192e92f600b875180967d4587af69822ac8",
+      "bytes": 82185,
+      "fetched_at": "2026-11-28T13:26:18.355845+00:00"
+    },
+    {
+      "day": "2025-11-06",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-06_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-06_05PM.pdf",
+      "sha256": "66cdb16e3e46e455bbe42570605501826f5369e09485d5bdd3a1fa56997322d2",
+      "bytes": 74801,
+      "fetched_at": "2026-11-28T13:26:18.256086+00:00"
+    },
+    {
+      "day": "2025-11-07",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-07_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-07_05PM.pdf",
+      "sha256": "cc0d5e7870f7195fc9ea78356cdf5070d91f7a4e4a3919ef1d939adadb6dd5c3",
+      "bytes": 86276,
+      "fetched_at": "2026-11-28T13:26:18.645644+00:00"
+    },
+    {
+      "day": "2025-11-08",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-08_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-08_05PM.pdf",
+      "sha256": "b0543b7ccedadd386f46cb8679683ec0c24b11b9b425a7d375f4779967a77528",
+      "bytes": 83481,
+      "fetched_at": "2026-11-28T13:26:18.879800+00:00"
+    },
+    {
+      "day": "2025-11-09",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-09_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-09_05PM.pdf",
+      "sha256": "f99d5f1387b1c8f136e88d87330173ff08b1ddb1e6336a6db1254695e9e2acd0",
+      "bytes": 82838,
+      "fetched_at": "2026-11-28T13:26:19.054799+00:00"
+    },
+    {
+      "day": "2025-11-10",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-10_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-10_05PM.pdf",
+      "sha256": "a3eccf2f03d5ace105694617d2f2c900a16af2d7d1af3d4762c9ee9edbbb61e0",
+      "bytes": 82059,
+      "fetched_at": "2026-11-28T13:26:19.232808+00:00"
+    },
+    {
+      "day": "2025-11-11",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-11_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-11_05PM.pdf",
+      "sha256": "eef5df796f33bd22c1a99210ad58c3f702d482c02595da9630c6d6b8a2f6797a",
+      "bytes": 83188,
+      "fetched_at": "2026-11-28T13:26:19.405179+00:00"
+    },
+    {
+      "day": "2025-11-12",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-12_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-12_05PM.pdf",
+      "sha256": "f07d78fad71893539ce925972c066324febd781ba140edb64cb5db15da697303",
+      "bytes": 83579,
+      "fetched_at": "2026-11-28T13:26:19.644058+00:00"
+    },
+    {
+      "day": "2025-11-13",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-13_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-13_05PM.pdf",
+      "sha256": "8841467c8d2901a728267f72c96e961c48e4d3af8dc2ab09673765c649b9a42b",
+      "bytes": 76654,
+      "fetched_at": "2026-11-28T13:26:19.708914+00:00"
+    },
+    {
+      "day": "2025-11-14",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-14_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-14_05PM.pdf",
+      "sha256": "7cddae8369c282434d2fe6432def10dc43c5bc7eabedcebc7dc165c0e16756ca",
+      "bytes": 83200,
+      "fetched_at": "2026-11-28T13:26:20.050239+00:00"
+    },
+    {
+      "day": "2025-11-15",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-15_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-15_05PM.pdf",
+      "sha256": "a35a43c3dd265e9ecce716739e3c677f2714217dec79136d3cf6d059385b1d36",
+      "bytes": 79194,
+      "fetched_at": "2026-11-28T13:26:20.117987+00:00"
+    },
+    {
+      "day": "2025-11-16",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-16_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-16_05PM.pdf",
+      "sha256": "a9791476848d0bb26681512bc35dfed493754aa5fa005e4d7d1b4a08c6da665a",
+      "bytes": 83649,
+      "fetched_at": "2026-11-28T13:26:20.453049+00:00"
+    },
+    {
+      "day": "2025-11-17",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-17_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-17_05PM.pdf",
+      "sha256": "113d11d27c3df017a2b912940de1ebd4ff041d85203957d64ba93df4dfac9e36",
+      "bytes": 81929,
+      "fetched_at": "2026-11-28T13:26:20.568402+00:00"
+    },
+    {
+      "day": "2025-11-18",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-18_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-18_05PM.pdf",
+      "sha256": "db7626d23d5cd0565dac03ff957359c08b16c9a816dc0c1b0ff19ff3799bc44c",
+      "bytes": 84068,
+      "fetched_at": "2026-11-28T13:26:20.768256+00:00"
+    },
+    {
+      "day": "2025-11-19",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-19_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-19_05PM.pdf",
+      "sha256": "efab3c6f0c8274e238b104024dbd4c049090a7c37b81ba147bad92f9ecca21f8",
+      "bytes": 82119,
+      "fetched_at": "2026-11-28T13:26:20.976444+00:00"
+    },
+    {
+      "day": "2025-11-20",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-20_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-20_05PM.pdf",
+      "sha256": "017748f3f2a9a22598bccfc6901f19e7a541c53703e45b22f7779630e41f0669",
+      "bytes": 79831,
+      "fetched_at": "2026-11-28T13:26:21.143294+00:00"
+    },
+    {
+      "day": "2025-11-21",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-21_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-21_05PM.pdf",
+      "sha256": "7229f15cb695e86280f7889b3da0cda97f0c2208f6155d4df466337bc5719c9f",
+      "bytes": 83396,
+      "fetched_at": "2026-11-28T13:26:21.302306+00:00"
+    },
+    {
+      "day": "2025-11-22",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-22_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-22_05PM.pdf",
+      "sha256": "ab74f0f8dc84b858dbe856f609a0e975721f6621fa7792c70211b2c976608c35",
+      "bytes": 81397,
+      "fetched_at": "2026-11-28T13:26:21.501668+00:00"
+    },
+    {
+      "day": "2025-11-23",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-23_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-23_05PM.pdf",
+      "sha256": "5548e03526e50111724ad446bf186e00aed978081e3d81bc29d8b631d93406bf",
+      "bytes": 85753,
+      "fetched_at": "2026-11-28T13:26:21.678877+00:00"
+    },
+    {
+      "day": "2025-11-24",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-24_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-24_05PM.pdf",
+      "sha256": "5710f0b35bbe298e7bfcd6a9232a0042f762db0c937e148ca61f976fbb779e4a",
+      "bytes": 84745,
+      "fetched_at": "2026-11-28T13:26:21.791208+00:00"
+    },
+    {
+      "day": "2025-11-25",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-25_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-25_05PM.pdf",
+      "sha256": "433f63111955382e3d36f65a2e562fd223e05cdb67de0746a7a43cf341eeafdc",
+      "bytes": 73170,
+      "fetched_at": "2026-11-28T13:26:22.025461+00:00"
+    },
+    {
+      "day": "2025-11-26",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-26_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-26_05PM.pdf",
+      "sha256": "017ba19e586331f0110bc14bac5745799d0e8c2c66537ee51352917c8b679a2d",
+      "bytes": 76304,
+      "fetched_at": "2026-11-28T13:26:22.133851+00:00"
+    },
+    {
+      "day": "2025-11-27",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-27_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-27_05PM.pdf",
+      "sha256": "58b7e4e236ef16a0bb8f7f8bcd811aa85e29def34f4bc263ad3c23a182119801",
+      "bytes": 75678,
+      "fetched_at": "2026-11-28T13:26:22.353530+00:00"
+    },
+    {
+      "day": "2025-11-28",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-28_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-28_05PM.pdf",
+      "sha256": "d7eef9ad7733aced5f380e6272f14cd8f8401d97029e76e196201ebd8d3e92ee",
+      "bytes": 88924,
+      "fetched_at": "2026-11-28T13:26:22.549866+00:00"
+    },
+    {
+      "day": "2025-11-29",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-29_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-29_05PM.pdf",
+      "sha256": "e61682bd6c85a88b1e081c54577ec73c48821b144f3b2c01fd748b7bd04fef7b",
+      "bytes": 85804,
+      "fetched_at": "2026-11-28T13:26:22.773663+00:00"
+    },
+    {
+      "day": "2025-11-30",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2025-11-30_05PM.pdf",
+      "status": 200,
+      "file": "Injury-Report_2025-11-30_05PM.pdf",
+      "sha256": "0e7d68cc463749379c890c8615b2e69641c5af8a48026b913350d7b317326a12",
+      "bytes": 88217,
+      "fetched_at": "2026-11-28T13:26:22.880465+00:00"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "selected": "rating_logistic",
+  "training": {
+    "n": 6454,
+    "first": "2020-12-22",
+    "last": "2025-06-22"
+  },
+  "transfer": {
+    "n": 1322,
+    "first": "2025-10-21",
+    "last": "2026-06-13"
+  },
+  "scores": {
+    "reference": {
+      "n": 1322,
+      "accuracy": 0.6754916792738276,
+      "brier": 0.2091929508217375,
+      "log_loss": 0.6056485466246012,
+      "hits": 893
+    },
+    "rating_logistic": {
+      "n": 1322,
+      "accuracy": 0.6770045385779122,
+      "brier": 0.20702541867089855,
+      "log_loss": 0.601027873423675,
+      "hits": 895
+    }
+  },
+  "paired": {
+    "gained": 31,
+    "lost": 29,
+    "weeks": 34,
+    "bootstrap_draws": 2000,
+    "accuracy_difference_95": [
+      -0.010128519762335314,
+      0.012736969944032528
+    ]
+  },
+  "discovery_by_reference_confidence": {
+    "0.5": {
+      "n": 1548,
+      "reference": 835,
+      "candidate": 847
+    },
+    "0.6": {
+      "n": 1228,
+      "reference": 794,
+      "candidate": 794
+    },
+    "0.7": {
+      "n": 1184,
+      "reference": 933,
+      "candidate": 933
+    }
+  },
+  "box_coverage": {
+    "matched_box": 7769,
+    "missing_or_inconsistent_box": 7
+  },
+  "selection_sha256": "23752c1c4f0d084f66bb850eee4c818f207d22e3a498ba6821930b2246434fc9",
+  "code_sha256": {
+    "nba_accuracy_study.py": "5193d2df42524a927c4bba610eef087d51262c81224dd1d9337fa449d9f8bd96",
+    "study_models.py": "558a0c3cd24eab0f5af136ae53849873ffc9296c02609c226d2003d28bdb2926",
+    "study_features.py": "e965f19e7b92d76f40aa349fc4b3db1c6ea572e0537e86bc2829ec524d09a8f4",
+    "nba_forecast.py": "5c2ba66fe2cd01b1d87c51ce1883186c2d1850fa798cc98d9391c1947e5141e0",
+    "nba_study.py": "44c4d184bf0bf1818958357834e4cf7f1b14c979906cdf824bce1cbe6a0979d9"
+  },
+  "manifests": {
+    "schedule/games.json": "aacd3ad81d47872a6bd05b2ea73b0cf52c5bc88530bd824672f6ba55f03f2560",
+    "players/manifest.json": "fc7850ea7e8b012cf4ac492e0e446ed11a156e3ed50a3e86ca8b33256f397598",
+    "context/manifest.json": "14806472f003d4b2983c76041bc5ce9eed1caa47d6766dc0b1106aaf47345ff8"
+  },
+  "python": "3.13.5",
+  "packages": {
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.1.2",
+    "pyarrow": "19.0.0"
+  },
+  "failure": null
+}

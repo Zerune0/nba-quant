@@ -1,0 +1,21 @@
+{
+  "n_issued": 9,
+  "n_scored": 0,
+  "unresolved": {
+    "401910051": "awaiting_later_final",
+    "401910052": "awaiting_later_final",
+    "401910053": "awaiting_later_final",
+    "401910054": "awaiting_later_final",
+    "401910056": "awaiting_later_final",
+    "401910057": "awaiting_later_final",
+    "401910058": "awaiting_later_final",
+    "401910059": "awaiting_later_final",
+    "401910060": "awaiting_later_final"
+  },
+  "scores": null,
+  "rows": [],
+  "lock_sha256": "6b94514ea8359009aac97e65df2120a30aad2efd7d8755d44f6e9e5bfd86eb5e",
+  "anchor_sha256": "ce634b3669ba0942a5ac010bb951ded303f94cf006398a1fe89a6c7b137641e0",
+  "results_sha256": "6962ba39f6e92ddd0fb7920279a6c0eda7c5ef88a08a63deb0ed530af8dadef8",
+  "checked_at": "2026-11-29T04:40:07.795884+00:00"
+}

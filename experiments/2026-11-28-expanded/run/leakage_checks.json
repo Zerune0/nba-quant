@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2012-04-22",
+    "games": 9,
+    "verified_fields": [
+      "elo",
+      "elo_logit",
+      "rest",
+      "b2b",
+      "neutral",
+      "form10",
+      "player1",
+      "roster1",
+      "team_history"
+    ]
+  },
+  {
+    "date": "2026-04-17",
+    "games": 2,
+    "verified_fields": [
+      "elo",
+      "elo_logit",
+      "rest",
+      "b2b",
+      "neutral",
+      "form10",
+      "player1",
+      "roster1",
+      "team_history"
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "protocol_sha256": "d759515deb56192e023c24c231274692ee34cec93b883e2ef2783ea058078b18",
+  "sha256": {
+    "decision-2019.json": "790212c372d2e58336bd4e8f3000e78e3a13fe9cd6fbf0857863f0348181ad8d",
+    "decision-2020.json": "0313c6506a1d4bb7c8fa65df25a31d36cab8cf3e7da800ea9672c80958ea5d1a",
+    "decision-2021.json": "74f9c62dc2a30438b16484854f178d39b20dd8a7f51d17eba32bd35781025245",
+    "decision-2022.json": "23de6456d7646013bd94227609f7bcc6ccbcffed8c5ef57c04d9ed2f4bd5c351",
+    "decision-2023.json": "c7fe7d430d3b9adfa91800de1793c2895dd5d9e7f56d529d68b2dd13834897b6",
+    "decision-2024.json": "4868f93ccda8c71dcf346007c46bc468a1dec099333a1bc83011e653e744060a",
+    "decision-2025.json": "f75f4e416a9d626fc516f47921576ef59cb53e8d4bd8a9fb2a88d9aeafd2c950",
+    "decision-2026.json": "b37d30c21ff9eded0b53a27af1b80555e6f70321ce606753f878f130d3d6e94c",
+    "decision-2027.json": "cad32efdd0880b93d25284147cf18cae3c5fc125c6c7b50d0824bdcce736e1ec",
+    "leakage_checks.json": "8f844244c46c8a9cf3f038ab87fe1d67ad27799285e9fa0288503b8097cd43cd",
+    "predictions-2016.csv.gz": "184ad5feb565c3e6dcd12c1db9140954cce6533bc68379edacb5e991a173b603",
+    "predictions-2017.csv.gz": "30caa255c34060e335ca66189b30b51f001c473faa017f173d098426d7379462",
+    "predictions-2018.csv.gz": "c887db57d6fdee978c3095f6f6abef2be32c7748ee13a444f292793ce047d1ca",
+    "predictions-2019.csv.gz": "85ff8249d5dfd940e880a05bc66c5133dce0ceee0cd4f3e027d03a245e21353a",
+    "predictions-2020.csv.gz": "d958a0553013e24c69100ea1417bd8a7d2b4c5da5908a79c104d71d1de4af9ce",
+    "predictions-2021.csv.gz": "3ac77b70416cf93b975cea9004ac315f843c67324fa42aa819930c3a9ed71d30",
+    "predictions-2022.csv.gz": "6b0a24bc6f89fb27e73d11d69188f40c9af55bb8dcb48a1b6d746732339dd7fa",
+    "predictions-2023.csv.gz": "16284ceb8b1eb0e84c95f0c93f1f15b22d7ac239b8fcd2fbdaccdec3597c4678",
+    "predictions-2024.csv.gz": "2656519e4f0b6d5b23e0a60cb60c56513fc9396831f5685a4f74493d46289d05",
+    "predictions-2025.csv.gz": "06410a818dd748654a1fc00cdac979f675a372489d517707d535cf37f827f699",
+    "predictions-2026.csv.gz": "84fc13af00fa9c2e9d4aa5b95e1668dab1cc07ea2bc9ab250ca680fc6defdd85",
+    "results.json": "6cddabef6eb9931ec0289a82d5c769dffd8dce066dc40a0bd9fcd6cf89e80ba0"
+  },
+  "unique_inner_and_outer_games": 14168,
+  "scored_outer_games": 10231,
+  "candidates": 19,
+  "independent_metric_tolerance": 1e-11,
+  "dates_and_selections_verified": true,
+  "replay_identical": true
+}

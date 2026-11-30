@@ -1,0 +1,18 @@
+{
+  "game_id": "401910063",
+  "date": "2026-11-30",
+  "home": "BKN",
+  "away": "OKC",
+  "start_utc": "2026-12-01T00:30:00+00:00",
+  "issued_at": "2026-11-30T04:42:29.500821+00:00",
+  "history_through": "2026-11-28",
+  "lock_sha256": "6b94514ea8359009aac97e65df2120a30aad2efd7d8755d44f6e9e5bfd86eb5e",
+  "lightgbm": 0.23929722690111582,
+  "logistic": 0.2530129679476041,
+  "lightgbm_platt": 0.20339115817764575,
+  "sources": {
+    "schedule/games.json": "ebf3441f8f42e6c4c97cea686a978751ba59a8eeafb57c132566bc970cd60955",
+    "context/manifest.json": "626a1d540c9f2f3e04e7474e71be265674d1fa9b36c99ee9c92461db1c221295",
+    "players/manifest.json": "935d6d1881690dbe649d222d71c92e7fffae6421db49518453a795df9b85dfea"
+  }
+}
