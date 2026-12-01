@@ -42,7 +42,7 @@ def outcome(scores):
     return int(h>a)+int(h>=a)
 
 
-def collect(path, games, prior):
+def collect(path, games, prior, starters=None, ratings=None):
     grouped=defaultdict(list)
     for r in pq.read_table(path,columns=list(FIELDS)).to_pylist():
         gid=str(r['game_id'])
@@ -53,7 +53,7 @@ def collect(path, games, prior):
     for gid in sorted(grouped, key=lambda gid: digest(gid.encode()))[:300]:
         events=grouped[gid]
         try:
-            states=list(replay(ordered(events)))
+            states=list(replay(ordered(events), (starters or {}).get(gid), ratings))
             f=states[-1]
             g=games[gid]
             if f['seconds_left']!=0 or f['period']<4 or f['score']!=(g['home_score'],g['away_score']):

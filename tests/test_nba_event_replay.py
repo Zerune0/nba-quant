@@ -46,3 +46,18 @@ class EventReplayTests(unittest.TestCase):
         self.assertEqual(possession_after('jump shot',1,True,False),0)
         self.assertEqual(possession_after('free throw',1,True,True),0)
         self.assertEqual(possession_after('defensive rebound',None,False,False),0)
+
+    def test_lineup_stops_at_period_boundary_and_future_swap_does_not_change_prefix(self):
+        start=dict(event(1,'10:00',0),type_text='Personal Foul',shooting_play=False)
+        swap=dict(event(2,'10:00',0),type_text='Substitution',shooting_play=False,
+                  athlete_id_1=6,athlete_id_2=5)
+        end=event(3,'0:00',0)
+        next_period=event(4,'12:00',0,2)
+        lineups={10:{1,2,3,4,5},20:{11,12,13,14,15}}
+        ratings={6:2.5}
+        states=list(replay([start,swap,end,next_period],lineups,ratings))
+        self.assertEqual(states[:1],list(replay([start],lineups,ratings)))
+        self.assertEqual(states[0]['period_stats'][0]['fouls'],1)
+        self.assertEqual(states[1]['lineup_margin'],2.5)
+        self.assertFalse(states[-1]['lineup_known'])
+        self.assertEqual(states[-1]['period_stats'][0]['fouls'],0)

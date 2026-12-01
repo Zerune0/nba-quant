@@ -1,0 +1,769 @@
+{
+  "results": {
+    "game": {
+      "all": {
+        "baseline": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.781423485128883,
+          "log_loss": 0.44257795813864625,
+          "brier": 0.1466263984626314,
+          "against_possession": {
+            "delta": 0.0001577170270915484,
+            "interval": [
+              5.111496726122569e-05,
+              0.0002661635631529693
+            ]
+          }
+        },
+        "possession": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7812834194614368,
+          "log_loss": 0.4424202411115547,
+          "brier": 0.1465681367612127,
+          "against_possession": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "fouls": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7810278608544449,
+          "log_loss": 0.44321679750890325,
+          "brier": 0.146988389339288,
+          "against_possession": {
+            "delta": 0.0007965563973485505,
+            "interval": [
+              -0.000334907053213686,
+              0.0019124852912598316
+            ]
+          }
+        },
+        "phase": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7817930502398835,
+          "log_loss": 0.44228530352636636,
+          "brier": 0.14651944280096846,
+          "against_possession": {
+            "delta": -0.0001349375851884422,
+            "interval": [
+              -0.00055485473544226,
+              0.0003179526347462136
+            ]
+          }
+        },
+        "lineup": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7815876942211389,
+          "log_loss": 0.4422179708261871,
+          "brier": 0.14650788610934362,
+          "against_possession": {
+            "delta": -0.0002022702853676552,
+            "interval": [
+              -0.0005842134827022722,
+              0.00017558652626230894
+            ]
+          }
+        },
+        "combined": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7819026693556359,
+          "log_loss": 0.4427663733350259,
+          "brier": 0.1468491780842549,
+          "against_possession": {
+            "delta": 0.0003461322234710366,
+            "interval": [
+              -0.000876373898196361,
+              0.0015861755646995742
+            ]
+          }
+        }
+      },
+      "close_late": {
+        "baseline": {
+          "games": 97,
+          "events": 2027,
+          "accuracy": 0.8578082998903297,
+          "log_loss": 0.38638166047811406,
+          "brier": 0.11648311299058324,
+          "against_possession": {
+            "delta": 0.0037670430198650934,
+            "interval": [
+              0.002192639742815454,
+              0.005340974026300271
+            ]
+          }
+        },
+        "possession": {
+          "games": 97,
+          "events": 2027,
+          "accuracy": 0.862672059186267,
+          "log_loss": 0.38261461745824893,
+          "brier": 0.11517452678835438,
+          "against_possession": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "fouls": {
+          "games": 97,
+          "events": 2027,
+          "accuracy": 0.8610128074583362,
+          "log_loss": 0.3860835372215347,
+          "brier": 0.11652649123867721,
+          "against_possession": {
+            "delta": 0.003468919763285781,
+            "interval": [
+              -0.001790035488033014,
+              0.008846486987283594
+            ]
+          }
+        },
+        "phase": {
+          "games": 97,
+          "events": 2027,
+          "accuracy": 0.8573587330047213,
+          "log_loss": 0.36851473293922715,
+          "brier": 0.11088374194152181,
+          "against_possession": {
+            "delta": -0.014099884519021819,
+            "interval": [
+              -0.031394230002090254,
+              0.004005808366571967
+            ]
+          }
+        },
+        "lineup": {
+          "games": 97,
+          "events": 2027,
+          "accuracy": 0.8694869403407222,
+          "log_loss": 0.38183280171483325,
+          "brier": 0.11459181995600488,
+          "against_possession": {
+            "delta": -0.000781815743415708,
+            "interval": [
+              -0.004922757531953324,
+              0.003336568106019981
+            ]
+          }
+        },
+        "combined": {
+          "games": 97,
+          "events": 2027,
+          "accuracy": 0.8666802791764538,
+          "log_loss": 0.3702976202542983,
+          "brier": 0.11161315158181698,
+          "against_possession": {
+            "delta": -0.012316997203950589,
+            "interval": [
+              -0.030807694337038345,
+              0.007965517706478246
+            ]
+          }
+        }
+      },
+      "lineup_known": {
+        "baseline": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.6912010508632292,
+          "log_loss": 0.593879469578872,
+          "brier": 0.2033797069282273,
+          "against_possession": {
+            "delta": -5.021274510769311e-06,
+            "interval": [
+              -0.00013816007703946448,
+              0.000133816606622721
+            ]
+          }
+        },
+        "possession": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.690886086683329,
+          "log_loss": 0.5938844908533829,
+          "brier": 0.2033921241075338,
+          "against_possession": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "fouls": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.688219023282882,
+          "log_loss": 0.5955770350182708,
+          "brier": 0.20411867270999962,
+          "against_possession": {
+            "delta": 0.0016925441648879547,
+            "interval": [
+              -0.00042713292370249995,
+              0.0037519241325603817
+            ]
+          }
+        },
+        "phase": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.6920996400155602,
+          "log_loss": 0.5938986832461147,
+          "brier": 0.20338434275482925,
+          "against_possession": {
+            "delta": 1.419239273188064e-05,
+            "interval": [
+              -0.0006037486026141927,
+              0.000610592140537041
+            ]
+          }
+        },
+        "lineup": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.6905463781820549,
+          "log_loss": 0.5920348021125761,
+          "brier": 0.20274625936866422,
+          "against_possession": {
+            "delta": -0.0018496887408068743,
+            "interval": [
+              -0.0045784808551789695,
+              0.0007242135279162044
+            ]
+          }
+        },
+        "combined": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.6897003268942322,
+          "log_loss": 0.5940022827151992,
+          "brier": 0.2035624920869815,
+          "against_possession": {
+            "delta": 0.00011779186181615442,
+            "interval": [
+              -0.003178687750285573,
+              0.003278092289228171
+            ]
+          }
+        }
+      },
+      "first_period": {
+        "baseline": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.6912010508632292,
+          "log_loss": 0.593879469578872,
+          "brier": 0.2033797069282273,
+          "against_possession": {
+            "delta": -5.021274510769311e-06,
+            "interval": [
+              -0.00013816007703946448,
+              0.000133816606622721
+            ]
+          }
+        },
+        "possession": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.690886086683329,
+          "log_loss": 0.5938844908533829,
+          "brier": 0.2033921241075338,
+          "against_possession": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "fouls": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.688219023282882,
+          "log_loss": 0.5955770350182708,
+          "brier": 0.20411867270999962,
+          "against_possession": {
+            "delta": 0.0016925441648879547,
+            "interval": [
+              -0.00042713292370249995,
+              0.0037519241325603817
+            ]
+          }
+        },
+        "phase": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.6920996400155602,
+          "log_loss": 0.5938986832461147,
+          "brier": 0.20338434275482925,
+          "against_possession": {
+            "delta": 1.419239273188064e-05,
+            "interval": [
+              -0.0006037486026141927,
+              0.000610592140537041
+            ]
+          }
+        },
+        "lineup": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.6905463781820549,
+          "log_loss": 0.5920348021125761,
+          "brier": 0.20274625936866422,
+          "against_possession": {
+            "delta": -0.0018496887408068743,
+            "interval": [
+              -0.0045784808551789695,
+              0.0007242135279162044
+            ]
+          }
+        },
+        "combined": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.6897003268942322,
+          "log_loss": 0.5940022827151992,
+          "brier": 0.2035624920869815,
+          "against_possession": {
+            "delta": 0.00011779186181615442,
+            "interval": [
+              -0.003178687750285573,
+              0.003278092289228171
+            ]
+          }
+        }
+      }
+    },
+    "quarter": {
+      "all": {
+        "baseline": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7422693266520184,
+          "log_loss": 0.5767436725455686,
+          "brier": 0.3414060323391272,
+          "against_possession": {
+            "delta": 0.0006408520028656309,
+            "interval": [
+              0.0003636504082203899,
+              0.0009021348891076991
+            ]
+          }
+        },
+        "possession": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7431995568383235,
+          "log_loss": 0.576102820542703,
+          "brier": 0.3409563557440113,
+          "against_possession": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "fouls": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7436958240584501,
+          "log_loss": 0.5770195643013368,
+          "brier": 0.3408552350695233,
+          "against_possession": {
+            "delta": 0.0009167437586336363,
+            "interval": [
+              -0.001148707714573616,
+              0.0028997263560229503
+            ]
+          }
+        },
+        "phase": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7430689746712607,
+          "log_loss": 0.5759058091494843,
+          "brier": 0.3409792431730918,
+          "against_possession": {
+            "delta": -0.00019701139321864994,
+            "interval": [
+              -0.0006685422274309768,
+              0.000322869495707007
+            ]
+          }
+        },
+        "lineup": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7417805573723829,
+          "log_loss": 0.5774841595420299,
+          "brier": 0.3412472290224551,
+          "against_possession": {
+            "delta": 0.0013813389993268977,
+            "interval": [
+              -0.0012497647157329098,
+              0.004027931562734224
+            ]
+          }
+        },
+        "combined": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7429308505571705,
+          "log_loss": 0.5781144041682735,
+          "brier": 0.34122494961698774,
+          "against_possession": {
+            "delta": 0.0020115836255706295,
+            "interval": [
+              -0.0011956737909882213,
+              0.005383114199073414
+            ]
+          }
+        }
+      },
+      "close_late": {
+        "baseline": {
+          "games": 283,
+          "events": 8974,
+          "accuracy": 0.7506013821959918,
+          "log_loss": 0.6484225647261125,
+          "brier": 0.3592849275701489,
+          "against_possession": {
+            "delta": 0.004851286902364878,
+            "interval": [
+              0.0036088738382570535,
+              0.006154454224550742
+            ]
+          }
+        },
+        "possession": {
+          "games": 283,
+          "events": 8974,
+          "accuracy": 0.756560454621363,
+          "log_loss": 0.6435712778237476,
+          "brier": 0.3565099182116113,
+          "against_possession": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "fouls": {
+          "games": 283,
+          "events": 8974,
+          "accuracy": 0.7568302358338573,
+          "log_loss": 0.6477959333089457,
+          "brier": 0.35807208922550104,
+          "against_possession": {
+            "delta": 0.004224655485198167,
+            "interval": [
+              -0.0016496762826548428,
+              0.009967386607552045
+            ]
+          }
+        },
+        "phase": {
+          "games": 283,
+          "events": 8974,
+          "accuracy": 0.7571221610747761,
+          "log_loss": 0.6393070902734862,
+          "brier": 0.35496228379809264,
+          "against_possession": {
+            "delta": -0.004264187550261355,
+            "interval": [
+              -0.012627997708191927,
+              0.003810879910051497
+            ]
+          }
+        },
+        "lineup": {
+          "games": 283,
+          "events": 8974,
+          "accuracy": 0.7561221204621902,
+          "log_loss": 0.6467710362976562,
+          "brier": 0.3572735457189215,
+          "against_possession": {
+            "delta": 0.0031997584739086146,
+            "interval": [
+              -0.0022071638668525804,
+              0.009353476312911226
+            ]
+          }
+        },
+        "combined": {
+          "games": 283,
+          "events": 8974,
+          "accuracy": 0.7589150312342948,
+          "log_loss": 0.646973507566061,
+          "brier": 0.3577260834490151,
+          "against_possession": {
+            "delta": 0.0034022297423134755,
+            "interval": [
+              -0.008049077694013059,
+              0.014445551713273583
+            ]
+          }
+        }
+      },
+      "lineup_known": {
+        "baseline": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.7460528851977852,
+          "log_loss": 0.5689675478433267,
+          "brier": 0.33632155379391837,
+          "against_possession": {
+            "delta": 0.0007922608505332768,
+            "interval": [
+              0.0002749220168594268,
+              0.0013088354631004332
+            ]
+          }
+        },
+        "possession": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.7461795049602382,
+          "log_loss": 0.5681752869927936,
+          "brier": 0.3357927176259735,
+          "against_possession": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "fouls": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.7460717481177673,
+          "log_loss": 0.5694870925692507,
+          "brier": 0.3361509645595265,
+          "against_possession": {
+            "delta": 0.001311805576457209,
+            "interval": [
+              -0.0016830963760280926,
+              0.004368316098816374
+            ]
+          }
+        },
+        "phase": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.7462042856950678,
+          "log_loss": 0.5686463392535598,
+          "brier": 0.3360304359520327,
+          "against_possession": {
+            "delta": 0.0004710522607662244,
+            "interval": [
+              -0.0005519275730056101,
+              0.0014997981252756396
+            ]
+          }
+        },
+        "lineup": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.745134261416266,
+          "log_loss": 0.5708721286419577,
+          "brier": 0.3356451740222908,
+          "against_possession": {
+            "delta": 0.002696841649164235,
+            "interval": [
+              -0.00395672373736309,
+              0.009104651349134825
+            ]
+          }
+        },
+        "combined": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.7462176912655211,
+          "log_loss": 0.5723852847303339,
+          "brier": 0.3362380504931646,
+          "against_possession": {
+            "delta": 0.004209997737540359,
+            "interval": [
+              -0.002832715315362804,
+              0.011052121047106149
+            ]
+          }
+        }
+      },
+      "first_period": {
+        "baseline": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.7460528851977852,
+          "log_loss": 0.5689675478433267,
+          "brier": 0.33632155379391837,
+          "against_possession": {
+            "delta": 0.0007922608505332768,
+            "interval": [
+              0.0002749220168594268,
+              0.0013088354631004332
+            ]
+          }
+        },
+        "possession": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.7461795049602382,
+          "log_loss": 0.5681752869927936,
+          "brier": 0.3357927176259735,
+          "against_possession": {
+            "delta": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "fouls": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.7460717481177673,
+          "log_loss": 0.5694870925692507,
+          "brier": 0.3361509645595265,
+          "against_possession": {
+            "delta": 0.001311805576457209,
+            "interval": [
+              -0.0016830963760280926,
+              0.004368316098816374
+            ]
+          }
+        },
+        "phase": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.7462042856950678,
+          "log_loss": 0.5686463392535598,
+          "brier": 0.3360304359520327,
+          "against_possession": {
+            "delta": 0.0004710522607662244,
+            "interval": [
+              -0.0005519275730056101,
+              0.0014997981252756396
+            ]
+          }
+        },
+        "lineup": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.745134261416266,
+          "log_loss": 0.5708721286419577,
+          "brier": 0.3356451740222908,
+          "against_possession": {
+            "delta": 0.002696841649164235,
+            "interval": [
+              -0.00395672373736309,
+              0.009104651349134825
+            ]
+          }
+        },
+        "combined": {
+          "games": 300,
+          "events": 34051,
+          "accuracy": 0.7462176912655211,
+          "log_loss": 0.5723852847303339,
+          "brier": 0.3362380504931646,
+          "against_possession": {
+            "delta": 0.004209997737540359,
+            "interval": [
+              -0.002832715315362804,
+              0.011052121047106149
+            ]
+          }
+        }
+      }
+    }
+  },
+  "coverage": {
+    "2023": {
+      "eligible": 1320,
+      "with_events": 1320,
+      "sampled": 300,
+      "validated": 297,
+      "rejected": {
+        "Invalid or corrected score": 2,
+        "Terminal scoreboard mismatch": 1
+      }
+    },
+    "2024": {
+      "eligible": 1319,
+      "with_events": 1319,
+      "sampled": 300,
+      "validated": 300,
+      "rejected": {}
+    },
+    "2025": {
+      "eligible": 1321,
+      "with_events": 1321,
+      "sampled": 300,
+      "validated": 300,
+      "rejected": {}
+    },
+    "2026": {
+      "eligible": 1322,
+      "with_events": 1321,
+      "sampled": 300,
+      "validated": 300,
+      "rejected": {}
+    }
+  },
+  "inputs": {
+    "2022": {
+      "players": "474d15255f2a908f2c0ac0f7104b504c3cf2815b02dd0b0097c69cb634fe4395"
+    },
+    "2023": {
+      "pbp": "f3fac3a58cf1be8813f1f4332edb7fc8d83936df703892a700095d62f71da886",
+      "roster": "3a3c9212f3efd478911fca2e150ae51e8fcf400e7f6d353c14eff8695cb94a7b",
+      "prior": "99703fe37996bf1638d0a1eeb0dfca25fff3cbf9701e283f43f4f0adb27458ac",
+      "players": "968d835cd04b10533c5b5af8c0e41bf0154a73782e9446c76f765109223e8679"
+    },
+    "2024": {
+      "pbp": "bda57bcb4f8aae57428979ac4a0f766f67c52c770d85b0e7fcf7237a333704b0",
+      "roster": "f9e48a0280cd217d100b6de1112d38a95209b08683c42bf77bf6c658b7fd8303",
+      "prior": "45a17a7d996aaf878c9d800c863a8de0c5f2d5654dc9ebf6749d18b2512126a7",
+      "players": "1e500a538ec45ddbcb58d9789b5494f8db4f25658eafd01d90f2d09600921665"
+    },
+    "2025": {
+      "pbp": "71d7d02671268f793f13a13d1a8a271cba1241cd9ba28c3a363a3f16ad56acc7",
+      "roster": "2cbd73b08fd3f6e3e1e886859cab3a1927b8afe37a9e59210e8aa59b23e747ee",
+      "prior": "43a0d5db9fdd196528db33189c6f54adea23ebebe32a9ac959c0fa603a7ce633",
+      "players": "e89f7fbc1124092c715b722e6d72d9dd1b9d28776ca6888b508fd2831cd705e2"
+    },
+    "2026": {
+      "pbp": "f7051c5c0c5b605419fcc0e0c13dd90df7803f96dab290554c1ef737433a98b2",
+      "roster": "efd137f95a41633d944ef13a78b5442560165eefc99e4d325901134bce11ce2f",
+      "prior": "b1b08532bd365e5027c0729be191d7bb7ff86f24e4a1bcd088a3175a83e9d785",
+      "players": "29a29dc9efd055a93e069a0382ac830d98a13274bee655beba69d95cff099713"
+    }
+  },
+  "model_c": 10.0,
+  "training": [
+    2023,
+    2024
+  ],
+  "selection": 2025,
+  "evaluation": 2026,
+  "retrospective": true,
+  "schedule_sha256": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+  "code_sha256": "17c55982146a8c4800daabadb39b1536779c7507a03cd561ecb5b575945d6f02",
+  "replay_sha256": "373405536c41e35c9ace69352b7cf97daf85dcba5711d34d780b9a504fe8363a"
+}

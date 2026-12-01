@@ -1,0 +1,4 @@
+{
+  "error": "unsupported operand type(s) for +=: 'float' and 'str'",
+  "kind": "TypeError"
+}

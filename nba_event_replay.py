@@ -9,9 +9,9 @@ from study_sources import digest, record
 
 FIELDS = ('game_id', 'sequence_number', 'game_play_number', 'period_number', 'clock_display_value',
           'home_team_id', 'away_team_id', 'team_id', 'home_score', 'away_score',
-          'type_text', 'shooting_play', 'scoring_play')
+          'type_text', 'shooting_play', 'scoring_play', 'athlete_id_1', 'athlete_id_2')
 COUNTS = ('points', 'field_goal_attempts', 'field_goals_made', 'free_throw_attempts',
-          'free_throws_made', 'offensive_rebounds', 'defensive_rebounds', 'steals', 'turnovers')
+          'free_throws_made', 'fouls', 'offensive_rebounds', 'defensive_rebounds', 'steals', 'turnovers')
 
 
 def possession_after(kind, side, shooting, scoring):
@@ -27,8 +27,10 @@ def possession_after(kind, side, shooting, scoring):
     return 0
 
 
-def replay(plays):
+def replay(plays, starters=None, ratings=None):
     """Yield prefix-only states, retaining scoring actions at the same clock in source order."""
+    active = {team: set(players) for team, players in (starters or {}).items()}
+    ratings = ratings or {}
     prior_score = opening = (0, 0)
     period, clock, previous_sequence = 0, 0, -1
     game = [Counter(), Counter()]
@@ -45,6 +47,8 @@ def replay(plays):
         if ids != identity or teams[0] == teams[1] or None in teams or seq <= previous_sequence:
             raise ValueError('Inconsistent event identity or sequence')
         if q != period:
+            if period:
+                active.clear()  # A fresh period can begin with unannounced lineup changes.
             if q != period + 1 or (period and clock != 0):
                 raise ValueError('Missing period or period boundary')
             opening = prior_score
@@ -73,7 +77,7 @@ def replay(plays):
                 stats['field_goals_made'] += int(bool(play['scoring_play']))
             for label, key in (('offensive rebound', 'offensive_rebounds'),
                                ('defensive rebound', 'defensive_rebounds'), ('steal', 'steals'),
-                               ('turnover', 'turnovers')):
+                               ('turnover', 'turnovers'), ('foul', 'fouls')):
                 if label in kind:
                     stats[key] += 1
         for side in range(2):
@@ -84,7 +88,19 @@ def replay(plays):
         table = lambda values: [{k: side[k] for k in COUNTS} for side in values]
         side = (1 if team == teams[0] else -1) if team in teams else None
         possession = possession_after(kind, side, play['shooting_play'], play['scoring_play'])
-        yield dict(possession=possession, game_id=str(ids[0]), sequence=seq, period=q, seconds_left=remaining, adjusted_clock=adjusted_clock, event_kind=kind,
+        if active and kind == 'substitution':
+            lineup = active.get(team, set())
+            enter, leave = play.get('athlete_id_1'), play.get('athlete_id_2')
+            if enter is None or leave not in lineup or enter in lineup or any(
+                    enter in players for players in active.values()):
+                active.clear()
+            else:
+                lineup.remove(leave)
+                lineup.add(enter)
+        lineup_known = all(len(active.get(key, ())) == 5 for key in teams)
+        lineup_margin = (sum(ratings.get(pid, 0.) for pid in active[teams[0]]) -
+                         sum(ratings.get(pid, 0.) for pid in active[teams[1]])) if lineup_known else 0.
+        yield dict(lineup_known=lineup_known, lineup_margin=lineup_margin, possession=possession, game_id=str(ids[0]), sequence=seq, period=q, seconds_left=remaining, adjusted_clock=adjusted_clock, event_kind=kind,
                    score=score, period_score=tuple(s-o for s,o in zip(score,opening)),
                    game_stats=table(game), period_stats=table(quarter), recent_events=recent.copy())
         prior_score, clock, previous_sequence = score, remaining, seq
