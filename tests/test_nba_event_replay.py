@@ -37,3 +37,12 @@ class EventReplayTests(unittest.TestCase):
         second=dict(event(2,'10:59',2),game_play_number=2)
         states=list(replay(ordered([second,first])))
         self.assertEqual([s['score'] for s in states],[(0,0),(2,0)])
+
+    def test_possession_uses_only_current_event_and_preserves_unknown(self):
+        from nba_event_replay import possession_after
+        self.assertEqual(possession_after('defensive rebound',1,False,False),1)
+        self.assertEqual(possession_after('lost ball turnover',-1,False,False),1)
+        self.assertEqual(possession_after('jump shot',1,True,True),-1)
+        self.assertEqual(possession_after('jump shot',1,True,False),0)
+        self.assertEqual(possession_after('free throw',1,True,True),0)
+        self.assertEqual(possession_after('defensive rebound',None,False,False),0)

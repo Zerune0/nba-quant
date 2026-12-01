@@ -1,0 +1,59 @@
+{
+  "candidates": [
+    {
+      "use_possession": false,
+      "c": 1.0,
+      "metrics": {
+        "games": 300,
+        "events": 17623,
+        "accuracy": 0.7638882195968614,
+        "log_loss": 0.4648163545751393,
+        "brier": 0.15565092684721687
+      }
+    },
+    {
+      "use_possession": true,
+      "c": 0.1,
+      "metrics": {
+        "games": 300,
+        "events": 17623,
+        "accuracy": 0.7570422833006565,
+        "log_loss": 0.4744476775603264,
+        "brier": 0.15860312074908894
+      }
+    },
+    {
+      "use_possession": true,
+      "c": 1.0,
+      "metrics": {
+        "games": 300,
+        "events": 17623,
+        "accuracy": 0.7628242836913794,
+        "log_loss": 0.4648058447231633,
+        "brier": 0.1556594429052509
+      }
+    },
+    {
+      "use_possession": true,
+      "c": 10.0,
+      "metrics": {
+        "games": 300,
+        "events": 17623,
+        "accuracy": 0.7653898487635286,
+        "log_loss": 0.4622556808792611,
+        "brier": 0.15465441174433975
+      }
+    }
+  ],
+  "selected_possession": {
+    "use_possession": true,
+    "c": 10.0,
+    "metrics": {
+      "games": 300,
+      "events": 17623,
+      "accuracy": 0.7653898487635286,
+      "log_loss": 0.4622556808792611,
+      "brier": 0.15465441174433975
+    }
+  }
+}

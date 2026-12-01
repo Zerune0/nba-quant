@@ -14,6 +14,19 @@ COUNTS = ('points', 'field_goal_attempts', 'field_goals_made', 'free_throw_attem
           'free_throws_made', 'offensive_rebounds', 'defensive_rebounds', 'steals', 'turnovers')
 
 
+def possession_after(kind, side, shooting, scoring):
+    """Infer the next offense only when the current event makes it plausible."""
+    if side is None:
+        return 0
+    if 'offensive rebound' in kind or 'defensive rebound' in kind or kind == 'steal':
+        return side
+    if 'turnover' in kind:
+        return -side
+    if shooting and scoring and 'free throw' not in kind:
+        return -side
+    return 0
+
+
 def replay(plays):
     """Yield prefix-only states, retaining scoring actions at the same clock in source order."""
     prior_score = opening = (0, 0)
@@ -69,7 +82,9 @@ def replay(plays):
         recent.append(dict(sequence=seq, clock=remaining, home=dict(delta[0]), away=dict(delta[1])))
         recent = recent[-20:]
         table = lambda values: [{k: side[k] for k in COUNTS} for side in values]
-        yield dict(game_id=str(ids[0]), sequence=seq, period=q, seconds_left=remaining, adjusted_clock=adjusted_clock, event_kind=kind,
+        side = (1 if team == teams[0] else -1) if team in teams else None
+        possession = possession_after(kind, side, play['shooting_play'], play['scoring_play'])
+        yield dict(possession=possession, game_id=str(ids[0]), sequence=seq, period=q, seconds_left=remaining, adjusted_clock=adjusted_clock, event_kind=kind,
                    score=score, period_score=tuple(s-o for s,o in zip(score,opening)),
                    game_stats=table(game), period_stats=table(quarter), recent_events=recent.copy())
         prior_score, clock, previous_sequence = score, remaining, seq

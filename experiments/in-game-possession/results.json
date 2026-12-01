@@ -1,0 +1,364 @@
+{
+  "training": [
+    2023,
+    2024
+  ],
+  "selection": 2025,
+  "evaluation": 2026,
+  "retrospective": true,
+  "coverage": {
+    "2023": {
+      "eligible": 1320,
+      "with_events": 1320,
+      "sampled": 300,
+      "validated": 297,
+      "rejected": {
+        "Invalid or corrected score": 2,
+        "Terminal scoreboard mismatch": 1
+      }
+    },
+    "2024": {
+      "eligible": 1319,
+      "with_events": 1319,
+      "sampled": 300,
+      "validated": 300,
+      "rejected": {}
+    },
+    "2025": {
+      "eligible": 1321,
+      "with_events": 1321,
+      "sampled": 300,
+      "validated": 300,
+      "rejected": {}
+    },
+    "2026": {
+      "eligible": 1322,
+      "with_events": 1321,
+      "sampled": 300,
+      "validated": 300,
+      "rejected": {}
+    }
+  },
+  "hashes": {
+    "2023": {
+      "pbp": "f3fac3a58cf1be8813f1f4332edb7fc8d83936df703892a700095d62f71da886",
+      "pregame": "99703fe37996bf1638d0a1eeb0dfca25fff3cbf9701e283f43f4f0adb27458ac"
+    },
+    "2024": {
+      "pbp": "bda57bcb4f8aae57428979ac4a0f766f67c52c770d85b0e7fcf7237a333704b0",
+      "pregame": "45a17a7d996aaf878c9d800c863a8de0c5f2d5654dc9ebf6749d18b2512126a7"
+    },
+    "2025": {
+      "pbp": "71d7d02671268f793f13a13d1a8a271cba1241cd9ba28c3a363a3f16ad56acc7",
+      "pregame": "43a0d5db9fdd196528db33189c6f54adea23ebebe32a9ac959c0fa603a7ce633"
+    },
+    "2026": {
+      "pbp": "f7051c5c0c5b605419fcc0e0c13dd90df7803f96dab290554c1ef737433a98b2",
+      "pregame": "b1b08532bd365e5027c0729be191d7bb7ff86f24e4a1bcd088a3175a83e9d785"
+    }
+  },
+  "schedule_sha256": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+  "replay_sha256": "95227c4a940ed4cc0dd683d7c0a2389b666a3ed6373ca2ab3db9e0dc08af39c2",
+  "results": {
+    "game": {
+      "all": {
+        "baseline": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.781191650148576,
+          "log_loss": 0.44478973424349505,
+          "brier": 0.14703828234656094
+        },
+        "possession": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7812834194614368,
+          "log_loss": 0.4424202411115547,
+          "brier": 0.1465681367612127
+        },
+        "paired_log_loss": {
+          "delta": -0.0023694931319403604,
+          "interval": [
+            -0.003943190973341798,
+            -0.0007540115356958695
+          ]
+        },
+        "matched_c_baseline": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.781423485128883,
+          "log_loss": 0.44257795813864625,
+          "brier": 0.1466263984626314
+        },
+        "matched_c_paired_log_loss": {
+          "delta": -0.0001577170270915484,
+          "interval": [
+            -0.0002661635631529693,
+            -5.1114967261225744e-05
+          ]
+        }
+      },
+      "close": {
+        "baseline": {
+          "games": 300,
+          "events": 42019,
+          "accuracy": 0.6935636472217849,
+          "log_loss": 0.5832771626535599,
+          "brier": 0.19932458060125816
+        },
+        "possession": {
+          "games": 300,
+          "events": 42019,
+          "accuracy": 0.6943623822776515,
+          "log_loss": 0.5819192491345978,
+          "brier": 0.19883693016153028
+        },
+        "paired_log_loss": {
+          "delta": -0.0013579135189620525,
+          "interval": [
+            -0.002315373806083353,
+            -0.0003662679760992044
+          ]
+        },
+        "matched_c_baseline": {
+          "games": 300,
+          "events": 42019,
+          "accuracy": 0.6945351369580014,
+          "log_loss": 0.5822651353506703,
+          "brier": 0.1989760432199455
+        },
+        "matched_c_paired_log_loss": {
+          "delta": -0.00034588621607248884,
+          "interval": [
+            -0.000572196450901379,
+            -0.00012829650814723907
+          ]
+        }
+      },
+      "close_late": {
+        "baseline": {
+          "games": 97,
+          "events": 2027,
+          "accuracy": 0.8585401747014307,
+          "log_loss": 0.41967230431424746,
+          "brier": 0.1270987229095152
+        },
+        "possession": {
+          "games": 97,
+          "events": 2027,
+          "accuracy": 0.862672059186267,
+          "log_loss": 0.38261461745824893,
+          "brier": 0.11517452678835438
+        },
+        "paired_log_loss": {
+          "delta": -0.037057686855998515,
+          "interval": [
+            -0.04580994637147074,
+            -0.02764989980528329
+          ]
+        },
+        "matched_c_baseline": {
+          "games": 97,
+          "events": 2027,
+          "accuracy": 0.8578082998903297,
+          "log_loss": 0.38638166047811406,
+          "brier": 0.11648311299058324
+        },
+        "matched_c_paired_log_loss": {
+          "delta": -0.0037670430198650934,
+          "interval": [
+            -0.005340974026300272,
+            -0.002192639742815454
+          ]
+        }
+      },
+      "known_possession": {
+        "baseline": {
+          "games": 300,
+          "events": 64661,
+          "accuracy": 0.7779373945713061,
+          "log_loss": 0.4502576022880713,
+          "brier": 0.14910106121016875
+        },
+        "possession": {
+          "games": 300,
+          "events": 64661,
+          "accuracy": 0.7783542411472424,
+          "log_loss": 0.44808511943671014,
+          "brier": 0.14867869849653712
+        },
+        "paired_log_loss": {
+          "delta": -0.0021724828513613355,
+          "interval": [
+            -0.00383767144262769,
+            -0.00044368808019635447
+          ]
+        },
+        "matched_c_baseline": {
+          "games": 300,
+          "events": 64661,
+          "accuracy": 0.7784323663887854,
+          "log_loss": 0.4481575876880865,
+          "brier": 0.14870542451574817
+        },
+        "matched_c_paired_log_loss": {
+          "delta": -7.246825137643608e-05,
+          "interval": [
+            -0.0005085503238203208,
+            0.0003743846758093941
+          ]
+        }
+      }
+    },
+    "quarter": {
+      "all": {
+        "baseline": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7421282774158838,
+          "log_loss": 0.5780497580941595,
+          "brier": 0.3418804877628955
+        },
+        "possession": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7431995568383235,
+          "log_loss": 0.576102820542703,
+          "brier": 0.3409563557440113
+        },
+        "paired_log_loss": {
+          "delta": -0.0019469375514563076,
+          "interval": [
+            -0.0028661307140440957,
+            -0.0010467121136360706
+          ]
+        },
+        "matched_c_baseline": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7422693266520184,
+          "log_loss": 0.5767436725455686,
+          "brier": 0.3414060323391272
+        },
+        "matched_c_paired_log_loss": {
+          "delta": -0.0006408520028656309,
+          "interval": [
+            -0.0009021348891076992,
+            -0.0003636504082203902
+          ]
+        }
+      },
+      "close": {
+        "baseline": {
+          "games": 300,
+          "events": 70098,
+          "accuracy": 0.6100861220445666,
+          "log_loss": 0.7893474010807481,
+          "brier": 0.4881888141116243
+        },
+        "possession": {
+          "games": 300,
+          "events": 70098,
+          "accuracy": 0.6124482739427088,
+          "log_loss": 0.7869899651218168,
+          "brier": 0.4866812307499912
+        },
+        "paired_log_loss": {
+          "delta": -0.0023574359589313507,
+          "interval": [
+            -0.0032842493925251226,
+            -0.0014376794632977837
+          ]
+        },
+        "matched_c_baseline": {
+          "games": 300,
+          "events": 70098,
+          "accuracy": 0.6103308557930597,
+          "log_loss": 0.7879757293373754,
+          "brier": 0.48742176296754497
+        },
+        "matched_c_paired_log_loss": {
+          "delta": -0.0009857642155585893,
+          "interval": [
+            -0.0014038186016648217,
+            -0.0005424484601103553
+          ]
+        }
+      },
+      "close_late": {
+        "baseline": {
+          "games": 283,
+          "events": 8974,
+          "accuracy": 0.7490503338219856,
+          "log_loss": 0.6619269994318673,
+          "brier": 0.36621782334092756
+        },
+        "possession": {
+          "games": 283,
+          "events": 8974,
+          "accuracy": 0.756560454621363,
+          "log_loss": 0.6435712778237476,
+          "brier": 0.3565099182116113
+        },
+        "paired_log_loss": {
+          "delta": -0.018355721608119702,
+          "interval": [
+            -0.022622110582238848,
+            -0.01404089670145201
+          ]
+        },
+        "matched_c_baseline": {
+          "games": 283,
+          "events": 8974,
+          "accuracy": 0.7506013821959918,
+          "log_loss": 0.6484225647261125,
+          "brier": 0.3592849275701489
+        },
+        "matched_c_paired_log_loss": {
+          "delta": -0.004851286902364878,
+          "interval": [
+            -0.006154454224550743,
+            -0.0036088738382570548
+          ]
+        }
+      },
+      "known_possession": {
+        "baseline": {
+          "games": 300,
+          "events": 64661,
+          "accuracy": 0.7419448005343334,
+          "log_loss": 0.5790390653427834,
+          "brier": 0.34265432783611804
+        },
+        "possession": {
+          "games": 300,
+          "events": 64661,
+          "accuracy": 0.7430673730141697,
+          "log_loss": 0.5767313367857179,
+          "brier": 0.3415157398123494
+        },
+        "paired_log_loss": {
+          "delta": -0.002307728557065497,
+          "interval": [
+            -0.0032662062235443933,
+            -0.001348777553765934
+          ]
+        },
+        "matched_c_baseline": {
+          "games": 300,
+          "events": 64661,
+          "accuracy": 0.7418275753210026,
+          "log_loss": 0.5778350126281171,
+          "brier": 0.3422070628048576
+        },
+        "matched_c_paired_log_loss": {
+          "delta": -0.0011036758423991922,
+          "interval": [
+            -0.0015008387798379655,
+            -0.0007051484063932344
+          ]
+        }
+      }
+    }
+  }
+}
