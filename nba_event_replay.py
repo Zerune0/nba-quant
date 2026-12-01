@@ -1,0 +1,107 @@
+"""Replay each historical play using only observable scoreboard and event fields."""
+import argparse
+import json
+import math
+from collections import Counter
+from pathlib import Path
+
+from study_sources import digest, record
+
+FIELDS = ('game_id', 'sequence_number', 'period_number', 'clock_display_value',
+          'home_team_id', 'away_team_id', 'team_id', 'home_score', 'away_score',
+          'type_text', 'shooting_play', 'scoring_play')
+COUNTS = ('points', 'field_goal_attempts', 'field_goals_made', 'free_throw_attempts',
+          'free_throws_made', 'offensive_rebounds', 'defensive_rebounds', 'steals', 'turnovers')
+
+
+def replay(plays):
+    """Yield prefix-only states, retaining scoring actions at the same clock in source order."""
+    prior_score = opening = (0, 0)
+    period, clock, previous_sequence = 0, 0, -1
+    game = [Counter(), Counter()]
+    quarter = [Counter(), Counter()]
+    identity = None
+    recent = []
+    for play in plays:
+        seq = play['sequence_number']
+        q = play['period_number']
+        teams = (play['home_team_id'], play['away_team_id'])
+        ids = (play['game_id'], *teams)
+        if identity is None:
+            identity = ids
+        if ids != identity or teams[0] == teams[1] or None in teams or seq <= previous_sequence:
+            raise ValueError('Inconsistent event identity or sequence')
+        if q != period:
+            if q != period + 1 or (period and clock != 0):
+                raise ValueError('Missing period or period boundary')
+            opening = prior_score
+            quarter = [Counter(), Counter()]
+            period, clock = q, 720 if q <= 4 else 300
+        minutes, seconds = play['clock_display_value'].split(':')
+        remaining = 60 * int(minutes) + float(seconds)
+        if not math.isfinite(remaining) or not 0 <= remaining <= clock:
+            raise ValueError('Invalid event clock')
+        score = (play['home_score'], play['away_score'])
+        if any(not isinstance(s, int) or s < old for s, old in zip(score, prior_score)):
+            raise ValueError('Invalid or corrected score')
+        kind = (play['type_text'] or '').lower()
+        delta = [Counter(points=s-old) for s, old in zip(score, prior_score)]
+        team = play['team_id']
+        if team in teams:
+            stats = delta[teams.index(team)]
+            if 'free throw' in kind and play['shooting_play']:
+                stats['free_throw_attempts'] += 1
+                stats['free_throws_made'] += int(bool(play['scoring_play']))
+            elif play['shooting_play']:
+                stats['field_goal_attempts'] += 1
+                stats['field_goals_made'] += int(bool(play['scoring_play']))
+            for label, key in (('offensive rebound', 'offensive_rebounds'),
+                               ('defensive rebound', 'defensive_rebounds'), ('steal', 'steals'),
+                               ('turnover', 'turnovers')):
+                if label in kind:
+                    stats[key] += 1
+        for side in range(2):
+            game[side].update(delta[side])
+            quarter[side].update(delta[side])
+        recent.append(dict(sequence=seq, clock=remaining, home=dict(delta[0]), away=dict(delta[1])))
+        recent = recent[-20:]
+        table = lambda values: [{k: side[k] for k in COUNTS} for side in values]
+        yield dict(game_id=str(ids[0]), sequence=seq, period=q, seconds_left=remaining,
+                   score=score, period_score=tuple(s-o for s,o in zip(score,opening)),
+                   game_stats=table(game), period_stats=table(quarter), recent_events=recent.copy())
+        prior_score, clock, previous_sequence = score, remaining, seq
+
+
+def archive(pbp, schedule, output, limit):
+    import pyarrow.parquet as pq
+    final = {g['game_id']:g for g in json.loads(schedule.read_bytes())['games'] if g['status']=='final'}
+    groups = {}
+    for row in pq.read_table(pbp,columns=list(FIELDS)).to_pylist():
+        gid = str(row['game_id'])
+        if gid in final:
+            groups.setdefault(gid, []).append(row)
+    games, skipped = {}, {}
+    for gid,rows in sorted(groups.items())[:limit]:
+        try:
+            states = list(replay(sorted(rows,key=lambda r:r['sequence_number'])))
+            last = states[-1]
+            g = final[gid]
+            if last['period'] < 4 or last['seconds_left'] or last['score'] != (g['home_score'],g['away_score']):
+                raise ValueError('Terminal state does not match final')
+        except (TypeError, ValueError) as exc:
+            skipped[gid] = str(exc)
+            continue
+        games[gid] = states
+    if not games:
+        raise ValueError(f'No verified games: {Counter(skipped.values())}')
+    record(output,dict(pbp_sha256=digest(pbp.read_bytes()),schedule_sha256=digest(schedule.read_bytes()),
+                       games=games,skipped=skipped))
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    for name in ('pbp','schedule','output'):
+        parser.add_argument(name,type=Path)
+    parser.add_argument('--limit',type=int,default=10)
+    args=parser.parse_args()
+    archive(args.pbp,args.schedule,args.output,args.limit)
