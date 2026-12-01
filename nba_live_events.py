@@ -1,0 +1,218 @@
+"""Read-only ESPN live snapshots with immutable source receipts and paired forecasts."""
+import argparse
+import json
+import re
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+import numpy as np
+from scipy.special import logit
+
+from nba_event_predict import predict
+from nba_event_replay import replay
+from nba_event_models import score
+from nba_games import parse_time
+from nba_result_snapshot import finals
+from nba_identity import team_code
+from sdv_data import read_public
+from study_sources import digest, record, save
+
+URL='https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event='
+FAMILIES=('baseline','selected','possession')
+
+
+def normalize(raw, gid):
+    data=json.loads(raw)
+    header=data['header']
+    game,=header['competitions']
+    if str(header['id'])!=gid or str(game['id'])!=gid:
+        raise ValueError('Wrong scoreboard event')
+    teams={r['homeAway']:r for r in game['competitors']}
+    status=game['status']['type']
+    start=parse_time(game['date'])
+    seen=set()
+    source=[]
+    for index,row in enumerate(data.get('plays',[]),1):
+        pid=str(row['id'])
+        if pid in seen:
+            raise ValueError('Duplicate event ID within snapshot')
+        seen.add(pid)
+        clock=row['clock']['displayValue']
+        if ':' not in clock:
+            clock='0:'+clock
+        source.append(dict(game_id=gid,sequence_number=index,period_number=row['period']['number'],
+            clock_display_value=clock,home_team_id=teams['home']['id'],away_team_id=teams['away']['id'],
+            team_id=(row.get('team') or {}).get('id'),home_score=row['homeScore'],away_score=row['awayScore'],
+            type_text=row['type']['text'],shooting_play=row['shootingPlay'],scoring_play=row['scoringPlay']))
+    states=list(replay(source))
+    final_score=tuple(int(teams[k]['score']) for k in ('home','away')) if status['state']=='post' else None
+    if final_score is not None and (not states or states[-1]['score']!=final_score):
+        raise ValueError('Final score conflicts with events')
+    identity={k:str(v['team']['abbreviation']) for k,v in teams.items()}
+    return status,start,identity,states,source,final_score
+
+
+def model_files(models, possession):
+    return {(target,family): (possession if family=='possession' else models)/f'{target}-{family}-model.json'
+            for target in ('game','quarter') for family in FAMILIES}
+
+
+def evaluate_snapshot(directory, models, possession):
+    receipt=json.loads((directory/'receipt.json').read_bytes())
+    raw=(directory/'source.json').read_bytes()
+    if receipt['url']!=URL+receipt['game_id'] or digest(raw)!=receipt['source_sha256']:
+        raise ValueError('Snapshot hash mismatch')
+    files=model_files(models,possession)
+    pinned={}
+    for (kind,family),path in files.items():
+        model_bytes=path.read_bytes()
+        if digest(model_bytes)!=receipt['model_sha256'][path.name]:
+            raise ValueError('Model changed since snapshot')
+        pinned[(kind,family)]=json.loads(model_bytes)
+    status,start,teams,states,source,final=normalize(raw,receipt['game_id'])
+    requested=parse_time(receipt['requested_at'])
+    observed=parse_time(receipt['received_at'])
+    if requested>observed or observed>datetime.now(timezone.utc):
+        raise ValueError('Invalid receipt window')
+    if receipt['pregame_sha256']:
+        frozen=(directory/'pregame.json').read_bytes()
+        issued=json.loads(frozen)
+        if (digest(frozen)!=receipt['pregame_sha256'] or str(issued['game_id'])!=receipt['game_id']
+                or parse_time(issued['start_utc'])!=start or parse_time(issued['issued_at'])>=start
+                or issued['logistic']!=receipt['pregame_home']
+                or any(team_code(teams[side])!=issued[side] for side in ('home','away'))):
+            raise ValueError('Frozen pregame record mismatch')
+    prospect=(status['state']=='in' and not status.get('completed') and start<=observed and bool(states)
+              and bool(receipt['pregame_sha256']))
+    result=dict(received_at=receipt['received_at'],status=status['state'],prospective=prospect,
+                start=start.isoformat(),teams=teams,event_count=len(states),event_sha256=digest(json.dumps(source,sort_keys=True).encode()))
+    if not states:
+        return result
+    last=states[-1]
+    result.update(period=last['period'],seconds_left=last['seconds_left'],score=last['score'],period_score=last['period_score'])
+    if prospect:
+        prior=float(logit(receipt['pregame_home']))
+        result['predictions']={}
+        for kind in ('game','quarter'):
+            if kind=='quarter' and not last['seconds_left']:
+                continue
+            result['predictions'][kind]={family:predict(pinned[kind,family],last,prior,kind=='quarter')
+                                         for family in FAMILIES}
+    if final is not None and status.get('completed'):
+        result['final_score']=final
+        result['period_finals']={s['period']:s['period_score'] for s in states if not s['seconds_left']}
+    return result
+
+
+def capture(gid, out, models, possession, prior, pregame_path=None):
+    files=model_files(models,possession)
+    fingerprint={p.name:digest(p.read_bytes()) for p in files.values()}
+    prior_bytes=pregame_path.read_bytes() if pregame_path else None
+    locked=json.loads(prior_bytes) if prior_bytes else None
+    if locked and (str(locked['game_id'])!=gid or not 0<float(locked['logistic'])<1):
+        raise ValueError('Invalid frozen pregame forecast')
+    started=datetime.now(timezone.utc)
+    raw=read_public(URL+gid,limit=12_000_000)
+    observed=datetime.now(timezone.utc)
+    dest=out/observed.strftime('%Y%m%dT%H%M%S%fZ')
+    dest.mkdir(parents=True,exist_ok=False)
+    save(dest/'source.json',raw)
+    start=parse_time(json.loads(raw)['header']['competitions'][0]['date'])
+    if locked and (parse_time(locked['start_utc'])!=start or parse_time(locked['issued_at'])>=start):
+        raise ValueError('Pregame forecast does not precede the matching game')
+    record(dest/'receipt.json',dict(game_id=gid,requested_at=started.isoformat(),received_at=observed.isoformat(),
+        url=URL+gid,pregame_home=float(locked['logistic']) if locked else prior,
+        pregame_sha256=digest(prior_bytes) if locked else None,source_sha256=digest(raw),model_sha256=fingerprint))
+    if locked:
+        save(dest/'pregame.json',prior_bytes)
+    try:
+        row=evaluate_snapshot(dest,models,possession)
+        siblings=sorted(p for p in out.iterdir() if p!=dest and (p/'observation.json').exists())
+        if siblings:
+            old=json.loads((siblings[-1]/'observation.json').read_bytes())
+            row['unchanged']=old['event_sha256']==row['event_sha256'] and old['status']==row['status']
+            if old['event_count']:
+                prev=json.loads((siblings[-1]/'source.json').read_bytes())['plays']
+                current=json.loads(raw).get('plays',[])
+                row['revised_prefix']=prev!=current[:len(prev)]
+        record(dest/'observation.json',row)
+    except (ValueError,KeyError,TypeError) as exc:
+        record(dest/'failure.json',dict(error=str(exc)))
+        raise
+    print(dest,row['status'],row['event_count'],flush=True)
+    return row
+
+
+def verify(out,models,possession):
+    rows=[]
+    for p in sorted(out.iterdir()):
+        if not (p/'observation.json').exists():
+            continue
+        saved=json.loads((p/'observation.json').read_bytes())
+        actual=json.loads(json.dumps(evaluate_snapshot(p,models,possession)))
+        if saved!={**actual,**{k:saved[k] for k in ('unchanged','revised_prefix') if k in saved}}:
+            raise ValueError(f'Replay differs: {p}')
+        rows.append(saved)
+    return rows
+
+
+def settle(rows, gid, receipt, out):
+    result=finals(receipt)
+    game=next((g for g in result['games'] if g['game_id']==gid),None)
+    last=next((r for r in reversed(rows) if 'final_score' in r),None)
+    if not game or not last:
+        raise ValueError('Awaiting complete summary and independent final scoreboard')
+    if (tuple(last['final_score'])!=(game['home_score'],game['away_score'])
+            or parse_time(last['start'])!=parse_time(game['start_utc'])
+            or any(team_code(last['teams'][side])!=game[side] for side in ('home','away'))):
+        raise ValueError('Independent terminal result mismatch')
+    metrics={}
+    for kind,labels in [('game',('away','home')),('quarter',('away','tie','home'))]:
+        y,p,seen=[],{k:[] for k in FAMILIES},set()
+        for row in rows:
+            key=row['event_sha256']
+            if kind not in row.get('predictions',{}) or key in seen:
+                continue
+            if not parse_time(game['start_utc'])<=parse_time(row['received_at'])<parse_time(last['received_at']):
+                raise ValueError('Prediction falls outside verified observation window')
+            seen.add(key)
+            if kind=='game':
+                h,a=last['final_score']
+                y.append(int(h>a))
+            else:
+                h,a=last['period_finals'][str(row['period'])]
+                y.append(int(h>a)+int(h>=a))
+            for family in FAMILIES:
+                p[family].append([row['predictions'][kind][family][label] for label in labels])
+        metrics[kind]={k:score(np.asarray(y),np.asarray(v),np.repeat(gid,len(y)))
+                       for k,v in p.items()} if y else None
+    record(out,dict(game_id=gid,checked_final=last['final_score'],metrics=metrics,
+                    result_receipt_sha256=digest(receipt.read_bytes())))
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('game')
+    for name in ('out','models','possession'):
+        p.add_argument(name,type=Path)
+    p.add_argument('--pregame-record',type=Path)
+    p.add_argument('--pregame-home',type=float,default=.5)
+    p.add_argument('--polls',type=int,default=1)
+    p.add_argument('--interval',type=int,default=30)
+    p.add_argument('--verify',action='store_true')
+    p.add_argument('--settle',nargs=2,type=Path,metavar=('RESULT_RECEIPT','OUTPUT'))
+    a=p.parse_args()
+    if not re.fullmatch(r'[0-9]+',a.game) or not 0<a.pregame_home<1 or a.polls<1 or a.interval<15:
+        p.error('Invalid game, probability or polling cadence')
+    if a.settle:
+        settle(verify(a.out,a.models,a.possession),a.game,*a.settle)
+    elif a.verify:
+        print(f'Verified {len(verify(a.out,a.models,a.possession))} snapshots')
+    else:
+        for i in range(a.polls):
+            row=capture(a.game,a.out,a.models,a.possession,a.pregame_home,a.pregame_record)
+            if row['status']=='post':
+                break
+            if i+1<a.polls:
+                time.sleep(a.interval)

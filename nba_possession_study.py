@@ -72,7 +72,12 @@ def study(schedule, context, pregame, out):
         final_train=design(corpus[2023]|corpus[2024]|corpus[2025],quarter,8)
         x,y,ids,close,late=design(corpus[2026],quarter,1)
         base=fit(final_train,False,1.).predict_proba(subset(x,False))
-        p=fit(final_train,True,selected['c']).predict_proba(x)
+        model=fit(final_train,True,selected['c'])
+        p=model.predict_proba(x)
+        scaler,lr=model.steps[0][1],model.steps[1][1]
+        record(out/f'{name}-possession-model.json',dict(config=[*CONFIG[:2],selected['c']],
+            classes=lr.classes_.tolist(),mean=scaler.mean_.tolist(),scale=scaler.scale_.tolist(),
+            coefficients=lr.coef_.tolist(),intercept=lr.intercept_.tolist(),use_possession=True))
         matched=fit(final_train,False,selected['c']).predict_proba(subset(x,False))
         groups={'all':np.ones(len(y),dtype=bool),'close':close,'close_late':close & late,'known_possession':x[:,-2]>0}
         results[name]={k:dict(baseline=score(y[m],base[m],ids[m]),possession=score(y[m],p[m],ids[m]),

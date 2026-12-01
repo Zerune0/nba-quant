@@ -1,0 +1,108 @@
+{
+  "completed": {
+    "receipt": {
+      "game_id": "401910061",
+      "requested_at": "2026-12-01T15:01:26.227811+00:00",
+      "received_at": "2026-12-01T15:01:26.428755+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910061",
+      "pregame_home": 0.5,
+      "pregame_sha256": null,
+      "source_sha256": "6b461ebeb6a5666c0580cca41b4fcdf7b8b20b90511b323ef24a2c6668801826",
+      "model_sha256": {
+        "game-baseline-model.json": "b0cd135eae0b7c826f0c35df1f0ce8e1d0ee5859d428548ebac6d630a1f93194",
+        "game-selected-model.json": "f1e08b3965477c7514edd81b09bbb3b8b14632e7c3e37b975f9acc01e246504c",
+        "game-possession-model.json": "7efe73a19fe5972bcc59594ec6e5f396c15f5319037fb0abf5fef06d4b5b7aba",
+        "quarter-baseline-model.json": "1bb4691ac927293c06179a4d5f63c38e15cf116b3ca5a649e4f953f8fed8a36c",
+        "quarter-selected-model.json": "5ce8866fc28e32a713e3b0a76a9705885c23e5743aba560b557c5a12bbfef1e7",
+        "quarter-possession-model.json": "a9fe80d1c596430ae273fbd99a1ec14d1cf881f842f26e7c4d60575acc27f364"
+      }
+    },
+    "observation": {
+      "received_at": "2026-12-01T15:01:26.428755+00:00",
+      "status": "post",
+      "prospective": false,
+      "start": "2026-12-01T00:00:00+00:00",
+      "teams": {
+        "home": "CHA",
+        "away": "WSH"
+      },
+      "event_count": 451,
+      "event_sha256": "c9ed699f0b59c392bb6151518c5575b1befe285ecc1e6047a62874f3b164494f",
+      "period": 4,
+      "seconds_left": 0.0,
+      "score": [
+        115,
+        103
+      ],
+      "period_score": [
+        24,
+        32
+      ],
+      "final_score": [
+        115,
+        103
+      ],
+      "period_finals": {
+        "1": [
+          35,
+          26
+        ],
+        "2": [
+          29,
+          22
+        ],
+        "3": [
+          27,
+          23
+        ],
+        "4": [
+          24,
+          32
+        ]
+      }
+    }
+  },
+  "upcoming": {
+    "receipt": {
+      "game_id": "401910068",
+      "requested_at": "2026-12-01T15:01:51.055193+00:00",
+      "received_at": "2026-12-01T15:01:51.306991+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910068",
+      "pregame_home": 0.7631146020588107,
+      "pregame_sha256": "a1be23432737f1329c32b11bb6359b538c0952728998dc2f7e6f19cb33390c8b",
+      "source_sha256": "6c384e1d07186a456e5a4b8c2e7c13956c015f9f9fd2c70dfe6e46c586c8688e",
+      "model_sha256": {
+        "game-baseline-model.json": "b0cd135eae0b7c826f0c35df1f0ce8e1d0ee5859d428548ebac6d630a1f93194",
+        "game-selected-model.json": "f1e08b3965477c7514edd81b09bbb3b8b14632e7c3e37b975f9acc01e246504c",
+        "game-possession-model.json": "7efe73a19fe5972bcc59594ec6e5f396c15f5319037fb0abf5fef06d4b5b7aba",
+        "quarter-baseline-model.json": "1bb4691ac927293c06179a4d5f63c38e15cf116b3ca5a649e4f953f8fed8a36c",
+        "quarter-selected-model.json": "5ce8866fc28e32a713e3b0a76a9705885c23e5743aba560b557c5a12bbfef1e7",
+        "quarter-possession-model.json": "a9fe80d1c596430ae273fbd99a1ec14d1cf881f842f26e7c4d60575acc27f364"
+      }
+    },
+    "observation": {
+      "received_at": "2026-12-01T15:01:51.306991+00:00",
+      "status": "pre",
+      "prospective": false,
+      "start": "2026-12-02T00:00:00+00:00",
+      "teams": {
+        "home": "CLE",
+        "away": "IND"
+      },
+      "event_count": 0,
+      "event_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  },
+  "terminal_check": {
+    "game_id": "401910061",
+    "checked_final": [
+      115,
+      103
+    ],
+    "metrics": {
+      "game": null,
+      "quarter": null
+    },
+    "result_receipt_sha256": "322c4680882c1b3c1f49b0088e5e53c99415ce0ce6765a2bd28d0e77cba4c015"
+  }
+}

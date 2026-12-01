@@ -12,7 +12,13 @@ from nba_event_replay import replay
 
 def predict(model, state, prior, quarter):
     window,weight,_=model['config']
-    x=np.asarray(features(state,prior,window,weight,quarter))
+    values=features(state,prior,window,weight,quarter)
+    if model.get('use_possession'):
+        t=state['seconds_left']
+        left=t if quarter else t+max(0,4-state['period'])*720
+        side=state['possession']
+        values.extend((side,abs(side),side/np.sqrt(1+left/60)))
+    x=np.asarray(values)
     z=np.asarray(model['coefficients']) @ ((x-model['mean'])/model['scale']) + model['intercept']
     if quarter:
         if model['classes']!=[0,1,2]:
