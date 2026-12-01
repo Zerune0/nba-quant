@@ -21,3 +21,19 @@ class EventReplayTests(unittest.TestCase):
         for future in (event(2,'11:06',2),event(2,'11:04',0)):
             with self.assertRaises(ValueError):
                 list(replay([event(1,'11:05',2),future]))
+
+    def test_scoreless_substitution_clock_adjustment_is_prefix_only(self):
+        start=event(1,'9:55',2)
+        change=event(2,'10:01',2)
+        change.update(type_text='Substitution',shooting_play=False,scoring_play=False)
+        states=list(replay([start,change]))
+        self.assertEqual(states[1]['seconds_left'],595)
+        self.assertTrue(states[1]['adjusted_clock'])
+        self.assertEqual(states[:1],list(replay([start])))
+
+    def test_archive_play_order_can_differ_from_provider_sequence(self):
+        from nba_event_replay import ordered
+        first=dict(event(100,'11:00',0),game_play_number=1)
+        second=dict(event(2,'10:59',2),game_play_number=2)
+        states=list(replay(ordered([second,first])))
+        self.assertEqual([s['score'] for s in states],[(0,0),(2,0)])
