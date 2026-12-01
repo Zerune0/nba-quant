@@ -1,0 +1,204 @@
+{
+  "training": [
+    2023,
+    2024
+  ],
+  "selection": 2025,
+  "evaluation": 2026,
+  "evaluation_previously_used": true,
+  "coverage": {
+    "2023": {
+      "eligible": 1320,
+      "with_events": 1320,
+      "sampled": 300,
+      "validated": 297,
+      "rejected": {
+        "Invalid or corrected score": 2,
+        "Terminal scoreboard mismatch": 1
+      }
+    },
+    "2024": {
+      "eligible": 1319,
+      "with_events": 1319,
+      "sampled": 300,
+      "validated": 300,
+      "rejected": {}
+    },
+    "2025": {
+      "eligible": 1321,
+      "with_events": 1321,
+      "sampled": 300,
+      "validated": 300,
+      "rejected": {}
+    },
+    "2026": {
+      "eligible": 1322,
+      "with_events": 1321,
+      "sampled": 300,
+      "validated": 300,
+      "rejected": {}
+    }
+  },
+  "inputs": {
+    "2023": {
+      "pbp": "f3fac3a58cf1be8813f1f4332edb7fc8d83936df703892a700095d62f71da886",
+      "prior": "99703fe37996bf1638d0a1eeb0dfca25fff3cbf9701e283f43f4f0adb27458ac"
+    },
+    "2024": {
+      "pbp": "bda57bcb4f8aae57428979ac4a0f766f67c52c770d85b0e7fcf7237a333704b0",
+      "prior": "45a17a7d996aaf878c9d800c863a8de0c5f2d5654dc9ebf6749d18b2512126a7"
+    },
+    "2025": {
+      "pbp": "71d7d02671268f793f13a13d1a8a271cba1241cd9ba28c3a363a3f16ad56acc7",
+      "prior": "43a0d5db9fdd196528db33189c6f54adea23ebebe32a9ac959c0fa603a7ce633"
+    },
+    "2026": {
+      "pbp": "f7051c5c0c5b605419fcc0e0c13dd90df7803f96dab290554c1ef737433a98b2",
+      "prior": "b1b08532bd365e5027c0729be191d7bb7ff86f24e4a1bcd088a3175a83e9d785"
+    }
+  },
+  "results": {
+    "game": {
+      "winner": "logistic",
+      "metrics": {
+        "logistic": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.781191650148576,
+          "log_loss": 0.44478973424349505,
+          "brier": 0.14703828234656094
+        },
+        "lightgbm": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7827096563184375,
+          "log_loss": 0.4481845021280552,
+          "brier": 0.1477252547285321
+        },
+        "xgboost": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7827358232271733,
+          "log_loss": 0.44834985790952286,
+          "brier": 0.14783093606210312
+        },
+        "forest": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7780941084860349,
+          "log_loss": 0.46759862696361637,
+          "brier": 0.15320136183872685
+        },
+        "blend": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7842243510432684,
+          "log_loss": 0.4445477899411534,
+          "brier": 0.14669439995938524
+        }
+      },
+      "paired_log_loss": {
+        "lightgbm": {
+          "delta": 0.003394767884560118,
+          "interval": [
+            -0.005705256278305077,
+            0.013141151902043048
+          ]
+        },
+        "xgboost": {
+          "delta": 0.003560123666027823,
+          "interval": [
+            -0.00560314058219176,
+            0.013386493907454868
+          ]
+        },
+        "forest": {
+          "delta": 0.022808892720121227,
+          "interval": [
+            0.012171271061325735,
+            0.03318655365499945
+          ]
+        },
+        "blend": {
+          "delta": -0.0002419443023417032,
+          "interval": [
+            -0.006187250372996187,
+            0.005617111167668214
+          ]
+        }
+      }
+    },
+    "quarter": {
+      "winner": "blend",
+      "metrics": {
+        "logistic": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7421282774158838,
+          "log_loss": 0.5780497580941595,
+          "brier": 0.3418804877628955
+        },
+        "lightgbm": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7419133213847474,
+          "log_loss": 0.5771083056555301,
+          "brier": 0.34267358688230315
+        },
+        "xgboost": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7424706640052726,
+          "log_loss": 0.5796186881089568,
+          "brier": 0.34305004538212747
+        },
+        "forest": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7358065200818845,
+          "log_loss": 0.59609490332922,
+          "brier": 0.3488052179942159
+        },
+        "blend": {
+          "games": 300,
+          "events": 142959,
+          "accuracy": 0.7423530087602922,
+          "log_loss": 0.5764192771542028,
+          "brier": 0.34163160452757396
+        }
+      },
+      "paired_log_loss": {
+        "lightgbm": {
+          "delta": -0.0009414524386291023,
+          "interval": [
+            -0.005203162488823515,
+            0.0033453760947031847
+          ]
+        },
+        "xgboost": {
+          "delta": 0.0015689300147974801,
+          "interval": [
+            -0.002310306617855887,
+            0.005522342844368419
+          ]
+        },
+        "forest": {
+          "delta": 0.0180451452350607,
+          "interval": [
+            0.013125840703746446,
+            0.022819729493815135
+          ]
+        },
+        "blend": {
+          "delta": -0.001630480939956452,
+          "interval": [
+            -0.00438369045895644,
+            0.001145648650227861
+          ]
+        }
+      }
+    }
+  },
+  "schedule_sha256": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+  "code_sha256": "df7177024e35d05311392a2d36e42f9b26d06ae4b0ca8ede8b60478b0e27a89d"
+}

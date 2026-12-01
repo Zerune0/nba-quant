@@ -7,7 +7,7 @@ from pathlib import Path
 
 from study_sources import digest, record
 
-FIELDS = ('game_id', 'sequence_number', 'period_number', 'clock_display_value',
+FIELDS = ('game_id', 'sequence_number', 'game_play_number', 'period_number', 'clock_display_value',
           'home_team_id', 'away_team_id', 'team_id', 'home_score', 'away_score',
           'type_text', 'shooting_play', 'scoring_play')
 COUNTS = ('points', 'field_goal_attempts', 'field_goals_made', 'free_throw_attempts',
@@ -39,12 +39,15 @@ def replay(plays):
             period, clock = q, 720 if q <= 4 else 300
         minutes, seconds = play['clock_display_value'].split(':')
         remaining = 60 * int(minutes) + float(seconds)
+        score = (play['home_score'], play['away_score'])
+        kind = (play['type_text'] or '').lower()
+        adjusted_clock = remaining > clock and kind == 'substitution' and score == prior_score
+        if adjusted_clock:
+            remaining = clock
         if not math.isfinite(remaining) or not 0 <= remaining <= clock:
             raise ValueError('Invalid event clock')
-        score = (play['home_score'], play['away_score'])
         if any(not isinstance(s, int) or s < old for s, old in zip(score, prior_score)):
             raise ValueError('Invalid or corrected score')
-        kind = (play['type_text'] or '').lower()
         delta = [Counter(points=s-old) for s, old in zip(score, prior_score)]
         team = play['team_id']
         if team in teams:
@@ -66,10 +69,15 @@ def replay(plays):
         recent.append(dict(sequence=seq, clock=remaining, home=dict(delta[0]), away=dict(delta[1])))
         recent = recent[-20:]
         table = lambda values: [{k: side[k] for k in COUNTS} for side in values]
-        yield dict(game_id=str(ids[0]), sequence=seq, period=q, seconds_left=remaining,
+        yield dict(game_id=str(ids[0]), sequence=seq, period=q, seconds_left=remaining, adjusted_clock=adjusted_clock, event_kind=kind,
                    score=score, period_score=tuple(s-o for s,o in zip(score,opening)),
                    game_stats=table(game), period_stats=table(quarter), recent_events=recent.copy())
         prior_score, clock, previous_sequence = score, remaining, seq
+
+
+def ordered(rows):
+    return (dict(row, sequence_number=row['game_play_number'])
+            for row in sorted(rows, key=lambda r: r['game_play_number']))
 
 
 def archive(pbp, schedule, output, limit):
@@ -83,7 +91,7 @@ def archive(pbp, schedule, output, limit):
     games, skipped = {}, {}
     for gid,rows in sorted(groups.items())[:limit]:
         try:
-            states = list(replay(sorted(rows,key=lambda r:r['sequence_number'])))
+            states = list(replay(ordered(rows)))
             last = states[-1]
             g = final[gid]
             if last['period'] < 4 or last['seconds_left'] or last['score'] != (g['home_score'],g['away_score']):

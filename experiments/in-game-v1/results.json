@@ -1,0 +1,96 @@
+{
+  "train": [
+    2023,
+    2024
+  ],
+  "validation": 2025,
+  "test": 2026,
+  "coverage": {
+    "2023": {
+      "eligible": 1320,
+      "with_events": 1320,
+      "sampled": 300,
+      "validated": 297,
+      "rejected": {
+        "Invalid or corrected score": 2,
+        "Terminal scoreboard mismatch": 1
+      }
+    },
+    "2024": {
+      "eligible": 1319,
+      "with_events": 1319,
+      "sampled": 300,
+      "validated": 300,
+      "rejected": {}
+    },
+    "2025": {
+      "eligible": 1321,
+      "with_events": 1321,
+      "sampled": 300,
+      "validated": 300,
+      "rejected": {}
+    },
+    "2026": {
+      "eligible": 1322,
+      "with_events": 1321,
+      "sampled": 300,
+      "validated": 300,
+      "rejected": {}
+    }
+  },
+  "metrics": {
+    "game": {
+      "baseline": {
+        "games": 300,
+        "events": 142959,
+        "accuracy": 0.7482583747766189,
+        "log_loss": 0.4770340789597343,
+        "brier": 0.16115960167283638
+      },
+      "selected": {
+        "games": 300,
+        "events": 142959,
+        "accuracy": 0.781191650148576,
+        "log_loss": 0.44478973424349505,
+        "brier": 0.14703828234656094
+      }
+    },
+    "quarter": {
+      "baseline": {
+        "games": 300,
+        "events": 142959,
+        "accuracy": 0.7324697750428034,
+        "log_loss": 0.5840861494407601,
+        "brier": 0.3467142374756345
+      },
+      "selected": {
+        "games": 300,
+        "events": 142959,
+        "accuracy": 0.7421282774158838,
+        "log_loss": 0.5780497580941595,
+        "brier": 0.3418804877628955
+      }
+    }
+  },
+  "inputs": {
+    "2023": {
+      "pbp": "f3fac3a58cf1be8813f1f4332edb7fc8d83936df703892a700095d62f71da886",
+      "prior": "99703fe37996bf1638d0a1eeb0dfca25fff3cbf9701e283f43f4f0adb27458ac"
+    },
+    "2024": {
+      "pbp": "bda57bcb4f8aae57428979ac4a0f766f67c52c770d85b0e7fcf7237a333704b0",
+      "prior": "45a17a7d996aaf878c9d800c863a8de0c5f2d5654dc9ebf6749d18b2512126a7"
+    },
+    "2025": {
+      "pbp": "71d7d02671268f793f13a13d1a8a271cba1241cd9ba28c3a363a3f16ad56acc7",
+      "prior": "43a0d5db9fdd196528db33189c6f54adea23ebebe32a9ac959c0fa603a7ce633"
+    },
+    "2026": {
+      "pbp": "f7051c5c0c5b605419fcc0e0c13dd90df7803f96dab290554c1ef737433a98b2",
+      "prior": "b1b08532bd365e5027c0729be191d7bb7ff86f24e4a1bcd088a3175a83e9d785"
+    }
+  },
+  "schedule_sha256": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+  "code_sha256": "9a11fd388376daa86c895a8bf18ab85ade1f8b5bc25a0029604778714bfc0e13",
+  "test_history": "Retrospective; previously studied season"
+}
