@@ -1,0 +1,15 @@
+{
+  "training_end_years": [2023, 2024],
+  "selection_end_year": 2025,
+  "evaluation_end_year": 2026,
+  "sample_games_per_year": 300,
+  "sample_order": "SHA-256 of game ID; same games across layers",
+  "regularization_C": [0.1, 1.0, 10.0],
+  "selection_metric": "game-weighted log loss",
+  "dynamic_stride_fit": 8,
+  "dynamic_stride_test": 1,
+  "player_minutes_shrinkage": 500,
+  "rotation_previous_team_games": 5,
+  "boundaries": "Explicit end period for Q1-Q3 and tied Q4/OT; excludes terminal game result.",
+  "provenance": "Historical replay; 2025-26 was previously used. No live claims."
+}

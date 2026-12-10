@@ -103,7 +103,8 @@ def replay(plays, starters=None, ratings=None, *, allow_score_corrections=False)
         lineup_known = all(len(active.get(key, ())) == 5 for key in teams)
         lineup_margin = (sum(ratings.get(pid, 0.) for pid in active[teams[0]]) -
                          sum(ratings.get(pid, 0.) for pid in active[teams[1]])) if lineup_known else 0.
-        yield dict(score_correction=correction, lineup_known=lineup_known, lineup_margin=lineup_margin, possession=possession, game_id=str(ids[0]), sequence=seq, period=q, seconds_left=remaining, adjusted_clock=adjusted_clock, event_kind=kind,
+        lineup = tuple(tuple(sorted(active[key])) for key in teams) if lineup_known else None
+        yield dict(on_court=lineup, score_correction=correction, lineup_known=lineup_known, lineup_margin=lineup_margin, possession=possession, game_id=str(ids[0]), sequence=seq, period=q, seconds_left=remaining, adjusted_clock=adjusted_clock, event_kind=kind,
                    score=score, period_score=tuple(s-o for s,o in zip(score,opening)),
                    game_stats=table(game), period_stats=table(quarter), recent_events=recent.copy())
         prior_score, clock, previous_sequence = score, remaining, seq
