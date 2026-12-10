@@ -176,7 +176,7 @@ def verify(out,models,possession):
     return rows
 
 
-def settle(rows, gid, receipt, out):
+def settle(rows, gid, receipt, out, capture_root=None):
     result=finals(receipt)
     game=next((g for g in result['games'] if g['game_id']==gid),None)
     last=next((r for r in reversed(rows) if 'final_score' in r),None)
@@ -208,7 +208,44 @@ def settle(rows, gid, receipt, out):
                        for k,v in p.items()} if y else None
     layer_metrics=score_layers(rows,last,gid)
     record(out,dict(game_id=gid,checked_final=last['final_score'],metrics=metrics,layer_metrics=layer_metrics,
+                    coverage=coverage_audit(capture_root) if capture_root else None,
                     result_receipt_sha256=digest(receipt.read_bytes())))
+
+
+def coverage_audit(root):
+    """Compare verified live snapshots with final event IDs, not inferred arrival times."""
+    snapshots=[]
+    for path in sorted(root.glob('*/observation.json')):
+        row=json.loads(path.read_bytes())
+        snapshots.append((row,path.parent))
+    live=[(row,p) for row,p in snapshots if row['prospective']]
+    post=next(((row,p) for row,p in reversed(snapshots) if 'final_score' in row),None)
+    if not post:
+        raise ValueError('Final snapshot required for coverage audit')
+    final,final_path=post
+    final_plays=json.loads((final_path/'source.json').read_bytes())['plays']
+    final_swaps={str(p['id']):p['period']['number'] for p in final_plays
+                 if p['type']['text'].casefold()=='substitution'}
+    observed=set()
+    for _,p in live:
+        observed.update(str(e['id']) for e in json.loads((p/'source.json').read_bytes())['plays'])
+    missing=sorted(set(final_swaps)-observed)
+    boundaries=sorted({r['layers']['next_period']-1 for r,_ in live
+                       if 'next_period' in r.get('layers',{})})
+    expected=list(range(1,max(map(int,final['period_finals']))))
+    stamps=[parse_time(r['received_at']) for r,_ in snapshots]
+    return dict(verified_snapshots=len(snapshots),live_snapshots=len(live),
+                first_live=live[0][0]['received_at'] if live else None,
+                last_live=live[-1][0]['received_at'] if live else None,
+                final_received_at=final['received_at'],
+                max_successful_poll_gap_seconds=max(((b-a).total_seconds() for a,b in zip(stamps,stamps[1:])),default=0),
+                failed_polls=len(list(root.glob('poll-failure-*.json'))),
+                revised_live_prefixes=sum(bool(r.get('revised_prefix')) for r,_ in live),
+                observed_periods=sorted({r['period'] for r,_ in live}),
+                captured_boundaries=boundaries,missing_boundaries=sorted(set(expected)-set(boundaries)),
+                final_substitutions=len(final_swaps),substitutions_seen_live=len(set(final_swaps)&observed),
+                substitutions_missing_live=[dict(id=k,period=final_swaps[k]) for k in missing],
+                confirmed_live_lineup_snapshots=sum(r.get('layers',{}).get('lineup')=='confirmed' for r,_ in live))
 
 
 def score_layers(rows, final, gid):
@@ -281,7 +318,7 @@ if __name__=='__main__':
     if not re.fullmatch(r'[0-9]+',a.game) or not 0<a.pregame_home<1 or a.polls<1 or a.interval<15:
         p.error('Invalid game, probability or polling cadence')
     if a.settle:
-        settle(verify(a.out,a.models,a.possession),a.game,*a.settle)
+        settle(verify(a.out,a.models,a.possession),a.game,*a.settle,capture_root=a.out)
     elif a.verify:
         print(f'Verified {len(verify(a.out,a.models,a.possession))} snapshots')
     else:
