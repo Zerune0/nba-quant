@@ -1,0 +1,152 @@
+"""Freeze as-of player context and apply the exported three-layer models to live prefixes."""
+import argparse
+import json
+from collections import Counter, defaultdict, deque
+from pathlib import Path
+
+import numpy as np
+from scipy.special import expit, logit, softmax
+
+from nba_event_models import features
+from nba_event_predict import predict
+from nba_event_replay import COUNTS, replay
+from nba_games import parse_time
+from nba_three_layer import accumulate, box_rows, build, player_features, rating
+from study_sources import digest, record
+
+
+def freeze(history, context, current, pregame, archive, out):
+    frozen=json.loads(pregame.read_bytes())
+    side=(frozen['home'],frozen['away'])
+    cutoff=frozen['history_through']
+    schedule=current/'schedule/games.json'
+    manifest=current/'players/manifest.json'
+    for p in (schedule,manifest):
+        if digest(p.read_bytes())!=frozen['sources'][str(p.relative_to(current))]:
+            raise ValueError('Current archive differs from frozen pregame source')
+    current_doc=json.loads(schedule.read_bytes())
+    boxes_doc=json.loads(manifest.read_bytes())
+    if cutoff>=frozen['date'] or any(parse_time(t)>parse_time(frozen['issued_at']) for t in
+         [current_doc['completed_at_utc'],boxes_doc['fetched_at'],*(f['updated_at'] for f in boxes_doc['files'])]):
+        raise ValueError('Current player archive exceeds pregame cutoff')
+    box=boxes_doc['files'][0]
+    box_path=current/'players'/box['name']
+    if digest(box_path.read_bytes())!=box['sha256']:
+        raise ValueError('Current player box hash differs')
+    state={}
+    _,_,historical=build(history/'schedule/games.json',context,history/'players',archive,live_state=state)
+    totals=state['totals']
+    season=defaultdict(lambda:np.zeros(3))
+    rotations=defaultdict(lambda:deque(maxlen=5))
+    rows=box_rows(box_path)
+    games=sorted((g for g in current_doc['games'] if g['status']=='final' and g['date']<=cutoff),
+                 key=lambda g:(g['date'],g['game_id']))
+    for game in games:
+        minutes=defaultdict(dict)
+        for line in rows[game['game_id']]:
+            accumulate(totals,line)
+            accumulate(season,line)
+            pid,team,mins,*_=line
+            minutes[team][pid]=mins
+        for team in (game['home'],game['away']):
+            rotations[team].append(minutes[team])
+    models={p.stem:json.loads(p.read_bytes()) for p in
+            sorted((Path(__file__).resolve().parent/'experiments/three-layer').glob('*-model.json'))}
+    if len(models)!=12:
+        raise ValueError('Three-layer weight archive incomplete')
+    period={}
+    for q in range(2,16):
+        h,a=(state['period_history'][team,q] for team in side)
+        period[str(q)]=float(h[0]/(10+h[1])-a[0]/(10+a[1]))
+    record(out,dict(pregame_sha256=digest(pregame.read_bytes()),cutoff=cutoff,game_id=frozen['game_id'],
+        projected=player_features(side,totals,season,rotations).tolist(),
+        ratings={str(pid):np.r_[rating(pid,totals),rating(pid,season)].tolist() for pid in sorted(totals)},
+        period=period,models=models,historical_hashes=historical,current_box_sha256=box['sha256'],
+        historical_period_context='Validated sampled games ending 2026; no 2027 team-period results used'))
+
+
+def starters(data):
+    sides={}
+    for group in data.get('boxscore',{}).get('players',[]):
+        team=str(group['team']['id'])
+        players={str(p['athlete']['id']) for stat in group['statistics'] for p in stat['athletes'] if p.get('starter')}
+        if len(players)==5:
+            sides[team]=players
+    if len(sides)!=2 or len(set.union(*sides.values()))!=10:
+        return {}
+    return sides
+
+
+def distribution(model, x):
+    z=np.asarray(model['coef']) @ ((np.asarray(x)-model['mean'])/model['scale'])+model['intercept']
+    if model['classes']==[0,1]:
+        p=float(expit(z[0]))
+        return {'away':1-p,'home':p}
+    if model['classes']!=[0,1,2]:
+        raise ValueError('Unexpected model label order')
+    return dict(zip(('away','tie','home'),softmax(z).tolist(),strict=True))
+
+
+def forecast(raw, source, model_context, prior, old_models):
+    # Rebuild solely from this receipt's payload. Later replies cannot repair earlier forecasts.
+    data=json.loads(raw)
+    enriched=[]
+    for state,event in zip(source,data.get('plays',[]),strict=True):
+        ids=[str(p['athlete']['id']) for p in event.get('participants',[]) if p.get('athlete',{}).get('id')]
+        enriched.append(dict(state,athlete_id_1=ids[0] if ids else None,athlete_id_2=ids[1] if len(ids)>1 else None))
+    states=list(replay(enriched,starters(data),allow_score_corrections=True,recover_lineups=True))
+    s=states[-1]
+    q,t=s['period'],s['seconds_left']
+    known=s['on_court']
+    result=dict(lineup='confirmed' if known else 'unknown',prediction={})
+    weights=model_context['models']
+    if known:
+        result['on_court']=known
+    if t:
+        stage='dynamic'
+        team=[prior,q,t/720]
+        period=features(s,prior,5,.5,True)+[s['score'][0]-s['score'][1]]
+        if known:
+            h,a=(sum((np.asarray(model_context['ratings'].get(pid,[0.]*4)) for pid in side),start=np.zeros(4))/5
+                 for side in known)
+            player=(h-a).tolist()
+        else:
+            player=None
+        targets=('game','current_period')
+    else:
+        ends={}
+        for row in states:
+            if not row['seconds_left'] and row['event_kind']=='end period':
+                ends.setdefault(row['period'],row)
+        if q not in ends or any(i not in ends for i in range(1,q+1)) or (q>=4 and s['score'][0]!=s['score'][1]):
+            return result
+        stage='boundary'
+        team=[prior,q,max(0,4-q)]
+        margins=[ends[i]['period_score'][0]-ends[i]['period_score'][1] for i in range(1,q+1)]
+        period=features(s,prior,5,.5,False)+[model_context['period'].get(str(q+1),0.),*((margins+[0]*4)[:4])]
+        player=model_context['projected']
+        result['next_period']=q+1
+        result['rotation']='prior-game estimate'
+        targets=('game','next_period')
+    result['stage']=stage
+    for target in targets:
+        family=result['prediction'][target]={}
+        for layer,vector in [('team',team),('period',team+period),('player',team+period+player if player is not None else None)]:
+            if vector is not None:
+                family[layer]=distribution(weights[f'{stage}-{target}-{layer}-model'],vector)
+        old_target='game' if target=='game' else 'quarter'
+        old_state=s
+        if target=='next_period':
+            # Ask the old current-period model at a hypothetical zero-to-zero opening.
+            old_state=dict(s,period=q+1,seconds_left=720 if q<4 else 300,period_score=(0,0),
+                period_stats=[dict.fromkeys(COUNTS,0) for _ in range(2)],recent_events=[],possession=0)
+        family['old']=predict(old_models[old_target,'selected'],old_state,prior,old_target=='quarter')
+    return result
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__)
+    for k in ('history','context','current','pregame','archive','out'):
+        p.add_argument(k,type=Path)
+    a=p.parse_args()
+    freeze(a.history,a.context,a.current,a.pregame,a.archive,a.out)

@@ -77,7 +77,7 @@ def game_rows(path, eligible):
     return result
 
 
-def build(schedule,context,players,pregame):
+def build(schedule,context,players,pregame,*, live_state=None):
     schedule_games=json.loads(schedule.read_bytes())['games']
     totals=defaultdict(lambda:np.zeros(3))
     past_games={g['game_id'] for g in schedule_games if g['season']==2022 and g['status']=='final'}
@@ -171,6 +171,8 @@ def build(schedule,context,players,pregame):
         audit[year]=dict(counts=n,boundary=len(boundaries),dynamic=len(dynamic),
                          dynamic_games=len({r[0] for r in dynamic}))
         hashes[year]={k:digest(v.read_bytes()) for k,v in dict(pbp=pbp,roster=roster,box=box,pregame=pre).items()}
+    if live_state is not None:
+        live_state.update(totals=totals,period_history=period_history)
     return corpus,audit,hashes
 
 

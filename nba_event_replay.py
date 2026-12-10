@@ -27,7 +27,7 @@ def possession_after(kind, side, shooting, scoring):
     return 0
 
 
-def replay(plays, starters=None, ratings=None, *, allow_score_corrections=False):
+def replay(plays, starters=None, ratings=None, *, allow_score_corrections=False, recover_lineups=False):
     """Yield prefix-only states, retaining scoring actions at the same clock in source order."""
     active = {team: set(players) for team, players in (starters or {}).items()}
     ratings = ratings or {}
@@ -49,6 +49,8 @@ def replay(plays, starters=None, ratings=None, *, allow_score_corrections=False)
         if q != period:
             if period:
                 active.clear()  # A fresh period can begin with unannounced lineup changes.
+                if recover_lineups:
+                    active.update((team,set()) for team in teams)
             if q != period + 1 or (period and clock != 0):
                 raise ValueError('Missing period or period boundary')
             opening = prior_score
@@ -91,7 +93,16 @@ def replay(plays, starters=None, ratings=None, *, allow_score_corrections=False)
         table = lambda values: [{k: side[k] for k in COUNTS} for side in values]
         side = (1 if team == teams[0] else -1) if team in teams else None
         possession = possession_after(kind, side, play['shooting_play'], play['scoring_play'])
-        if active and kind == 'substitution':
+        if recover_lineups and kind == 'substitution' and team in teams:
+            lineup = active.setdefault(team,set())
+            enter,leave=play.get('athlete_id_1'),play.get('athlete_id_2')
+            if not enter or not leave or enter==leave or enter in lineup or (
+                    len(lineup)==5 and leave not in lineup):
+                lineup.clear()
+            else:
+                lineup.discard(leave)
+                lineup.add(enter)
+        elif active and kind == 'substitution':
             lineup = active.get(team, set())
             enter, leave = play.get('athlete_id_1'), play.get('athlete_id_2')
             if enter is None or leave not in lineup or enter in lineup or any(

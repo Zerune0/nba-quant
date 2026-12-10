@@ -26,3 +26,21 @@ class ThreeLayerTests(unittest.TestCase):
         self.assertEqual(team.tolist(),player[:,:1].tolist())
         self.assertEqual(y.tolist(),p_y.tolist())
         self.assertEqual(ids.tolist(),p_ids.tolist())
+
+    def test_live_lineup_can_recover_from_confirmed_substitutions_after_break(self):
+        from nba_event_replay import replay
+        def make(n,quarter,clock,team=1,enter=None,leave=None):
+            return dict(game_id='g',sequence_number=n,period_number=quarter,
+                clock_display_value=clock,home_team_id=1,away_team_id=2,
+                home_score=0,away_score=0,team_id=team,
+                type_text='Substitution' if enter else 'Timeout',shooting_play=False,
+                scoring_play=False,athlete_id_1=enter,athlete_id_2=leave)
+        events=[make(1,1,'0:00'),make(2,2,'12:00')]
+        for i in range(10):
+            events.append(make(i+3,2,'11:00',1+i//5,100+i,200+i))
+        first={1:{1,2,3,4,5},2:{6,7,8,9,10}}
+        states=list(replay(events,first,recover_lineups=True))
+        self.assertIsNone(states[1]['on_court'])
+        self.assertIsNone(states[-2]['on_court'])
+        self.assertEqual(states[-1]['on_court'],(tuple(range(100,105)),tuple(range(105,110))))
+        self.assertEqual(states[:-1],list(replay(events[:-1],first,recover_lineups=True)))

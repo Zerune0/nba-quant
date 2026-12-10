@@ -103,6 +103,16 @@ def evaluate_snapshot(directory, models, possession):
                 continue
             result['predictions'][kind]={family:predict(pinned[kind,family],last,prior,kind=='quarter')
                                          for family in FAMILIES}
+    if receipt.get('layer_context_sha256'):
+        from nba_three_layer_live import forecast
+        encoded=(directory/'layer-context.json').read_bytes()
+        context=json.loads(encoded)
+        if (digest(encoded)!=receipt['layer_context_sha256']
+                or context['pregame_sha256']!=receipt['pregame_sha256']
+                or context['game_id']!=receipt['game_id']):
+            raise ValueError('Three-layer context changed')
+        if prospect:
+            result['layers']=forecast(raw,source,context,prior,pinned)
     if final is not None and status.get('completed'):
         result['final_score']=final
         result['period_finals']={s['period']:s['period_score'] for s in states if not s['seconds_left']}
@@ -116,6 +126,8 @@ def capture(gid, out, models, possession, prior, pregame_path=None):
     locked=json.loads(prior_bytes) if prior_bytes else None
     if locked and (str(locked['game_id'])!=gid or not 0<float(locked['logistic'])<1):
         raise ValueError('Invalid frozen pregame forecast')
+    context_path=pregame_path.with_name('three-layer-context.json') if pregame_path else None
+    context_bytes=context_path.read_bytes() if context_path and context_path.exists() else None
     started=datetime.now(timezone.utc)
     raw=read_public(URL+gid,limit=12_000_000)
     observed=datetime.now(timezone.utc)
@@ -127,7 +139,10 @@ def capture(gid, out, models, possession, prior, pregame_path=None):
         raise ValueError('Pregame forecast does not precede the matching game')
     record(dest/'receipt.json',dict(game_id=gid,requested_at=started.isoformat(),received_at=observed.isoformat(),
         url=URL+gid,pregame_home=float(locked['logistic']) if locked else prior,
-        pregame_sha256=digest(prior_bytes) if locked else None,source_sha256=digest(raw),model_sha256=fingerprint))
+        pregame_sha256=digest(prior_bytes) if locked else None,source_sha256=digest(raw),model_sha256=fingerprint,
+        layer_context_sha256=digest(context_bytes) if context_bytes else None))
+    if context_bytes:
+        save(dest/'layer-context.json',context_bytes)
     if locked:
         save(dest/'pregame.json',prior_bytes)
     try:
@@ -191,8 +206,44 @@ def settle(rows, gid, receipt, out):
                 p[family].append([row['predictions'][kind][family][label] for label in labels])
         metrics[kind]={k:score(np.asarray(y),np.asarray(v),np.repeat(gid,len(y)))
                        for k,v in p.items()} if y else None
-    record(out,dict(game_id=gid,checked_final=last['final_score'],metrics=metrics,
+    layer_metrics=score_layers(rows,last,gid)
+    record(out,dict(game_id=gid,checked_final=last['final_score'],metrics=metrics,layer_metrics=layer_metrics,
                     result_receipt_sha256=digest(receipt.read_bytes())))
+
+
+def score_layers(rows, final, gid):
+    cohorts={}
+    seen=set()
+    for row in rows:
+        layers=row.get('layers',{})
+        for target, models in layers.get('prediction',{}).items():
+            stage=layers['stage']
+            q=layers.get('next_period',row['period'])
+            stamp=(stage,target,row['event_sha256'])
+            if stamp in seen:
+                continue
+            seen.add(stamp)
+            if target=='game':
+                h,a=final['final_score']
+                outcome=int(h>a)
+                labels=('away','home')
+            else:
+                h,a=final['period_finals'][str(q)]
+                outcome=int(h>a)+int(h>=a)
+                labels=('away','tie','home')
+            key=f'{stage}-{target}'
+            cohorts.setdefault(key,[]).append((outcome,labels,models))
+    report={}
+    for key,items in cohorts.items():
+        for matched, required in [('all',('old','team','period')),('all_layers',('old','team','period','player'))]:
+            common=[(y,labels,models) for y,labels,models in items if all(k in models for k in required)]
+            if not common:
+                continue
+            report.setdefault(key,{})[matched]={
+                k:score(np.asarray([y for y,_,_ in common]),
+                        np.asarray([[m[k][label] for label in labels] for _,labels,m in common]),
+                        np.repeat(gid,len(common))) for k in required}
+    return report
 
 
 def poll(gid, out, models, possession, prior, pregame, polls, interval):
