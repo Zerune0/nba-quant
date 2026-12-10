@@ -1,0 +1,802 @@
+{
+  "protocol_sha256": "72d475959b0012da79e12425aa34d92fb4655a9586f815f6b519718512a98b6d",
+  "catalog_sha256": "8bbd12cb56c59cbab97704725b4f54b0392c1c469123c3be977e8eb7ccbb61a4",
+  "training_schedule_sha256": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+  "training_games": 23124,
+  "fixed_home": 0.5783169001902785,
+  "metrics": {
+    "lightgbm": {
+      "n": 38,
+      "hits": 22,
+      "accuracy": 0.5789473684210527,
+      "brier": 0.24648615139453506,
+      "log_loss": 0.6884537091867052,
+      "ece": 0.20942485482761433
+    },
+    "logistic": {
+      "n": 38,
+      "hits": 19,
+      "accuracy": 0.5,
+      "brier": 0.2514411601608514,
+      "log_loss": 0.6971847228953831,
+      "ece": 0.2323012694719174
+    },
+    "elo": {
+      "n": 38,
+      "hits": 20,
+      "accuracy": 0.5263157894736842,
+      "brier": 0.2704036993728544,
+      "log_loss": 0.7480533011888904,
+      "ece": 0.19897596648537674
+    },
+    "fixed_home": {
+      "n": 38,
+      "hits": 19,
+      "accuracy": 0.5,
+      "brier": 0.25613353685541407,
+      "log_loss": 0.7055672428484092,
+      "ece": 0.07831690019027848
+    }
+  },
+  "calibration": {
+    "lightgbm": {
+      "0.5-0.6": {
+        "n": 14,
+        "hits": 7,
+        "accuracy": 0.5,
+        "mean_confidence": 0.5408105374396541,
+        "optimism": 0.040810537439654127,
+        "accuracy_wilson_95": [
+          0.2679886791947528,
+          0.7320113208052472
+        ]
+      },
+      "0.6-0.7": {
+        "n": 8,
+        "hits": 5,
+        "accuracy": 0.625,
+        "mean_confidence": 0.6593431742781882,
+        "optimism": 0.03434317427818823,
+        "accuracy_wilson_95": [
+          0.30573785458380187,
+          0.863158240538479
+        ]
+      },
+      "0.7-0.8": {
+        "n": 8,
+        "hits": 4,
+        "accuracy": 0.5,
+        "mean_confidence": 0.7327479446744088,
+        "optimism": 0.23274794467440885,
+        "accuracy_wilson_95": [
+          0.21521252682444186,
+          0.7847874731755582
+        ]
+      },
+      "0.8-1.0": {
+        "n": 8,
+        "hits": 6,
+        "accuracy": 0.75,
+        "mean_confidence": 0.8364952585162514,
+        "optimism": 0.0864952585162514,
+        "accuracy_wilson_95": [
+          0.40926987910258916,
+          0.9285223111419724
+        ]
+      },
+      "high": {
+        "n": 16,
+        "hits": 10,
+        "accuracy": 0.625,
+        "mean_confidence": 0.7846216015953301,
+        "optimism": 0.15962160159533012,
+        "accuracy_wilson_95": [
+          0.3864064709793481,
+          0.815190174452472
+        ]
+      }
+    },
+    "logistic": {
+      "0.5-0.6": {
+        "n": 13,
+        "hits": 3,
+        "accuracy": 0.23076923076923078,
+        "mean_confidence": 0.5479424508407194,
+        "optimism": 0.31717322007148857,
+        "accuracy_wilson_95": [
+          0.08179379092465713,
+          0.5025687399512693
+        ]
+      },
+      "0.6-0.7": {
+        "n": 9,
+        "hits": 6,
+        "accuracy": 0.6666666666666666,
+        "mean_confidence": 0.6530929193431039,
+        "optimism": -0.013573747323562757,
+        "accuracy_wilson_95": [
+          0.35419734749908977,
+          0.879418401317257
+        ]
+      },
+      "0.7-0.8": {
+        "n": 10,
+        "hits": 5,
+        "accuracy": 0.5,
+        "mean_confidence": 0.747826319667734,
+        "optimism": 0.24782631966773405,
+        "accuracy_wilson_95": [
+          0.23658959361548731,
+          0.7634104063845126
+        ]
+      },
+      "0.8-1.0": {
+        "n": 6,
+        "hits": 5,
+        "accuracy": 0.8333333333333334,
+        "mean_confidence": 0.8486780965137646,
+        "optimism": 0.015344763180431209,
+        "accuracy_wilson_95": [
+          0.43649056343635395,
+          0.9699474141282697
+        ]
+      },
+      "high": {
+        "n": 16,
+        "hits": 10,
+        "accuracy": 0.625,
+        "mean_confidence": 0.7856457359849955,
+        "optimism": 0.16064573598499554,
+        "accuracy_wilson_95": [
+          0.3864064709793481,
+          0.815190174452472
+        ]
+      }
+    },
+    "elo": {
+      "0.5-0.6": {
+        "n": 9,
+        "hits": 4,
+        "accuracy": 0.4444444444444444,
+        "mean_confidence": 0.557780073351773,
+        "optimism": 0.11333562890732862,
+        "accuracy_wilson_95": [
+          0.188775429471914,
+          0.7333526542559703
+        ]
+      },
+      "0.6-0.7": {
+        "n": 9,
+        "hits": 3,
+        "accuracy": 0.3333333333333333,
+        "mean_confidence": 0.63982629473984,
+        "optimism": 0.30649296140650667,
+        "accuracy_wilson_95": [
+          0.12058159868274293,
+          0.6458026525009102
+        ]
+      },
+      "0.7-0.8": {
+        "n": 11,
+        "hits": 7,
+        "accuracy": 0.6363636363636364,
+        "mean_confidence": 0.7505657533360378,
+        "optimism": 0.11420211697240146,
+        "accuracy_wilson_95": [
+          0.35379677689163724,
+          0.8483377638586862
+        ]
+      },
+      "0.8-1.0": {
+        "n": 9,
+        "hits": 6,
+        "accuracy": 0.6666666666666666,
+        "mean_confidence": 0.8589366541982885,
+        "optimism": 0.19226998753162183,
+        "accuracy_wilson_95": [
+          0.35419734749908977,
+          0.879418401317257
+        ]
+      },
+      "high": {
+        "n": 20,
+        "hits": 13,
+        "accuracy": 0.65,
+        "mean_confidence": 0.7993326587240506,
+        "optimism": 0.14933265872405055,
+        "accuracy_wilson_95": [
+          0.43285051021946463,
+          0.8188104521320554
+        ]
+      }
+    },
+    "fixed_home": {
+      "0.5-0.6": {
+        "n": 38,
+        "hits": 19,
+        "accuracy": 0.5,
+        "mean_confidence": 0.5783169001902785,
+        "optimism": 0.07831690019027848,
+        "accuracy_wilson_95": [
+          0.3484967553286069,
+          0.6515032446713931
+        ]
+      },
+      "0.6-0.7": {
+        "n": 0
+      },
+      "0.7-0.8": {
+        "n": 0
+      },
+      "0.8-1.0": {
+        "n": 0
+      },
+      "high": {
+        "n": 0
+      }
+    }
+  },
+  "matched_high_confidence_scores": {
+    "lightgbm": {
+      "lightgbm": {
+        "n": 16,
+        "hits": 10,
+        "accuracy": 0.625,
+        "brier": 0.2448772843190678,
+        "log_loss": 0.6879373136059176,
+        "ece": 0.1895337549579696
+      },
+      "logistic": {
+        "n": 16,
+        "hits": 10,
+        "accuracy": 0.625,
+        "brier": 0.2409072791907944,
+        "log_loss": 0.6765981228523261,
+        "ece": 0.1583666164773949
+      },
+      "elo": {
+        "n": 16,
+        "hits": 10,
+        "accuracy": 0.625,
+        "brier": 0.26972865902694343,
+        "log_loss": 0.7658919746271627,
+        "ece": 0.1904395883734249
+      },
+      "fixed_home": {
+        "n": 16,
+        "hits": 9,
+        "accuracy": 0.5625,
+        "brier": 0.24634392433162927,
+        "log_loss": 0.685825498783554,
+        "ece": 0.01581690019027847
+      }
+    },
+    "logistic": {
+      "lightgbm": {
+        "n": 16,
+        "hits": 10,
+        "accuracy": 0.625,
+        "brier": 0.24159417753825238,
+        "log_loss": 0.679884153442036,
+        "ece": 0.18723528007811369
+      },
+      "logistic": {
+        "n": 16,
+        "hits": 10,
+        "accuracy": 0.625,
+        "brier": 0.2440740343619738,
+        "log_loss": 0.6840729862184186,
+        "ece": 0.16064573598499549
+      },
+      "elo": {
+        "n": 16,
+        "hits": 10,
+        "accuracy": 0.625,
+        "brier": 0.2686637856348769,
+        "log_loss": 0.763224259325935,
+        "ece": 0.1897046503408537
+      },
+      "fixed_home": {
+        "n": 16,
+        "hits": 9,
+        "accuracy": 0.5625,
+        "brier": 0.24634392433162927,
+        "log_loss": 0.685825498783554,
+        "ece": 0.01581690019027847
+      }
+    },
+    "elo": {
+      "lightgbm": {
+        "n": 20,
+        "hits": 13,
+        "accuracy": 0.65,
+        "brier": 0.24011510779112713,
+        "log_loss": 0.6776255322969864,
+        "ece": 0.17579814877122335
+      },
+      "logistic": {
+        "n": 20,
+        "hits": 13,
+        "accuracy": 0.65,
+        "brier": 0.23641217157904038,
+        "log_loss": 0.6679078007091679,
+        "ece": 0.1468136468618871
+      },
+      "elo": {
+        "n": 20,
+        "hits": 13,
+        "accuracy": 0.65,
+        "brier": 0.2518689278397981,
+        "log_loss": 0.721346284461243,
+        "ece": 0.14933265872405058
+      },
+      "fixed_home": {
+        "n": 20,
+        "hits": 12,
+        "accuracy": 0.6,
+        "brier": 0.2404701568173584,
+        "log_loss": 0.673980452344641,
+        "ece": 0.021683099809721516
+      }
+    },
+    "fixed_home": {}
+  },
+  "rows": [
+    {
+      "game_id": "401910051",
+      "result": 0,
+      "lightgbm": 0.5112975963367888,
+      "logistic": 0.43544621933239414,
+      "lightgbm_platt": 0.47522039761784085,
+      "date": "2026-11-29",
+      "elo": 0.4406106832986486,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-27",
+      "schedule_sha256": "6962ba39f6e92ddd0fb7920279a6c0eda7c5ef88a08a63deb0ed530af8dadef8"
+    },
+    {
+      "game_id": "401910052",
+      "result": 1,
+      "lightgbm": 0.6928437275029261,
+      "logistic": 0.6960718476445553,
+      "lightgbm_platt": 0.6704354540172132,
+      "date": "2026-11-29",
+      "elo": 0.7364950016188372,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-27",
+      "schedule_sha256": "6962ba39f6e92ddd0fb7920279a6c0eda7c5ef88a08a63deb0ed530af8dadef8"
+    },
+    {
+      "game_id": "401910053",
+      "result": 1,
+      "lightgbm": 0.38413525766041173,
+      "logistic": 0.3274182289383664,
+      "lightgbm_platt": 0.3443192374523735,
+      "date": "2026-11-29",
+      "elo": 0.34579510917291706,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-27",
+      "schedule_sha256": "6962ba39f6e92ddd0fb7920279a6c0eda7c5ef88a08a63deb0ed530af8dadef8"
+    },
+    {
+      "game_id": "401910054",
+      "result": 0,
+      "lightgbm": 0.5398570740347983,
+      "logistic": 0.5391225119608024,
+      "lightgbm_platt": 0.5053746770574107,
+      "date": "2026-11-29",
+      "elo": 0.6253049124998037,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-27",
+      "schedule_sha256": "6962ba39f6e92ddd0fb7920279a6c0eda7c5ef88a08a63deb0ed530af8dadef8"
+    },
+    {
+      "game_id": "401910056",
+      "result": 0,
+      "lightgbm": 0.7325802423822289,
+      "logistic": 0.6764991895372278,
+      "lightgbm_platt": 0.7139930291901948,
+      "date": "2026-11-29",
+      "elo": 0.7303442515407167,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-27",
+      "schedule_sha256": "6962ba39f6e92ddd0fb7920279a6c0eda7c5ef88a08a63deb0ed530af8dadef8"
+    },
+    {
+      "game_id": "401910057",
+      "result": 1,
+      "lightgbm": 0.5050956414788347,
+      "logistic": 0.4210305743702431,
+      "lightgbm_platt": 0.4687054111241891,
+      "date": "2026-11-29",
+      "elo": 0.469076548304107,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-27",
+      "schedule_sha256": "6962ba39f6e92ddd0fb7920279a6c0eda7c5ef88a08a63deb0ed530af8dadef8"
+    },
+    {
+      "game_id": "401910058",
+      "result": 1,
+      "lightgbm": 0.8603476604834358,
+      "logistic": 0.8601605297093954,
+      "lightgbm_platt": 0.8542892126096119,
+      "date": "2026-11-29",
+      "elo": 0.8663202203500336,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-27",
+      "schedule_sha256": "6962ba39f6e92ddd0fb7920279a6c0eda7c5ef88a08a63deb0ed530af8dadef8"
+    },
+    {
+      "game_id": "401910059",
+      "result": 1,
+      "lightgbm": 0.6592600776289929,
+      "logistic": 0.61779645370198,
+      "lightgbm_platt": 0.6337865145260987,
+      "date": "2026-11-29",
+      "elo": 0.7030867172364087,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-27",
+      "schedule_sha256": "6962ba39f6e92ddd0fb7920279a6c0eda7c5ef88a08a63deb0ed530af8dadef8"
+    },
+    {
+      "game_id": "401910060",
+      "result": 0,
+      "lightgbm": 0.18864461121165946,
+      "logistic": 0.21171769181108818,
+      "lightgbm_platt": 0.15660449193018916,
+      "date": "2026-11-29",
+      "elo": 0.26674586400536826,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-27",
+      "schedule_sha256": "6962ba39f6e92ddd0fb7920279a6c0eda7c5ef88a08a63deb0ed530af8dadef8"
+    },
+    {
+      "game_id": "401910061",
+      "result": 1,
+      "lightgbm": 0.7319614979801092,
+      "logistic": 0.715972111683172,
+      "lightgbm_platt": 0.7133135754115928,
+      "date": "2026-11-30",
+      "elo": 0.7525122277390143,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-28",
+      "schedule_sha256": "ebf3441f8f42e6c4c97cea686a978751ba59a8eeafb57c132566bc970cd60955"
+    },
+    {
+      "game_id": "401910063",
+      "result": 0,
+      "lightgbm": 0.23929722690111582,
+      "logistic": 0.2530129679476041,
+      "lightgbm_platt": 0.20339115817764575,
+      "date": "2026-11-30",
+      "elo": 0.2663265434894319,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-28",
+      "schedule_sha256": "ebf3441f8f42e6c4c97cea686a978751ba59a8eeafb57c132566bc970cd60955"
+    },
+    {
+      "game_id": "401910062",
+      "result": 1,
+      "lightgbm": 0.6568242290903026,
+      "logistic": 0.601730310712001,
+      "lightgbm_platt": 0.6311355881433407,
+      "date": "2026-11-30",
+      "elo": 0.6661657880201821,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-29",
+      "schedule_sha256": "7d716cde7997c3f775a62fb5c78ec9f691f2f2178f8f6c9841141268224b4c1a"
+    },
+    {
+      "game_id": "401910064",
+      "result": 1,
+      "lightgbm": 0.6741748935502474,
+      "logistic": 0.6361966861879895,
+      "lightgbm_platt": 0.6500406060105862,
+      "date": "2026-11-30",
+      "elo": 0.6093477611583948,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-29",
+      "schedule_sha256": "7d716cde7997c3f775a62fb5c78ec9f691f2f2178f8f6c9841141268224b4c1a"
+    },
+    {
+      "game_id": "401910065",
+      "result": 0,
+      "lightgbm": 0.46057666714099316,
+      "logistic": 0.5273473692298684,
+      "lightgbm_platt": 0.42231132184324655,
+      "date": "2026-11-30",
+      "elo": 0.4883008879666385,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-29",
+      "schedule_sha256": "7d716cde7997c3f775a62fb5c78ec9f691f2f2178f8f6c9841141268224b4c1a"
+    },
+    {
+      "game_id": "401910066",
+      "result": 1,
+      "lightgbm": 0.1703056539901692,
+      "logistic": 0.2017268333085857,
+      "lightgbm_platt": 0.14003471081600222,
+      "date": "2026-11-30",
+      "elo": 0.21084137526749896,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-29",
+      "schedule_sha256": "7d716cde7997c3f775a62fb5c78ec9f691f2f2178f8f6c9841141268224b4c1a"
+    },
+    {
+      "game_id": "401910067",
+      "result": 0,
+      "lightgbm": 0.4590003211972642,
+      "logistic": 0.5003308689784601,
+      "lightgbm_platt": 0.4206810276495773,
+      "date": "2026-11-30",
+      "elo": 0.5679966717006644,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-29",
+      "schedule_sha256": "7d716cde7997c3f775a62fb5c78ec9f691f2f2178f8f6c9841141268224b4c1a"
+    },
+    {
+      "game_id": "401910068",
+      "result": 0,
+      "lightgbm": 0.7367723075480733,
+      "logistic": 0.7631146020588107,
+      "lightgbm_platt": 0.7185971954241764,
+      "date": "2026-12-01",
+      "elo": 0.8213252615014383,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-29",
+      "schedule_sha256": "7d716cde7997c3f775a62fb5c78ec9f691f2f2178f8f6c9841141268224b4c1a"
+    },
+    {
+      "game_id": "401910069",
+      "result": 1,
+      "lightgbm": 0.5644855533394993,
+      "logistic": 0.6436913476384227,
+      "lightgbm_platt": 0.5315702499283564,
+      "date": "2026-12-01",
+      "elo": 0.7814527986313893,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-29",
+      "schedule_sha256": "7d716cde7997c3f775a62fb5c78ec9f691f2f2178f8f6c9841141268224b4c1a"
+    },
+    {
+      "game_id": "401910070",
+      "result": 1,
+      "lightgbm": 0.5690076012950703,
+      "logistic": 0.5977850360152923,
+      "lightgbm_platt": 0.5363982764100115,
+      "date": "2026-12-01",
+      "elo": 0.5977840394691258,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-29",
+      "schedule_sha256": "7d716cde7997c3f775a62fb5c78ec9f691f2f2178f8f6c9841141268224b4c1a"
+    },
+    {
+      "game_id": "401910071",
+      "result": 1,
+      "lightgbm": 0.32230487881399417,
+      "logistic": 0.36457978943478925,
+      "lightgbm_platt": 0.28296924920295535,
+      "date": "2026-12-01",
+      "elo": 0.3295607076541705,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-29",
+      "schedule_sha256": "7d716cde7997c3f775a62fb5c78ec9f691f2f2178f8f6c9841141268224b4c1a"
+    },
+    {
+      "game_id": "401910073",
+      "result": 0,
+      "lightgbm": 0.6958046443045339,
+      "logistic": 0.7129651016588372,
+      "lightgbm_platt": 0.6736747086330865,
+      "date": "2026-12-01",
+      "elo": 0.7185852430195779,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-29",
+      "schedule_sha256": "7d716cde7997c3f775a62fb5c78ec9f691f2f2178f8f6c9841141268224b4c1a"
+    },
+    {
+      "game_id": "401910074",
+      "result": 0,
+      "lightgbm": 0.5632515200215424,
+      "logistic": 0.5651735282392659,
+      "lightgbm_platt": 0.5302536766857935,
+      "date": "2026-12-01",
+      "elo": 0.6348984534226108,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-29",
+      "schedule_sha256": "7d716cde7997c3f775a62fb5c78ec9f691f2f2178f8f6c9841141268224b4c1a"
+    },
+    {
+      "game_id": "401910075",
+      "result": 0,
+      "lightgbm": 0.7071229967705016,
+      "logistic": 0.7359777677011352,
+      "lightgbm_platt": 0.6860674558336415,
+      "date": "2026-12-01",
+      "elo": 0.8363315840816876,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-29",
+      "schedule_sha256": "7d716cde7997c3f775a62fb5c78ec9f691f2f2178f8f6c9841141268224b4c1a"
+    },
+    {
+      "game_id": "401910072",
+      "result": 1,
+      "lightgbm": 0.7111398069222697,
+      "logistic": 0.733295174067241,
+      "lightgbm_platt": 0.6904692811684368,
+      "date": "2026-12-01",
+      "elo": 0.7972337085680743,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-11-30",
+      "schedule_sha256": "f0d3e1f4c82ced6204ac367b1ddef0892d2bd84fec56b10bc8539e27d0262294"
+    },
+    {
+      "game_id": "401910086",
+      "result": 1,
+      "lightgbm": 0.8615496812666807,
+      "logistic": 0.8611558864015323,
+      "lightgbm_platt": 0.8556010093266323,
+      "date": "2026-12-03",
+      "elo": 0.877350397017127,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-02",
+      "schedule_sha256": "2a8a823b5f7aaa3a9e1e0f5fe0baf428732229270145bc128daeae3eb5f10ce7"
+    },
+    {
+      "game_id": "401910087",
+      "result": 0,
+      "lightgbm": 0.5388162508450749,
+      "logistic": 0.5385218161743799,
+      "lightgbm_platt": 0.5042714382843937,
+      "date": "2026-12-03",
+      "elo": 0.5252375113575677,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-02",
+      "schedule_sha256": "2a8a823b5f7aaa3a9e1e0f5fe0baf428732229270145bc128daeae3eb5f10ce7"
+    },
+    {
+      "game_id": "401910089",
+      "result": 1,
+      "lightgbm": 0.8295725408961273,
+      "logistic": 0.8333478269449488,
+      "lightgbm_platt": 0.8206064527173806,
+      "date": "2026-12-03",
+      "elo": 0.8902559641778319,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-02",
+      "schedule_sha256": "2a8a823b5f7aaa3a9e1e0f5fe0baf428732229270145bc128daeae3eb5f10ce7"
+    },
+    {
+      "game_id": "401909452",
+      "result": 0,
+      "lightgbm": 0.5539124473068069,
+      "logistic": 0.5806265957148973,
+      "lightgbm_platt": 0.5203034984007295,
+      "date": "2026-12-05",
+      "elo": 0.649977389907974,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-04",
+      "schedule_sha256": "d149992f24d1b83dac666a740758da7e632a7002dce187c947e3be3e04264aff"
+    },
+    {
+      "game_id": "401909453",
+      "result": 0,
+      "lightgbm": 0.7204262645577285,
+      "logistic": 0.7060393936376593,
+      "lightgbm_platt": 0.7006526076123507,
+      "date": "2026-12-05",
+      "elo": 0.7804271211046965,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-04",
+      "schedule_sha256": "d149992f24d1b83dac666a740758da7e632a7002dce187c947e3be3e04264aff"
+    },
+    {
+      "game_id": "401937096",
+      "result": 1,
+      "lightgbm": 0.7612776681354755,
+      "logistic": 0.7773565389377628,
+      "lightgbm_platt": 0.7455334294676963,
+      "date": "2026-12-06",
+      "elo": 0.8039982713218876,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-05",
+      "schedule_sha256": "a18dfc24d575766244b593eee9f43d32f51952661081f81026b79a1e4403c9ec"
+    },
+    {
+      "game_id": "401937097",
+      "result": 1,
+      "lightgbm": 0.5639881592658028,
+      "logistic": 0.5003702622467749,
+      "lightgbm_platt": 0.5310395372533406,
+      "date": "2026-12-06",
+      "elo": 0.5537125112271767,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-05",
+      "schedule_sha256": "a18dfc24d575766244b593eee9f43d32f51952661081f81026b79a1e4403c9ec"
+    },
+    {
+      "game_id": "401937098",
+      "result": 0,
+      "lightgbm": 0.5431998481155925,
+      "logistic": 0.5503778103791712,
+      "lightgbm_platt": 0.5089200427287409,
+      "date": "2026-12-06",
+      "elo": 0.6174308880819983,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-05",
+      "schedule_sha256": "a18dfc24d575766244b593eee9f43d32f51952661081f81026b79a1e4403c9ec"
+    },
+    {
+      "game_id": "401937099",
+      "result": 0,
+      "lightgbm": 0.8373246088714701,
+      "logistic": 0.8440600180212778,
+      "lightgbm_platt": 0.8291059814024699,
+      "date": "2026-12-06",
+      "elo": 0.9010045411582869,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-05",
+      "schedule_sha256": "a18dfc24d575766244b593eee9f43d32f51952661081f81026b79a1e4403c9ec"
+    },
+    {
+      "game_id": "401937100",
+      "result": 1,
+      "lightgbm": 0.8253560594026137,
+      "logistic": 0.826041718871946,
+      "lightgbm_platt": 0.8159801171097099,
+      "date": "2026-12-06",
+      "elo": 0.8410151272228135,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-05",
+      "schedule_sha256": "a18dfc24d575766244b593eee9f43d32f51952661081f81026b79a1e4403c9ec"
+    },
+    {
+      "game_id": "401937101",
+      "result": 0,
+      "lightgbm": 0.5370991470629328,
+      "logistic": 0.5339198459685665,
+      "lightgbm_platt": 0.5024520575866693,
+      "date": "2026-12-06",
+      "elo": 0.5912994801218242,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-05",
+      "schedule_sha256": "a18dfc24d575766244b593eee9f43d32f51952661081f81026b79a1e4403c9ec"
+    },
+    {
+      "game_id": "401937102",
+      "result": 1,
+      "lightgbm": 0.8367617824115122,
+      "logistic": 0.8673025991334874,
+      "lightgbm_platt": 0.8284891747441798,
+      "date": "2026-12-06",
+      "elo": 0.8928285209534893,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-05",
+      "schedule_sha256": "a18dfc24d575766244b593eee9f43d32f51952661081f81026b79a1e4403c9ec"
+    },
+    {
+      "game_id": "401937079",
+      "result": 0,
+      "lightgbm": 0.4990863266093291,
+      "logistic": 0.5461530097245101,
+      "lightgbm_platt": 0.4624045128667404,
+      "date": "2026-12-08",
+      "elo": 0.5819785658589927,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-07",
+      "schedule_sha256": "11c83d42401b99e875bb998a9b1f7353dd14d528bf5a8d0ba9ee5fc33d0fd30e"
+    },
+    {
+      "game_id": "401937080",
+      "result": 0,
+      "lightgbm": 0.3977220413770909,
+      "logistic": 0.30215154296108604,
+      "lightgbm_platt": 0.3580162828175716,
+      "date": "2026-12-08",
+      "elo": 0.3693327236053165,
+      "fixed_home": 0.5783169001902785,
+      "history_through": "2026-12-07",
+      "schedule_sha256": "11c83d42401b99e875bb998a9b1f7353dd14d528bf5a8d0ba9ee5fc33d0fd30e"
+    }
+  ]
+}

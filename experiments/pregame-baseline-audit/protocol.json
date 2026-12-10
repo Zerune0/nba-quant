@@ -1,0 +1,10 @@
+{
+  "cohort_catalog": "catalog-20261209.json",
+  "games": 38,
+  "models": ["lightgbm", "logistic", "elo", "fixed_home"],
+  "confidence_bins": [0.5, 0.6, 0.7, 0.8, 1.0],
+  "high_confidence_threshold": 0.7,
+  "tie_break": "home",
+  "fixed_home": "Home win frequency in the frozen original training schedule, through the lock's training end date.",
+  "elo": "Existing EloState with original as-of schedule hash and cutoff for each saved forecast."
+}
