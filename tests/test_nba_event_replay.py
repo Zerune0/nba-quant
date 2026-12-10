@@ -61,3 +61,14 @@ class EventReplayTests(unittest.TestCase):
         self.assertEqual(states[1]['lineup_margin'],2.5)
         self.assertFalse(states[-1]['lineup_known'])
         self.assertEqual(states[-1]['period_stats'][0]['fouls'],0)
+
+    def test_live_score_correction_applies_at_receipt_without_rewriting_prefix(self):
+        first=event(1,'11:50',2)
+        corrected=dict(event(2,'11:50',1),type_text='Full Timeout',shooting_play=False,scoring_play=False)
+        rows=list(replay([first,corrected],allow_score_corrections=True))
+        self.assertEqual(rows[:1],list(replay([first],allow_score_corrections=True)))
+        self.assertEqual(rows[1]['score'],(1,0))
+        self.assertEqual(rows[1]['period_stats'][0]['points'],1)
+        self.assertTrue(rows[1]['score_correction'])
+        with self.assertRaises(ValueError):
+            list(replay([first,corrected]))

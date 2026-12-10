@@ -27,7 +27,7 @@ def possession_after(kind, side, shooting, scoring):
     return 0
 
 
-def replay(plays, starters=None, ratings=None):
+def replay(plays, starters=None, ratings=None, *, allow_score_corrections=False):
     """Yield prefix-only states, retaining scoring actions at the same clock in source order."""
     active = {team: set(players) for team, players in (starters or {}).items()}
     ratings = ratings or {}
@@ -63,7 +63,10 @@ def replay(plays, starters=None, ratings=None):
             remaining = clock
         if not math.isfinite(remaining) or not 0 <= remaining <= clock:
             raise ValueError('Invalid event clock')
-        if any(not isinstance(s, int) or s < old for s, old in zip(score, prior_score)):
+        if any(type(s) is not int or s < start for s, start in zip(score, opening)):
+            raise ValueError('Invalid score or correction to a closed period')
+        correction = any(s < old for s, old in zip(score, prior_score))
+        if correction and not allow_score_corrections:
             raise ValueError('Invalid or corrected score')
         delta = [Counter(points=s-old) for s, old in zip(score, prior_score)]
         team = play['team_id']
@@ -100,7 +103,7 @@ def replay(plays, starters=None, ratings=None):
         lineup_known = all(len(active.get(key, ())) == 5 for key in teams)
         lineup_margin = (sum(ratings.get(pid, 0.) for pid in active[teams[0]]) -
                          sum(ratings.get(pid, 0.) for pid in active[teams[1]])) if lineup_known else 0.
-        yield dict(lineup_known=lineup_known, lineup_margin=lineup_margin, possession=possession, game_id=str(ids[0]), sequence=seq, period=q, seconds_left=remaining, adjusted_clock=adjusted_clock, event_kind=kind,
+        yield dict(score_correction=correction, lineup_known=lineup_known, lineup_margin=lineup_margin, possession=possession, game_id=str(ids[0]), sequence=seq, period=q, seconds_left=remaining, adjusted_clock=adjusted_clock, event_kind=kind,
                    score=score, period_score=tuple(s-o for s,o in zip(score,opening)),
                    game_stats=table(game), period_stats=table(quarter), recent_events=recent.copy())
         prior_score, clock, previous_sequence = score, remaining, seq

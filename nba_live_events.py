@@ -5,6 +5,7 @@ import re
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.error import URLError
 
 import numpy as np
 from scipy.special import logit
@@ -45,7 +46,7 @@ def normalize(raw, gid):
             clock_display_value=clock,home_team_id=teams['home']['id'],away_team_id=teams['away']['id'],
             team_id=(row.get('team') or {}).get('id'),home_score=row['homeScore'],away_score=row['awayScore'],
             type_text=row['type']['text'],shooting_play=row['shootingPlay'],scoring_play=row['scoringPlay']))
-    states=list(replay(source))
+    states=list(replay(source,allow_score_corrections=True))
     final_score=tuple(int(teams[k]['score']) for k in ('home','away')) if status['state']=='post' else None
     if final_score is not None and (not states or states[-1]['score']!=final_score):
         raise ValueError('Final score conflicts with events')
@@ -89,6 +90,9 @@ def evaluate_snapshot(directory, models, possession):
                 start=start.isoformat(),teams=teams,event_count=len(states),event_sha256=digest(json.dumps(source,sort_keys=True).encode()))
     if not states:
         return result
+    corrections=[s['sequence'] for s in states if s['score_correction']]
+    if corrections:
+        result['score_corrections']=corrections
     last=states[-1]
     result.update(period=last['period'],seconds_left=last['seconds_left'],score=last['score'],period_score=last['period_score'])
     if prospect:
@@ -191,6 +195,26 @@ def settle(rows, gid, receipt, out):
                     result_receipt_sha256=digest(receipt.read_bytes())))
 
 
+def poll(gid, out, models, possession, prior, pregame, polls, interval):
+    """Record invalid individual polls and continue until a verified final snapshot."""
+    out.mkdir(parents=True,exist_ok=True)
+    for index in range(polls):
+        try:
+            row=capture(gid,out,models,possession,prior,pregame)
+        except (ValueError, KeyError, TypeError, URLError, TimeoutError) as exc:
+            stamp=datetime.now(timezone.utc)
+            record(out/('poll-failure-'+stamp.strftime('%Y%m%dT%H%M%S%fZ')+'.json'),
+                   dict(game_id=gid,at=stamp.isoformat(),type=type(exc).__name__,error=str(exc)))
+            print(f'Poll failed: {exc}',flush=True)
+        else:
+            if 'final_score' in row:
+                return
+        if index+1<polls:
+            time.sleep(interval)
+    if polls>1:
+        raise RuntimeError('Polling window ended before a verified final snapshot')
+
+
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('game')
@@ -210,9 +234,4 @@ if __name__=='__main__':
     elif a.verify:
         print(f'Verified {len(verify(a.out,a.models,a.possession))} snapshots')
     else:
-        for i in range(a.polls):
-            row=capture(a.game,a.out,a.models,a.possession,a.pregame_home,a.pregame_record)
-            if row['status']=='post':
-                break
-            if i+1<a.polls:
-                time.sleep(a.interval)
+        poll(a.game,a.out,a.models,a.possession,a.pregame_home,a.pregame_record,a.polls,a.interval)

@@ -41,3 +41,13 @@ class LiveSnapshotTests(unittest.TestCase):
             (dest/'pregame.json').write_text(json.dumps(dict(prior,logistic=.9)))
             with self.assertRaisesRegex(ValueError,'Pregame|pregame'):
                 evaluate_snapshot(dest,models,possession)
+
+    def test_poll_continues_after_rejected_snapshot(self):
+        from unittest.mock import patch
+        from nba_live_events import poll
+        with tempfile.TemporaryDirectory() as tmp:
+            out=Path(tmp)
+            with patch('nba_live_events.capture',side_effect=[ValueError('bad snapshot'),{'final_score':[1,0]}]) as capture:
+                poll('123',out,None,None,.5,None,2,0)
+            self.assertEqual(capture.call_count,2)
+            self.assertEqual(len(list(out.glob('poll-failure-*.json'))),1)
