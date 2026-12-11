@@ -1,0 +1,13 @@
+{
+  "cohort": "All eligible games from expanded three-layer archive, common end-of-period states",
+  "train_seasons": [2023, 2024],
+  "validation_season": 2025,
+  "evaluation_season": 2026,
+  "evaluation_is_retrospective": true,
+  "targets": ["full_game", "next_period_home_tie_away"],
+  "information": "Three-layer pregame/period/player context and last 20 received events. Point-difference outcomes are labels only.",
+  "selection_metric": "Game-weighted validation Log Loss",
+  "bootstrap": "2000 paired independent game resamples; seed 2711",
+  "prospective_games_used": 0,
+  "methods": ["logistic","forest","lightgbm","xgboost","gru","remaining_margin"]
+}

@@ -1,0 +1,242 @@
+{
+  "coverage": {
+    "2023": {
+      "counts": {
+        "verified": 1315,
+        "rejected": 5
+      },
+      "boundary": 4037,
+      "dynamic": 0,
+      "dynamic_games": 0
+    },
+    "2024": {
+      "counts": {
+        "verified": 1313,
+        "rejected": 6
+      },
+      "boundary": 4009,
+      "dynamic": 0,
+      "dynamic_games": 0
+    },
+    "2025": {
+      "counts": {
+        "verified": 1320,
+        "rejected": 1
+      },
+      "boundary": 4030,
+      "dynamic": 0,
+      "dynamic_games": 0
+    },
+    "2026": {
+      "counts": {
+        "verified": 1318,
+        "rejected": 2,
+        "missing_boundary": 1
+      },
+      "boundary": 4023,
+      "dynamic": 0,
+      "dynamic_games": 0
+    }
+  },
+  "inputs": {
+    "initial_player_box": "474d15255f2a908f2c0ac0f7104b504c3cf2815b02dd0b0097c69cb634fe4395",
+    "2023": {
+      "pbp": "f3fac3a58cf1be8813f1f4332edb7fc8d83936df703892a700095d62f71da886",
+      "roster": "3a3c9212f3efd478911fca2e150ae51e8fcf400e7f6d353c14eff8695cb94a7b",
+      "box": "968d835cd04b10533c5b5af8c0e41bf0154a73782e9446c76f765109223e8679",
+      "pregame": "99703fe37996bf1638d0a1eeb0dfca25fff3cbf9701e283f43f4f0adb27458ac"
+    },
+    "2024": {
+      "pbp": "bda57bcb4f8aae57428979ac4a0f766f67c52c770d85b0e7fcf7237a333704b0",
+      "roster": "f9e48a0280cd217d100b6de1112d38a95209b08683c42bf77bf6c658b7fd8303",
+      "box": "1e500a538ec45ddbcb58d9789b5494f8db4f25658eafd01d90f2d09600921665",
+      "pregame": "45a17a7d996aaf878c9d800c863a8de0c5f2d5654dc9ebf6749d18b2512126a7"
+    },
+    "2025": {
+      "pbp": "71d7d02671268f793f13a13d1a8a271cba1241cd9ba28c3a363a3f16ad56acc7",
+      "roster": "2cbd73b08fd3f6e3e1e886859cab3a1927b8afe37a9e59210e8aa59b23e747ee",
+      "box": "e89f7fbc1124092c715b722e6d72d9dd1b9d28776ca6888b508fd2831cd705e2",
+      "pregame": "43a0d5db9fdd196528db33189c6f54adea23ebebe32a9ac959c0fa603a7ce633"
+    },
+    "2026": {
+      "pbp": "f7051c5c0c5b605419fcc0e0c13dd90df7803f96dab290554c1ef737433a98b2",
+      "roster": "efd137f95a41633d944ef13a78b5442560165eefc99e4d325901134bce11ce2f",
+      "box": "29a29dc9efd055a93e069a0382ac830d98a13274bee655beba69d95cff099713",
+      "pregame": "b1b08532bd365e5027c0729be191d7bb7ff86f24e4a1bcd088a3175a83e9d785"
+    }
+  },
+  "metrics": {
+    "game": {
+      "metrics": {
+        "logistic": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.7623039959534649,
+          "log_loss": 0.4727788349364952,
+          "brier": 0.1577202571384432
+        },
+        "forest": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.7733181588265049,
+          "log_loss": 0.4682979885143355,
+          "brier": 0.15509666505302738
+        },
+        "lightgbm": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.7703211937278707,
+          "log_loss": 0.46511897166971994,
+          "brier": 0.1545482024706831
+        },
+        "xgboost": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.768348507840162,
+          "log_loss": 0.46517458467225636,
+          "brier": 0.15478621821709376
+        },
+        "gru": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.7710166919575115,
+          "log_loss": 0.46581637505587575,
+          "brier": 0.15481396949928916
+        },
+        "remaining_margin": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.7644790085988874,
+          "log_loss": 0.46835692927166367,
+          "brier": 0.1554537582629763
+        }
+      },
+      "paired": {
+        "forest": {
+          "delta": -0.004480846422159803,
+          "interval": [
+            -0.012085744267418845,
+            0.003105003634373569
+          ]
+        },
+        "lightgbm": {
+          "delta": -0.007659863266775324,
+          "interval": [
+            -0.014810842113505404,
+            -0.00011842303089618825
+          ]
+        },
+        "xgboost": {
+          "delta": -0.00760425026423888,
+          "interval": [
+            -0.015045942317660614,
+            -0.00040371513976753996
+          ]
+        },
+        "gru": {
+          "delta": -0.006962459880619571,
+          "interval": [
+            -0.012299877436026094,
+            -0.001634684342926589
+          ]
+        },
+        "remaining_margin": {
+          "delta": -0.004421905664831564,
+          "interval": [
+            -0.00931002160121342,
+            0.0004509037523779481
+          ]
+        }
+      }
+    },
+    "next_period": {
+      "metrics": {
+        "logistic": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.5451820940819425,
+          "log_loss": 0.8491696985454442,
+          "brier": 0.537965472735403
+        },
+        "forest": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.5465098634294386,
+          "log_loss": 0.8303592153704183,
+          "brier": 0.5267519725366921
+        },
+        "lightgbm": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.5373545776428934,
+          "log_loss": 0.8337347226794327,
+          "brier": 0.5293585906408441
+        },
+        "xgboost": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.5374430955993932,
+          "log_loss": 0.8341305273508236,
+          "brier": 0.5293923960312146
+        },
+        "gru": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.5584597875569045,
+          "log_loss": 0.8281863449681939,
+          "brier": 0.5250048884727745
+        },
+        "remaining_margin": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.5513404147698535,
+          "log_loss": 0.836163175422263,
+          "brier": 0.5319232170537912
+        }
+      },
+      "paired": {
+        "forest": {
+          "delta": -0.01881048317502602,
+          "interval": [
+            -0.026278457443413332,
+            -0.01142763818350971
+          ]
+        },
+        "lightgbm": {
+          "delta": -0.015434975866011532,
+          "interval": [
+            -0.022668908907398755,
+            -0.008136819433827623
+          ]
+        },
+        "xgboost": {
+          "delta": -0.015039171194620539,
+          "interval": [
+            -0.022454087569486678,
+            -0.007617070101988661
+          ]
+        },
+        "gru": {
+          "delta": -0.02098335357725034,
+          "interval": [
+            -0.02798196753873135,
+            -0.01404180590898011
+          ]
+        },
+        "remaining_margin": {
+          "delta": -0.01300652312318117,
+          "interval": [
+            -0.018446969233720165,
+            -0.0077554172167637134
+          ]
+        }
+      }
+    }
+  },
+  "seed": 2711,
+  "torch_version": "2.15.0",
+  "schedule_sha256": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+  "protocol_sha256": "19d97c25dd661dcca69352682d93c330e75fa34a77a50e15e801678c966c7a92",
+  "code_sha256": "b0905c127c7aafc0cd8edfc719e5fecb9d5751fbd719230737c3d2841d981701",
+  "builder_sha256": "d364305c3561f28479805b203f93403955862a85303e4638d24846d68860e400"
+}

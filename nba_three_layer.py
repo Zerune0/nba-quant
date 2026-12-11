@@ -79,7 +79,7 @@ def game_rows(path, eligible):
     return result
 
 
-def build(schedule,context,players,pregame,*, live_state=None, expanded=False):
+def build(schedule,context,players,pregame,*, live_state=None, expanded=False, comparison=False):
     schedule_games=json.loads(schedule.read_bytes())['games']
     totals=defaultdict(lambda:np.zeros(3))
     year_totals={2022:defaultdict(lambda:np.zeros(3))}
@@ -142,6 +142,8 @@ def build(schedule,context,players,pregame,*, live_state=None, expanded=False):
                     if s['seconds_left']==0 and s['event_kind'] in ('end period','end game'):
                         ends.setdefault(s['period'],s)
                 actual={s['period']:outcome(s['period_score']) for s in states if not s['seconds_left']}
+                margins={s['period']:s['period_score'][0]-s['period_score'][1]
+                         for s in states if not s['seconds_left']}
                 if not all(q in ends for q in range(1,last['period'])):
                     n['missing_boundary']+=1
                     continue
@@ -165,9 +167,14 @@ def build(schedule,context,players,pregame,*, live_state=None, expanded=False):
                     prior_quarters=[ends[i]['period_score'][0]-ends[i]['period_score'][1] for i in range(1,q+1)]
                     team=[prior,q,max(0,4-q)]
                     period=features(s,prior,5,.5,False)+[historical,*((prior_quarters+[0]*4)[:4])]
-                    boundaries.append((gid,team,period,projected,final,actual[q+1]))
+                    row=(gid,team,period,projected,final,actual[q+1])
+                    if comparison:
+                        lead=s['score'][0]-s['score'][1]
+                        terminal=g['home_score']-g['away_score']
+                        row+=(lead,terminal-lead,margins[q+1],s['recent_events'])
+                    boundaries.append(row)
                 for s in states:
-                    if not s['seconds_left'] or not s['on_court']:
+                    if comparison or not s['seconds_left'] or not s['on_court']:
                         continue
                     lineup=s['on_court']
                     if lineup not in lineup_features:

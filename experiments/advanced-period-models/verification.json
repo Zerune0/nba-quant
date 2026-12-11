@@ -1,0 +1,23 @@
+{
+  "predictions_sha256": "7b117f2e3d3917b12ac4b85a5d7f3ef4fff0bf03b9d04e3848c287b74ece1c16",
+  "independent_metric_checks": {
+    "game": {
+      "games": 1318,
+      "states": 4023,
+      "models": 6
+    },
+    "next_period": {
+      "games": 1318,
+      "states": 4023,
+      "models": 6
+    }
+  },
+  "common_ordered_cohort": true,
+  "validation_selections_verified": true,
+  "metric_absolute_tolerances": {
+    "accuracy": 1e-11,
+    "log_loss": 1e-08,
+    "brier": 1e-11
+  },
+  "schedule_season_verified": 2026
+}

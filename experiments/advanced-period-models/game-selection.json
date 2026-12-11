@@ -1,0 +1,144 @@
+{
+  "logistic": {
+    "setting": 0.1,
+    "validation": [
+      {
+        "setting": 0.1,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.7553409090909092,
+        "log_loss": 0.4877801602237205,
+        "brier": 0.16375682354807974
+      },
+      {
+        "setting": 1.0,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.7522727272727274,
+        "log_loss": 0.49099974336279495,
+        "brier": 0.16489743143214475
+      },
+      {
+        "setting": 10.0,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.7505050505050506,
+        "log_loss": 0.4928798252703245,
+        "brier": 0.16551626781841983
+      }
+    ]
+  },
+  "forest": {
+    "setting": 4,
+    "validation": [
+      {
+        "setting": 4,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.7593939393939396,
+        "log_loss": 0.4784215013278472,
+        "brier": 0.15923096271698417
+      },
+      {
+        "setting": 8,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.759368686868687,
+        "log_loss": 0.4796249907985013,
+        "brier": 0.15965890378635755
+      }
+    ]
+  },
+  "lightgbm": {
+    "setting": 3,
+    "validation": [
+      {
+        "setting": 3,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.7606944444444446,
+        "log_loss": 0.47937633283780706,
+        "brier": 0.15958760937431396
+      },
+      {
+        "setting": 6,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.7569444444444446,
+        "log_loss": 0.4845592315934425,
+        "brier": 0.1613780677741007
+      }
+    ]
+  },
+  "xgboost": {
+    "setting": 3,
+    "validation": [
+      {
+        "setting": 3,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.7579797979797981,
+        "log_loss": 0.48051291380317496,
+        "brier": 0.16023340353781415
+      },
+      {
+        "setting": 6,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.7553661616161618,
+        "log_loss": 0.48961667149034904,
+        "brier": 0.16272517445043194
+      }
+    ]
+  },
+  "gru": {
+    "setting": 8,
+    "validation": [
+      {
+        "setting": 8,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.7564898989898992,
+        "log_loss": 0.47800177060515436,
+        "brier": 0.1597242241681812
+      },
+      {
+        "setting": 16,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.7549747474747476,
+        "log_loss": 0.4787684941504013,
+        "brier": 0.1601500765643396
+      }
+    ]
+  },
+  "remaining_margin": {
+    "setting": 250.0,
+    "validation": [
+      {
+        "setting": 5.0,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.7572474747474749,
+        "log_loss": 0.4830201847313025,
+        "brier": 0.1615208236407756
+      },
+      {
+        "setting": 50.0,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.75614898989899,
+        "log_loss": 0.4820157409812939,
+        "brier": 0.1610965726897478
+      },
+      {
+        "setting": 250.0,
+        "games": 1320,
+        "events": 4030,
+        "accuracy": 0.7545707070707072,
+        "log_loss": 0.4806556663255689,
+        "brier": 0.16052830178945227
+      }
+    ]
+  }
+}
