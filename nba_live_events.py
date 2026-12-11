@@ -59,7 +59,7 @@ def model_files(models, possession):
             for target in ('game','quarter') for family in FAMILIES}
 
 
-def evaluate_snapshot(directory, models, possession):
+def evaluate_snapshot(directory, models, possession, advanced=None):
     receipt=json.loads((directory/'receipt.json').read_bytes())
     raw=(directory/'source.json').read_bytes()
     if receipt['url']!=URL+receipt['game_id'] or digest(raw)!=receipt['source_sha256']:
@@ -111,15 +111,30 @@ def evaluate_snapshot(directory, models, possession):
                 or context['pregame_sha256']!=receipt['pregame_sha256']
                 or context['game_id']!=receipt['game_id']):
             raise ValueError('Three-layer context changed')
+        config=None
+        if receipt.get('advanced_enrollment_sha256'):
+            from nba_advanced_period_live import verified_lock
+            enrollment=(directory/'advanced-enrollment.json').read_bytes()
+            meta=json.loads(enrollment)
+            if (advanced is None or digest(enrollment)!=receipt['advanced_enrollment_sha256']
+                    or meta['game_id']!=receipt['game_id']
+                    or meta['pregame_sha256']!=receipt['pregame_sha256']
+                    or meta['context_sha256']!=receipt['layer_context_sha256']
+                    or not parse_time(meta['enrolled_at'])<=requested
+                    or parse_time(meta['enrolled_at'])>=start):
+                raise ValueError('Invalid pre-tip advanced enrollment')
+            verified_lock(advanced,meta['lock_sha256'],start)
+            config=(advanced,meta['lock_sha256'])
         if prospect:
-            result['layers']=forecast(raw,source,context,prior,pinned)
+            # A following-period event in the same response disqualifies a boundary.
+            result['layers']=forecast(raw,source,context,prior,pinned,config)
     if final is not None and status.get('completed'):
         result['final_score']=final
         result['period_finals']={s['period']:s['period_score'] for s in states if not s['seconds_left']}
     return result
 
 
-def capture(gid, out, models, possession, prior, pregame_path=None):
+def capture(gid, out, models, possession, prior, pregame_path=None, advanced=None):
     files=model_files(models,possession)
     fingerprint={p.name:digest(p.read_bytes()) for p in files.values()}
     prior_bytes=pregame_path.read_bytes() if pregame_path else None
@@ -128,6 +143,8 @@ def capture(gid, out, models, possession, prior, pregame_path=None):
         raise ValueError('Invalid frozen pregame forecast')
     context_path=pregame_path.with_name('three-layer-context.json') if pregame_path else None
     context_bytes=context_path.read_bytes() if context_path and context_path.exists() else None
+    enrollment=(pregame_path.with_name('advanced-enrollment.json').read_bytes()
+                if advanced is not None else None)
     started=datetime.now(timezone.utc)
     raw=read_public(URL+gid,limit=12_000_000)
     observed=datetime.now(timezone.utc)
@@ -140,13 +157,16 @@ def capture(gid, out, models, possession, prior, pregame_path=None):
     record(dest/'receipt.json',dict(game_id=gid,requested_at=started.isoformat(),received_at=observed.isoformat(),
         url=URL+gid,pregame_home=float(locked['logistic']) if locked else prior,
         pregame_sha256=digest(prior_bytes) if locked else None,source_sha256=digest(raw),model_sha256=fingerprint,
-        layer_context_sha256=digest(context_bytes) if context_bytes else None))
+        layer_context_sha256=digest(context_bytes) if context_bytes else None,
+        **({'advanced_enrollment_sha256':digest(enrollment)} if enrollment else {})))
+    if enrollment:
+        save(dest/'advanced-enrollment.json',enrollment)
     if context_bytes:
         save(dest/'layer-context.json',context_bytes)
     if locked:
         save(dest/'pregame.json',prior_bytes)
     try:
-        row=evaluate_snapshot(dest,models,possession)
+        row=evaluate_snapshot(dest,models,possession,advanced)
         siblings=sorted(p for p in out.iterdir() if p!=dest and (p/'observation.json').exists())
         if siblings:
             old=json.loads((siblings[-1]/'observation.json').read_bytes())
@@ -163,20 +183,20 @@ def capture(gid, out, models, possession, prior, pregame_path=None):
     return row
 
 
-def verify(out,models,possession):
+def verify(out,models,possession,advanced=None):
     rows=[]
     for p in sorted(out.iterdir()):
         if not (p/'observation.json').exists():
             continue
         saved=json.loads((p/'observation.json').read_bytes())
-        actual=json.loads(json.dumps(evaluate_snapshot(p,models,possession)))
+        actual=json.loads(json.dumps(evaluate_snapshot(p,models,possession,advanced)))
         if saved!={**actual,**{k:saved[k] for k in ('unchanged','revised_prefix') if k in saved}}:
             raise ValueError(f'Replay differs: {p}')
         rows.append(saved)
     return rows
 
 
-def settle(rows, gid, receipt, out, capture_root=None):
+def settle(rows, gid, receipt, out, capture_root=None, advanced=None):
     result=finals(receipt)
     game=next((g for g in result['games'] if g['game_id']==gid),None)
     last=next((r for r in reversed(rows) if 'final_score' in r),None)
@@ -207,7 +227,24 @@ def settle(rows, gid, receipt, out, capture_root=None):
         metrics[kind]={k:score(np.asarray(y),np.asarray(v),np.repeat(gid,len(y)))
                        for k,v in p.items()} if y else None
     layer_metrics=score_layers(rows,last,gid)
+    advanced_results={}
+    if advanced is not None:
+        from nba_advanced_period_live import paired_rows
+        board=json.loads((receipt.parent/'scoreboard.json').read_bytes())
+        event=next(e for e in board['events'] if str(e['id'])==gid)
+        contestants={c['homeAway']:c for c in event['competitions'][0]['competitors']}
+        for quarter,scoreline in last['period_finals'].items():
+            try:
+                scores=tuple(int(next(s['value'] for s in contestants[side]['linescores']
+                                      if int(s['period'])==int(quarter))) for side in ('home','away'))
+            except (KeyError,StopIteration) as exc:
+                raise ValueError('Independent final scoreboard lacks period scores') from exc
+            if scores!=tuple(scoreline):
+                raise ValueError('Independent period score mismatch')
+        advanced_results=dict(advanced_boundary_rows=paired_rows(rows,last,gid),
+                              advanced_lock_sha256=digest((advanced/'lock.json').read_bytes()))
     record(out,dict(game_id=gid,checked_final=last['final_score'],metrics=metrics,layer_metrics=layer_metrics,
+                    **advanced_results,
                     coverage=coverage_audit(capture_root) if capture_root else None,
                     result_receipt_sha256=digest(receipt.read_bytes())))
 
@@ -293,12 +330,12 @@ def score_layers(rows, final, gid):
     return report
 
 
-def poll(gid, out, models, possession, prior, pregame, polls, interval):
+def poll(gid, out, models, possession, prior, pregame, polls, interval, advanced=None):
     """Record invalid individual polls and continue until a verified final snapshot."""
     out.mkdir(parents=True,exist_ok=True)
     for index in range(polls):
         try:
-            row=capture(gid,out,models,possession,prior,pregame)
+            row=capture(gid,out,models,possession,prior,pregame,advanced)
         except (ValueError, KeyError, TypeError, URLError, TimeoutError) as exc:
             stamp=datetime.now(timezone.utc)
             record(out/('poll-failure-'+stamp.strftime('%Y%m%dT%H%M%S%fZ')+'.json'),
@@ -319,6 +356,7 @@ if __name__=='__main__':
     for name in ('out','models','possession'):
         p.add_argument(name,type=Path)
     p.add_argument('--pregame-record',type=Path)
+    p.add_argument('--advanced-lock',type=Path)
     p.add_argument('--pregame-home',type=float,default=.5)
     p.add_argument('--polls',type=int,default=1)
     p.add_argument('--interval',type=int,default=30)
@@ -327,9 +365,12 @@ if __name__=='__main__':
     a=p.parse_args()
     if not re.fullmatch(r'[0-9]+',a.game) or not 0<a.pregame_home<1 or a.polls<1 or a.interval<15:
         p.error('Invalid game, probability or polling cadence')
+    if a.advanced_lock and not (a.pregame_record or a.verify or a.settle):
+        p.error('An advanced live capture requires the enrolled pregame record')
     if a.settle:
-        settle(verify(a.out,a.models,a.possession),a.game,*a.settle,capture_root=a.out)
+        settle(verify(a.out,a.models,a.possession,a.advanced_lock),a.game,*a.settle,capture_root=a.out,
+               advanced=a.advanced_lock)
     elif a.verify:
-        print(f'Verified {len(verify(a.out,a.models,a.possession))} snapshots')
+        print(f'Verified {len(verify(a.out,a.models,a.possession,a.advanced_lock))} snapshots')
     else:
-        poll(a.game,a.out,a.models,a.possession,a.pregame_home,a.pregame_record,a.polls,a.interval)
+        poll(a.game,a.out,a.models,a.possession,a.pregame_home,a.pregame_record,a.polls,a.interval,a.advanced_lock)

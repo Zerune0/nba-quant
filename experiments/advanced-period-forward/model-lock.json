@@ -1,0 +1,36 @@
+{
+  "frozen_at": "2026-12-11T19:46:12.971582+00:00",
+  "training_end_season": 2025,
+  "selection_season": 2025,
+  "selections": {
+    "game": {
+      "logistic": 0.1,
+      "lightgbm": 3,
+      "forest": 4
+    },
+    "next_period": {
+      "logistic": 0.1,
+      "gru": 8
+    }
+  },
+  "files": {
+    "game/forest.joblib": "9f61d3ec726641e17ae978fef42fcceeca045ac9a9fa2ecc981498509542c4b1",
+    "game/lightgbm.txt": "8227176f3de65c70a2eddd23b8a2527a1eac3896928203779f9c710ed5657dde",
+    "game/logistic.joblib": "44f43b3726947321f999e2a5592df5d3450ad53d15c4f7ae68beba69329adf06",
+    "next_period/gru-scaler.joblib": "bf8d5e9ad9f763e029e53c83e8b0330dc75befc63fad954bbf63f91340b4a508",
+    "next_period/gru.pt": "0dfbf58b0e86b60d7560fa68452405dfa01c54818df1906e7cb75c1038bb3cb0",
+    "next_period/logistic.joblib": "4c29011f44846e19913834625e178ef2024b22387ba50c2a053de116ed65dc0f"
+  },
+  "published_results_sha256": "b59126c63e977d05ed58e6edbebaf171b76668c7db0452080ad973f94e873796",
+  "parity": {
+    "game": {
+      "logistic": 0.0,
+      "lightgbm": 0.0,
+      "forest": 3.3306690738754696e-16
+    },
+    "next_period": {
+      "logistic": 0.0,
+      "gru": 0.0
+    }
+  }
+}

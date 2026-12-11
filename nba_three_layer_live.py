@@ -103,7 +103,7 @@ def distribution(model, x):
     return dict(zip(('away','tie','home'),softmax(z).tolist(),strict=True))
 
 
-def forecast(raw, source, model_context, prior, old_models):
+def forecast(raw, source, model_context, prior, old_models, advanced=None):
     # Rebuild solely from this receipt's payload. Later replies cannot repair earlier forecasts.
     data=json.loads(raw)
     enriched=[]
@@ -169,6 +169,13 @@ def forecast(raw, source, model_context, prior, old_models):
             old_state=dict(s,period=q+1,seconds_left=720 if q<4 else 300,period_score=(0,0),
                 period_stats=[dict.fromkeys(COUNTS,0) for _ in range(2)],recent_events=[],possession=0)
         family['old']=predict(old_models[old_target,'selected'],old_state,prior,old_target=='quarter')
+    if advanced and stage=='boundary':
+        from nba_advanced_period_live import predict_boundary
+        result['advanced']=predict_boundary(*advanced,team+period,
+            model_context['player_variants'],s['recent_events'])
+        for target,labels in [('game',('away','home')),('next_period',('away','tie','home'))]:
+            old=result['prediction'][target]['player_recent']
+            result['advanced'][target]['original_logistic']=[old[label] for label in labels]
     return result
 
 

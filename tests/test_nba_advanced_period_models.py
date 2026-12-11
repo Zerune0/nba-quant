@@ -24,3 +24,17 @@ class AdvancedPeriodTests(unittest.TestCase):
         ids=['a','a','a','b','b','b','b','b']
         w=same_game_weights(ids)
         self.assertAlmostEqual(sum(w[:3]),sum(w[3:]))
+
+    def test_forward_settlement_keeps_first_boundary_for_both_targets(self):
+        from nba_advanced_period_live import paired_rows
+        final = dict(start='2026-12-12T01:00:00+00:00',
+                     received_at='2026-12-12T03:30:00+00:00',final_score=[101,100],
+                     period_finals={'2':[25,25]})
+        first = dict(period=1,seconds_left=0,prospective=True,
+                     received_at='2026-12-12T01:30:00+00:00',event_sha256='first',
+                     layers={'next_period':2,'advanced':{'game':{},'next_period':{}}})
+        repeated = dict(first,event_sha256='revised',received_at='2026-12-12T01:31:00+00:00')
+        paired = paired_rows([first,repeated],final,'game')
+        self.assertEqual(len(paired),1)
+        self.assertEqual(paired[0]['event_sha256'],'first')
+        self.assertEqual(paired[0]['labels'],{'game':1,'next_period':1})
