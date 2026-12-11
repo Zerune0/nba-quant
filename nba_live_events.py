@@ -234,6 +234,15 @@ def coverage_audit(root):
                        if 'next_period' in r.get('layers',{})})
     expected=list(range(1,max(map(int,final['period_finals']))))
     stamps=[parse_time(r['received_at']) for r,_ in snapshots]
+    period_coverage={}
+    for period in map(int,final['period_finals']):
+        period_live=[r for r,_ in live if r['period']==period]
+        distinct={r['event_sha256']:r for r in reversed(period_live)}
+        confirmed=sum(r.get('layers',{}).get('lineup')=='confirmed' for r in distinct.values())
+        swaps={key for key,value in final_swaps.items() if value==period}
+        period_coverage[str(period)]=dict(live_polls=len(period_live),unique_live_states=len(distinct),
+            lineup_confirmed_states=confirmed,final_substitutions=len(swaps),
+            substitutions_seen_live=len(swaps & observed))
     return dict(verified_snapshots=len(snapshots),live_snapshots=len(live),
                 first_live=live[0][0]['received_at'] if live else None,
                 last_live=live[-1][0]['received_at'] if live else None,
@@ -241,7 +250,7 @@ def coverage_audit(root):
                 max_successful_poll_gap_seconds=max(((b-a).total_seconds() for a,b in zip(stamps,stamps[1:])),default=0),
                 failed_polls=len(list(root.glob('poll-failure-*.json'))),
                 revised_live_prefixes=sum(bool(r.get('revised_prefix')) for r,_ in live),
-                observed_periods=sorted({r['period'] for r,_ in live}),
+                observed_periods=sorted({r['period'] for r,_ in live}),by_period=period_coverage,
                 captured_boundaries=boundaries,missing_boundaries=sorted(set(expected)-set(boundaries)),
                 final_substitutions=len(final_swaps),substitutions_seen_live=len(set(final_swaps)&observed),
                 substitutions_missing_live=[dict(id=k,period=final_swaps[k]) for k in missing],
