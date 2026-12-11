@@ -1,0 +1,12 @@
+{
+  "season_end_year": 2026,
+  "training": ["2025-11-01", "2026-01-31"],
+  "selection": ["2026-02-01", "2026-02-28"],
+  "evaluation": ["2026-03-01", "2026-04-12"],
+  "decision_minutes_before_tip": 60,
+  "archive_slots": {"November":"existing official evening archive","December":"1–21: legacy 03PM URL, confirm actual 15:30 or 15:45 in PDF; 22–31: 13:00 ET","January-April":"existing official 13:00 ET archive"},
+  "previous_team_games": [3,5,10],
+  "availability_weights": {"Available":0,"Probable":0.25,"Questionable":0.5,"Doubtful":0.75,"Out":1},
+  "model": "L2-regularized probability adjustment to saved season-out-of-sample Logistic Regression",
+  "loss": "Choose one fixed window by February Log Loss. Compare all methods on identical eligible games. March-April already used by earlier studies."
+}

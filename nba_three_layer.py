@@ -24,6 +24,8 @@ from study_sources import digest, record
 
 SPEC=Path(__file__).resolve().parent/'experiments/three-layer/protocol.json'
 LAYERS=('team','period','player')
+DECAYS=(.25,.5,.75,1.)
+EXPANDED_SPEC=SPEC.parent.parent/'expanded-player-history/protocol.json'
 BOX_COLUMNS=['game_id','athlete_id','team_abbreviation','minutes','plus_minus','points']
 
 
@@ -77,15 +79,17 @@ def game_rows(path, eligible):
     return result
 
 
-def build(schedule,context,players,pregame,*, live_state=None):
+def build(schedule,context,players,pregame,*, live_state=None, expanded=False):
     schedule_games=json.loads(schedule.read_bytes())['games']
     totals=defaultdict(lambda:np.zeros(3))
+    year_totals={2022:defaultdict(lambda:np.zeros(3))}
     past_games={g['game_id'] for g in schedule_games if g['season']==2022 and g['status']=='final'}
     opening_box=players/'player_box_2022.parquet'
     for gid,lines in box_rows(opening_box).items():
         if gid in past_games:
             for line in lines:
                 accumulate(totals,line)
+                accumulate(year_totals[2022],line)
     period_history=defaultdict(lambda:np.zeros(2))
     corpus,audit={},{}
     hashes={'initial_player_box':digest(opening_box.read_bytes())}
@@ -101,7 +105,7 @@ def build(schedule,context,players,pregame,*, live_state=None):
         with gzip.open(pre,'rt') as f:
             priors={r['game_id']:float(r['all_reference']) for r in csv.DictReader(f)}
         events=game_rows(pbp,{g['game_id'] for g in games if g['game_id'] in priors})
-        chosen=set(sorted(events,key=lambda k:digest(k.encode()))[:300])
+        chosen=set(events) if expanded else set(sorted(events,key=lambda k:digest(k.encode()))[:300])
         boxes=box_rows(box)
         starters=opening_lineups(roster)
         boundaries,dynamic=[],[]
@@ -109,6 +113,17 @@ def build(schedule,context,players,pregame,*, live_state=None):
         for _, batch in groupby(games,key=lambda g:g['date']):
             day=list(batch)
             period_updates=[]
+            weighted={}
+            if expanded:
+                for decay in DECAYS[:-1]:
+                    bank=defaultdict(lambda:np.zeros(3))
+                    for past_year, figures in year_totals.items():
+                        for pid, stats in figures.items():
+                            bank[pid]+=stats*decay**(year-past_year)
+                    for pid,stats in current.items():
+                        bank[pid]+=stats
+                    weighted[decay]=bank
+                weighted[1.]=totals
             for g in day:
                 gid=g['game_id']
                 if gid not in chosen:
@@ -133,7 +148,13 @@ def build(schedule,context,players,pregame,*, live_state=None):
                 n['verified']+=1
                 final=int(g['home_score']>g['away_score'])
                 prior=logit(np.clip(priors[gid],1e-6,1-1e-6))
-                projected=player_features(sides,totals,current,rotations)
+                def player_vector(lineup=None):
+                    if not expanded:
+                        return player_features(sides,totals,current,rotations,lineup).tolist()
+                    return {str(d):player_features(sides,bank,current,rotations,lineup).tolist()
+                            for d,bank in weighted.items()}
+                projected=player_vector()
+                lineup_features={}
                 for q,s in ends.items():
                     if q>=4 and s['score'][0]!=s['score'][1]:
                         continue
@@ -144,14 +165,17 @@ def build(schedule,context,players,pregame,*, live_state=None):
                     prior_quarters=[ends[i]['period_score'][0]-ends[i]['period_score'][1] for i in range(1,q+1)]
                     team=[prior,q,max(0,4-q)]
                     period=features(s,prior,5,.5,False)+[historical,*((prior_quarters+[0]*4)[:4])]
-                    boundaries.append((gid,team,period,projected.tolist(),final,actual[q+1]))
+                    boundaries.append((gid,team,period,projected,final,actual[q+1]))
                 for s in states:
                     if not s['seconds_left'] or not s['on_court']:
                         continue
-                    player=player_features(sides,totals,current,rotations,s['on_court'])
+                    lineup=s['on_court']
+                    if lineup not in lineup_features:
+                        lineup_features[lineup]=player_vector(lineup)
+                    player=lineup_features[lineup]
                     dynamic.append((gid,[prior,s['period'],s['seconds_left']/720],
                         features(s,prior,5,.5,True)+[s['score'][0]-s['score'][1]],
-                        player.tolist(),final,actual[s['period']]))
+                        player,final,actual[s['period']]))
                 for q,s in ends.items():
                     delta=s['period_score'][0]-s['period_score'][1]
                     period_updates.extend([(sides[0],q,delta),(sides[1],q,-delta)])
@@ -167,6 +191,7 @@ def build(schedule,context,players,pregame,*, live_state=None):
                     by_team[team][pid]=minutes
                 for team in (g['home'],g['away']):
                     rotations[team].append(by_team[team])
+        year_totals[year]=current
         corpus[year]=dict(boundary=boundaries,dynamic=dynamic)
         audit[year]=dict(counts=n,boundary=len(boundaries),dynamic=len(dynamic),
                          dynamic_games=len({r[0] for r in dynamic}))
@@ -176,11 +201,11 @@ def build(schedule,context,players,pregame,*, live_state=None):
     return corpus,audit,hashes
 
 
-def vectors(rows, layer, target, stride):
+def vectors(rows, layer, target, stride, decay=1.):
     # Sampling starts once per game, keeping competition between changes on an identical set of events.
     subset=[row for _,group in groupby(rows,key=lambda r:r[0]) for row in list(group)[::stride]]
     width=LAYERS.index(layer)+2
-    return (np.array([sum((r[i] for i in range(1,width)),[]) for r in subset]),
+    return (np.array([sum((r[i][str(decay)] if isinstance(r[i],dict) else r[i] for i in range(1,width)),[]) for r in subset]),
             np.array([r[target] for r in subset]),np.array([r[0] for r in subset]))
 
 
@@ -190,7 +215,7 @@ def fit(x,y,ids,c):
     return m.fit(x,y,logisticregression__sample_weight=1/counts[ix])
 
 
-def evaluate(corpus,out):
+def evaluate(corpus,out,expanded=False):
     result={}
     for stage,second in [('boundary','next_period'),('dynamic','current_period')]:
         train=corpus[2023][stage]+corpus[2024][stage]
@@ -200,22 +225,31 @@ def evaluate(corpus,out):
             key=f'{stage}-{target}'
             selection={}
             for layer in LAYERS:
-                x,y,ids=vectors(val,layer,index,stride)
-                data=vectors(train,layer,index,stride)
-                scores={str(c):score(y,fit(*data,c).predict_proba(x),ids) for c in (.1,1.,10.)}
-                selection[layer]=dict(c=min(scores,key=lambda k:scores[k]['log_loss']),validation=scores)
+                trials=[]
+                for decay in (DECAYS if expanded and layer=='player' else (1.,)):
+                    x,y,ids=vectors(val,layer,index,stride,decay)
+                    data=vectors(train,layer,index,stride,decay)
+                    for c in (.1,1.,10.):
+                        trials.append(dict(c=c,decay=decay,**score(y,fit(*data,c).predict_proba(x),ids)))
+                best=min(trials,key=lambda r:r['log_loss'])
+                selection[layer]=dict(c=best['c'],decay=best['decay'],validation=trials)
+            if expanded:
+                trials=[r for r in selection['player']['validation'] if r['decay']==1.]
+                selection['player_equal']=min(trials,key=lambda r:r['log_loss'])
             record(out/f'{key}-selection.json',selection)
             pred={}
-            for layer in LAYERS:
-                model=fit(*vectors(train+val,layer,index,stride),float(selection[layer]['c']))
-                x,y,ids=vectors(corpus[2026][stage],layer,index,1)
+            for layer in selection:
+                base='player' if layer=='player_equal' else layer
+                decay=selection[layer]['decay']
+                model=fit(*vectors(train+val,base,index,stride,decay),selection[layer]['c'])
+                x,y,ids=vectors(corpus[2026][stage],base,index,1,decay)
                 pred[layer]=model.predict_proba(x)
                 scaler,lr=(step[1] for step in model.steps)
                 record(out/f'{key}-{layer}-model.json',dict(classes=lr.classes_.tolist(),mean=scaler.mean_.tolist(),
                     scale=scaler.scale_.tolist(),coef=lr.coef_.tolist(),intercept=lr.intercept_.tolist()))
             result[key]=dict(metrics={k:score(y,p,ids) for k,p in pred.items()},
                              paired={f'{a}_vs_{b}':paired_interval(y,ids,pred[a],pred[b])
-                                     for a,b in [('period','team'),('player','period')]})
+                                     for a,b in [('period','team'),('player','period')]+([('player','player_equal')] if expanded else [])})
             print(key,flush=True)
     return result
 
@@ -224,13 +258,14 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('schedule','context','players','pregame','out'):
         p.add_argument(k,type=Path)
+    p.add_argument('--expanded',action='store_true')
     a=p.parse_args()
     a.out.mkdir(parents=True,exist_ok=False)
     try:
         with threadpool_limits(limits=2):
-            corpus,coverage,hashes=build(a.schedule,a.context,a.players,a.pregame)
-            result=evaluate(corpus,a.out)
-        record(a.out/'results.json',dict(protocol_sha256=digest(SPEC.read_bytes()),coverage=coverage,inputs=hashes,
+            corpus,coverage,hashes=build(a.schedule,a.context,a.players,a.pregame,expanded=a.expanded)
+            result=evaluate(corpus,a.out,a.expanded)
+        record(a.out/'results.json',dict(protocol_sha256=digest((EXPANDED_SPEC if a.expanded else SPEC).read_bytes()),coverage=coverage,inputs=hashes,
             schedule_sha256=digest(a.schedule.read_bytes()),code_sha256=digest(Path(__file__).read_bytes()),
             replay_sha256=digest(Path('nba_event_replay.py').read_bytes()),metrics=result))
     except Exception as exc:

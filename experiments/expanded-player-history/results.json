@@ -1,0 +1,294 @@
+{
+  "protocol_sha256": "93abd77d5a93d2c78fafbb22cafc9817113f7896ac8557cd3f1d184220fc41fd",
+  "coverage": {
+    "2023": {
+      "counts": {
+        "verified": 1315,
+        "rejected": 5
+      },
+      "boundary": 4037,
+      "dynamic": 144316,
+      "dynamic_games": 1315
+    },
+    "2024": {
+      "counts": {
+        "verified": 1313,
+        "rejected": 6
+      },
+      "boundary": 4009,
+      "dynamic": 142076,
+      "dynamic_games": 1313
+    },
+    "2025": {
+      "counts": {
+        "verified": 1320,
+        "rejected": 1
+      },
+      "boundary": 4030,
+      "dynamic": 144307,
+      "dynamic_games": 1320
+    },
+    "2026": {
+      "counts": {
+        "verified": 1318,
+        "rejected": 2,
+        "missing_boundary": 1
+      },
+      "boundary": 4023,
+      "dynamic": 149247,
+      "dynamic_games": 1318
+    }
+  },
+  "inputs": {
+    "initial_player_box": "474d15255f2a908f2c0ac0f7104b504c3cf2815b02dd0b0097c69cb634fe4395",
+    "2023": {
+      "pbp": "f3fac3a58cf1be8813f1f4332edb7fc8d83936df703892a700095d62f71da886",
+      "roster": "3a3c9212f3efd478911fca2e150ae51e8fcf400e7f6d353c14eff8695cb94a7b",
+      "box": "968d835cd04b10533c5b5af8c0e41bf0154a73782e9446c76f765109223e8679",
+      "pregame": "99703fe37996bf1638d0a1eeb0dfca25fff3cbf9701e283f43f4f0adb27458ac"
+    },
+    "2024": {
+      "pbp": "bda57bcb4f8aae57428979ac4a0f766f67c52c770d85b0e7fcf7237a333704b0",
+      "roster": "f9e48a0280cd217d100b6de1112d38a95209b08683c42bf77bf6c658b7fd8303",
+      "box": "1e500a538ec45ddbcb58d9789b5494f8db4f25658eafd01d90f2d09600921665",
+      "pregame": "45a17a7d996aaf878c9d800c863a8de0c5f2d5654dc9ebf6749d18b2512126a7"
+    },
+    "2025": {
+      "pbp": "71d7d02671268f793f13a13d1a8a271cba1241cd9ba28c3a363a3f16ad56acc7",
+      "roster": "2cbd73b08fd3f6e3e1e886859cab3a1927b8afe37a9e59210e8aa59b23e747ee",
+      "box": "e89f7fbc1124092c715b722e6d72d9dd1b9d28776ca6888b508fd2831cd705e2",
+      "pregame": "43a0d5db9fdd196528db33189c6f54adea23ebebe32a9ac959c0fa603a7ce633"
+    },
+    "2026": {
+      "pbp": "f7051c5c0c5b605419fcc0e0c13dd90df7803f96dab290554c1ef737433a98b2",
+      "roster": "efd137f95a41633d944ef13a78b5442560165eefc99e4d325901134bce11ce2f",
+      "box": "29a29dc9efd055a93e069a0382ac830d98a13274bee655beba69d95cff099713",
+      "pregame": "b1b08532bd365e5027c0729be191d7bb7ff86f24e4a1bcd088a3175a83e9d785"
+    }
+  },
+  "schedule_sha256": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+  "code_sha256": "8b80916654c31ebdd609d43d95a3135226aa692e435191ae1b87433b35e3ea3f",
+  "replay_sha256": "a1695192490c2c4eb8c32c09b7f7b24eae10e60e4e83a1035a4f8de108940cc3",
+  "metrics": {
+    "boundary-game": {
+      "metrics": {
+        "team": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.6767830045523522,
+          "log_loss": 0.6039729134713502,
+          "brier": 0.2083845783216717
+        },
+        "period": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.7673115832068792,
+          "log_loss": 0.46614625855353153,
+          "brier": 0.15531890968225928
+        },
+        "player": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.7732802225594336,
+          "log_loss": 0.46085826839102,
+          "brier": 0.1531932503544187
+        },
+        "player_equal": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.7722938796155792,
+          "log_loss": 0.4607365372145503,
+          "brier": 0.15309252674610951
+        }
+      },
+      "paired": {
+        "period_vs_team": {
+          "delta": -0.13782665491781868,
+          "interval": [
+            -0.15705177897517045,
+            -0.11922877959112911
+          ]
+        },
+        "player_vs_period": {
+          "delta": -0.00528799016251142,
+          "interval": [
+            -0.009097856472239778,
+            -0.0015582346297571587
+          ]
+        },
+        "player_vs_player_equal": {
+          "delta": 0.00012173117646968811,
+          "interval": [
+            -0.001253150423063967,
+            0.0014820916465898878
+          ]
+        }
+      }
+    },
+    "boundary-next_period": {
+      "metrics": {
+        "team": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.5451820940819424,
+          "log_loss": 0.8329768506214889,
+          "brier": 0.5295882641653763
+        },
+        "period": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.5468259989883664,
+          "log_loss": 0.8299667325479345,
+          "brier": 0.5264332268645334
+        },
+        "player": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.551770359129995,
+          "log_loss": 0.8279296374172441,
+          "brier": 0.5246926506392791
+        },
+        "player_equal": {
+          "games": 1318,
+          "events": 4023,
+          "accuracy": 0.549747091552858,
+          "log_loss": 0.8280189181009078,
+          "brier": 0.5247882925713623
+        }
+      },
+      "paired": {
+        "period_vs_team": {
+          "delta": -0.0030101180735543132,
+          "interval": [
+            -0.007471436910985994,
+            0.0015095334013481565
+          ]
+        },
+        "player_vs_period": {
+          "delta": -0.0020370951306904004,
+          "interval": [
+            -0.003921710958519193,
+            -0.0002050918075216889
+          ]
+        },
+        "player_vs_player_equal": {
+          "delta": -8.92806836637468e-05,
+          "interval": [
+            -0.00042784637590518486,
+            0.00026027295047445167
+          ]
+        }
+      }
+    },
+    "dynamic-game": {
+      "metrics": {
+        "team": {
+          "games": 1318,
+          "events": 149247,
+          "accuracy": 0.6766578023667711,
+          "log_loss": 0.6039752960494534,
+          "brier": 0.20838581466941541
+        },
+        "period": {
+          "games": 1318,
+          "events": 149247,
+          "accuracy": 0.6877729756295792,
+          "log_loss": 0.582069208402549,
+          "brier": 0.19942014453769605
+        },
+        "player": {
+          "games": 1318,
+          "events": 149247,
+          "accuracy": 0.6973692096149404,
+          "log_loss": 0.5698285182993271,
+          "brier": 0.19429601358744333
+        },
+        "player_equal": {
+          "games": 1318,
+          "events": 149247,
+          "accuracy": 0.6973679900684734,
+          "log_loss": 0.5699070111423206,
+          "brier": 0.1943387500704949
+        }
+      },
+      "paired": {
+        "period_vs_team": {
+          "delta": -0.021906087646904205,
+          "interval": [
+            -0.031200822140669816,
+            -0.01291011120347673
+          ]
+        },
+        "player_vs_period": {
+          "delta": -0.012240690103222025,
+          "interval": [
+            -0.01798310322792516,
+            -0.006350359234092718
+          ]
+        },
+        "player_vs_player_equal": {
+          "delta": -7.8492842993468e-05,
+          "interval": [
+            -0.0011842361715309504,
+            0.0009959004907608758
+          ]
+        }
+      }
+    },
+    "dynamic-current_period": {
+      "metrics": {
+        "team": {
+          "games": 1318,
+          "events": 149247,
+          "accuracy": 0.5557195149978876,
+          "log_loss": 0.8206751477616747,
+          "brier": 0.5187200726144211
+        },
+        "period": {
+          "games": 1318,
+          "events": 149247,
+          "accuracy": 0.7435000144442592,
+          "log_loss": 0.5945238584236873,
+          "brier": 0.3489996196009446
+        },
+        "player": {
+          "games": 1318,
+          "events": 149247,
+          "accuracy": 0.7447303441546977,
+          "log_loss": 0.5946186151935258,
+          "brier": 0.34844333438250763
+        },
+        "player_equal": {
+          "games": 1318,
+          "events": 149247,
+          "accuracy": 0.7451416590643856,
+          "log_loss": 0.5943009838486852,
+          "brier": 0.3481936172573518
+        }
+      },
+      "paired": {
+        "period_vs_team": {
+          "delta": -0.22615128933798764,
+          "interval": [
+            -0.2446541571802185,
+            -0.2073902754427512
+          ]
+        },
+        "player_vs_period": {
+          "delta": 9.475676983865102e-05,
+          "interval": [
+            -0.0019282880469529582,
+            0.0020493584930121214
+          ]
+        },
+        "player_vs_player_equal": {
+          "delta": 0.0003176313448404723,
+          "interval": [
+            -0.0008621980682616496,
+            0.0014052751579848642
+          ]
+        }
+      }
+    }
+  }
+}

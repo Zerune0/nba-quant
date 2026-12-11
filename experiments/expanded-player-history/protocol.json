@@ -1,0 +1,9 @@
+{
+  "seasons": [2023, 2024, 2025, 2026],
+  "eligible": "Every hashed pregame-prior game in the archive that passes replay, score and period-boundary validation",
+  "train": [2023, 2024], "validation": 2025, "evaluation": 2026,
+  "player_decay_per_season": [0.25, 0.5, 0.75, 1.0],
+  "weights": "Current season weight 1, preceding seasons weight decay^age, with minutes, points and plus-minus weighted together. Compare against the original unweighted and separate current-season features.",
+  "selection": "Regularization and player decay selected by 2025 validation Log Loss only",
+  "evaluation_note": "2026 is a previously studied retrospective evaluation. All models share the same eligible games and events."
+}
