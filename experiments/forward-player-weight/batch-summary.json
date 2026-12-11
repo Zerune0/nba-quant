@@ -1,0 +1,89 @@
+{
+  "games": {
+    "401937115": {
+      "capture_exit": null,
+      "injury": {
+        "game_id": "401937115",
+        "issued_sha256": "e027688a04fcef50fe21ecb33e85e8e7b593e24235a63806c7daf2db94cb1719",
+        "receipt_sha256": "098d5cbffae7717f76c683606a80a1902c9eba29b4c60b9e15a7ca515bd17f63",
+        "final_score": [
+          119,
+          120
+        ],
+        "scores": {
+          "old": {
+            "n": 1,
+            "hits": 0,
+            "accuracy": 0.0,
+            "brier": 0.7208879447106056,
+            "log_loss": 1.8908145900265558,
+            "ece": 0.8490512026436365
+          },
+          "injury_minutes": {
+            "n": 1,
+            "hits": 0,
+            "accuracy": 0.0,
+            "brier": 0.6455423723008973,
+            "log_loss": 1.6268715769943252,
+            "ece": 0.8034565155009307
+          }
+        }
+      },
+      "live": null,
+      "coverage": null,
+      "settlement_hashes": {
+        "injury-settlement.json": "39fff0608a742ebe4d7060976fa76242ec5b2848c27ced0bb1d28456313c9dcf"
+      }
+    },
+    "401937116": {
+      "capture_exit": null,
+      "injury": {
+        "game_id": "401937116",
+        "issued_sha256": "60c7f7ea245d09dfb64af780a0250b74b954a6a8756e9582010f12f23bcb5c83",
+        "receipt_sha256": "098d5cbffae7717f76c683606a80a1902c9eba29b4c60b9e15a7ca515bd17f63",
+        "final_score": [
+          109,
+          106
+        ],
+        "scores": {
+          "old": {
+            "n": 1,
+            "hits": 0,
+            "accuracy": 0.0,
+            "brier": 0.6744740610901387,
+            "log_loss": 1.721843730596252,
+            "ece": 0.8212636976575421
+          },
+          "injury_minutes": {
+            "n": 1,
+            "hits": 0,
+            "accuracy": 0.0,
+            "brier": 0.6836214565655749,
+            "log_loss": 1.7533893478822165,
+            "ece": 0.8268140398938415
+          }
+        }
+      },
+      "live": null,
+      "coverage": null,
+      "settlement_hashes": {
+        "injury-settlement.json": "dfd958034d65b3283cdf632956aaca8686a68e89584c0d5613443286ad8cc569"
+      }
+    }
+  },
+  "live_paired": {},
+  "pregame_paired": {
+    "old": {
+      "n": 2,
+      "hits": 0,
+      "log_loss": 1.806329160311404,
+      "brier": 0.6976810029003722
+    },
+    "injury_minutes": {
+      "n": 2,
+      "hits": 0,
+      "log_loss": 1.6901304624382707,
+      "brier": 0.6645819144332361
+    }
+  }
+}

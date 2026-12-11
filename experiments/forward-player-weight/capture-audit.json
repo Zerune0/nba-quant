@@ -1,0 +1,7 @@
+{
+  "scheduled": "2026-12-10T21:55:00-05:00",
+  "first_trigger": "2026-12-11T09:09:06-05:00",
+  "live_capture_started": false,
+  "live_predictions": 0,
+  "reason": "The execution heartbeat arrived after both games ended. No retrospective backfill."
+}

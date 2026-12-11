@@ -1,0 +1,27 @@
+{
+  "game_id": "401937116",
+  "issued_sha256": "60c7f7ea245d09dfb64af780a0250b74b954a6a8756e9582010f12f23bcb5c83",
+  "receipt_sha256": "098d5cbffae7717f76c683606a80a1902c9eba29b4c60b9e15a7ca515bd17f63",
+  "final_score": [
+    109,
+    106
+  ],
+  "scores": {
+    "old": {
+      "n": 1,
+      "hits": 0,
+      "accuracy": 0.0,
+      "brier": 0.6744740610901387,
+      "log_loss": 1.721843730596252,
+      "ece": 0.8212636976575421
+    },
+    "injury_minutes": {
+      "n": 1,
+      "hits": 0,
+      "accuracy": 0.0,
+      "brier": 0.6836214565655749,
+      "log_loss": 1.7533893478822165,
+      "ece": 0.8268140398938415
+    }
+  }
+}
