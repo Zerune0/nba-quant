@@ -1,0 +1,29 @@
+{
+  "game_id": "401937107",
+  "independent_final": {
+    "game_id": "401937107",
+    "date": "2026-12-10",
+    "start_utc": "2026-12-11T00:00:00+00:00",
+    "status": "final",
+    "home": "CHA",
+    "away": "NYK",
+    "home_score": 103,
+    "away_score": 114
+  },
+  "result_receipt_sha256": "753864736fca8e16d3f217e7482da7c14e545c865b226dba5de6a29c8e8f9aca",
+  "verified_snapshots": 31,
+  "verified_live_predictions": 0,
+  "raw_responses": 112,
+  "last_raw_period": 2,
+  "last_raw_clock": "8:58",
+  "poll_failures": {
+    "replay() got an unexpected keyword argument 'actor_evidence'": 81
+  },
+  "failed_snapshot_status_counts": {
+    "in": 81
+  },
+  "eligibility": "No contemporaneous successful live forecast. Retrospective forecasts excluded.",
+  "full_game_metrics": null,
+  "next_period_metrics": null,
+  "reason": "The running process had imported the older replay before the newer forecast module was loaded on the first live snapshot. The interface mismatch prevented all live predictions."
+}
