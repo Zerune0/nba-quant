@@ -1,0 +1,1925 @@
+{
+  "mode": "retrospective",
+  "first": "2026-12-01",
+  "last": "2026-12-10",
+  "scoreboards": 10,
+  "counts": {
+    "verified": 51,
+    "quarantined": 1
+  },
+  "verified_events": 25056,
+  "verified_substitutions": 3482,
+  "games": [
+    {
+      "game_id": "401910068",
+      "date": "2026-12-01",
+      "source_sha256": "0cb5beba5e5194520ff063d28d2aeb795646e4ba60dd6ae1e6231f16bb7877d3",
+      "observed_at": "2026-12-11T14:21:46.628435+00:00",
+      "expected_final": [
+        107,
+        124
+      ],
+      "event_count": 473,
+      "substitutions_by_period": {
+        "1": 14,
+        "2": 19,
+        "3": 12,
+        "4": 20
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          31,
+          20
+        ],
+        "2": [
+          32,
+          35
+        ],
+        "3": [
+          28,
+          38
+        ],
+        "4": [
+          16,
+          31
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910069",
+      "date": "2026-12-01",
+      "source_sha256": "334a47e4aadc1d1985d87fa8969b487387ba135cce3848ec359c560241ad0ec7",
+      "observed_at": "2026-12-11T14:21:46.628505+00:00",
+      "expected_final": [
+        103,
+        97
+      ],
+      "event_count": 477,
+      "substitutions_by_period": {
+        "1": 13,
+        "2": 20,
+        "3": 17,
+        "4": 18
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          30,
+          25
+        ],
+        "2": [
+          22,
+          33
+        ],
+        "3": [
+          28,
+          27
+        ],
+        "4": [
+          23,
+          12
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910070",
+      "date": "2026-12-01",
+      "source_sha256": "8b69c7cbeac6259b012aff60e4c60c23796e63cc0ee1084bc1b7c71befe8a5d4",
+      "observed_at": "2026-12-11T14:21:46.982793+00:00",
+      "expected_final": [
+        105,
+        100
+      ],
+      "event_count": 482,
+      "substitutions_by_period": {
+        "1": 10,
+        "2": 15,
+        "3": 12,
+        "4": 13
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          31,
+          21
+        ],
+        "2": [
+          24,
+          34
+        ],
+        "3": [
+          25,
+          21
+        ],
+        "4": [
+          25,
+          24
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910071",
+      "date": "2026-12-01",
+      "source_sha256": "12bd413aa0247ede8fec05cf3398765c1f1ee13975d28620fffce50090c8a527",
+      "observed_at": "2026-12-11T14:21:46.957959+00:00",
+      "expected_final": [
+        123,
+        117
+      ],
+      "event_count": 466,
+      "substitutions_by_period": {
+        "1": 13,
+        "2": 23,
+        "3": 17,
+        "4": 31
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          36,
+          31
+        ],
+        "2": [
+          26,
+          37
+        ],
+        "3": [
+          24,
+          22
+        ],
+        "4": [
+          37,
+          27
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910072",
+      "date": "2026-12-01",
+      "source_sha256": "6efed4f28771bc223794a208b759e84a33a46a38c0d2c330ef1beb0bada8cec6",
+      "observed_at": "2026-12-11T14:21:47.181777+00:00",
+      "expected_final": [
+        119,
+        114
+      ],
+      "event_count": 492,
+      "substitutions_by_period": {
+        "1": 13,
+        "2": 19,
+        "3": 13,
+        "4": 28
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          32,
+          33
+        ],
+        "2": [
+          26,
+          27
+        ],
+        "3": [
+          32,
+          23
+        ],
+        "4": [
+          29,
+          31
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910073",
+      "date": "2026-12-01",
+      "source_sha256": "73e4476f78f7d52f7fa872ef22e9f47d657c531d68a7d4649990e32c391913b1",
+      "observed_at": "2026-12-11T14:21:47.202707+00:00",
+      "expected_final": [
+        94,
+        104
+      ],
+      "event_count": 447,
+      "substitutions_by_period": {
+        "1": 13,
+        "2": 14,
+        "3": 15,
+        "4": 10
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          22,
+          33
+        ],
+        "2": [
+          22,
+          22
+        ],
+        "3": [
+          28,
+          28
+        ],
+        "4": [
+          22,
+          21
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910075",
+      "date": "2026-12-01",
+      "source_sha256": "27f65f6050de1b2644eebcdd4e0a2675fd3d69bafc4508a3d4ed87725445a4af",
+      "observed_at": "2026-12-11T14:21:47.413649+00:00",
+      "expected_final": [
+        110,
+        114
+      ],
+      "event_count": 525,
+      "substitutions_by_period": {
+        "1": 13,
+        "2": 27,
+        "3": 19,
+        "4": 28
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          34,
+          18
+        ],
+        "2": [
+          26,
+          29
+        ],
+        "3": [
+          14,
+          27
+        ],
+        "4": [
+          36,
+          40
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910074",
+      "date": "2026-12-01",
+      "source_sha256": "8123bf6bef99d54d1943bac07e376e951e63c25d9b240b7688e2af791ae8cef8",
+      "observed_at": "2026-12-11T14:21:47.376470+00:00",
+      "expected_final": [
+        104,
+        113
+      ],
+      "event_count": 512,
+      "substitutions_by_period": {
+        "1": 14,
+        "2": 18,
+        "3": 13,
+        "4": 13
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          29,
+          21
+        ],
+        "2": [
+          30,
+          38
+        ],
+        "3": [
+          27,
+          28
+        ],
+        "4": [
+          18,
+          26
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910076",
+      "date": "2026-12-02",
+      "source_sha256": "47d63598e82d5056c74510b5cf8793c7a200a236e0ee94f8453ff32840f822c2",
+      "observed_at": "2026-12-11T14:21:48.172148+00:00",
+      "expected_final": [
+        97,
+        89
+      ],
+      "event_count": 524,
+      "substitutions_by_period": {
+        "1": 14,
+        "2": 20,
+        "3": 27,
+        "4": 34
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          23,
+          23
+        ],
+        "2": [
+          15,
+          21
+        ],
+        "3": [
+          29,
+          21
+        ],
+        "4": [
+          30,
+          24
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910077",
+      "date": "2026-12-02",
+      "source_sha256": "ce5ff0358dae9c816e99de4297bb03637253cdc68c276060d12bab3022a1815f",
+      "observed_at": "2026-12-11T14:21:47.604412+00:00",
+      "expected_final": [
+        119,
+        103
+      ],
+      "event_count": 465,
+      "substitutions_by_period": {
+        "1": 10,
+        "2": 19,
+        "3": 10,
+        "4": 21
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          36,
+          27
+        ],
+        "2": [
+          34,
+          21
+        ],
+        "3": [
+          31,
+          27
+        ],
+        "4": [
+          18,
+          28
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910078",
+      "date": "2026-12-02",
+      "source_sha256": "7972b65a6966acdb6e155f4e879d7d325a4dab254ab8bbb3a3709d7aebd571fc",
+      "observed_at": "2026-12-11T14:21:47.826215+00:00",
+      "expected_final": [
+        105,
+        99
+      ],
+      "event_count": 485,
+      "substitutions_by_period": {
+        "1": 18,
+        "2": 30,
+        "3": 18,
+        "4": 28
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          23,
+          25
+        ],
+        "2": [
+          28,
+          21
+        ],
+        "3": [
+          27,
+          26
+        ],
+        "4": [
+          27,
+          27
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910079",
+      "date": "2026-12-02",
+      "source_sha256": "01128ab9962413a22be21b8216849b4df5cf5ea8b82f3cd79bd913c1d6a27cac",
+      "observed_at": "2026-12-11T14:21:48.189740+00:00",
+      "expected_final": [
+        96,
+        104
+      ],
+      "event_count": 491,
+      "substitutions_by_period": {
+        "1": 14,
+        "2": 20,
+        "3": 17,
+        "4": 14
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          31,
+          23
+        ],
+        "2": [
+          25,
+          26
+        ],
+        "3": [
+          20,
+          28
+        ],
+        "4": [
+          20,
+          27
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910080",
+      "date": "2026-12-02",
+      "source_sha256": "8ae03f727aaf01e799f1d7064c5f665421afdaf018f3b3bead940ed17d3b43f6",
+      "observed_at": "2026-12-11T14:21:48.316264+00:00",
+      "expected_final": [
+        114,
+        103
+      ],
+      "event_count": 462,
+      "substitutions_by_period": {
+        "1": 11,
+        "2": 18,
+        "3": 10,
+        "4": 16
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          27,
+          36
+        ],
+        "2": [
+          29,
+          17
+        ],
+        "3": [
+          32,
+          30
+        ],
+        "4": [
+          26,
+          20
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910081",
+      "date": "2026-12-02",
+      "source_sha256": "dcef0c04ed693c9c068f27e29cced1e5ddfec2c614ed4cb6549317bb6ba1e6e4",
+      "observed_at": "2026-12-11T14:21:48.418081+00:00",
+      "expected_final": [
+        123,
+        129
+      ],
+      "event_count": 529,
+      "substitutions_by_period": {
+        "1": 10,
+        "2": 16,
+        "3": 15,
+        "4": 13
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          35,
+          30
+        ],
+        "2": [
+          34,
+          33
+        ],
+        "3": [
+          29,
+          29
+        ],
+        "4": [
+          25,
+          37
+        ]
+      },
+      "score_corrections": 1
+    },
+    {
+      "game_id": "401910082",
+      "date": "2026-12-02",
+      "source_sha256": "778b2275c00b79c80c7aeecf716146939fa1cb00b658d4458e12984493c69a31",
+      "observed_at": "2026-12-11T14:21:48.651732+00:00",
+      "expected_final": [
+        111,
+        119
+      ],
+      "event_count": 519,
+      "substitutions_by_period": {
+        "1": 12,
+        "2": 22,
+        "3": 13,
+        "4": 35
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          30,
+          25
+        ],
+        "2": [
+          25,
+          36
+        ],
+        "3": [
+          30,
+          23
+        ],
+        "4": [
+          26,
+          35
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910085",
+      "date": "2026-12-02",
+      "source_sha256": "c016d9031975a7162d69699f6ad65ce0cdbfeed60d5351491d5411fa62a52d12",
+      "observed_at": "2026-12-11T14:21:48.642168+00:00",
+      "expected_final": [
+        119,
+        127
+      ],
+      "event_count": 467,
+      "substitutions_by_period": {
+        "1": 12,
+        "2": 14,
+        "3": 17,
+        "4": 16
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          35,
+          36
+        ],
+        "2": [
+          28,
+          31
+        ],
+        "3": [
+          29,
+          36
+        ],
+        "4": [
+          27,
+          24
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910088",
+      "date": "2026-12-02",
+      "source_sha256": "b7c364f917e8e169b1b17234024b5c03e97e396f29e195bda01ad2c27043029f",
+      "observed_at": "2026-12-11T14:21:48.908644+00:00",
+      "expected_final": [
+        120,
+        109
+      ],
+      "event_count": 500,
+      "substitutions_by_period": {
+        "1": 13,
+        "2": 19,
+        "3": 18,
+        "4": 18
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          29,
+          23
+        ],
+        "2": [
+          24,
+          26
+        ],
+        "3": [
+          33,
+          33
+        ],
+        "4": [
+          34,
+          27
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910083",
+      "date": "2026-12-02",
+      "source_sha256": "dec373bb2301dda802d3fe11976bfc2c20c55f498fbf8ca2c4b35f11e6533c74",
+      "observed_at": "2026-12-11T14:21:48.873217+00:00",
+      "expected_final": [
+        116,
+        101
+      ],
+      "event_count": 480,
+      "substitutions_by_period": {
+        "1": 10,
+        "2": 21,
+        "3": 14,
+        "4": 20
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          25,
+          23
+        ],
+        "2": [
+          39,
+          24
+        ],
+        "3": [
+          30,
+          30
+        ],
+        "4": [
+          22,
+          24
+        ]
+      },
+      "score_corrections": 2
+    },
+    {
+      "game_id": "401910084",
+      "date": "2026-12-02",
+      "source_sha256": "cc2bcb8ed440e74be8702787266012b3159da8a29d89f545eac48dc6fc1da511",
+      "observed_at": "2026-12-11T14:21:49.153613+00:00",
+      "expected_final": [
+        122,
+        124
+      ],
+      "event_count": 496,
+      "substitutions_by_period": {
+        "1": 10,
+        "2": 16,
+        "3": 14,
+        "4": 18
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          36,
+          19
+        ],
+        "2": [
+          37,
+          31
+        ],
+        "3": [
+          26,
+          42
+        ],
+        "4": [
+          23,
+          32
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910086",
+      "date": "2026-12-03",
+      "source_sha256": "8918d1f2b8cf24019b81fce42e0668431ec61fdb09a7179daf896ba8a3e262b9",
+      "observed_at": "2026-12-11T14:21:49.278906+00:00",
+      "expected_final": [
+        125,
+        121
+      ],
+      "event_count": 504,
+      "substitutions_by_period": {
+        "1": 12,
+        "2": 19,
+        "3": 16,
+        "4": 18
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          28,
+          25
+        ],
+        "2": [
+          23,
+          37
+        ],
+        "3": [
+          32,
+          26
+        ],
+        "4": [
+          42,
+          33
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910087",
+      "date": "2026-12-03",
+      "source_sha256": "bbbe2ce7bc55504e7ac10b73cea1e0fb79241fca6e98472fe05561cf1cb3cd86",
+      "observed_at": "2026-12-11T14:21:49.351115+00:00",
+      "expected_final": [
+        104,
+        116
+      ],
+      "event_count": 536,
+      "substitutions_by_period": {
+        "1": 12,
+        "2": 23,
+        "3": 21,
+        "4": 24
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          23,
+          26
+        ],
+        "2": [
+          31,
+          32
+        ],
+        "3": [
+          24,
+          27
+        ],
+        "4": [
+          26,
+          31
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401910089",
+      "date": "2026-12-03",
+      "source_sha256": "06c5ebb71bfd3907540fc20c14d0a698d293c39839f9be7429c2bba0df24d5ee",
+      "observed_at": "2026-12-11T14:21:49.458172+00:00",
+      "expected_final": [
+        118,
+        109
+      ],
+      "event_count": 516,
+      "substitutions_by_period": {
+        "1": 10,
+        "2": 17,
+        "3": 17,
+        "4": 23
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          13,
+          23
+        ],
+        "2": [
+          40,
+          29
+        ],
+        "3": [
+          33,
+          24
+        ],
+        "4": [
+          32,
+          33
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401909450",
+      "date": "2026-12-04",
+      "source_sha256": "367a344b6c94d67696688c5bedde8d0a321cc6d3d6e39c6e079d533e6f4116e0",
+      "observed_at": "2026-12-11T14:21:49.578897+00:00",
+      "expected_final": [
+        107,
+        98
+      ],
+      "event_count": 444,
+      "substitutions_by_period": {
+        "1": 11,
+        "2": 16,
+        "3": 10,
+        "4": 11
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          28,
+          28
+        ],
+        "2": [
+          23,
+          31
+        ],
+        "3": [
+          26,
+          23
+        ],
+        "4": [
+          30,
+          16
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401909451",
+      "date": "2026-12-04",
+      "source_sha256": "75ded67e11cc2d144bf94b48161acc64a8389ba6fb0c549f012d5dcf2e17ce15",
+      "observed_at": "2026-12-11T14:21:49.650640+00:00",
+      "expected_final": [
+        122,
+        129
+      ],
+      "event_count": 491,
+      "substitutions_by_period": {
+        "1": 17,
+        "2": 22,
+        "3": 15,
+        "4": 12
+      },
+      "status": "quarantined",
+      "reason": "Final score conflicts with events"
+    },
+    {
+      "game_id": "401909452",
+      "date": "2026-12-05",
+      "source_sha256": "a53bbd5ade6c240eb34f890d370bcb19371183aec0b282c8608999286c6ee3a3",
+      "observed_at": "2026-12-11T14:21:49.778114+00:00",
+      "expected_final": [
+        103,
+        117
+      ],
+      "event_count": 470,
+      "substitutions_by_period": {
+        "1": 13,
+        "2": 17,
+        "3": 20,
+        "4": 28
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          28,
+          25
+        ],
+        "2": [
+          31,
+          26
+        ],
+        "3": [
+          23,
+          38
+        ],
+        "4": [
+          21,
+          28
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401909453",
+      "date": "2026-12-05",
+      "source_sha256": "b5f3f862d2e59c9abfe12e26cb5761c66139279c2cf1883a8e386a710ff6e57b",
+      "observed_at": "2026-12-11T14:21:49.849008+00:00",
+      "expected_final": [
+        88,
+        102
+      ],
+      "event_count": 485,
+      "substitutions_by_period": {
+        "1": 18,
+        "2": 19,
+        "3": 23,
+        "4": 21
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          23,
+          19
+        ],
+        "2": [
+          19,
+          32
+        ],
+        "3": [
+          18,
+          23
+        ],
+        "4": [
+          28,
+          28
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937096",
+      "date": "2026-12-06",
+      "source_sha256": "56bd0f14b9f1a7c041bba2972ea209db52e0c9fb6168fd64153d50aa65e816fc",
+      "observed_at": "2026-12-11T14:21:49.956637+00:00",
+      "expected_final": [
+        121,
+        110
+      ],
+      "event_count": 472,
+      "substitutions_by_period": {
+        "1": 13,
+        "2": 18,
+        "3": 12,
+        "4": 15
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          31,
+          25
+        ],
+        "2": [
+          41,
+          26
+        ],
+        "3": [
+          22,
+          26
+        ],
+        "4": [
+          27,
+          33
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937097",
+      "date": "2026-12-06",
+      "source_sha256": "bb7cfdeb90b08a5c1e1494e21bf707c997898dbb9416ed4e3e0361a159d8d319",
+      "observed_at": "2026-12-11T14:21:50.121452+00:00",
+      "expected_final": [
+        136,
+        109
+      ],
+      "event_count": 504,
+      "substitutions_by_period": {
+        "1": 12,
+        "2": 16,
+        "3": 14,
+        "4": 22
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          30,
+          32
+        ],
+        "2": [
+          32,
+          27
+        ],
+        "3": [
+          30,
+          24
+        ],
+        "4": [
+          44,
+          26
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937098",
+      "date": "2026-12-06",
+      "source_sha256": "146e75e3b88fd15a7be57deac9f92d53ed06351686de7b4d15655911bdbe2c04",
+      "observed_at": "2026-12-11T14:21:50.294961+00:00",
+      "expected_final": [
+        105,
+        118
+      ],
+      "event_count": 478,
+      "substitutions_by_period": {
+        "1": 11,
+        "2": 19,
+        "3": 14,
+        "4": 22
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          21,
+          18
+        ],
+        "2": [
+          22,
+          29
+        ],
+        "3": [
+          29,
+          31
+        ],
+        "4": [
+          33,
+          40
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937099",
+      "date": "2026-12-06",
+      "source_sha256": "ee030d835b5a34f4d34f86ba058c397c3f254687665e34e18808157805a02768",
+      "observed_at": "2026-12-11T14:21:50.454740+00:00",
+      "expected_final": [
+        112,
+        115
+      ],
+      "event_count": 481,
+      "substitutions_by_period": {
+        "1": 13,
+        "2": 20,
+        "3": 15,
+        "4": 21
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          25,
+          29
+        ],
+        "2": [
+          31,
+          26
+        ],
+        "3": [
+          27,
+          32
+        ],
+        "4": [
+          29,
+          28
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937100",
+      "date": "2026-12-06",
+      "source_sha256": "d3141737e26f61ed33ef5e610f36a621321534a659c72acb699f4ce65ad671cd",
+      "observed_at": "2026-12-11T14:21:50.574694+00:00",
+      "expected_final": [
+        105,
+        104
+      ],
+      "event_count": 476,
+      "substitutions_by_period": {
+        "1": 12,
+        "2": 17,
+        "3": 16,
+        "4": 15
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          25,
+          21
+        ],
+        "2": [
+          25,
+          23
+        ],
+        "3": [
+          30,
+          33
+        ],
+        "4": [
+          25,
+          27
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937101",
+      "date": "2026-12-06",
+      "source_sha256": "f4786ebb39d574bf37c4f7dd453e064b3b263a052627d8861cccee1f6e4c2f3a",
+      "observed_at": "2026-12-11T14:21:50.794607+00:00",
+      "expected_final": [
+        113,
+        117
+      ],
+      "event_count": 485,
+      "substitutions_by_period": {
+        "1": 10,
+        "2": 20,
+        "3": 18,
+        "4": 22
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          38,
+          34
+        ],
+        "2": [
+          20,
+          27
+        ],
+        "3": [
+          28,
+          23
+        ],
+        "4": [
+          27,
+          33
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937102",
+      "date": "2026-12-06",
+      "source_sha256": "21df1074837e3dfab64fd72b87bc004ac5bd8019092fb2014676879c18845dd2",
+      "observed_at": "2026-12-11T14:21:50.951837+00:00",
+      "expected_final": [
+        115,
+        102
+      ],
+      "event_count": 441,
+      "substitutions_by_period": {
+        "1": 12,
+        "2": 15,
+        "3": 10,
+        "4": 14
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          34,
+          21
+        ],
+        "2": [
+          24,
+          17
+        ],
+        "3": [
+          27,
+          35
+        ],
+        "4": [
+          30,
+          29
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937103",
+      "date": "2026-12-07",
+      "source_sha256": "9049f72b48b07e4b60240104b95b78b01f7d4009027b59f977492c9dc14f4163",
+      "observed_at": "2026-12-11T14:21:51.166007+00:00",
+      "expected_final": [
+        138,
+        110
+      ],
+      "event_count": 484,
+      "substitutions_by_period": {
+        "1": 15,
+        "2": 19,
+        "3": 16,
+        "4": 20
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          33,
+          34
+        ],
+        "2": [
+          41,
+          36
+        ],
+        "3": [
+          39,
+          24
+        ],
+        "4": [
+          25,
+          16
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937104",
+      "date": "2026-12-07",
+      "source_sha256": "32aa339216d6c2b1342fef1b89df95aff766c9f9cb6642a1c4b30cb07028b140",
+      "observed_at": "2026-12-11T14:21:51.226569+00:00",
+      "expected_final": [
+        117,
+        111
+      ],
+      "event_count": 541,
+      "substitutions_by_period": {
+        "1": 13,
+        "2": 26,
+        "3": 19,
+        "4": 19
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          26,
+          23
+        ],
+        "2": [
+          35,
+          30
+        ],
+        "3": [
+          22,
+          30
+        ],
+        "4": [
+          34,
+          28
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937105",
+      "date": "2026-12-07",
+      "source_sha256": "0277e0d36b67af0031c6ba7bc8ef99d513b16f45cfa08dcbc0683abf835f97b7",
+      "observed_at": "2026-12-11T14:21:51.367439+00:00",
+      "expected_final": [
+        91,
+        118
+      ],
+      "event_count": 451,
+      "substitutions_by_period": {
+        "1": 14,
+        "2": 22,
+        "3": 16,
+        "4": 14
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          27,
+          38
+        ],
+        "2": [
+          26,
+          25
+        ],
+        "3": [
+          14,
+          35
+        ],
+        "4": [
+          24,
+          20
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937106",
+      "date": "2026-12-07",
+      "source_sha256": "d6e55fb637de2cd80a0d1dd3a4c0742843fd0b34fca6d83d82260ffb4b24b097",
+      "observed_at": "2026-12-11T14:21:51.443623+00:00",
+      "expected_final": [
+        119,
+        120
+      ],
+      "event_count": 569,
+      "substitutions_by_period": {
+        "1": 16,
+        "2": 27,
+        "3": 27,
+        "4": 17
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          20,
+          23
+        ],
+        "2": [
+          34,
+          33
+        ],
+        "3": [
+          33,
+          35
+        ],
+        "4": [
+          32,
+          29
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937079",
+      "date": "2026-12-08",
+      "source_sha256": "c88f9ac054896128e2153212d14a9296b0c98797f656719af165b1a56209c1d5",
+      "observed_at": "2026-12-11T14:21:51.579597+00:00",
+      "expected_final": [
+        97,
+        111
+      ],
+      "event_count": 475,
+      "substitutions_by_period": {
+        "1": 10,
+        "2": 19,
+        "3": 11,
+        "4": 17
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          23,
+          32
+        ],
+        "2": [
+          22,
+          30
+        ],
+        "3": [
+          38,
+          27
+        ],
+        "4": [
+          14,
+          22
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937080",
+      "date": "2026-12-08",
+      "source_sha256": "063974f6618a94c70c7298b7a670b01b3342b07c7952c98bc4ed3e631f6575f8",
+      "observed_at": "2026-12-11T14:21:51.619837+00:00",
+      "expected_final": [
+        91,
+        109
+      ],
+      "event_count": 530,
+      "substitutions_by_period": {
+        "1": 19,
+        "2": 21,
+        "3": 19,
+        "4": 26
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          19,
+          28
+        ],
+        "2": [
+          30,
+          34
+        ],
+        "3": [
+          21,
+          26
+        ],
+        "4": [
+          21,
+          21
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937107",
+      "date": "2026-12-10",
+      "source_sha256": "3fe6aa97c49c8bd8ebb8c2589b49675ad393bb043e2f994f0c7d8574a68c0d4c",
+      "observed_at": "2026-12-11T14:21:51.774224+00:00",
+      "expected_final": [
+        103,
+        114
+      ],
+      "event_count": 461,
+      "substitutions_by_period": {
+        "1": 21,
+        "2": 23,
+        "3": 11,
+        "4": 11
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          34,
+          29
+        ],
+        "2": [
+          28,
+          22
+        ],
+        "3": [
+          24,
+          27
+        ],
+        "4": [
+          17,
+          36
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937108",
+      "date": "2026-12-10",
+      "source_sha256": "5ed923b92eb9bac76290727d7d908080591990d1a5a427a2d7a2545a0293755c",
+      "observed_at": "2026-12-11T14:21:51.820668+00:00",
+      "expected_final": [
+        101,
+        106
+      ],
+      "event_count": 485,
+      "substitutions_by_period": {
+        "1": 13,
+        "2": 21,
+        "3": 15,
+        "4": 31
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          24,
+          27
+        ],
+        "2": [
+          29,
+          27
+        ],
+        "3": [
+          22,
+          28
+        ],
+        "4": [
+          26,
+          24
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937109",
+      "date": "2026-12-10",
+      "source_sha256": "da428d9222a58abd77b9755c26f00ffb3d6196c43d219c53cec5870ddced19be",
+      "observed_at": "2026-12-11T14:21:51.952534+00:00",
+      "expected_final": [
+        106,
+        105
+      ],
+      "event_count": 501,
+      "substitutions_by_period": {
+        "1": 19,
+        "2": 21,
+        "3": 21,
+        "4": 31
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          22,
+          28
+        ],
+        "2": [
+          32,
+          26
+        ],
+        "3": [
+          24,
+          26
+        ],
+        "4": [
+          28,
+          25
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401938680",
+      "date": "2026-12-10",
+      "source_sha256": "3ff1f7cac90203d8cb89d240eafa82d64b789d40d750735390a6abdcb962b5ac",
+      "observed_at": "2026-12-11T14:21:52.052140+00:00",
+      "expected_final": [
+        93,
+        110
+      ],
+      "event_count": 451,
+      "substitutions_by_period": {
+        "1": 11,
+        "2": 16,
+        "3": 16,
+        "4": 19
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          24,
+          31
+        ],
+        "2": [
+          19,
+          34
+        ],
+        "3": [
+          28,
+          27
+        ],
+        "4": [
+          22,
+          18
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937110",
+      "date": "2026-12-10",
+      "source_sha256": "7c6f46465febccda8dac720e8d993db90ceb7415be2eeead5966532910eba234",
+      "observed_at": "2026-12-11T14:21:52.277261+00:00",
+      "expected_final": [
+        121,
+        116
+      ],
+      "event_count": 513,
+      "substitutions_by_period": {
+        "1": 12,
+        "2": 20,
+        "3": 13,
+        "4": 18,
+        "5": 12
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          25,
+          29
+        ],
+        "2": [
+          28,
+          24
+        ],
+        "3": [
+          25,
+          26
+        ],
+        "4": [
+          30,
+          29
+        ],
+        "5": [
+          13,
+          8
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937111",
+      "date": "2026-12-10",
+      "source_sha256": "ea800e2d79231319bea620abc6d5193bada546cb53274d701ccdeb3908548dae",
+      "observed_at": "2026-12-11T14:21:52.397938+00:00",
+      "expected_final": [
+        139,
+        89
+      ],
+      "event_count": 465,
+      "substitutions_by_period": {
+        "1": 10,
+        "2": 15,
+        "3": 12,
+        "4": 7
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          39,
+          15
+        ],
+        "2": [
+          30,
+          27
+        ],
+        "3": [
+          36,
+          26
+        ],
+        "4": [
+          34,
+          21
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937112",
+      "date": "2026-12-10",
+      "source_sha256": "f0b9f43c460c62b64cfbffe2b836a4bf2e5742b2af1bb13a934205303e95a440",
+      "observed_at": "2026-12-11T14:21:52.498059+00:00",
+      "expected_final": [
+        119,
+        130
+      ],
+      "event_count": 496,
+      "substitutions_by_period": {
+        "1": 12,
+        "2": 22,
+        "3": 16,
+        "4": 18
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          24,
+          31
+        ],
+        "2": [
+          29,
+          28
+        ],
+        "3": [
+          37,
+          40
+        ],
+        "4": [
+          29,
+          31
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401938765",
+      "date": "2026-12-10",
+      "source_sha256": "a8d80059af8c57e5f8d1a807a1e55b16efb3776a72b01a81bd8441ffc20d37a0",
+      "observed_at": "2026-12-11T14:21:52.634074+00:00",
+      "expected_final": [
+        129,
+        95
+      ],
+      "event_count": 531,
+      "substitutions_by_period": {
+        "1": 16,
+        "2": 23,
+        "3": 15,
+        "4": 20
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          41,
+          39
+        ],
+        "2": [
+          28,
+          16
+        ],
+        "3": [
+          32,
+          22
+        ],
+        "4": [
+          28,
+          18
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937113",
+      "date": "2026-12-10",
+      "source_sha256": "3ed6548638f0589c856839cb39bbf35f228a07f2e19790ad2aa05dda7e6bd3b0",
+      "observed_at": "2026-12-11T14:21:52.799863+00:00",
+      "expected_final": [
+        104,
+        123
+      ],
+      "event_count": 488,
+      "substitutions_by_period": {
+        "1": 9,
+        "2": 17,
+        "3": 15,
+        "4": 24
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          29,
+          33
+        ],
+        "2": [
+          28,
+          26
+        ],
+        "3": [
+          21,
+          31
+        ],
+        "4": [
+          26,
+          33
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937114",
+      "date": "2026-12-10",
+      "source_sha256": "28ebf47022dceaac967ae8303b1c9d7643e85d85730f4691580ae7b75bdbf52e",
+      "observed_at": "2026-12-11T14:21:52.995801+00:00",
+      "expected_final": [
+        142,
+        117
+      ],
+      "event_count": 491,
+      "substitutions_by_period": {
+        "1": 19,
+        "2": 25,
+        "3": 13,
+        "4": 26
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          35,
+          26
+        ],
+        "2": [
+          26,
+          29
+        ],
+        "3": [
+          38,
+          31
+        ],
+        "4": [
+          43,
+          31
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937115",
+      "date": "2026-12-10",
+      "source_sha256": "e2d6354b02f030e964263cbadacafba1346e8b5a1a586c0404baac16f3a90c2e",
+      "observed_at": "2026-12-11T14:21:53.043378+00:00",
+      "expected_final": [
+        119,
+        120
+      ],
+      "event_count": 509,
+      "substitutions_by_period": {
+        "1": 9,
+        "2": 19,
+        "3": 12,
+        "4": 20
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          39,
+          35
+        ],
+        "2": [
+          23,
+          29
+        ],
+        "3": [
+          39,
+          23
+        ],
+        "4": [
+          18,
+          33
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937116",
+      "date": "2026-12-10",
+      "source_sha256": "b4db0d61c6df7a5a145064524639002a258136d3576c24dd7e3ca765fa992763",
+      "observed_at": "2026-12-11T14:21:53.298178+00:00",
+      "expected_final": [
+        109,
+        106
+      ],
+      "event_count": 512,
+      "substitutions_by_period": {
+        "1": 11,
+        "2": 16,
+        "3": 13,
+        "4": 13
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          24,
+          22
+        ],
+        "2": [
+          26,
+          30
+        ],
+        "3": [
+          23,
+          29
+        ],
+        "4": [
+          36,
+          25
+        ]
+      },
+      "score_corrections": 0
+    },
+    {
+      "game_id": "401937117",
+      "date": "2026-12-10",
+      "source_sha256": "2b5e0f96057048b145c8d4ea4a45465a52368349b91fe4ad76b561916751ada5",
+      "observed_at": "2026-12-11T14:21:53.345425+00:00",
+      "expected_final": [
+        113,
+        127
+      ],
+      "event_count": 519,
+      "substitutions_by_period": {
+        "1": 9,
+        "2": 22,
+        "3": 18,
+        "4": 20
+      },
+      "status": "verified",
+      "period_scores": {
+        "1": [
+          28,
+          40
+        ],
+        "2": [
+          27,
+          30
+        ],
+        "3": [
+          27,
+          23
+        ],
+        "4": [
+          31,
+          34
+        ]
+      },
+      "score_corrections": 0
+    }
+  ]
+}
