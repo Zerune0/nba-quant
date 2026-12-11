@@ -272,7 +272,8 @@ def score_layers(rows, final, gid):
             cohorts.setdefault(key,[]).append((outcome,labels,models))
     report={}
     for key,items in cohorts.items():
-        for matched, required in [('all',('old','team','period')),('all_layers',('old','team','period','player'))]:
+        for matched, required in [('all',('old','team','period')),('all_layers',('old','team','period','player')),
+                                  ('season_weight_comparison',('old','period','player_equal','player_recent'))]:
             common=[(y,labels,models) for y,labels,models in items if all(k in models for k in required)]
             if not common:
                 continue

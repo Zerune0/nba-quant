@@ -197,7 +197,7 @@ def build(schedule,context,players,pregame,*, live_state=None, expanded=False):
                          dynamic_games=len({r[0] for r in dynamic}))
         hashes[year]={k:digest(v.read_bytes()) for k,v in dict(pbp=pbp,roster=roster,box=box,pregame=pre).items()}
     if live_state is not None:
-        live_state.update(totals=totals,period_history=period_history)
+        live_state.update(totals=totals,period_history=period_history,year_totals=year_totals)
     return corpus,audit,hashes
 
 

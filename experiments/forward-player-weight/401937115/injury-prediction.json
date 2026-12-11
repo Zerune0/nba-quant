@@ -1,0 +1,43 @@
+{
+  "game_id": "401937115",
+  "home": "LAL",
+  "away": "UTA",
+  "start_utc": "2026-12-11T03:00:00+00:00",
+  "issued_at": "2026-12-11T00:08:21.000837+00:00",
+  "published_at": "2026-12-10T23:00:00+00:00",
+  "received_at": "2026-12-11T00:08:01.177414+00:00",
+  "old": 0.8490512026436365,
+  "injury_minutes": 0.8034565155009307,
+  "teams": {
+    "LAL": {
+      "estimated_lost_minutes": 37.4,
+      "matched": 1,
+      "unmatched": 0,
+      "prior_game_ids": [
+        "401909333",
+        "401910051",
+        "401910064",
+        "401910081",
+        "401937101"
+      ]
+    },
+    "UTA": {
+      "estimated_lost_minutes": 16.799999999999997,
+      "matched": 2,
+      "unmatched": 5,
+      "prior_game_ids": [
+        "401909334",
+        "401910053",
+        "401910075",
+        "401910089",
+        "401937097"
+      ]
+    }
+  },
+  "history_through": "2026-12-09",
+  "baseline_sha256": "33b185087ce2e2c6a0f7d840a2f9a1d50db6f45f4a5f0ea7423ea3314f2fee9d",
+  "pdf_sha256": "da60cbc19116dc314bc5687fedda0abc2fa5799801a8287e7cead53966f80311",
+  "index_sha256": "a300e4219c749ff2a09fc61c92051c2222b7920be9f9310e74fc6a28f05e0809",
+  "player_box_sha256": "d231bbda42d4f93f66fac9d7b007f1a5a9800543324afef29ca1e97bb7395dea",
+  "model_sha256": "a0160547cdb59fd33e8a6d67169a977faaeac144fdce70a1a6cee83a475e0ce0"
+}

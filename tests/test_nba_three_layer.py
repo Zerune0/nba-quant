@@ -44,3 +44,31 @@ class ThreeLayerTests(unittest.TestCase):
         self.assertIsNone(states[-2]['on_court'])
         self.assertEqual(states[-1]['on_court'],(tuple(range(100,105)),tuple(range(105,110))))
         self.assertEqual(states[:-1],list(replay(events[:-1],first,recover_lineups=True)))
+
+    def test_actor_evidence_never_assumes_previous_period_lineup(self):
+        from nba_event_replay import replay
+        start=dict(game_id='g',home_team_id=1,away_team_id=2,home_score=0,away_score=0,
+                   period_number=1,sequence_number=1,clock_display_value='0:00',team_id=1,
+                   type_text='End Period',shooting_play=False,scoring_play=False)
+        second=dict(start,period_number=2,sequence_number=2,clock_display_value='12:00',
+                    type_text='Defensive Rebound',athlete_id_1=1)
+        initial={1:{1,2,3,4,5},2:{6,7,8,9,10}}
+        rows=list(replay([start,second],initial,recover_lineups=True,actor_evidence=True))
+        self.assertTrue(rows[0]['lineup_known'])
+        self.assertIsNone(rows[1]['on_court'])
+
+    def test_injury_sidecar_rejects_late_issuance_before_data_read(self):
+        from datetime import datetime, timezone
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from nba_injury_forward import issue
+        from study_sources import record
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            baseline=root/'baseline.json'
+            index=root/'index.json'
+            record(baseline,{'game_id':'1','start_utc':'2026-12-11T03:00:00+00:00'})
+            record(index,{})
+            with self.assertRaisesRegex(ValueError,'freeze window'):
+                issue(index,root,baseline,root/'result.json',
+                      now=datetime(2026,12,11,2,30,tzinfo=timezone.utc))

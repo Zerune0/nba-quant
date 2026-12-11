@@ -1,0 +1,18 @@
+{
+  "game_id": "401937115",
+  "date": "2026-12-10",
+  "home": "LAL",
+  "away": "UTA",
+  "start_utc": "2026-12-11T03:00:00+00:00",
+  "issued_at": "2026-12-10T14:44:08.799934+00:00",
+  "history_through": "2026-12-09",
+  "lock_sha256": "6b94514ea8359009aac97e65df2120a30aad2efd7d8755d44f6e9e5bfd86eb5e",
+  "lightgbm": 0.8292905049349312,
+  "logistic": 0.8490512026436365,
+  "lightgbm_platt": 0.8202970700780179,
+  "sources": {
+    "schedule/games.json": "4edd25e239e912fc0524d077ab1fe36ccd4a1ca3d7562a1fa945cd89511f65f7",
+    "context/manifest.json": "c34d3293854cb0cb06127aa3781eca63b92fc240179c6ab02235443bf9e17416",
+    "players/manifest.json": "5699e249f1198bf23db3f86b43cf1c1970656c4fc01481059413af80ef1eaa12"
+  }
+}

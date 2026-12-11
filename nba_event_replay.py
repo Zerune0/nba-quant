@@ -27,7 +27,7 @@ def possession_after(kind, side, shooting, scoring):
     return 0
 
 
-def replay(plays, starters=None, ratings=None, *, allow_score_corrections=False, recover_lineups=False):
+def replay(plays, starters=None, ratings=None, *, allow_score_corrections=False, recover_lineups=False, actor_evidence=False):
     """Yield prefix-only states, retaining scoring actions at the same clock in source order."""
     active = {team: set(players) for team, players in (starters or {}).items()}
     ratings = ratings or {}
@@ -111,7 +111,18 @@ def replay(plays, starters=None, ratings=None, *, allow_score_corrections=False,
             else:
                 lineup.remove(leave)
                 lineup.add(enter)
-        lineup_known = all(len(active.get(key, ())) == 5 for key in teams)
+        if actor_evidence and team in teams and kind != 'substitution':
+            actor=play.get('athlete_id_1')
+            if actor and (play['shooting_play'] or kind in ('offensive rebound','defensive rebound')):
+                own=active.setdefault(team,set())
+                other=active.setdefault(teams[1-teams.index(team)],set())
+                if actor in other:
+                    other.clear()
+                if len(own)==5 and actor not in own:
+                    own.clear()
+                own.add(actor)
+        lineup_known = (all(len(active.get(key, ())) == 5 for key in teams)
+                        and not active[teams[0]] & active[teams[1]])
         lineup_margin = (sum(ratings.get(pid, 0.) for pid in active[teams[0]]) -
                          sum(ratings.get(pid, 0.) for pid in active[teams[1]])) if lineup_known else 0.
         lineup = tuple(tuple(sorted(active[key])) for key in teams) if lineup_known else None

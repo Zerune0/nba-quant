@@ -15,7 +15,7 @@ from nba_three_layer import accumulate, box_rows, build, player_features, rating
 from study_sources import digest, record
 
 
-def freeze(history, context, current, pregame, archive, out):
+def freeze(history, context, current, pregame, archive, out, expanded=False):
     frozen=json.loads(pregame.read_bytes())
     side=(frozen['home'],frozen['away'])
     cutoff=frozen['history_through']
@@ -34,7 +34,7 @@ def freeze(history, context, current, pregame, archive, out):
     if digest(box_path.read_bytes())!=box['sha256']:
         raise ValueError('Current player box hash differs')
     state={}
-    _,_,historical=build(history/'schedule/games.json',context,history/'players',archive,live_state=state)
+    _,_,historical=build(history/'schedule/games.json',context,history/'players',archive,live_state=state,expanded=expanded)
     totals=state['totals']
     season=defaultdict(lambda:np.zeros(3))
     rotations=defaultdict(lambda:deque(maxlen=5))
@@ -50,15 +50,31 @@ def freeze(history, context, current, pregame, archive, out):
             minutes[team][pid]=mins
         for team in (game['home'],game['away']):
             rotations[team].append(minutes[team])
-    models={p.stem:json.loads(p.read_bytes()) for p in
-            sorted((Path(__file__).resolve().parent/'experiments/three-layer').glob('*-model.json'))}
-    if len(models)!=12:
+    model_dir=Path(__file__).resolve().parent/'experiments'/('expanded-player-history' if expanded else 'three-layer')
+    models={p.stem:json.loads(p.read_bytes()) for p in sorted(model_dir.glob('*-model.json'))}
+    if len(models)!=(16 if expanded else 12):
         raise ValueError('Three-layer weight archive incomplete')
     period={}
     for q in range(2,16):
         h,a=(state['period_history'][team,q] for team in side)
         period[str(q)]=float(h[0]/(10+h[1])-a[0]/(10+a[1]))
-    record(out,dict(pregame_sha256=digest(pregame.read_bytes()),cutoff=cutoff,game_id=frozen['game_id'],
+    variants={}
+    if expanded:
+        banks={}
+        for selection in sorted(model_dir.glob('*-selection.json')):
+            key=selection.name.removesuffix('-selection.json')
+            decay=json.loads(selection.read_bytes())['player']['decay']
+            if decay not in banks:
+                weighted=defaultdict(lambda:np.zeros(3))
+                for year, ratings in state['year_totals'].items():
+                    for pid,values in ratings.items():
+                        weighted[pid]+=values*decay**(2027-year)
+                for pid,values in season.items():
+                    weighted[pid]+=values
+                banks[decay]=dict(projected=player_features(side,weighted,season,rotations).tolist(),
+                    ratings={str(pid):np.r_[rating(pid,weighted),rating(pid,season)].tolist() for pid in sorted(weighted)})
+            variants[key]=dict(decay=decay,**banks[decay])
+    record(out,dict(player_variants=variants,pregame_sha256=digest(pregame.read_bytes()),cutoff=cutoff,game_id=frozen['game_id'],
         projected=player_features(side,totals,season,rotations).tolist(),
         ratings={str(pid):np.r_[rating(pid,totals),rating(pid,season)].tolist() for pid in sorted(totals)},
         period=period,models=models,historical_hashes=historical,current_box_sha256=box['sha256'],
@@ -94,7 +110,8 @@ def forecast(raw, source, model_context, prior, old_models):
     for state,event in zip(source,data.get('plays',[]),strict=True):
         ids=[str(p['athlete']['id']) for p in event.get('participants',[]) if p.get('athlete',{}).get('id')]
         enriched.append(dict(state,athlete_id_1=ids[0] if ids else None,athlete_id_2=ids[1] if len(ids)>1 else None))
-    states=list(replay(enriched,starters(data),allow_score_corrections=True,recover_lineups=True))
+    states=list(replay(enriched,starters(data),allow_score_corrections=True,recover_lineups=True,
+                       actor_evidence=bool(model_context.get('player_variants'))))
     s=states[-1]
     q,t=s['period'],s['seconds_left']
     known=s['on_court']
@@ -131,9 +148,20 @@ def forecast(raw, source, model_context, prior, old_models):
     result['stage']=stage
     for target in targets:
         family=result['prediction'][target]={}
-        for layer,vector in [('team',team),('period',team+period),('player',team+period+player if player is not None else None)]:
-            if vector is not None:
-                family[layer]=distribution(weights[f'{stage}-{target}-{layer}-model'],vector)
+        variant=model_context.get('player_variants',{}).get(f'{stage}-{target}')
+        if variant and player is not None:
+            if stage=='boundary':
+                recent=variant['projected']
+            else:
+                h,a=(sum((np.asarray(variant['ratings'].get(pid,[0.]*4)) for pid in side),
+                         start=np.zeros(4))/5 for side in known)
+                recent=(h-a).tolist()
+            family['player_recent']=distribution(weights[f'{stage}-{target}-player-model'],team+period+recent)
+            family['player_equal']=distribution(weights[f'{stage}-{target}-player_equal-model'],team+period+player)
+        elif player is not None and not variant:
+            family['player']=distribution(weights[f'{stage}-{target}-player-model'],team+period+player)
+        family['team']=distribution(weights[f'{stage}-{target}-team-model'],team)
+        family['period']=distribution(weights[f'{stage}-{target}-period-model'],team+period)
         old_target='game' if target=='game' else 'quarter'
         old_state=s
         if target=='next_period':
@@ -148,5 +176,6 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('history','context','current','pregame','archive','out'):
         p.add_argument(k,type=Path)
+    p.add_argument('--expanded',action='store_true')
     a=p.parse_args()
-    freeze(a.history,a.context,a.current,a.pregame,a.archive,a.out)
+    freeze(a.history,a.context,a.current,a.pregame,a.archive,a.out,a.expanded)
