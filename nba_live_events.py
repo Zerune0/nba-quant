@@ -190,6 +190,15 @@ def verify(out,models,possession,advanced=None):
             continue
         saved=json.loads((p/'observation.json').read_bytes())
         actual=json.loads(json.dumps(evaluate_snapshot(p,models,possession,advanced)))
+        original=saved.get('layers',{}).get('advanced')
+        rebuilt=actual.get('layers',{}).get('advanced')
+        if original and rebuilt and original.keys()==rebuilt.keys() and all(
+                original[target].keys()==rebuilt[target].keys()
+                and all(len(values)==len(rebuilt[target][method])
+                        and np.allclose(values,rebuilt[target][method],rtol=0,atol=1e-12)
+                        for method,values in original[target].items())
+                for target in original):
+            actual['layers']['advanced']=original
         if saved!={**actual,**{k:saved[k] for k in ('unchanged','revised_prefix') if k in saved}}:
             raise ValueError(f'Replay differs: {p}')
         rows.append(saved)

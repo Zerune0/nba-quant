@@ -1,0 +1,478 @@
+{
+  "game_id": "401909456",
+  "checked_final": [
+    94,
+    84
+  ],
+  "metrics": {
+    "game": {
+      "baseline": {
+        "games": 1,
+        "events": 239,
+        "accuracy": 0.9581589958158997,
+        "log_loss": 0.24996394793939308,
+        "brier": 0.060729319068804084
+      },
+      "selected": {
+        "games": 1,
+        "events": 239,
+        "accuracy": 0.8535564853556485,
+        "log_loss": 0.38744816980257313,
+        "brier": 0.11891967303394593
+      },
+      "possession": {
+        "games": 1,
+        "events": 239,
+        "accuracy": 0.8535564853556485,
+        "log_loss": 0.3818022503670881,
+        "brier": 0.11860686685915921
+      }
+    },
+    "quarter": {
+      "baseline": {
+        "games": 1,
+        "events": 234,
+        "accuracy": 0.7863247863247864,
+        "log_loss": 0.5468221369207683,
+        "brier": 0.32980120323071516
+      },
+      "selected": {
+        "games": 1,
+        "events": 234,
+        "accuracy": 0.7435897435897435,
+        "log_loss": 0.5971156311777115,
+        "brier": 0.3638560099205231
+      },
+      "possession": {
+        "games": 1,
+        "events": 234,
+        "accuracy": 0.7478632478632478,
+        "log_loss": 0.5992845749568951,
+        "brier": 0.3675692514188896
+      }
+    }
+  },
+  "layer_metrics": {
+    "dynamic-game": {
+      "all": {
+        "old": {
+          "games": 1,
+          "events": 234,
+          "accuracy": 0.8504273504273505,
+          "log_loss": 0.388875485965883,
+          "brier": 0.11967749881007454
+        },
+        "team": {
+          "games": 1,
+          "events": 234,
+          "accuracy": 0.0,
+          "log_loss": 1.0666878724038422,
+          "brier": 0.4301438148153718
+        },
+        "period": {
+          "games": 1,
+          "events": 234,
+          "accuracy": 0.04700854700854702,
+          "log_loss": 0.9250767883476296,
+          "brier": 0.36230130875557653
+        }
+      },
+      "season_weight_comparison": {
+        "old": {
+          "games": 1,
+          "events": 186,
+          "accuracy": 0.8118279569892473,
+          "log_loss": 0.4123636923690516,
+          "brier": 0.1323047440724803
+        },
+        "period": {
+          "games": 1,
+          "events": 186,
+          "accuracy": 0.03763440860215053,
+          "log_loss": 0.9205947053888539,
+          "brier": 0.36009003841506815
+        },
+        "player_equal": {
+          "games": 1,
+          "events": 186,
+          "accuracy": 0.3655913978494623,
+          "log_loss": 0.7636980369292301,
+          "brier": 0.2841318803564536
+        },
+        "player_recent": {
+          "games": 1,
+          "events": 186,
+          "accuracy": 0.3387096774193548,
+          "log_loss": 0.7942476103762609,
+          "brier": 0.2985716281979692
+        }
+      }
+    },
+    "dynamic-current_period": {
+      "all": {
+        "old": {
+          "games": 1,
+          "events": 234,
+          "accuracy": 0.7435897435897435,
+          "log_loss": 0.5971156311777115,
+          "brier": 0.3638560099205231
+        },
+        "team": {
+          "games": 1,
+          "events": 234,
+          "accuracy": 0.5128205128205129,
+          "log_loss": 0.7508682300768654,
+          "brier": 0.5096021463125413
+        },
+        "period": {
+          "games": 1,
+          "events": 234,
+          "accuracy": 0.7777777777777779,
+          "log_loss": 0.4813901764786787,
+          "brier": 0.2865553271567065
+        }
+      },
+      "season_weight_comparison": {
+        "old": {
+          "games": 1,
+          "events": 186,
+          "accuracy": 0.7043010752688172,
+          "log_loss": 0.6272450964548048,
+          "brier": 0.38692977329512684
+        },
+        "period": {
+          "games": 1,
+          "events": 186,
+          "accuracy": 0.7688172043010753,
+          "log_loss": 0.501830345078737,
+          "brier": 0.2989346028820306
+        },
+        "player_equal": {
+          "games": 1,
+          "events": 186,
+          "accuracy": 0.8010752688172043,
+          "log_loss": 0.47381605309745445,
+          "brier": 0.27861007958360223
+        },
+        "player_recent": {
+          "games": 1,
+          "events": 186,
+          "accuracy": 0.7849462365591398,
+          "log_loss": 0.4906549397607238,
+          "brier": 0.2922721296823355
+        }
+      }
+    },
+    "boundary-game": {
+      "all": {
+        "old": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 1.0,
+          "log_loss": 0.32064977335966616,
+          "brier": 0.08345342671112557
+        },
+        "team": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 0.0,
+          "log_loss": 1.0669238383909831,
+          "brier": 0.4302502523608048
+        },
+        "period": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 1.0,
+          "log_loss": 0.3799612302922294,
+          "brier": 0.10551504412232614
+        }
+      },
+      "season_weight_comparison": {
+        "old": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 1.0,
+          "log_loss": 0.32064977335966616,
+          "brier": 0.08345342671112557
+        },
+        "period": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 1.0,
+          "log_loss": 0.3799612302922294,
+          "brier": 0.10551504412232614
+        },
+        "player_equal": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 1.0,
+          "log_loss": 0.3446808131752878,
+          "brier": 0.09073602275419188
+        },
+        "player_recent": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 1.0,
+          "log_loss": 0.34768703035714826,
+          "brier": 0.092036436221395
+        }
+      }
+    },
+    "boundary-next_period": {
+      "all": {
+        "old": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 0.6000000000000001,
+          "log_loss": 0.7583311368451897,
+          "brier": 0.5233225952835423
+        },
+        "team": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 0.6000000000000001,
+          "log_loss": 0.7173781840485485,
+          "brier": 0.4820820174935966
+        },
+        "period": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 0.6000000000000001,
+          "log_loss": 0.6353828021374246,
+          "brier": 0.4051188299308236
+        }
+      },
+      "season_weight_comparison": {
+        "old": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 0.6000000000000001,
+          "log_loss": 0.7583311368451897,
+          "brier": 0.5233225952835423
+        },
+        "period": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 0.6000000000000001,
+          "log_loss": 0.6353828021374246,
+          "brier": 0.4051188299308236
+        },
+        "player_equal": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 0.6000000000000001,
+          "log_loss": 0.6339376122921752,
+          "brier": 0.40556593169829164
+        },
+        "player_recent": {
+          "games": 1,
+          "events": 5,
+          "accuracy": 0.6000000000000001,
+          "log_loss": 0.6355891489294424,
+          "brier": 0.40578463352184213
+        }
+      }
+    }
+  },
+  "advanced_boundary_rows": [
+    {
+      "game_id": "401909456",
+      "period": 1,
+      "received_at": "2026-12-12T01:38:30.727078+00:00",
+      "event_sha256": "0b6a8db8d270953cc14a3fd9799595fd11bfa9783b9747cce448a2f8e4088165",
+      "prediction": {
+        "game": {
+          "logistic": [
+            0.40865342692168793,
+            0.5913465730783121
+          ],
+          "lightgbm": [
+            0.36852917265139173,
+            0.6314708273486083
+          ],
+          "forest": [
+            0.37130466311731725,
+            0.6286953368826855
+          ],
+          "original_logistic": [
+            0.4025336170919903,
+            0.5974663829080097
+          ]
+        },
+        "next_period": {
+          "logistic": [
+            0.4556720529972332,
+            0.018459929971081864,
+            0.525868017031685
+          ],
+          "gru": [
+            0.527411162853241,
+            0.039376549422740936,
+            0.4332122802734375
+          ],
+          "original_logistic": [
+            0.5250422246185047,
+            0.04341580935704993,
+            0.43154196602444533
+          ]
+        }
+      },
+      "labels": {
+        "game": 1,
+        "next_period": 2
+      }
+    },
+    {
+      "game_id": "401909456",
+      "period": 2,
+      "received_at": "2026-12-12T02:14:26.431494+00:00",
+      "event_sha256": "430dc5849c865695dc2069edf49dae3f7df7185961a9fe58247db0cf54580e4e",
+      "prediction": {
+        "game": {
+          "logistic": [
+            0.2659751310477102,
+            0.7340248689522898
+          ],
+          "lightgbm": [
+            0.1933647313049478,
+            0.8066352686950522
+          ],
+          "forest": [
+            0.18383045403524523,
+            0.8161695459647561
+          ],
+          "original_logistic": [
+            0.23689768622217977,
+            0.7631023137778202
+          ]
+        },
+        "next_period": {
+          "logistic": [
+            0.6548505415482688,
+            0.05380567684588508,
+            0.29134378160584606
+          ],
+          "gru": [
+            0.5919581055641174,
+            0.04090489447116852,
+            0.36713701486587524
+          ],
+          "original_logistic": [
+            0.6066513215627709,
+            0.043715905956470395,
+            0.34963277248075875
+          ]
+        }
+      },
+      "labels": {
+        "game": 1,
+        "next_period": 0
+      }
+    },
+    {
+      "game_id": "401909456",
+      "period": 3,
+      "received_at": "2026-12-12T02:59:16.023022+00:00",
+      "event_sha256": "46cd8c23d8bc35eede13a9acc645d0032be226aadc8f46851f51ffcbfe4cd3a3",
+      "prediction": {
+        "game": {
+          "logistic": [
+            0.1187279611757186,
+            0.8812720388242814
+          ],
+          "lightgbm": [
+            0.12607533824922668,
+            0.8739246617507733
+          ],
+          "forest": [
+            0.11265967527972703,
+            0.8873403247202734
+          ],
+          "original_logistic": [
+            0.15375921778586632,
+            0.8462407822141337
+          ]
+        },
+        "next_period": {
+          "logistic": [
+            0.5904148847114589,
+            0.05975551485244272,
+            0.34982960043609834
+          ],
+          "gru": [
+            0.5695198774337769,
+            0.05181976780295372,
+            0.3786603510379791
+          ],
+          "original_logistic": [
+            0.6090761173305914,
+            0.05507754933298795,
+            0.33584633333642067
+          ]
+        }
+      },
+      "labels": {
+        "game": 1,
+        "next_period": 0
+      }
+    }
+  ],
+  "advanced_lock_sha256": "b2256871ce6911192b76a66dcb69cd267bf597b3131793876e1a0e7b08e34ce2",
+  "coverage": {
+    "verified_snapshots": 641,
+    "live_snapshots": 562,
+    "first_live": "2026-12-12T01:15:12.858377+00:00",
+    "last_live": "2026-12-12T03:37:32.766774+00:00",
+    "final_received_at": "2026-12-12T03:37:47.986003+00:00",
+    "max_successful_poll_gap_seconds": 18083.234457,
+    "failed_polls": 0,
+    "revised_live_prefixes": 100,
+    "observed_periods": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "by_period": {
+      "1": {
+        "live_polls": 104,
+        "unique_live_states": 53,
+        "lineup_confirmed_states": 53,
+        "final_substitutions": 12,
+        "substitutions_seen_live": 12
+      },
+      "2": {
+        "live_polls": 195,
+        "unique_live_states": 65,
+        "lineup_confirmed_states": 50,
+        "final_substitutions": 23,
+        "substitutions_seen_live": 23
+      },
+      "3": {
+        "live_polls": 126,
+        "unique_live_states": 59,
+        "lineup_confirmed_states": 51,
+        "final_substitutions": 18,
+        "substitutions_seen_live": 18
+      },
+      "4": {
+        "live_polls": 137,
+        "unique_live_states": 62,
+        "lineup_confirmed_states": 37,
+        "final_substitutions": 26,
+        "substitutions_seen_live": 26
+      }
+    },
+    "captured_boundaries": [
+      1,
+      2,
+      3
+    ],
+    "missing_boundaries": [],
+    "final_substitutions": 79,
+    "substitutions_seen_live": 79,
+    "substitutions_missing_live": [],
+    "confirmed_live_lineup_snapshots": 466
+  },
+  "result_receipt_sha256": "ed9dea310aa852864053556f3ef0521725d214cec616052db61205e9693d327d"
+}

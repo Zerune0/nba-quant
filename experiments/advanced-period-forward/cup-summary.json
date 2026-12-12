@@ -1,0 +1,61 @@
+{
+  "lock_sha256": "b2256871ce6911192b76a66dcb69cd267bf597b3131793876e1a0e7b08e34ce2",
+  "enrolled_games": 1,
+  "scored_games": 1,
+  "boundaries": 3,
+  "metrics": {
+    "game": {
+      "logistic": {
+        "games": 1,
+        "events": 3,
+        "accuracy": 1.0,
+        "log_loss": 0.32031810049744885,
+        "brier": 0.08394557414520963
+      },
+      "lightgbm": {
+        "games": 1,
+        "events": 3,
+        "accuracy": 1.0,
+        "log_loss": 0.2697827709462157,
+        "brier": 0.06303288710747028
+      },
+      "forest": {
+        "games": 1,
+        "events": 3,
+        "accuracy": 1.0,
+        "log_loss": 0.2622561196699322,
+        "brier": 0.06145099703920036
+      },
+      "original_logistic": {
+        "games": 1,
+        "events": 3,
+        "accuracy": 1.0,
+        "log_loss": 0.317457256537735,
+        "brier": 0.08059857456023496
+      }
+    },
+    "next_period": {
+      "logistic": {
+        "games": 1,
+        "events": 3,
+        "accuracy": 1.0,
+        "log_loss": 0.5309943536427782,
+        "brier": 0.31113158744798913
+      },
+      "gru": {
+        "games": 1,
+        "events": 3,
+        "accuracy": 0.6666666666666666,
+        "log_loss": 0.6412694746896106,
+        "brier": 0.4117681459928737
+      },
+      "original_logistic": {
+        "games": 1,
+        "events": 3,
+        "accuracy": 0.6666666666666666,
+        "log_loss": 0.6120012102500711,
+        "brier": 0.3827413078258973
+      }
+    }
+  }
+}
