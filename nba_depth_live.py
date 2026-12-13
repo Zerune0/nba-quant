@@ -106,7 +106,7 @@ def context_for_game(root, current, pregame):
                 recent={p:x.tolist() for p,x in recent.items()},
                 rotations={t:list(rotations[t]) for t in sides},
                 standings=[[t,q,x] for t,q,x in initial['standings'] if t in sides],
-                lock_sha256=digest(lock_bytes))
+                lock_sha256=digest(lock_bytes),**({'blend':True} if 'blend' in manifest else {}))
 
 
 @lru_cache(maxsize=4)
@@ -121,17 +121,22 @@ def depth_models(root, lock_hash, target):
     return joblib.load(io.BytesIO(payload))
 
 
-def predictions(root,lock_hash,state,prior,context):
-    if context['lock_sha256']!=lock_hash:
-        raise ValueError('Wrong depth feature context')
+def feature_blocks(state,prior,context,target):
     standings={(team,q):np.array(v) for team,q,v in context['standings']}
     q=state['period']
     history=[standings.get((team,q+1),np.zeros(3)) for team in context['sides']]
+    blocks=information(state,prior,history,target)
+    blocks.update(player_inputs(state,context['sides'],context['rotations'],defaultdict(float),
+        context['totals'],context['recent'],{},target=='next_period'))
+    return blocks
+
+
+def predictions(root,lock_hash,state,prior,context):
+    if context['lock_sha256']!=lock_hash:
+        raise ValueError('Wrong depth feature context')
     result={}
     for target in TARGETS:
-        blocks=information(state,prior,history,target)
-        blocks.update(player_inputs(state,context['sides'],context['rotations'],defaultdict(float),
-            context['totals'],context['recent'],{},target=='next_period'))
+        blocks=feature_blocks(state,prior,context,target)
         result[target]={method:model.predict_proba(matrix([(None,None,None,None,blocks)],VARIANTS[method]))[0].tolist()
                         for method,model in depth_models(root,lock_hash,target).items()}
     return result

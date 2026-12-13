@@ -1,0 +1,64 @@
+{
+  "frozen_at": "2026-12-13T00:53:37.291202+00:00",
+  "training_end_season": 2025,
+  "selection_season": 2025,
+  "files": {
+    "history.json": "00045fe287d1f70abe2a8051ca9bb936cdd004cecdfcedb3fc292e4da8a55fb5",
+    "game/depth.joblib": "3ee813eae395af4893450a0bdf1641aed4c8a7741a56b3a1146f9bee77a88210",
+    "game/forest.joblib": "9f61d3ec726641e17ae978fef42fcceeca045ac9a9fa2ecc981498509542c4b1",
+    "game/logistic.joblib": "44f43b3726947321f999e2a5592df5d3450ad53d15c4f7ae68beba69329adf06",
+    "game/lightgbm.txt": "8227176f3de65c70a2eddd23b8a2527a1eac3896928203779f9c710ed5657dde",
+    "blend/margin.joblib": "e9edd274765b05b0508d4ecc9c496d778570bf37d0f87217544d034c0133d93a",
+    "blend/gru.pt": "4531d63670a27ecafbe4fb93c39dcb40f30d93562dd6faaed96e29253a65e331",
+    "blend/gru-scaler.joblib": "26b81db6bb3709f65e560fc0198288c5780cd1c8c4f6c3e46b487d7e7af9e1e6",
+    "next_period/depth.joblib": "9d721e873c61b2c3c06c768b79fb1f3d359dca636516be8b5a7705eca00fcc0d",
+    "next_period/gru.pt": "0dfbf58b0e86b60d7560fa68452405dfa01c54818df1906e7cb75c1038bb3cb0",
+    "next_period/gru-scaler.joblib": "bf8d5e9ad9f763e029e53c83e8b0330dc75befc63fad954bbf63f91340b4a508",
+    "next_period/logistic.joblib": "4c29011f44846e19913834625e178ef2024b22387ba50c2a053de116ed65dc0f"
+  },
+  "depth_methods": [
+    "baseline",
+    "rotation_recent",
+    "current_lineup"
+  ],
+  "previous_lock_sha256": "b2256871ce6911192b76a66dcb69cd267bf597b3131793876e1a0e7b08e34ce2",
+  "historical_inputs": {
+    "2023": [
+      "f3fac3a58cf1be8813f1f4332edb7fc8d83936df703892a700095d62f71da886",
+      "3a3c9212f3efd478911fca2e150ae51e8fcf400e7f6d353c14eff8695cb94a7b",
+      "968d835cd04b10533c5b5af8c0e41bf0154a73782e9446c76f765109223e8679",
+      "99703fe37996bf1638d0a1eeb0dfca25fff3cbf9701e283f43f4f0adb27458ac"
+    ],
+    "2024": [
+      "bda57bcb4f8aae57428979ac4a0f766f67c52c770d85b0e7fcf7237a333704b0",
+      "f9e48a0280cd217d100b6de1112d38a95209b08683c42bf77bf6c658b7fd8303",
+      "1e500a538ec45ddbcb58d9789b5494f8db4f25658eafd01d90f2d09600921665",
+      "45a17a7d996aaf878c9d800c863a8de0c5f2d5654dc9ebf6749d18b2512126a7"
+    ],
+    "2025": [
+      "71d7d02671268f793f13a13d1a8a271cba1241cd9ba28c3a363a3f16ad56acc7",
+      "2cbd73b08fd3f6e3e1e886859cab3a1927b8afe37a9e59210e8aa59b23e747ee",
+      "e89f7fbc1124092c715b722e6d72d9dd1b9d28776ca6888b508fd2831cd705e2",
+      "43a0d5db9fdd196528db33189c6f54adea23ebebe32a9ac959c0fa603a7ce633"
+    ],
+    "2026": [
+      "f7051c5c0c5b605419fcc0e0c13dd90df7803f96dab290554c1ef737433a98b2",
+      "efd137f95a41633d944ef13a78b5442560165eefc99e4d325901134bce11ce2f",
+      "29a29dc9efd055a93e069a0382ac830d98a13274bee655beba69d95cff099713",
+      "b1b08532bd365e5027c0729be191d7bb7ff86f24e4a1bcd088a3175a83e9d785"
+    ]
+  },
+  "schedule_sha256": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+  "blend": {
+    "weight": 0.9,
+    "margin_alpha": 100.0,
+    "gru_hidden": 8,
+    "sigma": 8.218311088115621,
+    "parity": {
+      "constant_margin": 0.0,
+      "gru": 0.0
+    },
+    "study_validation_sha256": "dc50bcbe9d8792d017a0a5fe1a20295293b4445271754f3ff53d478e2337d38e",
+    "parent_sha256": "a7895d2d8131c749b7755aad6a9884d18b858e19685c3fb201208148a3dd0997"
+  }
+}

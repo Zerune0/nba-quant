@@ -96,6 +96,11 @@ def enroll(root, pregame):
             raise ValueError('Depth context must be frozen before enrollment')
         for target in TARGETS:
             depth_models(root,lock_hash,target)
+        if lock.get('blend'):
+            from nba_blend_live import load
+            if not context['depth'].get('blend'):
+                raise ValueError('Blend fixture context is missing')
+            load(root,lock_hash)
     load_models(root,lock_hash)
     record(pregame.with_name('advanced-enrollment.json'),dict(game_id=issue['game_id'],
         enrolled_at=now.isoformat(),lock_sha256=lock_hash,pregame_sha256=digest(raw),
@@ -147,7 +152,10 @@ def aggregate(settlements):
     for target, methods in LIVE_METHODS.items():
         if rows:
             expected=set(rows[0]['prediction'][target])
-            if 'baseline' in expected:
+            if 'margin_gru_90_10' in expected:
+                from nba_blend_live import METHODS
+                methods=METHODS
+            elif 'baseline' in expected:
                 from nba_depth_live import METHODS
                 methods=(*METHODS,'gru') if target=='next_period' else METHODS
             else:

@@ -174,6 +174,15 @@ def forecast(raw, source, model_context, prior, old_models, advanced=None):
                 period_stats=[dict.fromkeys(COUNTS,0) for _ in range(2)],recent_events=[],possession=0)
         family['old']=predict(old_models[old_target,'selected'],old_state,prior,old_target=='quarter')
     if advanced and stage=='boundary':
+        depth_context=model_context.get('depth',{})
+        if depth_context.get('blend'):
+            if q<=3:
+                from nba_blend_live import predict as predict_blend
+                from nba_depth_live import feature_blocks, predictions
+                result['advanced']=predictions(*advanced,s,prior,depth_context)
+                result['advanced']['next_period']=predict_blend(*advanced,
+                    feature_blocks(s,prior,depth_context,'next_period'),s['recent_events'])
+            return result
         from nba_advanced_period_live import predict_boundary
         result['advanced']=predict_boundary(*advanced,team+period,
             model_context['player_variants'],s['recent_events'])
