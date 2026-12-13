@@ -192,19 +192,34 @@ def run(doc,spec):
                 raise ValueError('Invalid forecast')
             candidates=[]
             reason='no_fresh_book'
+            weight=D(spec.get('entry_market_weight','0'))
+            if not 0<=weight<=1:
+                raise ValueError('Invalid market anchor weight')
+            entry_p=p
+            if weight and game not in positions and game not in entered:
+                for market_side in ('home','away'):
+                    anchor_book=latest.get(contract['tokens'][market_side])
+                    if fresh(anchor_book,now):
+                        bid=levels(anchor_book['bids'],True)[0][0]
+                        ask=levels(anchor_book['asks'],False)[0][0]
+                        mid=(bid+ask)/2
+                        home_mid=mid if market_side=='home' else 1-mid
+                        entry_p=(1-weight)*p+weight*home_mid
+                        break
             for side,token in contract['tokens'].items():
                 book=latest.get(token)
                 if not fresh(book,now):
                     continue
                 prob=p if side=='home' else 1-p
                 reason='edge_or_position_rule'
-                if game in positions:
+                if game in positions and spec.get('allow_intraday_sell',True):
                     pos=positions[game]
                     best=levels(book['bids'],True)[0][0]
                     limit=prob+D(spec['exit_min_bid_above_model'])
                     if token==pos['token'] and best-unit_fee(best,rate)>=limit:
                         candidates.append((best-unit_fee(best,rate)-limit,token,'sell',pos['qty'],limit,book,best))
-                elif game not in entered:
+                elif game not in entered and spec.get('allow_intraday_buy',True):
+                    prob=entry_p if side=='home' else 1-entry_p
                     best=levels(book['asks'],False)[0][0]
                     limit=prob-D(spec['entry_min_edge'])
                     net=limit-best-unit_fee(best,rate)

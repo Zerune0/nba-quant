@@ -1,0 +1,530 @@
+{
+  "candidate_games": 40,
+  "resolved_games": 40,
+  "contract_gaps": [],
+  "hours": [
+    {
+      "hour": "2026-10-28T00",
+      "games": [
+        "401909877",
+        "401909878",
+        "401909879"
+      ],
+      "snapshots": 52,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-28T00.sports.parquet",
+          "sha256": "d62a1e90b9025eb12072b794ef8a0dff9322fb24cdff7b05360dc0ae3054f18c",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-28/00/2026-10-28T00.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-28T01",
+      "games": [
+        "401909877",
+        "401909878",
+        "401909879"
+      ],
+      "snapshots": 67,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-28T01.sports.parquet",
+          "sha256": "6677a153f87eace66a7d690ba264b92e57ac96fd8689fee33701da7ff6727e1a",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-28/01/2026-10-28T01.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-28T02",
+      "games": [
+        "401909878"
+      ],
+      "snapshots": 34,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-28T02.sports.parquet",
+          "sha256": "956cf47480951e8e30eab864d596670add6fe6b88d2dc20e623ae0b2e4b402d4",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-28/02/2026-10-28T02.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-28T03",
+      "games": [
+        "401909880"
+      ],
+      "snapshots": 15,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-28T03.sports.parquet",
+          "sha256": "e1a7748b40183b63c2d646d6919b35672f60a8b0a592c1368a1139e7d79e8808",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-28/03/2026-10-28T03.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-28T04",
+      "games": [
+        "401909880"
+      ],
+      "snapshots": 34,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-28T04.sports.parquet",
+          "sha256": "42c1321a256f88abad248ee80f8086a19b0885e906839d5165d72fa992c216d0",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-28/04/2026-10-28T04.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-28T05",
+      "games": [
+        "401909880"
+      ],
+      "snapshots": 65,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-28T05.sports.parquet",
+          "sha256": "c546377aa29f6aeb5aae009bb16f8b2e445620cb1dc8c81d00daead38cfc6180",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-28/05/2026-10-28T05.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-28T23",
+      "games": [
+        "401909881",
+        "401909882",
+        "401909883",
+        "401909884"
+      ],
+      "snapshots": 40,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-28T23.sports.parquet",
+          "sha256": "655f7d6eb8aa9899cb492cffe0d900260f972a2a3259cbf3801b4132987d190b",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-28/23/2026-10-28T23.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-29T00",
+      "games": [
+        "401909881",
+        "401909882",
+        "401909883",
+        "401909884",
+        "401909885",
+        "401909886",
+        "401909887",
+        "401909888",
+        "401909889"
+      ],
+      "snapshots": 236,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-29T00.sports.parquet",
+          "sha256": "6ccd2ceeed54e6df13ab87f5cd3d444c00d75f68d32675fa05feb17af3cbda89",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-29/00/2026-10-29T00.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-29T01",
+      "games": [
+        "401909883",
+        "401909884",
+        "401909885",
+        "401909886",
+        "401909887",
+        "401909888",
+        "401909889",
+        "401909890"
+      ],
+      "snapshots": 181,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-29T01.sports.parquet",
+          "sha256": "85ca0259896500331823f9de1518ccce513271a48cfcf8cd08463aa8947f86f2",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-29/01/2026-10-29T01.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-29T02",
+      "games": [
+        "401909888",
+        "401909890",
+        "401909891"
+      ],
+      "snapshots": 118,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-29T02.sports.parquet",
+          "sha256": "97c720bf07d5a84cf37c9d31816ad9dd5ec6d439a918f51af6e666fa1cda1481",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-29/02/2026-10-29T02.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-29T03",
+      "games": [
+        "401909891",
+        "401909892"
+      ],
+      "snapshots": 91,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-29T03.sports.parquet",
+          "sha256": "63e2911e9978dac692241bf1dc78ba44521971a41619cfe881959f668a3c95e4",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-29/03/2026-10-29T03.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-29T04",
+      "games": [
+        "401909892"
+      ],
+      "snapshots": 16,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-29T04.sports.parquet",
+          "sha256": "6e50adf39394a060ecc4c15f7e2fb4b5fbb58d728264bc2f35fc463dc39c2b9f",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-29/04/2026-10-29T04.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-30T00",
+      "games": [
+        "401909893",
+        "401909894"
+      ],
+      "snapshots": 58,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-30T00.sports.parquet",
+          "sha256": "1e7167b95d7cc2ac96c2c7846059cb7ba35f00c3aec9f2191e1161d3f4261350",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-30/00/2026-10-30T00.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-30T01",
+      "games": [
+        "401909893",
+        "401909894"
+      ],
+      "snapshots": 105,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-30T01.sports.parquet",
+          "sha256": "b38aed5e0155bdfa341706220a603ea0a518bbe3eb77a8bb908f68a12fdfc700",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-30/01/2026-10-30T01.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-30T02",
+      "games": [
+        "401909895"
+      ],
+      "snapshots": 23,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-30T02.sports.parquet",
+          "sha256": "9f74f8ac55ee7da6ed678df56ea5b4610ce0dfb47819d8d45881066b9cd7bd68",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-30/02/2026-10-30T02.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-30T03",
+      "games": [
+        "401909895"
+      ],
+      "snapshots": 53,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-30T03.sports.parquet",
+          "sha256": "d90710e09c439f6f3fc6ff0fb0f44b14ed771f756bcef9edfa6883ca22649dbb",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-30/03/2026-10-30T03.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-30T23",
+      "games": [
+        "401909277"
+      ],
+      "snapshots": 11,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-30T23.sports.parquet",
+          "sha256": "b3fa31127256e44ad5ef73b6256ba4f55aebb9b16284a0e9fc47bc539a6728ec",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-30/23/2026-10-30T23.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-31T00",
+      "games": [
+        "401909277",
+        "401909278",
+        "401909279",
+        "401909280",
+        "401909281",
+        "401909282",
+        "401909283",
+        "401909284"
+      ],
+      "snapshots": 212,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-31T00.sports.parquet",
+          "sha256": "75dcc9937fce135db02629025ec1ab21823ddf72ed9af5d11f6481c0f51c980c",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-31/00/2026-10-31T00.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-31T01",
+      "games": [
+        "401909278",
+        "401909279",
+        "401909280",
+        "401909281",
+        "401909282",
+        "401909283",
+        "401909284"
+      ],
+      "snapshots": 98,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-31T01.sports.parquet",
+          "sha256": "ff6365a8c10e36919cf732dafb8eb94a22f3c47b3c6fb1440ed1269681f77b6e",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-31/01/2026-10-31T01.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-31T02",
+      "games": [
+        "401909282",
+        "401909285",
+        "401909286"
+      ],
+      "snapshots": 262,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-31T02.sports.parquet",
+          "sha256": "e8a275d4462def9c82db6e1e238c19c739e498cf374ff6b6f79047b71c8cb3ff",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-31/02/2026-10-31T02.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-31T03",
+      "games": [
+        "401909285",
+        "401909286"
+      ],
+      "snapshots": 97,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-31T03.sports.parquet",
+          "sha256": "d913204cb7c5c960edb35ace2e1a2a36139ceb9f56a58ab0ca7d624c489c7bca",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-31/03/2026-10-31T03.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-31T04",
+      "games": [
+        "401909285"
+      ],
+      "snapshots": 64,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-31T04.sports.parquet",
+          "sha256": "55e354ef6aef162ee7f8dfaa0f724ab882a8ddd38942c9ff1c5f37c32eec2194",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-31/04/2026-10-31T04.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-31T19",
+      "games": [
+        "401909896"
+      ],
+      "snapshots": 2,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-31T19.sports.p1.parquet",
+          "sha256": "939e9794d8cc10de9bb72eb73ee644cdb8f5d53b2b42368608f589b76a872c40",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-31/19/2026-10-31T19.sports.p1.parquet"
+        },
+        {
+          "name": "2026-10-31T19.sports.p2.parquet",
+          "sha256": "8174d37281b06ce2d6fedd409c7e2972d9622b20c1e12a347db214e8227c15af",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-31/19/2026-10-31T19.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-31T20",
+      "games": [
+        "401909896"
+      ],
+      "snapshots": 4,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-31T20.sports.parquet",
+          "sha256": "1fa518ca855304e5119da64794f8de45c2e23be17525a158910cb0300a6c0277",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-31/20/2026-10-31T20.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-31T22",
+      "games": [
+        "401909897"
+      ],
+      "snapshots": 23,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-31T22.sports.parquet",
+          "sha256": "2657b7dd2d934228db31df5756748c1b5ed0f9c3f520926969878de6aed57e47",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-31/22/2026-10-31T22.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-10-31T23",
+      "games": [
+        "401909897",
+        "401909898"
+      ],
+      "snapshots": 55,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-10-31T23.sports.parquet",
+          "sha256": "5dcd9fa1d7993c247825df9d27cf9596a4f2ed0044a19af959ce01373743543b",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-10-31/23/2026-10-31T23.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-01T00",
+      "games": [
+        "401909898",
+        "401909899",
+        "401909900",
+        "401909901"
+      ],
+      "snapshots": 35,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-01T00.sports.parquet",
+          "sha256": "eef3caf57eccbd49a006dc6e380b0f3425c0c0347633075e0aab36d7febacb72",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-01/00/2026-11-01T00.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-01T01",
+      "games": [
+        "401909899",
+        "401909900",
+        "401909901",
+        "401909902"
+      ],
+      "snapshots": 92,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-01T01.sports.parquet",
+          "sha256": "05585d93ea3fca94ef06b48ab8f34fbe04efb443c746d0ab48a91c6113659807",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-01/01/2026-11-01T01.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-01T02",
+      "games": [
+        "401909899",
+        "401909902"
+      ],
+      "snapshots": 29,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-01T02.sports.parquet",
+          "sha256": "dfa45fe87269c7a472dc462f4cc3e8964948eb355a4f611581be898fee0a0b59",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-01/02/2026-11-01T02.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-02T02",
+      "games": [
+        "401909905",
+        "401909906"
+      ],
+      "snapshots": 37,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-02T02.sports.parquet",
+          "sha256": "05c72131d67f2f74fdc76cab5ffd1e4447db7cbda0c06e8674f611c1c3d708e1",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-02/02/2026-11-02T02.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-02T03",
+      "games": [
+        "401909905",
+        "401909906"
+      ],
+      "snapshots": 40,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-02T03.sports.parquet",
+          "sha256": "90b7f9c17a9e381f3eeeb00a149082fe80825e1920ed1432e1d9b4d4a3e96b87",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-02/03/2026-11-02T03.sports.parquet"
+        }
+      ]
+    }
+  ]
+}

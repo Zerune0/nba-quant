@@ -179,14 +179,15 @@ def paired_effect(cohort, pregame, baseline, combined):
                 bootstrap_day_cluster_interval_per_game=[bootstrap[100],bootstrap[3899]])
 
 
-def compare(inputs, summaries, protocol, delay, restrict_to=None, allow_partial=False):
+def compare(inputs, summaries, protocol, delay, restrict_to=None, allow_partial=False,
+            portfolio_overrides=None, require_minimum=False):
     mapped, prior, pregame, books, periods = inputs
     for name in ('checkpoint_model','intraday_rules'):
         if digest(Path(protocol[name]).read_bytes())!=protocol[f'{name}_sha256']:
             raise ValueError(f'Frozen {name} changed')
     model = read(Path(protocol['checkpoint_model']))
     paper = read(SPEC)
-    spec = read(Path(protocol['intraday_rules']))
+    spec = {**read(Path(protocol['intraday_rules'])),**(portfolio_overrides or {})}
     cohort, gaps, all_events, contract_map = [], [], [], {}
     pre_ids = {q['game_id'] for q in pregame}
     age = timedelta(seconds=spec['book_max_age_seconds'])
@@ -244,8 +245,8 @@ def compare(inputs, summaries, protocol, delay, restrict_to=None, allow_partial=
                 all_events.append(dict(id=bid,game_id=gid,kind='book',token=b['token'],at=b['at'],
                     source_at=b['source_at'],open=b['valid'],bids=b['bids'] if b['valid'] else [],
                     asks=b['asks'] if b['valid'] else []))
-    if not cohort:
-        return dict(games=0,gaps=gaps,passes_minimum=False)
+    if not cohort or (require_minimum and len(cohort)<protocol['minimum_independent_games']):
+        return dict(games=len(cohort),gaps=gaps,passes_minimum=False)
     cohort_ids = set(cohort)
     baseline = strategy([p for p in pregame if p['game_id'] in cohort_ids],*paper['primary'],starting=paper['starting_cash'])
     _, edge, _, fee, slip = paper['primary']

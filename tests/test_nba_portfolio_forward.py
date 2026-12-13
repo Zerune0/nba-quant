@@ -32,6 +32,23 @@ class PortfolioTests(unittest.TestCase):
         self.assertEqual(report['counts']['orders'],1)
         self.assertEqual(D(report['net_profit']),D('1.5'))
         self.assertEqual(report['pending_positions'],0)
+        no_exit = run(doc,{**spec,'allow_intraday_sell':False})
+        self.assertEqual(no_exit['counts']['orders'],0)
+        self.assertEqual(D(no_exit['net_profit']),D('4.5'))
+
+    def test_market_anchor_can_abstain_from_a_raw_entry(self):
+        spec=json.loads((Path(__file__).resolve().parents[1]/
+                         'experiments/portfolio-forward/protocol.json').read_bytes())
+        at='2026-12-15T01:00:00Z'
+        doc=dict(mode='test_only',planned_games=['g'],evaluated_through='2026-12-15T01:01:00Z',
+                 contracts={'g':{'tokens':{'home':'h','away':'a'},'fee_rate':'0'}},
+                 events=[dict(kind='book',id='book',game_id='g',at=at,source_at=at,
+                              token='h',open=True,bids=[['.4','20']],asks=[['.5','20']]),
+                         dict(kind='checkpoint',id='signal',game_id='g',period=1,
+                              at='2026-12-15T01:00:01Z',p_home='.9')])
+        self.assertEqual(run(doc,spec)['counts']['orders'],1)
+        self.assertEqual(run(doc,{**spec,'entry_market_weight':'1'})['counts']['orders'],0)
+        self.assertEqual(run(doc,{**spec,'allow_intraday_buy':False})['counts']['orders'],0)
 
     def test_partial_exit_and_residual_settlement(self):
         spec=json.loads((Path(__file__).resolve().parents[1]/'experiments/portfolio-forward/protocol.json').read_bytes())

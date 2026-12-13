@@ -18,7 +18,7 @@ def get(path, source, maximum):
     return path.read_bytes()
 
 
-def acquire(spec, root):
+def acquire(spec, root, metadata_only=False):
     extended=json.loads(spec.read_bytes())
     original=json.loads(SPEC.read_bytes())
     if extended['exclude_original_dates']!=original['dates']:
@@ -44,7 +44,7 @@ def acquire(spec, root):
             games=finals(receipt)['games']
         except (OSError,URLError,ValueError,KeyError) as exc:
             gaps.append(dict(date=y,stage='independent_final',error=str(exc)))
-        if games:
+        if games and not metadata_only:
             try:
                 base=f'https://dl.pendulumflow.com/v3.1/{y}/{hour}/'
                 path=root/'market-books'/f'{y}T{hour}.manifest.json'
@@ -67,7 +67,7 @@ def acquire(spec, root):
                 gaps.append(dict(date=y,stage='book_archive',error=str(exc)))
         events=[]
         for g in games:
-            if not archived:
+            if not archived and not metadata_only:
                 break
             gid=g['game_id']
             slug=f"nba-{g['away'].lower()}-{g['home'].lower()}-{g['date']}"
@@ -94,5 +94,6 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('protocol',type=Path)
     parser.add_argument('out',type=Path)
+    parser.add_argument('--metadata-only',action='store_true')
     args=parser.parse_args()
-    acquire(args.protocol,args.out)
+    acquire(args.protocol,args.out,args.metadata_only)

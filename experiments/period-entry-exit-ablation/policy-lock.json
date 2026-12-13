@@ -1,0 +1,484 @@
+{
+  "selection": {
+    "entry_trials": [
+      {
+        "weight": 0,
+        "games": 38,
+        "checkpoints": 101,
+        "log_loss": 0.46628828336650924,
+        "same_game_buy_only": {
+          "games": 28,
+          "net_profit": "-40.5958560921365728308292396",
+          "fill_rate": 0.6666666666666666,
+          "max_realized_drawdown": "0.04992447529160204803187421439",
+          "counts": {
+            "incomplete_marks": 1459,
+            "observed_checkpoints": 84,
+            "orders": 6,
+            "filled_orders": 4,
+            "partial_orders": 0,
+            "buy_fills": 4
+          },
+          "period_attribution": {
+            "0": {
+              "signals": 13,
+              "buy_fills": 13,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "1.287128712871287161689792810",
+              "net_profit": "-31.32239573531172283082923960",
+              "max_realized_drawdown": "0.04089776513717270947391058998"
+            },
+            "1": {
+              "signals": 3,
+              "buy_fills": 1,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 2,
+              "fees": "0.26763990264000",
+              "net_profit": "-9.9999999986400000000000000",
+              "max_realized_drawdown": "0.0099999999986400000000000"
+            },
+            "2": {
+              "signals": 0,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            },
+            "3": {
+              "signals": 3,
+              "buy_fills": 3,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0.77048193488485",
+              "net_profit": "0.7265396418151500000000000",
+              "max_realized_drawdown": "0.009942054774022924235795219312"
+            }
+          }
+        }
+      },
+      {
+        "weight": 0.25,
+        "games": 38,
+        "checkpoints": 101,
+        "log_loss": 0.44843524420104236,
+        "same_game_buy_only": {
+          "games": 28,
+          "net_profit": "-35.4941010779287228308292396",
+          "fill_rate": 0.5,
+          "max_realized_drawdown": "0.04992447529160204803187421439",
+          "counts": {
+            "incomplete_marks": 1412,
+            "observed_checkpoints": 84,
+            "orders": 4,
+            "filled_orders": 2,
+            "partial_orders": 0,
+            "buy_fills": 2
+          },
+          "period_attribution": {
+            "0": {
+              "signals": 13,
+              "buy_fills": 13,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "1.287128712871287161689792810",
+              "net_profit": "-31.32239573531172283082923960",
+              "max_realized_drawdown": "0.04089776513717270947391058998"
+            },
+            "1": {
+              "signals": 2,
+              "buy_fills": 1,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 1,
+              "fees": "0.26763990264000",
+              "net_profit": "-9.9999999986400000000000000",
+              "max_realized_drawdown": "0.0099999999986400000000000"
+            },
+            "2": {
+              "signals": 0,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            },
+            "3": {
+              "signals": 2,
+              "buy_fills": 1,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 1,
+              "fees": "0.18645731097700",
+              "net_profit": "5.8282946560230000000000000",
+              "max_realized_drawdown": "0"
+            }
+          }
+        }
+      },
+      {
+        "weight": 0.5,
+        "games": 38,
+        "checkpoints": 101,
+        "log_loss": 0.4327705687259856,
+        "same_game_buy_only": {
+          "games": 28,
+          "net_profit": "-25.4941010792887228308292396",
+          "fill_rate": 0.5,
+          "max_realized_drawdown": "0.03993958023436799500787418088",
+          "counts": {
+            "incomplete_marks": 1365,
+            "observed_checkpoints": 84,
+            "orders": 2,
+            "filled_orders": 1,
+            "partial_orders": 0,
+            "buy_fills": 1
+          },
+          "period_attribution": {
+            "0": {
+              "signals": 13,
+              "buy_fills": 13,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "1.287128712871287161689792810",
+              "net_profit": "-31.32239573531172283082923960",
+              "max_realized_drawdown": "0.04089776513717270947391058998"
+            },
+            "1": {
+              "signals": 1,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 1,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            },
+            "2": {
+              "signals": 0,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            },
+            "3": {
+              "signals": 1,
+              "buy_fills": 1,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0.18645731097700",
+              "net_profit": "5.8282946560230000000000000",
+              "max_realized_drawdown": "0"
+            }
+          }
+        }
+      },
+      {
+        "weight": 0.75,
+        "games": 38,
+        "checkpoints": 101,
+        "log_loss": 0.41892662099392936,
+        "same_game_buy_only": {
+          "games": 28,
+          "net_profit": "-31.3223957353117228308292396",
+          "fill_rate": 0.0,
+          "max_realized_drawdown": "0.04089776513717270947391058998",
+          "counts": {
+            "incomplete_marks": 1365,
+            "observed_checkpoints": 84,
+            "orders": 1
+          },
+          "period_attribution": {
+            "0": {
+              "signals": 13,
+              "buy_fills": 13,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "1.287128712871287161689792810",
+              "net_profit": "-31.32239573531172283082923960",
+              "max_realized_drawdown": "0.04089776513717270947391058998"
+            },
+            "1": {
+              "signals": 1,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 1,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            },
+            "2": {
+              "signals": 0,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            },
+            "3": {
+              "signals": 0,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            }
+          }
+        }
+      }
+    ],
+    "exit_trials": [
+      {
+        "threshold": "0.02",
+        "metrics": {
+          "games": 28,
+          "net_profit": "-31.3223957353117228308292396",
+          "fill_rate": 0.0,
+          "max_realized_drawdown": "0.04089776513717270947391058998",
+          "counts": {
+            "incomplete_marks": 1365,
+            "observed_checkpoints": 84,
+            "orders": 1
+          },
+          "period_attribution": {
+            "0": {
+              "signals": 13,
+              "buy_fills": 13,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "1.287128712871287161689792810",
+              "net_profit": "-31.32239573531172283082923960",
+              "max_realized_drawdown": "0.04089776513717270947391058998"
+            },
+            "1": {
+              "signals": 0,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            },
+            "2": {
+              "signals": 0,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            },
+            "3": {
+              "signals": 1,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 1,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            }
+          }
+        },
+        "incremental": "0E-25"
+      },
+      {
+        "threshold": "0.04",
+        "metrics": {
+          "games": 28,
+          "net_profit": "-31.3223957353117228308292396",
+          "fill_rate": 0.0,
+          "max_realized_drawdown": "0.04089776513717270947391058998",
+          "counts": {
+            "incomplete_marks": 1365,
+            "observed_checkpoints": 84,
+            "orders": 1
+          },
+          "period_attribution": {
+            "0": {
+              "signals": 13,
+              "buy_fills": 13,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "1.287128712871287161689792810",
+              "net_profit": "-31.32239573531172283082923960",
+              "max_realized_drawdown": "0.04089776513717270947391058998"
+            },
+            "1": {
+              "signals": 0,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            },
+            "2": {
+              "signals": 0,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            },
+            "3": {
+              "signals": 1,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 1,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            }
+          }
+        },
+        "incremental": "0E-25"
+      },
+      {
+        "threshold": "0.06",
+        "metrics": {
+          "games": 28,
+          "net_profit": "-31.3223957353117228308292396",
+          "fill_rate": null,
+          "max_realized_drawdown": "0.04089776513717270947391058998",
+          "counts": {
+            "incomplete_marks": 1365,
+            "observed_checkpoints": 84
+          },
+          "period_attribution": {
+            "0": {
+              "signals": 13,
+              "buy_fills": 13,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "1.287128712871287161689792810",
+              "net_profit": "-31.32239573531172283082923960",
+              "max_realized_drawdown": "0.04089776513717270947391058998"
+            },
+            "1": {
+              "signals": 0,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            },
+            "2": {
+              "signals": 0,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            },
+            "3": {
+              "signals": 0,
+              "buy_fills": 0,
+              "sell_fills": 0,
+              "partial_fills": 0,
+              "unfilled": 0,
+              "fees": "0",
+              "net_profit": "0",
+              "max_realized_drawdown": "0"
+            }
+          }
+        },
+        "incremental": "0E-25"
+      }
+    ],
+    "ready_to_freeze": true,
+    "entry_weight": 0.75,
+    "exit_margin": "0.02"
+  },
+  "development_ids": [
+    "401909277",
+    "401909278",
+    "401909279",
+    "401909280",
+    "401909281",
+    "401909282",
+    "401909283",
+    "401909284",
+    "401909285",
+    "401909286",
+    "401909877",
+    "401909878",
+    "401909879",
+    "401909880",
+    "401909881",
+    "401909882",
+    "401909883",
+    "401909884",
+    "401909885",
+    "401909886",
+    "401909887",
+    "401909888",
+    "401909889",
+    "401909890",
+    "401909891",
+    "401909892",
+    "401909893",
+    "401909894",
+    "401909895",
+    "401909896",
+    "401909897",
+    "401909898",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902",
+    "401909903",
+    "401909904",
+    "401909905",
+    "401909906"
+  ],
+  "design_sha256": "7bab9f69d0cff5b687839b2308f8206d1036a00665294a58fb37846b043aaa35",
+  "protocol_sha256": "e088f2296f5b0b99fe474710cbee56a56d78f83e12787a4dc5a4366a5f933ed6",
+  "policy_code_sha256": {
+    "nba_period_ablation.py": "aa5a459e2eb38afe0805c71cf9700a1f77f035c247fe94da714fced054b74f19",
+    "nba_period_compare.py": "00f0e2c48e290751f3de64a2cbf68ed028c1be87ba5bf4f4b2a25a35ba063a8d",
+    "nba_portfolio_forward.py": "b802ba4b633873de0a9e3b1c8f0fe38f56e05096a44ce6bbd1e8080a25f0856e",
+    "nba_period_elo_prior.py": "00ece8bca541cb81e614429af76cac504cd2dfa6c110b36e7a73b690fb1709b5",
+    "nba_paper.py": "ee4f54119646beaf12583a0a887a2f8ba2090dad11e6b84d36e695803b3be8f8",
+    "nba_event_predict.py": "a9e9c72abef9a361b721bee606c3835707d1951584b2082f862e0885cfab421d",
+    "nba_event_models.py": "6427ba15c0d24cf0a8e788f610c3f0ba63efc454de10615e7bf24912d0632137"
+  },
+  "inputs": {
+    "predictions": "902d4a0070afc6c234643f314930f3e50ea567e0fbfbb6552fd3da987f0d57ed",
+    "boundaries": "65c0bcfd17f3c90c377b9a2028bced90a28860f30ba6c6d242308d22f8a21299",
+    "pregame_quotes": "82630fa8bf0cbe356e6e1cabe8afd51ec143f936c69a24c4c36591d0900b0893"
+  }
+}

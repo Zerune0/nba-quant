@@ -1,0 +1,15 @@
+{
+  "development_start": "2026-10-27",
+  "development_end": "2026-11-01",
+  "untouched_historical_start": "2026-11-02",
+  "untouched_historical_end": "2026-11-13",
+  "untouched_future_start": "2026-12-13",
+  "minimum_complete_games": 100,
+  "minimum_development_games_with_pregame_and_three_periods": 20,
+  "entry_market_weights": [0, 0.25, 0.5, 0.75],
+  "exit_margins": ["0.02", "0.04", "0.06"],
+  "historical_prior": "Chronological Elo for the event model and for Oct/Nov pregame seeds. Production pregame forecasts from the old study were calibrated through Nov 12 and cannot be used on Oct/Nov partitions.",
+  "entry_selection": "Minimize equal-game Log Loss for market-anchored checkpoint probabilities on earlier development dates; ties prefer lower market weight. Report entry-only P&L for every candidate.",
+  "exit_selection": "Maximize incremental after-fee realized P&L on the same earlier pregame positions using isolated exit-only runs; ties prefer the existing 0.02 rule.",
+  "variants": ["pregame", "buy_only", "sell_only", "buy_and_sell"]
+}
