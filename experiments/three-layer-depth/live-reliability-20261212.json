@@ -1,0 +1,227 @@
+{
+  "games": {
+    "401909456": {
+      "status": "settled",
+      "enrolled": true,
+      "successful_polls": 641,
+      "failed_polls": 0,
+      "live_captured": true,
+      "first_received": "2026-12-11T19:47:33.665851+00:00",
+      "max_poll_gap_seconds": 18083.234457,
+      "max_live_poll_gap_seconds": 34.178478,
+      "expected_boundaries": [
+        1,
+        2,
+        3
+      ],
+      "live_boundaries": [
+        1,
+        2,
+        3
+      ],
+      "observed_live_events": 481,
+      "first_seen_event_sha256": "664b743c7b045b91296e13db4bf480ad3271516214f128a249921ca9fd9aec92",
+      "by_period": {
+        "1": {
+          "unique_live": 53,
+          "lineup_confirmed": 53
+        },
+        "2": {
+          "unique_live": 65,
+          "lineup_confirmed": 50
+        },
+        "3": {
+          "unique_live": 59,
+          "lineup_confirmed": 51
+        },
+        "4": {
+          "unique_live": 62,
+          "lineup_confirmed": 37
+        }
+      },
+      "second_or_later_lineup_confirmed": 138,
+      "second_or_later_unique_live": 186
+    },
+    "401910090": {
+      "status": "settled",
+      "enrolled": true,
+      "successful_polls": 1,
+      "failed_polls": 0,
+      "live_captured": false,
+      "first_received": "2026-12-13T00:26:09.936587+00:00",
+      "max_poll_gap_seconds": null,
+      "max_live_poll_gap_seconds": null,
+      "expected_boundaries": [
+        1,
+        2,
+        3
+      ],
+      "live_boundaries": [],
+      "observed_live_events": 0,
+      "first_seen_event_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "by_period": {},
+      "second_or_later_lineup_confirmed": 0,
+      "second_or_later_unique_live": 0
+    },
+    "401910098": {
+      "status": "no_directory"
+    }
+  },
+  "planned": 3,
+  "enrolled": 2,
+  "live_captured": 1,
+  "known_expected_boundaries": 6,
+  "eligible_boundaries": 3,
+  "sample_sizes": [
+    {
+      "target": "game",
+      "candidate": "lightgbm",
+      "baseline": "logistic",
+      "historical_games": 1318,
+      "per_game_delta_sd": 0.13593234944232852,
+      "planning_complete_game_fraction": 0.95,
+      "scenarios": [
+        {
+          "minimum_log_loss_gain": 0.005,
+          "complete_games": 5802,
+          "scheduled_games": 6108
+        },
+        {
+          "minimum_log_loss_gain": 0.01,
+          "complete_games": 1451,
+          "scheduled_games": 1528
+        },
+        {
+          "minimum_log_loss_gain": 0.02,
+          "complete_games": 363,
+          "scheduled_games": 383
+        }
+      ]
+    },
+    {
+      "target": "game",
+      "candidate": "lightgbm",
+      "baseline": "logistic",
+      "historical_games": 1318,
+      "per_game_delta_sd": 0.13593234944232852,
+      "planning_complete_game_fraction": 0.8,
+      "scenarios": [
+        {
+          "minimum_log_loss_gain": 0.005,
+          "complete_games": 5802,
+          "scheduled_games": 7253
+        },
+        {
+          "minimum_log_loss_gain": 0.01,
+          "complete_games": 1451,
+          "scheduled_games": 1814
+        },
+        {
+          "minimum_log_loss_gain": 0.02,
+          "complete_games": 363,
+          "scheduled_games": 454
+        }
+      ]
+    },
+    {
+      "target": "game",
+      "candidate": "lightgbm",
+      "baseline": "logistic",
+      "historical_games": 1318,
+      "per_game_delta_sd": 0.13593234944232852,
+      "planning_complete_game_fraction": 0.5,
+      "scenarios": [
+        {
+          "minimum_log_loss_gain": 0.005,
+          "complete_games": 5802,
+          "scheduled_games": 11604
+        },
+        {
+          "minimum_log_loss_gain": 0.01,
+          "complete_games": 1451,
+          "scheduled_games": 2902
+        },
+        {
+          "minimum_log_loss_gain": 0.02,
+          "complete_games": 363,
+          "scheduled_games": 726
+        }
+      ]
+    },
+    {
+      "target": "next_period",
+      "candidate": "gru",
+      "baseline": "logistic",
+      "historical_games": 1318,
+      "per_game_delta_sd": 0.12925428443245035,
+      "planning_complete_game_fraction": 0.95,
+      "scenarios": [
+        {
+          "minimum_log_loss_gain": 0.005,
+          "complete_games": 5246,
+          "scheduled_games": 5523
+        },
+        {
+          "minimum_log_loss_gain": 0.01,
+          "complete_games": 1312,
+          "scheduled_games": 1382
+        },
+        {
+          "minimum_log_loss_gain": 0.02,
+          "complete_games": 328,
+          "scheduled_games": 346
+        }
+      ]
+    },
+    {
+      "target": "next_period",
+      "candidate": "gru",
+      "baseline": "logistic",
+      "historical_games": 1318,
+      "per_game_delta_sd": 0.12925428443245035,
+      "planning_complete_game_fraction": 0.8,
+      "scenarios": [
+        {
+          "minimum_log_loss_gain": 0.005,
+          "complete_games": 5246,
+          "scheduled_games": 6558
+        },
+        {
+          "minimum_log_loss_gain": 0.01,
+          "complete_games": 1312,
+          "scheduled_games": 1640
+        },
+        {
+          "minimum_log_loss_gain": 0.02,
+          "complete_games": 328,
+          "scheduled_games": 410
+        }
+      ]
+    },
+    {
+      "target": "next_period",
+      "candidate": "gru",
+      "baseline": "logistic",
+      "historical_games": 1318,
+      "per_game_delta_sd": 0.12925428443245035,
+      "planning_complete_game_fraction": 0.5,
+      "scenarios": [
+        {
+          "minimum_log_loss_gain": 0.005,
+          "complete_games": 5246,
+          "scheduled_games": 10492
+        },
+        {
+          "minimum_log_loss_gain": 0.01,
+          "complete_games": 1312,
+          "scheduled_games": 2624
+        },
+        {
+          "minimum_log_loss_gain": 0.02,
+          "complete_games": 328,
+          "scheduled_games": 656
+        }
+      ]
+    }
+  ]
+}

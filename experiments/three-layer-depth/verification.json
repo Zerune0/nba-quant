@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "game:midperiod:all": 5272,
+    "game:midperiod:known": 4921,
+    "game:midperiod:unknown": 351,
+    "game:boundary:all": 4023,
+    "game:boundary:known": 4012,
+    "game:boundary:unknown": 11,
+    "next_period:boundary:all": 4023,
+    "next_period:boundary:known": 4012,
+    "next_period:boundary:unknown": 11
+  },
+  "predictions_sha256": "919f94351740eb6d4714d0b65f1103d37ef1ef7728d196d9ceb48b548a2ec5cd"
+}
