@@ -90,6 +90,12 @@ def enroll(root, pregame):
             or context['pregame_sha256']!=digest(raw) or context['game_id']!=issue['game_id']
             or not context['player_variants']):
         raise ValueError('Advanced fixture requires valid pre-tip context')
+    if lock.get('depth_methods'):
+        from nba_depth_live import TARGETS, depth_models
+        if context.get('depth',{}).get('lock_sha256')!=lock_hash:
+            raise ValueError('Depth context must be frozen before enrollment')
+        for target in TARGETS:
+            depth_models(root,lock_hash,target)
     load_models(root,lock_hash)
     record(pregame.with_name('advanced-enrollment.json'),dict(game_id=issue['game_id'],
         enrolled_at=now.isoformat(),lock_sha256=lock_hash,pregame_sha256=digest(raw),
@@ -116,6 +122,8 @@ def paired_rows(rows, final, gid):
         paired[quarter] = dict(game_id=gid,period=quarter,received_at=row['received_at'],
             event_sha256=row['event_sha256'],prediction=layers['advanced'],
             labels={'game':int(home>away),'next_period':int(h>a)+int(h>=a)})
+        if 'baseline' in layers['advanced']['game']:
+            paired[quarter]['lineup']=layers['lineup']
     return list(paired.values())
 
 
@@ -138,14 +146,32 @@ def aggregate(settlements):
     metrics = {}
     for target, methods in LIVE_METHODS.items():
         if rows:
+            expected=set(rows[0]['prediction'][target])
+            if 'baseline' in expected:
+                from nba_depth_live import METHODS
+                methods=(*METHODS,'gru') if target=='next_period' else METHODS
+            else:
+                methods=(*methods,'original_logistic')
+            if any(set(r['prediction'][target])!=set(methods) for r in rows):
+                raise ValueError('Forecast methods differ on the common cohort')
             metrics[target] = {
                 m:score(np.asarray([r['labels'][target] for r in rows]),
                         np.asarray([r['prediction'][target][m] for r in rows]),
                         np.asarray([r['game_id'] for r in rows]))
-                for m in (*methods,'original_logistic')
+                for m in methods
             }
+    strata={}
+    for state in ('confirmed','unknown'):
+        cohort=[r for r in rows if r.get('lineup')==state]
+        if not cohort:
+            continue
+        ids=np.asarray([r['game_id'] for r in cohort])
+        strata[state]={target:{
+            method:score(np.asarray([r['labels'][target] for r in cohort]),
+                np.asarray([r['prediction'][target][method] for r in cohort]),ids)
+            for method in models} for target,models in metrics.items()}
     return dict(lock_sha256=locks.pop(),enrolled_games=len(seen),scored_games=len({r['game_id'] for r in rows}),
-                boundaries=len(rows),metrics=metrics)
+                boundaries=len(rows),metrics=metrics,lineup_strata=strata)
 
 
 if __name__=='__main__':

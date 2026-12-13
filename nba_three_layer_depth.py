@@ -117,7 +117,7 @@ def information(state, prior, history, target):
                 seq=[0.]*(width-len(sequence))+sequence)
 
 
-def build(schedule, context, players, pregame):
+def build(schedule, context, players, pregame, historical_state=None):
     fixtures = json.loads(schedule.read_bytes())['games']
     totals = defaultdict(lambda:np.zeros(3))
     banks = {}
@@ -211,6 +211,8 @@ def build(schedule, context, players, pregame):
         banks[year] = season
         output[year],counts[year] = rows,audit
         print(year,dict(audit),flush=True)
+    if historical_state is not None:
+        historical_state.update(totals=totals,banks=banks,standings=standings)
     return output,counts,sources
 
 

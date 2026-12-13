@@ -15,7 +15,7 @@ from nba_three_layer import accumulate, box_rows, build, player_features, rating
 from study_sources import digest, record
 
 
-def freeze(history, context, current, pregame, archive, out, expanded=False):
+def freeze(history, context, current, pregame, archive, out, expanded=False, depth_lock=None):
     frozen=json.loads(pregame.read_bytes())
     side=(frozen['home'],frozen['away'])
     cutoff=frozen['history_through']
@@ -74,11 +74,15 @@ def freeze(history, context, current, pregame, archive, out, expanded=False):
                 banks[decay]=dict(projected=player_features(side,weighted,season,rotations).tolist(),
                     ratings={str(pid):np.r_[rating(pid,weighted),rating(pid,season)].tolist() for pid in sorted(weighted)})
             variants[key]=dict(decay=decay,**banks[decay])
+    depth={}
+    if depth_lock is not None:
+        from nba_depth_live import context_for_game
+        depth['depth']=context_for_game(depth_lock,current,pregame)
     record(out,dict(player_variants=variants,pregame_sha256=digest(pregame.read_bytes()),cutoff=cutoff,game_id=frozen['game_id'],
         projected=player_features(side,totals,season,rotations).tolist(),
         ratings={str(pid):np.r_[rating(pid,totals),rating(pid,season)].tolist() for pid in sorted(totals)},
         period=period,models=models,historical_hashes=historical,current_box_sha256=box['sha256'],
-        historical_period_context='Validated sampled games ending 2026; no 2027 team-period results used'))
+        historical_period_context='Validated sampled games ending 2026; no 2027 team-period results used',**depth))
 
 
 def starters(data):
@@ -176,6 +180,11 @@ def forecast(raw, source, model_context, prior, old_models, advanced=None):
         for target,labels in [('game',('away','home')),('next_period',('away','tie','home'))]:
             old=result['prediction'][target]['player_recent']
             result['advanced'][target]['original_logistic']=[old[label] for label in labels]
+        if 'depth' in model_context:
+            from nba_depth_live import predictions
+            depth=predictions(*advanced,s,prior,model_context['depth'])
+            depth['next_period']['gru']=result['advanced']['next_period']['gru']
+            result['advanced']=depth
     return result
 
 
@@ -184,5 +193,6 @@ if __name__=='__main__':
     for k in ('history','context','current','pregame','archive','out'):
         p.add_argument(k,type=Path)
     p.add_argument('--expanded',action='store_true')
+    p.add_argument('--depth-lock',type=Path)
     a=p.parse_args()
-    freeze(a.history,a.context,a.current,a.pregame,a.archive,a.out,a.expanded)
+    freeze(a.history,a.context,a.current,a.pregame,a.archive,a.out,a.expanded,a.depth_lock)
