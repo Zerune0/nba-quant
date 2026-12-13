@@ -1,0 +1,18 @@
+{
+  "minimum_independent_games": 100,
+  "baseline": "Original frozen 22 UTC first-half-hour pregame strategy including unchanged fills and costs",
+  "checkpoint_model": "experiments/in-game-v1/game-selected-model.json",
+  "model_selection": "Existing logistic event model, trained seasons 2023-2024, selected 2025. In-game decision thresholds inherited from portfolio-forward, with no fitting on the replay cohort.",
+  "intraday_rules": "experiments/portfolio-forward/protocol.json",
+  "coverage": "Primary pregame book, verified settlement, native two-sided fresh book for at least one team at each of Q1-Q3. A missing arrival snapshot remains unfilled.",
+  "source_latency_seconds": 5,
+  "source_latency_sensitivity_seconds": [
+    0,
+    15
+  ],
+  "fee_rate_scenario": "0.05",
+  "archive_book_window_after_boundary_seconds": 33,
+  "order_submission": "none",
+  "checkpoint_model_sha256": "f1e08b3965477c7514edd81b09bbb3b8b14632e7c3e37b975f9acc01e246504c",
+  "intraday_rules_sha256": "edd918e1dcbf9a7a93a358ee99aae949ed4a2762d1f09f075fd95cc3dfbaed18"
+}

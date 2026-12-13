@@ -1,0 +1,5928 @@
+{
+  "candidates": 148,
+  "with_three_boundaries": 148,
+  "gap_counts": {},
+  "sportsbook_receive_time_available": false,
+  "rows": [
+    {
+      "game_id": "401909985",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-15T18:35:45+00:00",
+          "index": 111,
+          "event_id": "401909985166",
+          "next_period_source_at": "2026-11-15T18:38:43Z",
+          "score": [
+            29,
+            35
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-15T19:08:00+00:00",
+          "index": 238,
+          "event_id": "401909985347",
+          "next_period_source_at": "2026-11-15T19:23:41Z",
+          "score": [
+            58,
+            57
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-15T19:51:43+00:00",
+          "index": 358,
+          "event_id": "401909985514",
+          "next_period_source_at": "2026-11-15T19:54:28Z",
+          "score": [
+            97,
+            87
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909985",
+      "sha256": "83661ef879cc416f9335d1188bedee399e27f84e6b89bd82c6ffde6d4a723b71"
+    },
+    {
+      "game_id": "401909986",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-15T21:45:38+00:00",
+          "index": 135,
+          "event_id": "401909986199",
+          "next_period_source_at": "2026-11-15T21:48:24Z",
+          "score": [
+            24,
+            31
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-15T22:15:52+00:00",
+          "index": 249,
+          "event_id": "401909986390",
+          "next_period_source_at": "2026-11-15T22:32:12Z",
+          "score": [
+            54,
+            64
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-15T23:02:29+00:00",
+          "index": 374,
+          "event_id": "401909986579",
+          "next_period_source_at": "2026-11-15T23:05:14Z",
+          "score": [
+            80,
+            104
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909986",
+      "sha256": "749f6628462954211e34974ac83586f260fb6767aec7f9c9716e0bbf0f3bffdd"
+    },
+    {
+      "game_id": "401909987",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-15T22:06:50+00:00",
+          "index": 129,
+          "event_id": "401909987186",
+          "next_period_source_at": "2026-11-15T22:09:34Z",
+          "score": [
+            22,
+            21
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-15T22:38:43+00:00",
+          "index": 252,
+          "event_id": "401909987368",
+          "next_period_source_at": "2026-11-15T22:54:01Z",
+          "score": [
+            51,
+            52
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-15T23:26:37+00:00",
+          "index": 368,
+          "event_id": "401909987543",
+          "next_period_source_at": "2026-11-15T23:29:16Z",
+          "score": [
+            84,
+            83
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909987",
+      "sha256": "1a2c8e14fba0b6111bab3f3731e24244dc0e13da90f5ec0af24673633f3681ce"
+    },
+    {
+      "game_id": "401909988",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-15T22:34:31+00:00",
+          "index": 102,
+          "event_id": "401909988164",
+          "next_period_source_at": "2026-11-15T22:37:21Z",
+          "score": [
+            33,
+            31
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-15T23:03:30+00:00",
+          "index": 216,
+          "event_id": "401909988330",
+          "next_period_source_at": "2026-11-15T23:18:52Z",
+          "score": [
+            55,
+            58
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-15T23:45:15+00:00",
+          "index": 320,
+          "event_id": "401909988485",
+          "next_period_source_at": "2026-11-15T23:48:11Z",
+          "score": [
+            81,
+            81
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909988",
+      "sha256": "f0ed1f4d852559d5197c3a97127e4e6b16333a2251397b10a312cd60bd18bcec"
+    },
+    {
+      "game_id": "401909989",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-15T23:35:44+00:00",
+          "index": 115,
+          "event_id": "401909989161",
+          "next_period_source_at": "2026-11-15T23:38:23Z",
+          "score": [
+            42,
+            9
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-15T23:59:42+00:00",
+          "index": 226,
+          "event_id": "401909989325",
+          "next_period_source_at": "2026-11-16T00:15:04Z",
+          "score": [
+            67,
+            37
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-16T00:40:01+00:00",
+          "index": 342,
+          "event_id": "401909989489",
+          "next_period_source_at": "2026-11-16T00:42:43Z",
+          "score": [
+            104,
+            71
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909989",
+      "sha256": "5fa9407845d66e72f872a1e9a0dabab04e9d67c929406fcc202c31768efe8873"
+    },
+    {
+      "game_id": "401909990",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-15T23:37:43+00:00",
+          "index": 103,
+          "event_id": "401909990159",
+          "next_period_source_at": "2026-11-15T23:40:36Z",
+          "score": [
+            17,
+            23
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-16T00:13:08+00:00",
+          "index": 228,
+          "event_id": "401909990345",
+          "next_period_source_at": "2026-11-16T00:28:49Z",
+          "score": [
+            43,
+            47
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-16T01:00:34+00:00",
+          "index": 364,
+          "event_id": "401909990532",
+          "next_period_source_at": "2026-11-16T01:03:24Z",
+          "score": [
+            74,
+            67
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909990",
+      "sha256": "e0a0a0b93a06bb666fdcc4da5513b508ab6314e5e6e9f41c53c383eb93f71f21"
+    },
+    {
+      "game_id": "401909991",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-16T00:34:52+00:00",
+          "index": 96,
+          "event_id": "401909991144",
+          "next_period_source_at": "2026-11-16T00:37:46Z",
+          "score": [
+            31,
+            36
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-16T01:03:09+00:00",
+          "index": 215,
+          "event_id": "401909991321",
+          "next_period_source_at": "2026-11-16T01:18:33Z",
+          "score": [
+            54,
+            73
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-16T02:00:20+00:00",
+          "index": 370,
+          "event_id": "401909991546",
+          "next_period_source_at": "2026-11-16T02:03:01Z",
+          "score": [
+            88,
+            119
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909991",
+      "sha256": "b56adad52713cbabf067c1914f3511ce4cf7ab9e5e37642a1490667db401cc80"
+    },
+    {
+      "game_id": "401909992",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-16T01:35:10+00:00",
+          "index": 112,
+          "event_id": "401909992161",
+          "next_period_source_at": "2026-11-16T01:37:56Z",
+          "score": [
+            37,
+            18
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-16T02:04:02+00:00",
+          "index": 240,
+          "event_id": "401909992344",
+          "next_period_source_at": "2026-11-16T02:19:24Z",
+          "score": [
+            53,
+            55
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-16T02:47:17+00:00",
+          "index": 365,
+          "event_id": "401909992514",
+          "next_period_source_at": "2026-11-16T02:50:00Z",
+          "score": [
+            80,
+            87
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909992",
+      "sha256": "718a1ce646a3fbd004801845fa054a336c51d728f2fce642f0fc98aeca91b39b"
+    },
+    {
+      "game_id": "401909993",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-16T02:34:10+00:00",
+          "index": 104,
+          "event_id": "401909993164",
+          "next_period_source_at": "2026-11-16T02:36:59Z",
+          "score": [
+            24,
+            32
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-16T03:08:40+00:00",
+          "index": 237,
+          "event_id": "401909993361",
+          "next_period_source_at": "2026-11-16T03:24:08Z",
+          "score": [
+            50,
+            62
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-16T03:48:37+00:00",
+          "index": 352,
+          "event_id": "401909993523",
+          "next_period_source_at": "2026-11-16T03:51:33Z",
+          "score": [
+            80,
+            94
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909993",
+      "sha256": "ea25ee34deb78471e7c1b8b54cf248c306f4adce14062745d480f75b56c68bdb"
+    },
+    {
+      "game_id": "401909994",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-17T00:36:04+00:00",
+          "index": 118,
+          "event_id": "401909994166",
+          "next_period_source_at": "2026-11-17T00:39:46Z",
+          "score": [
+            17,
+            20
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-17T01:08:12+00:00",
+          "index": 236,
+          "event_id": "401909994342",
+          "next_period_source_at": "2026-11-17T01:23:27Z",
+          "score": [
+            41,
+            50
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-17T01:55:16+00:00",
+          "index": 365,
+          "event_id": "401909994535",
+          "next_period_source_at": "2026-11-17T01:58:59Z",
+          "score": [
+            77,
+            75
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909994",
+      "sha256": "352925d83ea5b426734fd2fd37744609d3c08e309f9ae5651dc1ebec37361443"
+    },
+    {
+      "game_id": "401909995",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-17T00:32:59+00:00",
+          "index": 105,
+          "event_id": "401909995162",
+          "next_period_source_at": "2026-11-17T00:35:49Z",
+          "score": [
+            25,
+            31
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-17T01:03:40+00:00",
+          "index": 250,
+          "event_id": "401909995366",
+          "next_period_source_at": "2026-11-17T01:19:07Z",
+          "score": [
+            57,
+            48
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-17T01:50:04+00:00",
+          "index": 384,
+          "event_id": "401909995554",
+          "next_period_source_at": "2026-11-17T01:52:42Z",
+          "score": [
+            88,
+            79
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909995",
+      "sha256": "8124bc3f315563b7c9765934ebd8da1272d683c14c089627929f6e204cdf9723"
+    },
+    {
+      "game_id": "401909996",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-17T00:37:44+00:00",
+          "index": 130,
+          "event_id": "401909996188",
+          "next_period_source_at": "2026-11-17T00:40:31Z",
+          "score": [
+            35,
+            33
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-17T01:11:25+00:00",
+          "index": 255,
+          "event_id": "401909996374",
+          "next_period_source_at": "2026-11-17T01:26:48Z",
+          "score": [
+            69,
+            59
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-17T01:51:11+00:00",
+          "index": 375,
+          "event_id": "401909996556",
+          "next_period_source_at": "2026-11-17T01:53:50Z",
+          "score": [
+            87,
+            101
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909996",
+      "sha256": "388b6f73a446c66529bb26954abc18dc32360fe70621408c7d6f6af8b58ba45d"
+    },
+    {
+      "game_id": "401909997",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-17T01:07:52+00:00",
+          "index": 122,
+          "event_id": "401909997187",
+          "next_period_source_at": "2026-11-17T01:10:49Z",
+          "score": [
+            26,
+            33
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-17T01:49:18+00:00",
+          "index": 266,
+          "event_id": "401909997381",
+          "next_period_source_at": "2026-11-17T02:04:47Z",
+          "score": [
+            59,
+            78
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-17T02:33:39+00:00",
+          "index": 383,
+          "event_id": "401909997557",
+          "next_period_source_at": "2026-11-17T02:36:35Z",
+          "score": [
+            95,
+            105
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909997",
+      "sha256": "2fcb58f845bf8ec51da05834b42ed70111dfbb53ce49ffd7d4a8b2727c9bed8c"
+    },
+    {
+      "game_id": "401909998",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-17T01:10:27+00:00",
+          "index": 125,
+          "event_id": "401909998177",
+          "next_period_source_at": "2026-11-17T01:13:16Z",
+          "score": [
+            29,
+            15
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-17T01:42:46+00:00",
+          "index": 249,
+          "event_id": "401909998362",
+          "next_period_source_at": "2026-11-17T01:58:12Z",
+          "score": [
+            62,
+            46
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-17T02:23:16+00:00",
+          "index": 355,
+          "event_id": "401909998519",
+          "next_period_source_at": "2026-11-17T02:26:05Z",
+          "score": [
+            101,
+            81
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909998",
+      "sha256": "8c9083a50e3f91afb79e7da446237a76b4a55e95cd2f9dbbee61b7552fdcacb5"
+    },
+    {
+      "game_id": "401909999",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-17T01:41:24+00:00",
+          "index": 132,
+          "event_id": "401909999197",
+          "next_period_source_at": "2026-11-17T01:44:14Z",
+          "score": [
+            26,
+            26
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-17T02:11:30+00:00",
+          "index": 273,
+          "event_id": "401909999391",
+          "next_period_source_at": "2026-11-17T02:26:47Z",
+          "score": [
+            59,
+            51
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-17T02:55:06+00:00",
+          "index": 391,
+          "event_id": "401909999561",
+          "next_period_source_at": "2026-11-17T02:57:46Z",
+          "score": [
+            87,
+            73
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909999",
+      "sha256": "c2072cb74fb07dcde0cc41c4b160ca5f7c57c83bd3bb010fa2d2e0887c389c97"
+    },
+    {
+      "game_id": "401910000",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-17T01:37:29+00:00",
+          "index": 117,
+          "event_id": "401910000169",
+          "next_period_source_at": "2026-11-17T01:40:09Z",
+          "score": [
+            35,
+            11
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-17T02:14:01+00:00",
+          "index": 262,
+          "event_id": "401910000376",
+          "next_period_source_at": "2026-11-17T02:29:30Z",
+          "score": [
+            61,
+            36
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-17T02:58:04+00:00",
+          "index": 398,
+          "event_id": "401910000564",
+          "next_period_source_at": "2026-11-17T03:00:51Z",
+          "score": [
+            93,
+            65
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910000",
+      "sha256": "7d6304699d1f970e0b31b3c6f1d02bebaec52f773251213538ad49ff2ba8d261"
+    },
+    {
+      "game_id": "401910001",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-17T02:34:24+00:00",
+          "index": 101,
+          "event_id": "401910001148",
+          "next_period_source_at": "2026-11-17T02:37:20Z",
+          "score": [
+            24,
+            20
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-17T03:13:01+00:00",
+          "index": 252,
+          "event_id": "401910001366",
+          "next_period_source_at": "2026-11-17T03:28:24Z",
+          "score": [
+            52,
+            56
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-17T03:54:36+00:00",
+          "index": 355,
+          "event_id": "401910001515",
+          "next_period_source_at": "2026-11-17T03:57:25Z",
+          "score": [
+            81,
+            90
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910001",
+      "sha256": "fc6e775aef3d32e059521a4403f5cd07ed1ef50814693d2445f0a61e7bf952a1"
+    },
+    {
+      "game_id": "401910002",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-18T01:05:47+00:00",
+          "index": 100,
+          "event_id": "401910002149",
+          "next_period_source_at": "2026-11-18T01:08:30Z",
+          "score": [
+            29,
+            23
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-18T01:34:48+00:00",
+          "index": 212,
+          "event_id": "401910002319",
+          "next_period_source_at": "2026-11-18T01:50:21Z",
+          "score": [
+            50,
+            54
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-18T02:19:12+00:00",
+          "index": 329,
+          "event_id": "401910002494",
+          "next_period_source_at": "2026-11-18T02:21:59Z",
+          "score": [
+            81,
+            80
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910002",
+      "sha256": "cb5a96f31582ed83abc630dac9c5fbadb1a71a900808d783d88f8eb8e20344cf"
+    },
+    {
+      "game_id": "401910003",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-18T01:37:59+00:00",
+          "index": 120,
+          "event_id": "401910003173",
+          "next_period_source_at": "2026-11-18T01:40:38Z",
+          "score": [
+            29,
+            17
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-18T02:15:27+00:00",
+          "index": 268,
+          "event_id": "401910003390",
+          "next_period_source_at": "2026-11-18T02:31:17Z",
+          "score": [
+            49,
+            48
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-18T03:02:29+00:00",
+          "index": 401,
+          "event_id": "401910003576",
+          "next_period_source_at": "2026-11-18T03:05:13Z",
+          "score": [
+            77,
+            79
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910003",
+      "sha256": "1574d8f86860583bc72cb31b07d3af9f432764f5ab2b14d45516b91637358b60"
+    },
+    {
+      "game_id": "401910004",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-18T01:43:28+00:00",
+          "index": 122,
+          "event_id": "401910004179",
+          "next_period_source_at": "2026-11-18T01:47:24Z",
+          "score": [
+            33,
+            26
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-18T02:14:07+00:00",
+          "index": 227,
+          "event_id": "401910004333",
+          "next_period_source_at": "2026-11-18T02:30:26Z",
+          "score": [
+            54,
+            55
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-18T02:56:14+00:00",
+          "index": 334,
+          "event_id": "401910004488",
+          "next_period_source_at": "2026-11-18T02:59:55Z",
+          "score": [
+            72,
+            78
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910004",
+      "sha256": "d8fc3ea4f369d98837eb134999a3eb65c2e747a0a23a391e7fecaadcc9eb6faf"
+    },
+    {
+      "game_id": "401910006",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-18T04:05:44+00:00",
+          "index": 106,
+          "event_id": "401910006153",
+          "next_period_source_at": "2026-11-18T04:08:40Z",
+          "score": [
+            29,
+            35
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-18T04:34:50+00:00",
+          "index": 218,
+          "event_id": "401910006311",
+          "next_period_source_at": "2026-11-18T04:50:09Z",
+          "score": [
+            62,
+            58
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-18T05:19:38+00:00",
+          "index": 336,
+          "event_id": "401910006479",
+          "next_period_source_at": "2026-11-18T05:22:43Z",
+          "score": [
+            86,
+            88
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910006",
+      "sha256": "fcf380c8ea63fd4b7df15c5270389e7ee36c5eebb5197f594e17f9f0088bcb0d"
+    },
+    {
+      "game_id": "401910005",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-18T04:43:03+00:00",
+          "index": 119,
+          "event_id": "401910005170",
+          "next_period_source_at": "2026-11-18T04:47:05Z",
+          "score": [
+            30,
+            34
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-18T05:16:25+00:00",
+          "index": 237,
+          "event_id": "401910005349",
+          "next_period_source_at": "2026-11-18T05:32:32Z",
+          "score": [
+            59,
+            66
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-18T06:00:38+00:00",
+          "index": 359,
+          "event_id": "401910005513",
+          "next_period_source_at": "2026-11-18T06:04:17Z",
+          "score": [
+            81,
+            94
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910005",
+      "sha256": "814a60a47ef764ec501d6d03ea32feb3e4cdc935c0ee868bc47d471b5b0778e4"
+    },
+    {
+      "game_id": "401910019",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-20T01:37:33+00:00",
+          "index": 117,
+          "event_id": "401910019184",
+          "next_period_source_at": "2026-11-20T01:40:14Z",
+          "score": [
+            31,
+            24
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-20T02:11:13+00:00",
+          "index": 254,
+          "event_id": "401910019386",
+          "next_period_source_at": "2026-11-20T02:27:19Z",
+          "score": [
+            55,
+            47
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-20T02:54:25+00:00",
+          "index": 379,
+          "event_id": "401910019574",
+          "next_period_source_at": "2026-11-20T02:57:05Z",
+          "score": [
+            92,
+            73
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910019",
+      "sha256": "417ce1673d773c84c6723ce5f34085dce60eae65b5fb22419d882548f479b8b4"
+    },
+    {
+      "game_id": "401910020",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-20T01:35:06+00:00",
+          "index": 119,
+          "event_id": "401910020167",
+          "next_period_source_at": "2026-11-20T01:37:50Z",
+          "score": [
+            21,
+            24
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-20T02:13:27+00:00",
+          "index": 260,
+          "event_id": "401910020373",
+          "next_period_source_at": "2026-11-20T02:28:43Z",
+          "score": [
+            58,
+            60
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-20T02:58:56+00:00",
+          "index": 388,
+          "event_id": "401910020562",
+          "next_period_source_at": "2026-11-20T03:01:44Z",
+          "score": [
+            92,
+            96
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910020",
+      "sha256": "c723baf100c3bfeb952abbcfafd4a77bd8a9ed1f0e21540ee33975f303e5ecae"
+    },
+    {
+      "game_id": "401910021",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-20T01:36:07+00:00",
+          "index": 108,
+          "event_id": "401910021167",
+          "next_period_source_at": "2026-11-20T01:39:09Z",
+          "score": [
+            24,
+            33
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-20T02:03:34+00:00",
+          "index": 219,
+          "event_id": "401910021328",
+          "next_period_source_at": "2026-11-20T02:18:54Z",
+          "score": [
+            48,
+            65
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-20T02:46:14+00:00",
+          "index": 330,
+          "event_id": "401910021499",
+          "next_period_source_at": "2026-11-20T02:48:59Z",
+          "score": [
+            76,
+            90
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910021",
+      "sha256": "63f7446a9e3ecd745c56667c09f167c25ec6ac5505fee4a1efadf71038949e83"
+    },
+    {
+      "game_id": "401910022",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-20T01:33:45+00:00",
+          "index": 98,
+          "event_id": "401910022150",
+          "next_period_source_at": "2026-11-20T01:36:37Z",
+          "score": [
+            24,
+            21
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-20T02:06:22+00:00",
+          "index": 216,
+          "event_id": "401910022323",
+          "next_period_source_at": "2026-11-20T02:21:46Z",
+          "score": [
+            57,
+            54
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-20T02:54:44+00:00",
+          "index": 344,
+          "event_id": "401910022514",
+          "next_period_source_at": "2026-11-20T02:57:33Z",
+          "score": [
+            92,
+            88
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910022",
+      "sha256": "f778be962c2a597ac325dbcbcc713b2eba894e214e4efa51080d1894257bd69d"
+    },
+    {
+      "game_id": "401909305",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-21T00:36:40+00:00",
+          "index": 110,
+          "event_id": "401909305163",
+          "next_period_source_at": "2026-11-21T00:39:31Z",
+          "score": [
+            23,
+            31
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-21T01:05:13+00:00",
+          "index": 231,
+          "event_id": "401909305332",
+          "next_period_source_at": "2026-11-21T01:20:36Z",
+          "score": [
+            56,
+            57
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-21T01:45:41+00:00",
+          "index": 347,
+          "event_id": "401909305504",
+          "next_period_source_at": "2026-11-21T01:48:29Z",
+          "score": [
+            87,
+            76
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909305",
+      "sha256": "eff0ca3b447632755f72102dca2f9fa7ec2b09159be41f8cea41772c44147f71"
+    },
+    {
+      "game_id": "401909306",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-21T01:07:16+00:00",
+          "index": 106,
+          "event_id": "401909306162",
+          "next_period_source_at": "2026-11-21T01:10:00Z",
+          "score": [
+            25,
+            38
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-21T01:44:58+00:00",
+          "index": 238,
+          "event_id": "401909306370",
+          "next_period_source_at": "2026-11-21T02:00:23Z",
+          "score": [
+            61,
+            62
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-21T02:32:21+00:00",
+          "index": 366,
+          "event_id": "401909306551",
+          "next_period_source_at": "2026-11-21T02:35:22Z",
+          "score": [
+            88,
+            91
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909306",
+      "sha256": "7c79a58bf8d8dba0ab516e3eae861aa2d16a78874dff3edb59a2797152c73302"
+    },
+    {
+      "game_id": "401909307",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-21T01:06:00+00:00",
+          "index": 107,
+          "event_id": "401909307169",
+          "next_period_source_at": "2026-11-21T01:08:48Z",
+          "score": [
+            29,
+            29
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-21T01:39:10+00:00",
+          "index": 231,
+          "event_id": "401909307364",
+          "next_period_source_at": "2026-11-21T01:54:43Z",
+          "score": [
+            64,
+            61
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-21T02:20:44+00:00",
+          "index": 345,
+          "event_id": "401909307531",
+          "next_period_source_at": "2026-11-21T02:23:21Z",
+          "score": [
+            107,
+            83
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909307",
+      "sha256": "c3468bf5088062b67e7a4f004c98e87ea6ea04ea2a1b2612bb90dae3e19c56fa"
+    },
+    {
+      "game_id": "401909308",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-21T01:08:05+00:00",
+          "index": 87,
+          "event_id": "401909308134",
+          "next_period_source_at": "2026-11-21T01:11:58Z",
+          "score": [
+            23,
+            26
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-21T01:36:54+00:00",
+          "index": 187,
+          "event_id": "401909308289",
+          "next_period_source_at": "2026-11-21T01:53:41Z",
+          "score": [
+            48,
+            54
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-21T02:25:51+00:00",
+          "index": 303,
+          "event_id": "401909308461",
+          "next_period_source_at": "2026-11-21T02:29:33Z",
+          "score": [
+            72,
+            77
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909308",
+      "sha256": "ebbb4f888d5d9a312ec43e0d13285a8c128c6cd4b9183307696928337dd7de00"
+    },
+    {
+      "game_id": "401909309",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-21T01:35:05+00:00",
+          "index": 117,
+          "event_id": "401909309179",
+          "next_period_source_at": "2026-11-21T01:37:46Z",
+          "score": [
+            29,
+            22
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-21T02:04:42+00:00",
+          "index": 237,
+          "event_id": "401909309362",
+          "next_period_source_at": "2026-11-21T02:20:12Z",
+          "score": [
+            60,
+            52
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-21T02:43:49+00:00",
+          "index": 356,
+          "event_id": "401909309532",
+          "next_period_source_at": "2026-11-21T02:46:40Z",
+          "score": [
+            69,
+            75
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909309",
+      "sha256": "28bdfb0e47f78224b3dcbaadcb09d155e72a5a66143e90ebd315f66f9dfc9c7f"
+    },
+    {
+      "game_id": "401909310",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-21T01:36:34+00:00",
+          "index": 114,
+          "event_id": "401909310157",
+          "next_period_source_at": "2026-11-21T01:39:17Z",
+          "score": [
+            33,
+            36
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-21T02:05:43+00:00",
+          "index": 236,
+          "event_id": "401909310333",
+          "next_period_source_at": "2026-11-21T02:21:00Z",
+          "score": [
+            56,
+            64
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-21T02:48:08+00:00",
+          "index": 348,
+          "event_id": "401909310499",
+          "next_period_source_at": "2026-11-21T02:50:51Z",
+          "score": [
+            90,
+            98
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909310",
+      "sha256": "fcaed3ce549eeb9667c1103a250866ecd3e3e4795f06ddd2b491a70baeebf6c3"
+    },
+    {
+      "game_id": "401909311",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-21T03:09:50+00:00",
+          "index": 124,
+          "event_id": "401909311185",
+          "next_period_source_at": "2026-11-21T03:12:51Z",
+          "score": [
+            23,
+            26
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-21T03:39:56+00:00",
+          "index": 255,
+          "event_id": "401909311370",
+          "next_period_source_at": "2026-11-21T03:55:12Z",
+          "score": [
+            49,
+            61
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-21T04:29:46+00:00",
+          "index": 387,
+          "event_id": "401909311558",
+          "next_period_source_at": "2026-11-21T04:32:30Z",
+          "score": [
+            76,
+            89
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909311",
+      "sha256": "6fad604817eb9b40bda4391054ca5c5820328193fd368a422e75154e4f6f3199"
+    },
+    {
+      "game_id": "401909312",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-21T03:37:49+00:00",
+          "index": 99,
+          "event_id": "401909312152",
+          "next_period_source_at": "2026-11-21T03:41:29Z",
+          "score": [
+            31,
+            33
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-21T04:15:44+00:00",
+          "index": 230,
+          "event_id": "401909312348",
+          "next_period_source_at": "2026-11-21T04:32:01Z",
+          "score": [
+            62,
+            60
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-21T04:58:42+00:00",
+          "index": 329,
+          "event_id": "401909312497",
+          "next_period_source_at": "2026-11-21T05:02:22Z",
+          "score": [
+            99,
+            102
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909312",
+      "sha256": "82c088e5e039dee3e6ea7d4de336ee7792363fe41a1eaedb322b8413a7ca5803"
+    },
+    {
+      "game_id": "401909313",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-21T03:39:32+00:00",
+          "index": 124,
+          "event_id": "401909313186",
+          "next_period_source_at": "2026-11-21T03:42:24Z",
+          "score": [
+            28,
+            28
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-21T04:06:48+00:00",
+          "index": 238,
+          "event_id": "401909313357",
+          "next_period_source_at": "2026-11-21T04:22:19Z",
+          "score": [
+            54,
+            62
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-21T04:46:21+00:00",
+          "index": 345,
+          "event_id": "401909313519",
+          "next_period_source_at": "2026-11-21T04:49:17Z",
+          "score": [
+            82,
+            84
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909313",
+      "sha256": "22871e4648d322ceda92249946811cc7bba59bccd77a29fb773620951c68bc25"
+    },
+    {
+      "game_id": "401910023",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-21T18:32:57+00:00",
+          "index": 103,
+          "event_id": "401910023151",
+          "next_period_source_at": "2026-11-21T18:35:47Z",
+          "score": [
+            29,
+            30
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-21T19:03:41+00:00",
+          "index": 234,
+          "event_id": "401910023330",
+          "next_period_source_at": "2026-11-21T19:19:09Z",
+          "score": [
+            60,
+            59
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-21T19:47:27+00:00",
+          "index": 349,
+          "event_id": "401910023497",
+          "next_period_source_at": "2026-11-21T19:51:00Z",
+          "score": [
+            98,
+            92
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910023",
+      "sha256": "adddb89590cec8217256e145804d1fbd002b37e37a44fa0ff8ad8b1fad573e64"
+    },
+    {
+      "game_id": "401910024",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-22T01:04:47+00:00",
+          "index": 96,
+          "event_id": "401910024139",
+          "next_period_source_at": "2026-11-22T01:07:35Z",
+          "score": [
+            40,
+            23
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-22T01:34:46+00:00",
+          "index": 226,
+          "event_id": "401910024327",
+          "next_period_source_at": "2026-11-22T01:51:52Z",
+          "score": [
+            66,
+            43
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-22T02:15:51+00:00",
+          "index": 323,
+          "event_id": "401910024472",
+          "next_period_source_at": "2026-11-22T02:18:44Z",
+          "score": [
+            81,
+            72
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910024",
+      "sha256": "1fadfd898858076568d242b2348117373de711f013bcad97cd6794825f83416c"
+    },
+    {
+      "game_id": "401910025",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-22T01:35:00+00:00",
+          "index": 112,
+          "event_id": "401910025158",
+          "next_period_source_at": "2026-11-22T01:37:42Z",
+          "score": [
+            23,
+            26
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-22T02:07:08+00:00",
+          "index": 250,
+          "event_id": "401910025353",
+          "next_period_source_at": "2026-11-22T02:23:09Z",
+          "score": [
+            52,
+            44
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-22T02:53:20+00:00",
+          "index": 383,
+          "event_id": "401910025550",
+          "next_period_source_at": "2026-11-22T02:56:07Z",
+          "score": [
+            78,
+            74
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910025",
+      "sha256": "f9a98e56ce220d22a84fb68bf92db469ade8567fc7b6a84e7116c52bb0d6419e"
+    },
+    {
+      "game_id": "401910026",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-22T01:33:51+00:00",
+          "index": 97,
+          "event_id": "401910026141",
+          "next_period_source_at": "2026-11-22T01:36:31Z",
+          "score": [
+            28,
+            34
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-22T02:04:05+00:00",
+          "index": 217,
+          "event_id": "401910026308",
+          "next_period_source_at": "2026-11-22T02:19:41Z",
+          "score": [
+            56,
+            46
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-22T02:46:43+00:00",
+          "index": 334,
+          "event_id": "401910026484",
+          "next_period_source_at": "2026-11-22T02:49:33Z",
+          "score": [
+            83,
+            62
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910026",
+      "sha256": "8450f5cf8051be42fe3e53570dc86b928421579f77c82f34fa6b7a9c1f3f596b"
+    },
+    {
+      "game_id": "401910027",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-22T01:36:42+00:00",
+          "index": 109,
+          "event_id": "401910027165",
+          "next_period_source_at": "2026-11-22T01:39:36Z",
+          "score": [
+            32,
+            29
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-22T02:12:13+00:00",
+          "index": 243,
+          "event_id": "401910027354",
+          "next_period_source_at": "2026-11-22T02:27:33Z",
+          "score": [
+            61,
+            45
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-22T02:55:16+00:00",
+          "index": 371,
+          "event_id": "401910027527",
+          "next_period_source_at": "2026-11-22T02:58:01Z",
+          "score": [
+            89,
+            66
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910027",
+      "sha256": "6f9543ec6f0e8290bb53c60cc19674cc2608535c041ddc9c415fd0815d2357c6"
+    },
+    {
+      "game_id": "401910028",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-22T03:36:21+00:00",
+          "index": 129,
+          "event_id": "401910028176",
+          "next_period_source_at": "2026-11-22T03:39:24Z",
+          "score": [
+            25,
+            27
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-22T04:06:08+00:00",
+          "index": 245,
+          "event_id": "401910028353",
+          "next_period_source_at": "2026-11-22T04:23:08Z",
+          "score": [
+            41,
+            54
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-22T04:56:08+00:00",
+          "index": 399,
+          "event_id": "401910028559",
+          "next_period_source_at": "2026-11-22T04:59:04Z",
+          "score": [
+            75,
+            67
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910028",
+      "sha256": "4e9b1da397ccf5f3fb3d53f739bb4dc14dbd6b88eabc533ad925a1cf46ee38c7"
+    },
+    {
+      "game_id": "401910036",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-24T00:33:24+00:00",
+          "index": 110,
+          "event_id": "401910036165",
+          "next_period_source_at": "2026-11-24T00:36:14Z",
+          "score": [
+            32,
+            28
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-24T01:04:48+00:00",
+          "index": 234,
+          "event_id": "401910036348",
+          "next_period_source_at": "2026-11-24T01:20:14Z",
+          "score": [
+            60,
+            62
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-24T01:51:51+00:00",
+          "index": 359,
+          "event_id": "401910036527",
+          "next_period_source_at": "2026-11-24T01:54:38Z",
+          "score": [
+            82,
+            89
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910036",
+      "sha256": "f0802108056b68ee30870450e51959a656c84e805ddfcfab109e276c946b7c38"
+    },
+    {
+      "game_id": "401910037",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-24T00:38:19+00:00",
+          "index": 117,
+          "event_id": "401910037173",
+          "next_period_source_at": "2026-11-24T00:41:10Z",
+          "score": [
+            32,
+            30
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-24T01:10:09+00:00",
+          "index": 235,
+          "event_id": "401910037357",
+          "next_period_source_at": "2026-11-24T01:25:24Z",
+          "score": [
+            69,
+            69
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-24T01:51:44+00:00",
+          "index": 356,
+          "event_id": "401910037527",
+          "next_period_source_at": "2026-11-24T01:54:32Z",
+          "score": [
+            92,
+            101
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910037",
+      "sha256": "f102e6e9895400c2f62cc86d91db6dc0929f4928aa4ec1014d68b1f95751203f"
+    },
+    {
+      "game_id": "401910038",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-24T01:06:26+00:00",
+          "index": 115,
+          "event_id": "401910038165",
+          "next_period_source_at": "2026-11-24T01:09:13Z",
+          "score": [
+            27,
+            27
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-24T01:33:39+00:00",
+          "index": 230,
+          "event_id": "401910038342",
+          "next_period_source_at": "2026-11-24T01:48:52Z",
+          "score": [
+            56,
+            51
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-24T02:17:43+00:00",
+          "index": 368,
+          "event_id": "401910038524",
+          "next_period_source_at": "2026-11-24T02:20:31Z",
+          "score": [
+            96,
+            91
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910038",
+      "sha256": "0fcaa720bf77daa60051418d539efa57f38f734f552d301d5c7e28674aa9addf"
+    },
+    {
+      "game_id": "401910039",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-24T01:06:32+00:00",
+          "index": 116,
+          "event_id": "401910039166",
+          "next_period_source_at": "2026-11-24T01:09:16Z",
+          "score": [
+            28,
+            28
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-24T01:37:40+00:00",
+          "index": 232,
+          "event_id": "401910039338",
+          "next_period_source_at": "2026-11-24T01:53:02Z",
+          "score": [
+            53,
+            49
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-24T02:23:30+00:00",
+          "index": 354,
+          "event_id": "401910039512",
+          "next_period_source_at": "2026-11-24T02:26:12Z",
+          "score": [
+            80,
+            85
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910039",
+      "sha256": "dbe5c79b1138cddac4775ac59705794fef1b1c54f019ad09a7232dd66991bdce"
+    },
+    {
+      "game_id": "401910040",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-24T01:08:49+00:00",
+          "index": 108,
+          "event_id": "401910040170",
+          "next_period_source_at": "2026-11-24T01:12:35Z",
+          "score": [
+            41,
+            28
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-24T01:38:35+00:00",
+          "index": 220,
+          "event_id": "401910040339",
+          "next_period_source_at": "2026-11-24T01:54:28Z",
+          "score": [
+            74,
+            61
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-24T02:26:45+00:00",
+          "index": 342,
+          "event_id": "401910040519",
+          "next_period_source_at": "2026-11-24T02:30:24Z",
+          "score": [
+            115,
+            91
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910040",
+      "sha256": "ae592f5c1df8749c557bb6f9f6849744ab0bc66454741c073f9578eea2661644"
+    },
+    {
+      "game_id": "401910041",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-24T01:37:45+00:00",
+          "index": 114,
+          "event_id": "401910041165",
+          "next_period_source_at": "2026-11-24T01:40:30Z",
+          "score": [
+            27,
+            30
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-24T02:10:46+00:00",
+          "index": 249,
+          "event_id": "401910041360",
+          "next_period_source_at": "2026-11-24T02:26:05Z",
+          "score": [
+            72,
+            50
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-24T02:53:24+00:00",
+          "index": 368,
+          "event_id": "401910041538",
+          "next_period_source_at": "2026-11-24T02:56:11Z",
+          "score": [
+            95,
+            89
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910041",
+      "sha256": "118ba1e0bf549c247bf849b2ef882b52df7ceb08e6c5bcd41d013f0bdfcd86fc"
+    },
+    {
+      "game_id": "401910042",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-24T01:36:06+00:00",
+          "index": 118,
+          "event_id": "401910042180",
+          "next_period_source_at": "2026-11-24T01:38:52Z",
+          "score": [
+            35,
+            31
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-24T02:05:12+00:00",
+          "index": 230,
+          "event_id": "401910042343",
+          "next_period_source_at": "2026-11-24T02:20:39Z",
+          "score": [
+            54,
+            56
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-24T02:54:08+00:00",
+          "index": 365,
+          "event_id": "401910042559",
+          "next_period_source_at": "2026-11-24T02:56:52Z",
+          "score": [
+            83,
+            79
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910042",
+      "sha256": "8e61e0e2892c74852eb5a308b43546c99df61dd774c7f36b3bdcea38d74e609d"
+    },
+    {
+      "game_id": "401910043",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-24T02:03:16+00:00",
+          "index": 109,
+          "event_id": "401910043155",
+          "next_period_source_at": "2026-11-24T02:06:09Z",
+          "score": [
+            25,
+            15
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-24T02:36:03+00:00",
+          "index": 237,
+          "event_id": "401910043339",
+          "next_period_source_at": "2026-11-24T02:51:32Z",
+          "score": [
+            47,
+            43
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-24T03:16:19+00:00",
+          "index": 336,
+          "event_id": "401910043497",
+          "next_period_source_at": "2026-11-24T03:19:14Z",
+          "score": [
+            85,
+            75
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910043",
+      "sha256": "6364ffd002269e681ef25ae3a9766e55028748022d8848404684f39a80a3d4e6"
+    },
+    {
+      "game_id": "401910044",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-24T03:39:43+00:00",
+          "index": 120,
+          "event_id": "401910044175",
+          "next_period_source_at": "2026-11-24T03:43:13Z",
+          "score": [
+            30,
+            20
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-24T04:12:24+00:00",
+          "index": 262,
+          "event_id": "401910044392",
+          "next_period_source_at": "2026-11-24T04:28:07Z",
+          "score": [
+            53,
+            42
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-24T04:57:29+00:00",
+          "index": 378,
+          "event_id": "401910044556",
+          "next_period_source_at": "2026-11-24T05:00:28Z",
+          "score": [
+            78,
+            77
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910044",
+      "sha256": "8a1b36a92b849e4548aff55b101cf03a20d0c3986c80b720253fe6cc99f015e3"
+    },
+    {
+      "game_id": "401910045",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-24T03:36:20+00:00",
+          "index": 116,
+          "event_id": "401910045161",
+          "next_period_source_at": "2026-11-24T03:39:15Z",
+          "score": [
+            28,
+            19
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-24T04:07:20+00:00",
+          "index": 248,
+          "event_id": "401910045359",
+          "next_period_source_at": "2026-11-24T04:22:46Z",
+          "score": [
+            51,
+            60
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-24T04:50:52+00:00",
+          "index": 363,
+          "event_id": "401910045527",
+          "next_period_source_at": "2026-11-24T04:53:39Z",
+          "score": [
+            74,
+            92
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910045",
+      "sha256": "6d387cda7c8b5471bc05b02d68f2907de43a444a7a6185738405c7cb7d047067"
+    },
+    {
+      "game_id": "401909314",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-25T00:35:27+00:00",
+          "index": 107,
+          "event_id": "401909314162",
+          "next_period_source_at": "2026-11-25T00:38:23Z",
+          "score": [
+            22,
+            16
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-25T01:07:27+00:00",
+          "index": 234,
+          "event_id": "401909314358",
+          "next_period_source_at": "2026-11-25T01:22:55Z",
+          "score": [
+            36,
+            48
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-25T01:50:10+00:00",
+          "index": 338,
+          "event_id": "401909314519",
+          "next_period_source_at": "2026-11-25T01:53:08Z",
+          "score": [
+            61,
+            73
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909314",
+      "sha256": "bc7c831c66d025d53e02f7c15b9ecdfe63a349efa988c962cafb3138cc5cf032"
+    },
+    {
+      "game_id": "401909315",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-25T01:39:38+00:00",
+          "index": 118,
+          "event_id": "401909315173",
+          "next_period_source_at": "2026-11-25T01:43:21Z",
+          "score": [
+            28,
+            34
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-25T02:10:52+00:00",
+          "index": 255,
+          "event_id": "401909315369",
+          "next_period_source_at": "2026-11-25T02:27:39Z",
+          "score": [
+            49,
+            80
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-25T02:57:37+00:00",
+          "index": 375,
+          "event_id": "401909315541",
+          "next_period_source_at": "2026-11-25T03:01:17Z",
+          "score": [
+            89,
+            104
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909315",
+      "sha256": "5e6bb9ea1294d0b138db7311002e0376c9fb1904dcbdc3604a6cefda3c5a9d1d"
+    },
+    {
+      "game_id": "401909316",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-25T03:37:45+00:00",
+          "index": 115,
+          "event_id": "401909316166",
+          "next_period_source_at": "2026-11-25T03:41:27Z",
+          "score": [
+            17,
+            24
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-25T04:09:40+00:00",
+          "index": 233,
+          "event_id": "401909316334",
+          "next_period_source_at": "2026-11-25T04:25:42Z",
+          "score": [
+            39,
+            58
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-25T04:53:31+00:00",
+          "index": 339,
+          "event_id": "401909316489",
+          "next_period_source_at": "2026-11-25T04:57:15Z",
+          "score": [
+            77,
+            84
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909316",
+      "sha256": "507a5273a6e726401457366ff49a1955397437a5249ec69ff9f36eb14f7fec40"
+    },
+    {
+      "game_id": "401909326",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-28T00:38:02+00:00",
+          "index": 108,
+          "event_id": "401909326162",
+          "next_period_source_at": "2026-11-28T00:41:40Z",
+          "score": [
+            21,
+            31
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-28T01:10:38+00:00",
+          "index": 235,
+          "event_id": "401909326346",
+          "next_period_source_at": "2026-11-28T01:27:09Z",
+          "score": [
+            44,
+            60
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-28T01:56:44+00:00",
+          "index": 344,
+          "event_id": "401909326506",
+          "next_period_source_at": "2026-11-28T02:00:30Z",
+          "score": [
+            79,
+            86
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909326",
+      "sha256": "ee7066fcf9b44efcdad9abef8630b8ee475cc83ad455fb0821c3e3d959403fc7"
+    },
+    {
+      "game_id": "401909327",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-28T01:08:29+00:00",
+          "index": 112,
+          "event_id": "401909327164",
+          "next_period_source_at": "2026-11-28T01:11:11Z",
+          "score": [
+            24,
+            29
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-28T01:36:30+00:00",
+          "index": 235,
+          "event_id": "401909327339",
+          "next_period_source_at": "2026-11-28T01:51:59Z",
+          "score": [
+            48,
+            50
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-28T02:19:28+00:00",
+          "index": 357,
+          "event_id": "401909327570",
+          "next_period_source_at": "2026-11-28T02:22:35Z",
+          "score": [
+            90,
+            76
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909327",
+      "sha256": "188d397a1c61a717a83f7db2af78f68a74de1f0ba80dcecd91f6c59f7c2699c7"
+    },
+    {
+      "game_id": "401909328",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-28T01:08:24+00:00",
+          "index": 114,
+          "event_id": "401909328170",
+          "next_period_source_at": "2026-11-28T01:11:12Z",
+          "score": [
+            22,
+            30
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-28T01:40:40+00:00",
+          "index": 239,
+          "event_id": "401909328347",
+          "next_period_source_at": "2026-11-28T01:56:55Z",
+          "score": [
+            44,
+            55
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-28T02:28:49+00:00",
+          "index": 375,
+          "event_id": "401909328531",
+          "next_period_source_at": "2026-11-28T02:31:34Z",
+          "score": [
+            58,
+            85
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909328",
+      "sha256": "1fdae92544d35c0b15962af492f94457ac6eb292305edef44ddcb48814786751"
+    },
+    {
+      "game_id": "401909329",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-28T01:09:06+00:00",
+          "index": 98,
+          "event_id": "401909329155",
+          "next_period_source_at": "2026-11-28T01:11:57Z",
+          "score": [
+            31,
+            27
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-28T01:40:41+00:00",
+          "index": 219,
+          "event_id": "401909329330",
+          "next_period_source_at": "2026-11-28T01:56:04Z",
+          "score": [
+            63,
+            55
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-28T02:27:59+00:00",
+          "index": 331,
+          "event_id": "401909329504",
+          "next_period_source_at": "2026-11-28T02:30:40Z",
+          "score": [
+            102,
+            79
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909329",
+      "sha256": "81e6480ef1af19b7b5422df71ae77ec1716fbfbb2cd47c5da6fd1935db60ebc9"
+    },
+    {
+      "game_id": "401909330",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-28T01:35:34+00:00",
+          "index": 116,
+          "event_id": "401909330157",
+          "next_period_source_at": "2026-11-28T01:38:18Z",
+          "score": [
+            29,
+            14
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-28T02:05:33+00:00",
+          "index": 235,
+          "event_id": "401909330333",
+          "next_period_source_at": "2026-11-28T02:20:52Z",
+          "score": [
+            51,
+            39
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-28T02:44:03+00:00",
+          "index": 338,
+          "event_id": "401909330477",
+          "next_period_source_at": "2026-11-28T02:46:45Z",
+          "score": [
+            69,
+            70
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909330",
+      "sha256": "8b0b5c93276fc1f2910867fbcb9fa11371620a6857b142b00278f103722763c5"
+    },
+    {
+      "game_id": "401909331",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-28T02:06:33+00:00",
+          "index": 116,
+          "event_id": "401909331168",
+          "next_period_source_at": "2026-11-28T02:09:18Z",
+          "score": [
+            25,
+            32
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-28T02:33:59+00:00",
+          "index": 229,
+          "event_id": "401909331321",
+          "next_period_source_at": "2026-11-28T02:49:19Z",
+          "score": [
+            50,
+            61
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-28T03:14:44+00:00",
+          "index": 339,
+          "event_id": "401909331486",
+          "next_period_source_at": "2026-11-28T03:17:30Z",
+          "score": [
+            81,
+            82
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909331",
+      "sha256": "4de51999d215b10dbaba6b542f7a7df469d9d11a9eb60c6572d93ec3e24e4ace"
+    },
+    {
+      "game_id": "401909332",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-28T02:37:47+00:00",
+          "index": 116,
+          "event_id": "401909332191",
+          "next_period_source_at": "2026-11-28T02:40:32Z",
+          "score": [
+            29,
+            28
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-28T03:09:18+00:00",
+          "index": 239,
+          "event_id": "401909332376",
+          "next_period_source_at": "2026-11-28T03:25:49Z",
+          "score": [
+            63,
+            53
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-28T03:53:15+00:00",
+          "index": 358,
+          "event_id": "401909332566",
+          "next_period_source_at": "2026-11-28T03:56:00Z",
+          "score": [
+            95,
+            78
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909332",
+      "sha256": "ac9e76c714c6210ed90284cce2c2dda6d0ca8bdaedef7e6d9589d3da3829a298"
+    },
+    {
+      "game_id": "401909333",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-28T03:07:07+00:00",
+          "index": 91,
+          "event_id": "401909333140",
+          "next_period_source_at": "2026-11-28T03:10:54Z",
+          "score": [
+            14,
+            27
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-28T03:40:07+00:00",
+          "index": 219,
+          "event_id": "401909333330",
+          "next_period_source_at": "2026-11-28T03:56:45Z",
+          "score": [
+            38,
+            54
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-28T04:23:19+00:00",
+          "index": 343,
+          "event_id": "401909333496",
+          "next_period_source_at": "2026-11-28T04:27:06Z",
+          "score": [
+            68,
+            68
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909333",
+      "sha256": "c4cccdc9fda3e5bd5ac41a518e9878634c248ac6242f95efa1ede73531eb8b8f"
+    },
+    {
+      "game_id": "401909334",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-28T03:03:51+00:00",
+          "index": 103,
+          "event_id": "401909334150",
+          "next_period_source_at": "2026-11-28T03:06:38Z",
+          "score": [
+            22,
+            27
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-28T03:31:53+00:00",
+          "index": 217,
+          "event_id": "401909334329",
+          "next_period_source_at": "2026-11-28T03:47:14Z",
+          "score": [
+            53,
+            52
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-28T04:15:44+00:00",
+          "index": 342,
+          "event_id": "401909334504",
+          "next_period_source_at": "2026-11-28T04:18:34Z",
+          "score": [
+            85,
+            85
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909334",
+      "sha256": "309d879782a1b7174df94410ac76231f26b5d827c2dcbf742955bdaf3ceba758"
+    },
+    {
+      "game_id": "401909335",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-28T03:06:10+00:00",
+          "index": 110,
+          "event_id": "401909335158",
+          "next_period_source_at": "2026-11-28T03:08:57Z",
+          "score": [
+            28,
+            29
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-28T03:37:00+00:00",
+          "index": 247,
+          "event_id": "401909335356",
+          "next_period_source_at": "2026-11-28T03:52:34Z",
+          "score": [
+            50,
+            54
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-28T04:19:40+00:00",
+          "index": 365,
+          "event_id": "401909335523",
+          "next_period_source_at": "2026-11-28T04:22:20Z",
+          "score": [
+            77,
+            80
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909335",
+      "sha256": "ab7d6e4d959e0f57fa0a81d8302e5a834a04edabed06726ad9f444c57803ddc5"
+    },
+    {
+      "game_id": "401909336",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-28T03:12:36+00:00",
+          "index": 135,
+          "event_id": "401909336195",
+          "next_period_source_at": "2026-11-28T03:15:25Z",
+          "score": [
+            37,
+            11
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-28T03:43:13+00:00",
+          "index": 259,
+          "event_id": "401909336376",
+          "next_period_source_at": "2026-11-28T03:58:52Z",
+          "score": [
+            67,
+            44
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-28T04:26:24+00:00",
+          "index": 384,
+          "event_id": "401909336557",
+          "next_period_source_at": "2026-11-28T04:29:16Z",
+          "score": [
+            91,
+            78
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909336",
+      "sha256": "3eece9a01b534643bb46668f42f515a7318bb99f16c4408ee343170e2acf6776"
+    },
+    {
+      "game_id": "401910046",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-28T22:35:17+00:00",
+          "index": 103,
+          "event_id": "401910046152",
+          "next_period_source_at": "2026-11-28T22:38:06Z",
+          "score": [
+            21,
+            30
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-28T23:03:59+00:00",
+          "index": 212,
+          "event_id": "401910046317",
+          "next_period_source_at": "2026-11-28T23:19:21Z",
+          "score": [
+            38,
+            68
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-28T23:52:26+00:00",
+          "index": 329,
+          "event_id": "401910046496",
+          "next_period_source_at": "2026-11-28T23:55:25Z",
+          "score": [
+            68,
+            95
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910046",
+      "sha256": "dd6fcaee5827742ae1d2154094cdcbecade4e9fe7090bd47c580430e050c6bde"
+    },
+    {
+      "game_id": "401910047",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-28T23:36:08+00:00",
+          "index": 109,
+          "event_id": "401910047162",
+          "next_period_source_at": "2026-11-28T23:38:48Z",
+          "score": [
+            21,
+            38
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-29T00:05:46+00:00",
+          "index": 242,
+          "event_id": "401910047348",
+          "next_period_source_at": "2026-11-29T00:21:05Z",
+          "score": [
+            50,
+            73
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-29T00:51:26+00:00",
+          "index": 345,
+          "event_id": "401910047510",
+          "next_period_source_at": "2026-11-29T00:54:05Z",
+          "score": [
+            88,
+            96
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910047",
+      "sha256": "6d7d4896a15516cd08e31bc330260d48e8089ecfa39da0eb97e4ed2855ea9b23"
+    },
+    {
+      "game_id": "401910048",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-29T01:32:28+00:00",
+          "index": 104,
+          "event_id": "401910048145",
+          "next_period_source_at": "2026-11-29T01:35:08Z",
+          "score": [
+            21,
+            32
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-29T01:59:55+00:00",
+          "index": 214,
+          "event_id": "401910048310",
+          "next_period_source_at": "2026-11-29T02:15:07Z",
+          "score": [
+            50,
+            58
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-29T02:45:27+00:00",
+          "index": 339,
+          "event_id": "401910048502",
+          "next_period_source_at": "2026-11-29T02:48:13Z",
+          "score": [
+            78,
+            84
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910048",
+      "sha256": "ec133beafd8a8fafb3341c0c6c2467435f591d581879227972bbb03b89420ddd"
+    },
+    {
+      "game_id": "401910049",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-29T01:32:06+00:00",
+          "index": 107,
+          "event_id": "401910049150",
+          "next_period_source_at": "2026-11-29T01:35:04Z",
+          "score": [
+            27,
+            26
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-29T02:01:41+00:00",
+          "index": 225,
+          "event_id": "401910049321",
+          "next_period_source_at": "2026-11-29T02:17:04Z",
+          "score": [
+            58,
+            64
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-29T02:41:45+00:00",
+          "index": 352,
+          "event_id": "401910049498",
+          "next_period_source_at": "2026-11-29T02:44:34Z",
+          "score": [
+            92,
+            82
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910049",
+      "sha256": "efe52fe21419d221e54211d85549ae4ee7e5a43a02102a860b35184419dfcd67"
+    },
+    {
+      "game_id": "401910050",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-29T02:06:29+00:00",
+          "index": 90,
+          "event_id": "401910050132",
+          "next_period_source_at": "2026-11-29T02:09:15Z",
+          "score": [
+            36,
+            26
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-29T02:33:25+00:00",
+          "index": 195,
+          "event_id": "401910050294",
+          "next_period_source_at": "2026-11-29T02:48:39Z",
+          "score": [
+            62,
+            50
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-29T03:16:20+00:00",
+          "index": 307,
+          "event_id": "401910050459",
+          "next_period_source_at": "2026-11-29T03:19:04Z",
+          "score": [
+            93,
+            75
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910050",
+      "sha256": "34ea4be8d178fbc211babad558ffdc295c85332afdbcf7c3374c18654c6fc64c"
+    },
+    {
+      "game_id": "401910054",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-29T21:10:20+00:00",
+          "index": 120,
+          "event_id": "401910054178",
+          "next_period_source_at": "2026-11-29T21:13:01Z",
+          "score": [
+            29,
+            36
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-29T21:41:09+00:00",
+          "index": 249,
+          "event_id": "401910054363",
+          "next_period_source_at": "2026-11-29T21:56:24Z",
+          "score": [
+            58,
+            56
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-29T22:23:23+00:00",
+          "index": 366,
+          "event_id": "401910054543",
+          "next_period_source_at": "2026-11-29T22:26:13Z",
+          "score": [
+            78,
+            88
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910054",
+      "sha256": "e2f4ef900e145ce38f6ff146cb525a8828ec89790fc94ca480dc651ab594cd4c"
+    },
+    {
+      "game_id": "401910051",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-29T21:35:20+00:00",
+          "index": 120,
+          "event_id": "401910051175",
+          "next_period_source_at": "2026-11-29T21:38:10Z",
+          "score": [
+            16,
+            33
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-29T22:04:28+00:00",
+          "index": 249,
+          "event_id": "401910051365",
+          "next_period_source_at": "2026-11-29T22:20:45Z",
+          "score": [
+            40,
+            58
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-29T22:52:25+00:00",
+          "index": 392,
+          "event_id": "401910051561",
+          "next_period_source_at": "2026-11-29T22:55:06Z",
+          "score": [
+            64,
+            77
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910051",
+      "sha256": "2d502d9aab7346208637bc3d50c38da4dbcdf4d53f525b35d72f3f7b84356be1"
+    },
+    {
+      "game_id": "401910052",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-29T21:38:20+00:00",
+          "index": 124,
+          "event_id": "401910052179",
+          "next_period_source_at": "2026-11-29T21:41:12Z",
+          "score": [
+            24,
+            28
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-29T22:10:25+00:00",
+          "index": 232,
+          "event_id": "401910052345",
+          "next_period_source_at": "2026-11-29T22:25:58Z",
+          "score": [
+            60,
+            59
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-29T22:56:48+00:00",
+          "index": 349,
+          "event_id": "401910052510",
+          "next_period_source_at": "2026-11-29T22:59:30Z",
+          "score": [
+            94,
+            88
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910052",
+      "sha256": "4204821a305e6188029003e43f12bfc07db8cc78ece3f7becdf7b042640e11f3"
+    },
+    {
+      "game_id": "401910053",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-29T22:37:17+00:00",
+          "index": 111,
+          "event_id": "401910053168",
+          "next_period_source_at": "2026-11-29T22:39:57Z",
+          "score": [
+            29,
+            27
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-29T23:04:48+00:00",
+          "index": 225,
+          "event_id": "401910053336",
+          "next_period_source_at": "2026-11-29T23:20:09Z",
+          "score": [
+            53,
+            52
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-29T23:45:26+00:00",
+          "index": 330,
+          "event_id": "401910053488",
+          "next_period_source_at": "2026-11-29T23:48:04Z",
+          "score": [
+            82,
+            82
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910053",
+      "sha256": "6f1f7764ae765cda4deccdaea28ecfd15ca9c90f766d10b7a4ea1645ae7a5a0c"
+    },
+    {
+      "game_id": "401910055",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-29T23:35:39+00:00",
+          "index": 106,
+          "event_id": "401910055158",
+          "next_period_source_at": "2026-11-29T23:38:42Z",
+          "score": [
+            18,
+            29
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-30T00:06:01+00:00",
+          "index": 229,
+          "event_id": "401910055344",
+          "next_period_source_at": "2026-11-30T00:21:33Z",
+          "score": [
+            52,
+            52
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-30T00:51:27+00:00",
+          "index": 337,
+          "event_id": "401910055514",
+          "next_period_source_at": "2026-11-30T00:54:17Z",
+          "score": [
+            75,
+            81
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910055",
+      "sha256": "4f1dcc8d7b7e0ab30c33bcb54ac29bba90a2dfd87395126a5c56e9499eeb0057"
+    },
+    {
+      "game_id": "401910056",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-29T23:36:13+00:00",
+          "index": 102,
+          "event_id": "401910056150",
+          "next_period_source_at": "2026-11-29T23:39:06Z",
+          "score": [
+            22,
+            37
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-30T00:06:09+00:00",
+          "index": 218,
+          "event_id": "401910056323",
+          "next_period_source_at": "2026-11-30T00:21:37Z",
+          "score": [
+            52,
+            71
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-30T00:51:58+00:00",
+          "index": 347,
+          "event_id": "401910056509",
+          "next_period_source_at": "2026-11-30T00:54:47Z",
+          "score": [
+            75,
+            103
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910056",
+      "sha256": "b6a924f43597c7fa68301ed704fc6ad4dfc6d0491d5ff24e3268f75bf357a860"
+    },
+    {
+      "game_id": "401910057",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-29T23:38:12+00:00",
+          "index": 109,
+          "event_id": "401910057162",
+          "next_period_source_at": "2026-11-29T23:41:01Z",
+          "score": [
+            30,
+            27
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-30T00:07:52+00:00",
+          "index": 234,
+          "event_id": "401910057338",
+          "next_period_source_at": "2026-11-30T00:23:28Z",
+          "score": [
+            52,
+            52
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-30T00:53:53+00:00",
+          "index": 343,
+          "event_id": "401910057499",
+          "next_period_source_at": "2026-11-30T00:56:40Z",
+          "score": [
+            87,
+            87
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910057",
+      "sha256": "b1adb791c59e79e394a61ca6f9accd16dc5bcfb3fa2b145a960ff44a1e9cd7df"
+    },
+    {
+      "game_id": "401910058",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-29T23:40:06+00:00",
+          "index": 127,
+          "event_id": "401910058184",
+          "next_period_source_at": "2026-11-29T23:42:51Z",
+          "score": [
+            25,
+            23
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-30T00:19:38+00:00",
+          "index": 280,
+          "event_id": "401910058408",
+          "next_period_source_at": "2026-11-30T00:35:01Z",
+          "score": [
+            50,
+            54
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-30T01:07:15+00:00",
+          "index": 422,
+          "event_id": "401910058601",
+          "next_period_source_at": "2026-11-30T01:09:53Z",
+          "score": [
+            75,
+            82
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910058",
+      "sha256": "d054942aff43389074456d3003f530119967f0166c114eb7275d85836e6b9eb8"
+    },
+    {
+      "game_id": "401910059",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-30T02:02:05+00:00",
+          "index": 109,
+          "event_id": "401910059156",
+          "next_period_source_at": "2026-11-30T02:04:50Z",
+          "score": [
+            22,
+            31
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-30T02:29:23+00:00",
+          "index": 219,
+          "event_id": "401910059314",
+          "next_period_source_at": "2026-11-30T02:46:46Z",
+          "score": [
+            50,
+            59
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-30T03:09:16+00:00",
+          "index": 307,
+          "event_id": "401910059451",
+          "next_period_source_at": "2026-11-30T03:12:03Z",
+          "score": [
+            80,
+            84
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910059",
+      "sha256": "7c0f85aed68c947a1c5ade1ee042699b012b87f6f7f6e8672cd3a8a67342dcef"
+    },
+    {
+      "game_id": "401910060",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-11-30T02:37:33+00:00",
+          "index": 119,
+          "event_id": "401910060171",
+          "next_period_source_at": "2026-11-30T02:40:19Z",
+          "score": [
+            27,
+            25
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-11-30T03:09:55+00:00",
+          "index": 243,
+          "event_id": "401910060350",
+          "next_period_source_at": "2026-11-30T03:25:16Z",
+          "score": [
+            47,
+            61
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-11-30T03:56:08+00:00",
+          "index": 386,
+          "event_id": "401910060543",
+          "next_period_source_at": "2026-11-30T03:59:14Z",
+          "score": [
+            70,
+            87
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910060",
+      "sha256": "64efe6cf8859692f7d71efab04b1e5a787b22e5731c2c55190ff3e7c32f6cd76"
+    },
+    {
+      "game_id": "401910061",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-01T00:34:56+00:00",
+          "index": 110,
+          "event_id": "401910061164",
+          "next_period_source_at": "2026-12-01T00:37:42Z",
+          "score": [
+            35,
+            26
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-01T01:05:10+00:00",
+          "index": 226,
+          "event_id": "401910061335",
+          "next_period_source_at": "2026-12-01T01:20:31Z",
+          "score": [
+            64,
+            48
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-01T01:47:37+00:00",
+          "index": 342,
+          "event_id": "401910061499",
+          "next_period_source_at": "2026-12-01T01:50:27Z",
+          "score": [
+            91,
+            71
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910061",
+      "sha256": "4e0091154fd079864a10cb35a32c0808a1b98ffa218a44533265a439c5b4f7dc"
+    },
+    {
+      "game_id": "401910062",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-01T00:37:51+00:00",
+          "index": 128,
+          "event_id": "401910062192",
+          "next_period_source_at": "2026-12-01T00:40:50Z",
+          "score": [
+            29,
+            27
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-01T01:11:44+00:00",
+          "index": 250,
+          "event_id": "401910062373",
+          "next_period_source_at": "2026-12-01T01:27:09Z",
+          "score": [
+            57,
+            47
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-01T01:55:30+00:00",
+          "index": 373,
+          "event_id": "401910062555",
+          "next_period_source_at": "2026-12-01T01:58:20Z",
+          "score": [
+            83,
+            73
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910062",
+      "sha256": "e0ca7083e49e023414932c5430deca5d8e13cc5df5136444c1a768be1cd4ac55"
+    },
+    {
+      "game_id": "401910063",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-01T01:05:22+00:00",
+          "index": 99,
+          "event_id": "401910063150",
+          "next_period_source_at": "2026-12-01T01:08:10Z",
+          "score": [
+            38,
+            26
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-01T01:35:16+00:00",
+          "index": 193,
+          "event_id": "401910063298",
+          "next_period_source_at": "2026-12-01T01:50:36Z",
+          "score": [
+            63,
+            49
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-01T02:16:16+00:00",
+          "index": 310,
+          "event_id": "401910063466",
+          "next_period_source_at": "2026-12-01T02:19:01Z",
+          "score": [
+            81,
+            86
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910063",
+      "sha256": "0a14a09520dc28e58798dba7e3418a4889531686cf2ff51f5f5fd6b58811bed3"
+    },
+    {
+      "game_id": "401910064",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-01T01:09:16+00:00",
+          "index": 107,
+          "event_id": "401910064155",
+          "next_period_source_at": "2026-12-01T01:12:57Z",
+          "score": [
+            26,
+            26
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-01T01:39:14+00:00",
+          "index": 220,
+          "event_id": "401910064317",
+          "next_period_source_at": "2026-12-01T01:54:56Z",
+          "score": [
+            51,
+            54
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-01T02:23:44+00:00",
+          "index": 318,
+          "event_id": "401910064465",
+          "next_period_source_at": "2026-12-01T02:27:27Z",
+          "score": [
+            78,
+            77
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910064",
+      "sha256": "30761f305fbd663edf374c8a346caa889e92c23e5fdd9512116003867b55821d"
+    },
+    {
+      "game_id": "401910065",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-01T01:35:42+00:00",
+          "index": 106,
+          "event_id": "401910065153",
+          "next_period_source_at": "2026-12-01T01:38:28Z",
+          "score": [
+            23,
+            26
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-01T02:10:30+00:00",
+          "index": 249,
+          "event_id": "401910065371",
+          "next_period_source_at": "2026-12-01T02:26:23Z",
+          "score": [
+            49,
+            59
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-01T02:58:11+00:00",
+          "index": 380,
+          "event_id": "401910065576",
+          "next_period_source_at": "2026-12-01T03:00:55Z",
+          "score": [
+            71,
+            95
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910065",
+      "sha256": "5b1dae5db8ce517553e5acd38560b198d16ae9d57670c2381f120342d5d25ae8"
+    },
+    {
+      "game_id": "401910066",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-01T01:34:01+00:00",
+          "index": 96,
+          "event_id": "401910066143",
+          "next_period_source_at": "2026-12-01T01:36:48Z",
+          "score": [
+            43,
+            29
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-01T02:02:22+00:00",
+          "index": 215,
+          "event_id": "401910066314",
+          "next_period_source_at": "2026-12-01T02:17:38Z",
+          "score": [
+            72,
+            59
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-01T02:41:46+00:00",
+          "index": 339,
+          "event_id": "401910066492",
+          "next_period_source_at": "2026-12-01T02:44:30Z",
+          "score": [
+            102,
+            82
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910066",
+      "sha256": "4dab2c8d1112ac3670a027041864ea1ec8bd4c0b09b204455db507a6c44a91b9"
+    },
+    {
+      "game_id": "401910067",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-01T03:34:48+00:00",
+          "index": 110,
+          "event_id": "401910067161",
+          "next_period_source_at": "2026-12-01T03:37:31Z",
+          "score": [
+            22,
+            30
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-01T04:08:49+00:00",
+          "index": 248,
+          "event_id": "401910067349",
+          "next_period_source_at": "2026-12-01T04:24:09Z",
+          "score": [
+            43,
+            52
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-01T04:50:24+00:00",
+          "index": 357,
+          "event_id": "401910067512",
+          "next_period_source_at": "2026-12-01T04:53:28Z",
+          "score": [
+            71,
+            79
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910067",
+      "sha256": "84a22894827b3f18c2bd44f52626a2b47e93640df4d3cfae7a1598900ed0c76e"
+    },
+    {
+      "game_id": "401910068",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-02T00:36:40+00:00",
+          "index": 116,
+          "event_id": "401910068172",
+          "next_period_source_at": "2026-12-02T00:39:25Z",
+          "score": [
+            31,
+            20
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-02T01:10:05+00:00",
+          "index": 238,
+          "event_id": "401910068349",
+          "next_period_source_at": "2026-12-02T01:25:34Z",
+          "score": [
+            63,
+            55
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-02T01:51:33+00:00",
+          "index": 356,
+          "event_id": "401910068513",
+          "next_period_source_at": "2026-12-02T01:54:15Z",
+          "score": [
+            91,
+            93
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910068",
+      "sha256": "496065358fa0f1ac112aac8b944061a061779bdfc9424018fe0e25679e4b40dd"
+    },
+    {
+      "game_id": "401910069",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-02T00:36:52+00:00",
+          "index": 117,
+          "event_id": "401910069173",
+          "next_period_source_at": "2026-12-02T00:39:33Z",
+          "score": [
+            30,
+            25
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-02T01:06:48+00:00",
+          "index": 243,
+          "event_id": "401910069363",
+          "next_period_source_at": "2026-12-02T01:22:17Z",
+          "score": [
+            52,
+            58
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-02T01:50:06+00:00",
+          "index": 360,
+          "event_id": "401910069537",
+          "next_period_source_at": "2026-12-02T01:52:59Z",
+          "score": [
+            80,
+            85
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910069",
+      "sha256": "2200c3ffdb19501e5f3a26eef7d01863414398704e74fc5819cd9aea2b84597c"
+    },
+    {
+      "game_id": "401910070",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-02T01:07:16+00:00",
+          "index": 119,
+          "event_id": "401910070165",
+          "next_period_source_at": "2026-12-02T01:10:09Z",
+          "score": [
+            31,
+            21
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-02T01:44:13+00:00",
+          "index": 259,
+          "event_id": "401910070369",
+          "next_period_source_at": "2026-12-02T01:59:50Z",
+          "score": [
+            55,
+            55
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-02T02:27:31+00:00",
+          "index": 374,
+          "event_id": "401910070526",
+          "next_period_source_at": "2026-12-02T02:30:39Z",
+          "score": [
+            80,
+            76
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910070",
+      "sha256": "86d47e80939980ef368cd45e410379c0f9602c958cde1a959fc0ac8e47df3b49"
+    },
+    {
+      "game_id": "401910071",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-02T01:40:31+00:00",
+          "index": 108,
+          "event_id": "401910071169",
+          "next_period_source_at": "2026-12-02T01:44:10Z",
+          "score": [
+            36,
+            31
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-02T02:11:25+00:00",
+          "index": 233,
+          "event_id": "401910071360",
+          "next_period_source_at": "2026-12-02T02:27:17Z",
+          "score": [
+            62,
+            68
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-02T02:55:40+00:00",
+          "index": 345,
+          "event_id": "401910071522",
+          "next_period_source_at": "2026-12-02T02:59:20Z",
+          "score": [
+            86,
+            90
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910071",
+      "sha256": "9d688a7dac571b47d1dfdbf0369dea5ef801f96b5b28cdfc4b2ea705cdbb4f9d"
+    },
+    {
+      "game_id": "401910072",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-02T02:07:09+00:00",
+          "index": 102,
+          "event_id": "401910072158",
+          "next_period_source_at": "2026-12-02T02:09:53Z",
+          "score": [
+            32,
+            33
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-02T02:36:13+00:00",
+          "index": 226,
+          "event_id": "401910072338",
+          "next_period_source_at": "2026-12-02T02:51:50Z",
+          "score": [
+            58,
+            60
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-02T03:19:42+00:00",
+          "index": 344,
+          "event_id": "401910072510",
+          "next_period_source_at": "2026-12-02T03:22:27Z",
+          "score": [
+            90,
+            83
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910072",
+      "sha256": "624e68c7a18778e6271673b44e4e80a3921d9d70cfe28200d6d1b31100edabfd"
+    },
+    {
+      "game_id": "401910073",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-02T02:35:37+00:00",
+          "index": 109,
+          "event_id": "401910073168",
+          "next_period_source_at": "2026-12-02T02:38:17Z",
+          "score": [
+            22,
+            33
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-02T03:07:33+00:00",
+          "index": 236,
+          "event_id": "401910073344",
+          "next_period_source_at": "2026-12-02T03:23:59Z",
+          "score": [
+            44,
+            55
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-02T03:51:15+00:00",
+          "index": 347,
+          "event_id": "401910073508",
+          "next_period_source_at": "2026-12-02T03:54:04Z",
+          "score": [
+            72,
+            83
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910073",
+      "sha256": "e10550770a7ca74b2d2c34c1295f4ddc746c91be05b6043499d9406408c13243"
+    },
+    {
+      "game_id": "401910075",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-02T03:35:53+00:00",
+          "index": 115,
+          "event_id": "401910075181",
+          "next_period_source_at": "2026-12-02T03:38:34Z",
+          "score": [
+            34,
+            18
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-02T04:07:25+00:00",
+          "index": 251,
+          "event_id": "401910075389",
+          "next_period_source_at": "2026-12-02T04:22:53Z",
+          "score": [
+            60,
+            47
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-02T04:49:52+00:00",
+          "index": 380,
+          "event_id": "401910075576",
+          "next_period_source_at": "2026-12-02T04:52:42Z",
+          "score": [
+            74,
+            74
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910075",
+      "sha256": "83a12e168d19b454cca7145d7fd2093e1bdeaba0980877ee82dc0ef90d2ea9ec"
+    },
+    {
+      "game_id": "401910074",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-02T04:36:22+00:00",
+          "index": 105,
+          "event_id": "401910074150",
+          "next_period_source_at": "2026-12-02T04:40:00Z",
+          "score": [
+            29,
+            21
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-02T05:07:45+00:00",
+          "index": 237,
+          "event_id": "401910074334",
+          "next_period_source_at": "2026-12-02T05:23:42Z",
+          "score": [
+            59,
+            59
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-02T05:57:15+00:00",
+          "index": 362,
+          "event_id": "401910074517",
+          "next_period_source_at": "2026-12-02T06:00:55Z",
+          "score": [
+            86,
+            87
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910074",
+      "sha256": "934b2c0cddea59010ab92e966f4c8c0f833c1fded74bf631cb28cd256383c176"
+    },
+    {
+      "game_id": "401910076",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-03T00:38:47+00:00",
+          "index": 105,
+          "event_id": "401910076156",
+          "next_period_source_at": "2026-12-03T00:41:39Z",
+          "score": [
+            23,
+            23
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-03T01:07:31+00:00",
+          "index": 225,
+          "event_id": "401910076329",
+          "next_period_source_at": "2026-12-03T01:23:01Z",
+          "score": [
+            38,
+            44
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-03T01:53:44+00:00",
+          "index": 355,
+          "event_id": "401910076519",
+          "next_period_source_at": "2026-12-03T01:56:29Z",
+          "score": [
+            67,
+            65
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910076",
+      "sha256": "57af13804e169964ce4daa5a68ae338911520fe4881a800e0315b01279eaaa8f"
+    },
+    {
+      "game_id": "401910077",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-03T00:36:42+00:00",
+          "index": 111,
+          "event_id": "401910077168",
+          "next_period_source_at": "2026-12-03T00:39:32Z",
+          "score": [
+            36,
+            27
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-03T01:05:00+00:00",
+          "index": 219,
+          "event_id": "401910077327",
+          "next_period_source_at": "2026-12-03T01:20:39Z",
+          "score": [
+            70,
+            48
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-03T01:49:27+00:00",
+          "index": 339,
+          "event_id": "401910077490",
+          "next_period_source_at": "2026-12-03T01:52:13Z",
+          "score": [
+            101,
+            75
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910077",
+      "sha256": "9facf8a668e9f70ae198cd17a7198bbe88117d19114de67f7512370600868a4a"
+    },
+    {
+      "game_id": "401910078",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-03T01:07:09+00:00",
+          "index": 120,
+          "event_id": "401910078178",
+          "next_period_source_at": "2026-12-03T01:09:49Z",
+          "score": [
+            23,
+            25
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-03T01:38:59+00:00",
+          "index": 251,
+          "event_id": "401910078383",
+          "next_period_source_at": "2026-12-03T01:54:19Z",
+          "score": [
+            51,
+            46
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-03T02:24:11+00:00",
+          "index": 363,
+          "event_id": "401910078547",
+          "next_period_source_at": "2026-12-03T02:26:56Z",
+          "score": [
+            78,
+            72
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910078",
+      "sha256": "bdca1055ffb0e0abb7fe3fb310d970db284720f8403f069da8ab504f6dbe1550"
+    },
+    {
+      "game_id": "401910079",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-03T01:40:32+00:00",
+          "index": 130,
+          "event_id": "401910079194",
+          "next_period_source_at": "2026-12-03T01:43:24Z",
+          "score": [
+            31,
+            23
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-03T02:16:11+00:00",
+          "index": 269,
+          "event_id": "401910079401",
+          "next_period_source_at": "2026-12-03T02:31:49Z",
+          "score": [
+            56,
+            49
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-03T02:59:18+00:00",
+          "index": 381,
+          "event_id": "401910079574",
+          "next_period_source_at": "2026-12-03T03:02:08Z",
+          "score": [
+            76,
+            77
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910079",
+      "sha256": "07948298c72ac1f7265eb6b16e3bac693bdb96e6a4c4412a6b69a3f58eaac9f0"
+    },
+    {
+      "game_id": "401910080",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-03T01:34:27+00:00",
+          "index": 101,
+          "event_id": "401910080157",
+          "next_period_source_at": "2026-12-03T01:37:20Z",
+          "score": [
+            27,
+            36
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-03T02:03:59+00:00",
+          "index": 218,
+          "event_id": "401910080332",
+          "next_period_source_at": "2026-12-03T02:19:19Z",
+          "score": [
+            56,
+            53
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-03T02:47:43+00:00",
+          "index": 321,
+          "event_id": "401910080480",
+          "next_period_source_at": "2026-12-03T02:50:39Z",
+          "score": [
+            88,
+            83
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910080",
+      "sha256": "925b5a7e1798b00ca098f327059ce33666cf5094beb201bb672c50dfb3cb2c37"
+    },
+    {
+      "game_id": "401910081",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-03T01:37:17+00:00",
+          "index": 128,
+          "event_id": "401910081188",
+          "next_period_source_at": "2026-12-03T01:40:04Z",
+          "score": [
+            35,
+            30
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-03T02:08:19+00:00",
+          "index": 259,
+          "event_id": "401910081384",
+          "next_period_source_at": "2026-12-03T02:23:51Z",
+          "score": [
+            69,
+            63
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-03T02:53:02+00:00",
+          "index": 396,
+          "event_id": "401910081576",
+          "next_period_source_at": "2026-12-03T02:55:47Z",
+          "score": [
+            98,
+            92
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910081",
+      "sha256": "f43b7c644d984f53e22a16e7590fbf94dbc2405f27640f1959a2e0b551a62e1c"
+    },
+    {
+      "game_id": "401910082",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-03T01:35:22+00:00",
+          "index": 112,
+          "event_id": "401910082170",
+          "next_period_source_at": "2026-12-03T01:38:04Z",
+          "score": [
+            30,
+            25
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-03T02:07:55+00:00",
+          "index": 251,
+          "event_id": "401910082360",
+          "next_period_source_at": "2026-12-03T02:23:08Z",
+          "score": [
+            55,
+            61
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-03T02:53:25+00:00",
+          "index": 378,
+          "event_id": "401910082544",
+          "next_period_source_at": "2026-12-03T02:56:11Z",
+          "score": [
+            85,
+            84
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910082",
+      "sha256": "565dd970cc58cb47a9846a87cba99d69e20f8d3cc520b8dbf1ab2cc27576bb14"
+    },
+    {
+      "game_id": "401910085",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-03T01:35:48+00:00",
+          "index": 104,
+          "event_id": "401910085155",
+          "next_period_source_at": "2026-12-03T01:38:27Z",
+          "score": [
+            35,
+            36
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-03T02:09:05+00:00",
+          "index": 224,
+          "event_id": "401910085330",
+          "next_period_source_at": "2026-12-03T02:24:33Z",
+          "score": [
+            63,
+            67
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-03T02:54:20+00:00",
+          "index": 342,
+          "event_id": "401910085503",
+          "next_period_source_at": "2026-12-03T02:57:03Z",
+          "score": [
+            92,
+            103
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910085",
+      "sha256": "afaebcf98c4e68bda12842bea1056394f4038963e40a1ac0c6c777d0da2a0007"
+    },
+    {
+      "game_id": "401910088",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-03T01:38:50+00:00",
+          "index": 130,
+          "event_id": "401910088184",
+          "next_period_source_at": "2026-12-03T01:41:41Z",
+          "score": [
+            29,
+            23
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-03T02:08:18+00:00",
+          "index": 249,
+          "event_id": "401910088357",
+          "next_period_source_at": "2026-12-03T02:23:39Z",
+          "score": [
+            53,
+            49
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-03T02:56:06+00:00",
+          "index": 373,
+          "event_id": "401910088542",
+          "next_period_source_at": "2026-12-03T02:58:50Z",
+          "score": [
+            86,
+            82
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910088",
+      "sha256": "faee39dfc5a9d0dea2eb2a103bc9bdc68e310870edf71f398510a59e3f029d6a"
+    },
+    {
+      "game_id": "401910083",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-03T02:34:05+00:00",
+          "index": 110,
+          "event_id": "401910083156",
+          "next_period_source_at": "2026-12-03T02:36:56Z",
+          "score": [
+            25,
+            23
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-03T03:08:30+00:00",
+          "index": 241,
+          "event_id": "401910083350",
+          "next_period_source_at": "2026-12-03T03:24:45Z",
+          "score": [
+            64,
+            47
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-03T03:53:29+00:00",
+          "index": 359,
+          "event_id": "401910083524",
+          "next_period_source_at": "2026-12-03T03:56:11Z",
+          "score": [
+            94,
+            77
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910083",
+      "sha256": "1b02b8a6ba5b3d75e4bd8de325ecbb6f7e80b6954322a1f533638406a1e0d621"
+    },
+    {
+      "game_id": "401910084",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-03T04:03:24+00:00",
+          "index": 106,
+          "event_id": "401910084148",
+          "next_period_source_at": "2026-12-03T04:06:01Z",
+          "score": [
+            36,
+            19
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-03T04:36:03+00:00",
+          "index": 237,
+          "event_id": "401910084342",
+          "next_period_source_at": "2026-12-03T04:51:19Z",
+          "score": [
+            73,
+            50
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-03T05:19:32+00:00",
+          "index": 359,
+          "event_id": "401910084518",
+          "next_period_source_at": "2026-12-03T05:22:21Z",
+          "score": [
+            99,
+            92
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910084",
+      "sha256": "95592267a14a8939d77f4c54ef9fd769bae35579d6abb39df652642c80ffb0e0"
+    },
+    {
+      "game_id": "401910086",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-04T01:05:34+00:00",
+          "index": 119,
+          "event_id": "401910086165",
+          "next_period_source_at": "2026-12-04T01:08:40Z",
+          "score": [
+            28,
+            25
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-04T01:36:51+00:00",
+          "index": 255,
+          "event_id": "401910086358",
+          "next_period_source_at": "2026-12-04T01:52:23Z",
+          "score": [
+            51,
+            62
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-04T02:22:07+00:00",
+          "index": 364,
+          "event_id": "401910086525",
+          "next_period_source_at": "2026-12-04T02:24:58Z",
+          "score": [
+            83,
+            88
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910086",
+      "sha256": "b2785ad31834f1579679f1d44078ba142a459dc4f467736c0989554199c962f5"
+    },
+    {
+      "game_id": "401910087",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-04T01:37:09+00:00",
+          "index": 121,
+          "event_id": "401910087171",
+          "next_period_source_at": "2026-12-04T01:39:55Z",
+          "score": [
+            23,
+            26
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-04T02:06:33+00:00",
+          "index": 252,
+          "event_id": "401910087358",
+          "next_period_source_at": "2026-12-04T02:22:04Z",
+          "score": [
+            54,
+            58
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-04T02:53:42+00:00",
+          "index": 386,
+          "event_id": "401910087557",
+          "next_period_source_at": "2026-12-04T02:56:36Z",
+          "score": [
+            78,
+            85
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910087",
+      "sha256": "0ff3dfee269e62cb2e58d365b1e6399fbebbf74b49644fcd041ba67cb0e4d218"
+    },
+    {
+      "game_id": "401910089",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-04T03:36:46+00:00",
+          "index": 131,
+          "event_id": "401910089184",
+          "next_period_source_at": "2026-12-04T03:39:31Z",
+          "score": [
+            13,
+            23
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-04T04:06:29+00:00",
+          "index": 252,
+          "event_id": "401910089362",
+          "next_period_source_at": "2026-12-04T04:21:45Z",
+          "score": [
+            53,
+            52
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-04T04:49:32+00:00",
+          "index": 375,
+          "event_id": "401910089548",
+          "next_period_source_at": "2026-12-04T04:52:15Z",
+          "score": [
+            86,
+            76
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910089",
+      "sha256": "a7cca98cdf2fd26335a90c30fc56c70253a16ca8fb26e4a74bd282c28b0d192e"
+    },
+    {
+      "game_id": "401909450",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-05T00:42:16+00:00",
+          "index": 120,
+          "event_id": "401909450177",
+          "next_period_source_at": "2026-12-05T00:45:56Z",
+          "score": [
+            28,
+            28
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-05T01:13:35+00:00",
+          "index": 215,
+          "event_id": "401909450324",
+          "next_period_source_at": "2026-12-05T01:29:44Z",
+          "score": [
+            51,
+            59
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-05T02:00:34+00:00",
+          "index": 329,
+          "event_id": "401909450484",
+          "next_period_source_at": "2026-12-05T02:04:14Z",
+          "score": [
+            77,
+            82
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+      "sha256": "3101c8f19e579a785718e32925aa8f14aa01ab4cf37cbc870bc83c563327cb9d"
+    },
+    {
+      "game_id": "401909451",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-05T03:13:35+00:00",
+          "index": 118,
+          "event_id": "401909451170",
+          "next_period_source_at": "2026-12-05T03:17:43Z",
+          "score": [
+            33,
+            34
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-05T03:50:56+00:00",
+          "index": 251,
+          "event_id": "401909451372",
+          "next_period_source_at": "2026-12-05T04:08:12Z",
+          "score": [
+            50,
+            63
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-05T04:43:27+00:00",
+          "index": 373,
+          "event_id": "401909451548",
+          "next_period_source_at": "2026-12-05T04:47:08Z",
+          "score": [
+            88,
+            100
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909451",
+      "sha256": "86df4ef6050f1dc3859d0ca2cea084d2c7a6104ba73e38fc5949ea6d4baf9214"
+    },
+    {
+      "game_id": "401909452",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-06T01:09:38+00:00",
+          "index": 107,
+          "event_id": "401909452160",
+          "next_period_source_at": "2026-12-06T01:13:16Z",
+          "score": [
+            28,
+            25
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-06T01:39:34+00:00",
+          "index": 208,
+          "event_id": "401909452317",
+          "next_period_source_at": "2026-12-06T01:55:58Z",
+          "score": [
+            59,
+            51
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-06T02:24:15+00:00",
+          "index": 320,
+          "event_id": "401909452494",
+          "next_period_source_at": "2026-12-06T02:28:30Z",
+          "score": [
+            82,
+            89
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909452",
+      "sha256": "72a42fe60fc279e901d9edb7bb0c9a4408d2b2e6b35d3bf0dbac1a6a8989a9a9"
+    },
+    {
+      "game_id": "401909453",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-06T03:36:32+00:00",
+          "index": 116,
+          "event_id": "401909453169",
+          "next_period_source_at": "2026-12-06T03:40:17Z",
+          "score": [
+            23,
+            19
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-06T04:08:40+00:00",
+          "index": 255,
+          "event_id": "401909453359",
+          "next_period_source_at": "2026-12-06T04:24:46Z",
+          "score": [
+            42,
+            51
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-06T04:48:49+00:00",
+          "index": 367,
+          "event_id": "401909453521",
+          "next_period_source_at": "2026-12-06T04:52:31Z",
+          "score": [
+            60,
+            74
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909453",
+      "sha256": "5e6ffe4ff4b96f56a45bde3e5d5fec8888f26c1675e79dcca1b1346370d18b48"
+    },
+    {
+      "game_id": "401937096",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-06T21:05:49+00:00",
+          "index": 108,
+          "event_id": "401937096172",
+          "next_period_source_at": "2026-12-06T21:08:44Z",
+          "score": [
+            31,
+            25
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-06T21:42:09+00:00",
+          "index": 244,
+          "event_id": "401937096363",
+          "next_period_source_at": "2026-12-06T21:57:32Z",
+          "score": [
+            72,
+            51
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-06T22:21:40+00:00",
+          "index": 354,
+          "event_id": "401937096520",
+          "next_period_source_at": "2026-12-06T22:24:26Z",
+          "score": [
+            94,
+            77
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937096",
+      "sha256": "165ce897c7027b9bab1f956d255e3fd8c91c353426656404f2fecb5ece0b2783"
+    },
+    {
+      "game_id": "401937097",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-06T22:38:38+00:00",
+          "index": 123,
+          "event_id": "401937097186",
+          "next_period_source_at": "2026-12-06T22:41:15Z",
+          "score": [
+            30,
+            32
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-06T23:07:25+00:00",
+          "index": 254,
+          "event_id": "401937097374",
+          "next_period_source_at": "2026-12-06T23:22:45Z",
+          "score": [
+            62,
+            59
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-06T23:49:09+00:00",
+          "index": 367,
+          "event_id": "401937097548",
+          "next_period_source_at": "2026-12-06T23:51:48Z",
+          "score": [
+            92,
+            83
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937097",
+      "sha256": "ad527220a0f353543e3b021330959901bf96d81a42aa76aea2ec2403670b84e4"
+    },
+    {
+      "game_id": "401937098",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-06T23:34:20+00:00",
+          "index": 113,
+          "event_id": "401937098155",
+          "next_period_source_at": "2026-12-06T23:37:11Z",
+          "score": [
+            21,
+            18
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-07T00:05:45+00:00",
+          "index": 236,
+          "event_id": "401937098339",
+          "next_period_source_at": "2026-12-07T00:21:09Z",
+          "score": [
+            43,
+            47
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-07T00:51:07+00:00",
+          "index": 338,
+          "event_id": "401937098488",
+          "next_period_source_at": "2026-12-07T00:53:56Z",
+          "score": [
+            72,
+            78
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937098",
+      "sha256": "08a7c8671365c4e2b903d89f14ce7f1722b235722a13e02d23833372d5680933"
+    },
+    {
+      "game_id": "401937099",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-06T23:41:14+00:00",
+          "index": 122,
+          "event_id": "401937099173",
+          "next_period_source_at": "2026-12-06T23:44:05Z",
+          "score": [
+            25,
+            29
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-07T00:13:31+00:00",
+          "index": 240,
+          "event_id": "401937099345",
+          "next_period_source_at": "2026-12-07T00:28:55Z",
+          "score": [
+            56,
+            55
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-07T00:55:39+00:00",
+          "index": 337,
+          "event_id": "401937099492",
+          "next_period_source_at": "2026-12-07T00:58:22Z",
+          "score": [
+            83,
+            87
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937099",
+      "sha256": "18981deaba1485cf5e958daba4d4687d6c9e779dab97ea1463c43d55add7e09b"
+    },
+    {
+      "game_id": "401937100",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-07T00:42:12+00:00",
+          "index": 107,
+          "event_id": "401937100157",
+          "next_period_source_at": "2026-12-07T00:44:49Z",
+          "score": [
+            25,
+            21
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-07T01:10:45+00:00",
+          "index": 231,
+          "event_id": "401937100322",
+          "next_period_source_at": "2026-12-07T01:26:03Z",
+          "score": [
+            50,
+            44
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-07T01:52:28+00:00",
+          "index": 349,
+          "event_id": "401937100491",
+          "next_period_source_at": "2026-12-07T01:55:08Z",
+          "score": [
+            80,
+            77
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937100",
+      "sha256": "0bd8d1069e82453048afbbbcf4cec871720102ee3a15977c169343c497d55df1"
+    },
+    {
+      "game_id": "401937101",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-07T00:34:38+00:00",
+          "index": 102,
+          "event_id": "401937101159",
+          "next_period_source_at": "2026-12-07T00:37:21Z",
+          "score": [
+            38,
+            34
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-07T01:00:47+00:00",
+          "index": 225,
+          "event_id": "401937101331",
+          "next_period_source_at": "2026-12-07T01:16:18Z",
+          "score": [
+            58,
+            61
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-07T01:46:30+00:00",
+          "index": 359,
+          "event_id": "401937101522",
+          "next_period_source_at": "2026-12-07T01:49:12Z",
+          "score": [
+            86,
+            84
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937101",
+      "sha256": "5bf1b5459af365f52307fdf4051e4d8b9119dd9fb5b12f0f750a384e12deca51"
+    },
+    {
+      "game_id": "401937102",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-07T02:34:28+00:00",
+          "index": 94,
+          "event_id": "401937102148",
+          "next_period_source_at": "2026-12-07T02:37:38Z",
+          "score": [
+            34,
+            21
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-07T03:01:42+00:00",
+          "index": 214,
+          "event_id": "401937102319",
+          "next_period_source_at": "2026-12-07T03:17:01Z",
+          "score": [
+            58,
+            38
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-07T03:42:30+00:00",
+          "index": 329,
+          "event_id": "401937102493",
+          "next_period_source_at": "2026-12-07T03:45:22Z",
+          "score": [
+            85,
+            73
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937102",
+      "sha256": "1a295685a8c8b7c94e56c869b33568a69a6b8a563f6b0a3a38010d532a357c48"
+    },
+    {
+      "game_id": "401937103",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-08T00:34:56+00:00",
+          "index": 113,
+          "event_id": "401937103181",
+          "next_period_source_at": "2026-12-08T00:38:44Z",
+          "score": [
+            33,
+            34
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-08T01:08:40+00:00",
+          "index": 237,
+          "event_id": "401937103358",
+          "next_period_source_at": "2026-12-08T01:24:04Z",
+          "score": [
+            74,
+            70
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-08T01:55:57+00:00",
+          "index": 355,
+          "event_id": "401937103529",
+          "next_period_source_at": "2026-12-08T01:59:55Z",
+          "score": [
+            113,
+            94
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937103",
+      "sha256": "b423e6674817f412a79a618275c696f59ae9bc78735a372cf3b7aab824dead29"
+    },
+    {
+      "game_id": "401937104",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-08T01:11:18+00:00",
+          "index": 119,
+          "event_id": "401937104175",
+          "next_period_source_at": "2026-12-08T01:14:02Z",
+          "score": [
+            26,
+            23
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-08T01:44:24+00:00",
+          "index": 262,
+          "event_id": "401937104388",
+          "next_period_source_at": "2026-12-08T01:59:50Z",
+          "score": [
+            61,
+            53
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-08T02:29:19+00:00",
+          "index": 389,
+          "event_id": "401937104575",
+          "next_period_source_at": "2026-12-08T02:32:07Z",
+          "score": [
+            83,
+            83
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937104",
+      "sha256": "b1248492eb7f5828c3680c0270e8566580afc2bce0ae6ea9ee7131b23163aa13"
+    },
+    {
+      "game_id": "401937105",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-08T01:37:21+00:00",
+          "index": 111,
+          "event_id": "401937105171",
+          "next_period_source_at": "2026-12-08T01:40:07Z",
+          "score": [
+            27,
+            38
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-08T02:05:56+00:00",
+          "index": 238,
+          "event_id": "401937105356",
+          "next_period_source_at": "2026-12-08T02:21:16Z",
+          "score": [
+            53,
+            63
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-08T02:48:29+00:00",
+          "index": 354,
+          "event_id": "401937105521",
+          "next_period_source_at": "2026-12-08T02:51:11Z",
+          "score": [
+            67,
+            98
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937105",
+      "sha256": "ce136d2e75bc8b007cb1f7a69a278a6db44251ffcfa822bd80a482f0a0289654"
+    },
+    {
+      "game_id": "401937106",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-08T01:37:57+00:00",
+          "index": 129,
+          "event_id": "401937106187",
+          "next_period_source_at": "2026-12-08T01:40:40Z",
+          "score": [
+            20,
+            23
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-08T02:18:40+00:00",
+          "index": 297,
+          "event_id": "401937106445",
+          "next_period_source_at": "2026-12-08T02:34:18Z",
+          "score": [
+            54,
+            56
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-08T03:06:00+00:00",
+          "index": 448,
+          "event_id": "401937106666",
+          "next_period_source_at": "2026-12-08T03:08:45Z",
+          "score": [
+            87,
+            91
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937106",
+      "sha256": "1f2764d0c679734e659e9df6f76c9da1c318accdf2298bd83321321145cc700a"
+    },
+    {
+      "game_id": "401937079",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-09T00:38:38+00:00",
+          "index": 108,
+          "event_id": "401937079155",
+          "next_period_source_at": "2026-12-09T00:42:17Z",
+          "score": [
+            23,
+            32
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-09T01:11:29+00:00",
+          "index": 238,
+          "event_id": "401937079338",
+          "next_period_source_at": "2026-12-09T01:28:01Z",
+          "score": [
+            45,
+            62
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-09T01:58:09+00:00",
+          "index": 353,
+          "event_id": "401937079518",
+          "next_period_source_at": "2026-12-09T02:01:52Z",
+          "score": [
+            83,
+            89
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937079",
+      "sha256": "8f9c1939dcf3202e2f694f71425d7ced02a54309371c8104250ca3d880c4d9c1"
+    },
+    {
+      "game_id": "401937080",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-09T03:18:27+00:00",
+          "index": 132,
+          "event_id": "401937080189",
+          "next_period_source_at": "2026-12-09T03:32:13Z",
+          "score": [
+            19,
+            28
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-09T03:59:59+00:00",
+          "index": 247,
+          "event_id": "401937080359",
+          "next_period_source_at": "2026-12-09T04:16:32Z",
+          "score": [
+            49,
+            62
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-09T04:46:55+00:00",
+          "index": 385,
+          "event_id": "401937080557",
+          "next_period_source_at": "2026-12-09T04:50:35Z",
+          "score": [
+            70,
+            88
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937080",
+      "sha256": "4425473c625a786909d07d2268c8794aeb9e679f03595830692fc9159635e4a9"
+    },
+    {
+      "game_id": "401937107",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-11T00:41:33+00:00",
+          "index": 120,
+          "event_id": "401937107184",
+          "next_period_source_at": "2026-12-11T00:44:29Z",
+          "score": [
+            34,
+            29
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-11T01:17:32+00:00",
+          "index": 262,
+          "event_id": "401937107382",
+          "next_period_source_at": "2026-12-11T01:32:55Z",
+          "score": [
+            62,
+            51
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-11T02:00:54+00:00",
+          "index": 361,
+          "event_id": "401937107517",
+          "next_period_source_at": "2026-12-11T02:03:37Z",
+          "score": [
+            86,
+            78
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937107",
+      "sha256": "57a851913c3588ee3f92aecc724e2309e40c39d52de976371d8c48c9c76d8922"
+    },
+    {
+      "game_id": "401937108",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-11T00:35:52+00:00",
+          "index": 105,
+          "event_id": "401937108145",
+          "next_period_source_at": "2026-12-11T00:38:37Z",
+          "score": [
+            24,
+            27
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-11T01:05:59+00:00",
+          "index": 230,
+          "event_id": "401937108324",
+          "next_period_source_at": "2026-12-11T01:21:13Z",
+          "score": [
+            53,
+            54
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-11T01:52:33+00:00",
+          "index": 340,
+          "event_id": "401937108497",
+          "next_period_source_at": "2026-12-11T01:55:33Z",
+          "score": [
+            75,
+            82
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937108",
+      "sha256": "bbcb95be7d82755720a17695b32dd50c08a0cc391ca39d248489235c6b99c40d"
+    },
+    {
+      "game_id": "401937109",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-11T00:36:32+00:00",
+          "index": 133,
+          "event_id": "401937109196",
+          "next_period_source_at": "2026-12-11T00:39:15Z",
+          "score": [
+            22,
+            28
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-11T01:11:41+00:00",
+          "index": 252,
+          "event_id": "401937109382",
+          "next_period_source_at": "2026-12-11T01:27:01Z",
+          "score": [
+            54,
+            54
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-11T01:52:37+00:00",
+          "index": 372,
+          "event_id": "401937109563",
+          "next_period_source_at": "2026-12-11T01:55:20Z",
+          "score": [
+            78,
+            80
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937109",
+      "sha256": "a12c5684e9bd011c3186e4d5caa4d0f557ff6501c7d524dd6dec76259c9a52d8"
+    },
+    {
+      "game_id": "401938680",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-11T00:38:56+00:00",
+          "index": 117,
+          "event_id": "401938680176",
+          "next_period_source_at": "2026-12-11T00:41:51Z",
+          "score": [
+            24,
+            31
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-11T01:06:38+00:00",
+          "index": 226,
+          "event_id": "401938680328",
+          "next_period_source_at": "2026-12-11T01:22:11Z",
+          "score": [
+            43,
+            65
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-11T01:49:17+00:00",
+          "index": 339,
+          "event_id": "401938680493",
+          "next_period_source_at": "2026-12-11T01:52:03Z",
+          "score": [
+            71,
+            92
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401938680",
+      "sha256": "7a127df6ce20be4d2ff70e0bdb7624f9b4aaced7b44bc132d58d21653f5dddd3"
+    },
+    {
+      "game_id": "401937110",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-11T01:08:52+00:00",
+          "index": 101,
+          "event_id": "401937110151",
+          "next_period_source_at": "2026-12-11T01:11:44Z",
+          "score": [
+            25,
+            29
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-11T01:42:54+00:00",
+          "index": 238,
+          "event_id": "401937110344",
+          "next_period_source_at": "2026-12-11T01:58:11Z",
+          "score": [
+            53,
+            53
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-11T02:22:58+00:00",
+          "index": 342,
+          "event_id": "401937110495",
+          "next_period_source_at": "2026-12-11T02:25:49Z",
+          "score": [
+            78,
+            79
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937110",
+      "sha256": "0adf006f5ba7464dfd0f14f0822bcf57fa9f07628302f2a0b37d6896958f7289"
+    },
+    {
+      "game_id": "401937111",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-11T01:05:24+00:00",
+          "index": 97,
+          "event_id": "401937111152",
+          "next_period_source_at": "2026-12-11T01:08:16Z",
+          "score": [
+            39,
+            15
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-11T01:39:41+00:00",
+          "index": 223,
+          "event_id": "401937111339",
+          "next_period_source_at": "2026-12-11T01:55:00Z",
+          "score": [
+            69,
+            42
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-11T02:22:26+00:00",
+          "index": 346,
+          "event_id": "401937111520",
+          "next_period_source_at": "2026-12-11T02:25:44Z",
+          "score": [
+            105,
+            68
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937111",
+      "sha256": "722a1e186c04cd531117c8f1719597a7109057faf073debda365607f874f19c0"
+    },
+    {
+      "game_id": "401937112",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-11T01:36:57+00:00",
+          "index": 120,
+          "event_id": "401937112168",
+          "next_period_source_at": "2026-12-11T01:39:37Z",
+          "score": [
+            24,
+            31
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-11T02:07:32+00:00",
+          "index": 240,
+          "event_id": "401937112341",
+          "next_period_source_at": "2026-12-11T02:22:49Z",
+          "score": [
+            53,
+            59
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-11T02:53:20+00:00",
+          "index": 361,
+          "event_id": "401937112521",
+          "next_period_source_at": "2026-12-11T02:56:01Z",
+          "score": [
+            90,
+            99
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937112",
+      "sha256": "4208b372cabdbe76ea69b2f429764f52b4458847e8cc36f0a54977da9bbe5ddf"
+    },
+    {
+      "game_id": "401938765",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-11T01:41:47+00:00",
+          "index": 127,
+          "event_id": "401938765193",
+          "next_period_source_at": "2026-12-11T01:44:30Z",
+          "score": [
+            41,
+            39
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-11T02:16:50+00:00",
+          "index": 265,
+          "event_id": "401938765392",
+          "next_period_source_at": "2026-12-11T02:32:48Z",
+          "score": [
+            69,
+            55
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-11T03:06:40+00:00",
+          "index": 399,
+          "event_id": "401938765578",
+          "next_period_source_at": "2026-12-11T03:09:26Z",
+          "score": [
+            101,
+            77
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401938765",
+      "sha256": "649e646a34d721881950114e563c8b2b8e0b38031fda85db8d8f0a1d3c198046"
+    },
+    {
+      "game_id": "401937113",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-11T02:35:51+00:00",
+          "index": 115,
+          "event_id": "401937113160",
+          "next_period_source_at": "2026-12-11T02:38:34Z",
+          "score": [
+            29,
+            33
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-11T03:12:53+00:00",
+          "index": 251,
+          "event_id": "401937113356",
+          "next_period_source_at": "2026-12-11T03:29:17Z",
+          "score": [
+            57,
+            59
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-11T03:55:42+00:00",
+          "index": 364,
+          "event_id": "401937113520",
+          "next_period_source_at": "2026-12-11T03:58:24Z",
+          "score": [
+            78,
+            90
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937113",
+      "sha256": "e4db4a64ce9daa76ccfdeaa16143004ede259095d812a5669d9c3c17e512431e"
+    },
+    {
+      "game_id": "401937114",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-11T03:38:21+00:00",
+          "index": 111,
+          "event_id": "401937114181",
+          "next_period_source_at": "2026-12-11T03:41:22Z",
+          "score": [
+            35,
+            26
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-11T04:10:05+00:00",
+          "index": 238,
+          "event_id": "401937114372",
+          "next_period_source_at": "2026-12-11T04:26:00Z",
+          "score": [
+            61,
+            55
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-11T04:52:49+00:00",
+          "index": 345,
+          "event_id": "401937114526",
+          "next_period_source_at": "2026-12-11T04:55:28Z",
+          "score": [
+            99,
+            86
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937114",
+      "sha256": "77eeab44552078c1f29a72618223332378233acb45799f99efe0d56aea6c4bce"
+    },
+    {
+      "game_id": "401937115",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-11T03:42:29+00:00",
+          "index": 125,
+          "event_id": "401937115204",
+          "next_period_source_at": "2026-12-11T03:45:13Z",
+          "score": [
+            39,
+            35
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-11T04:19:12+00:00",
+          "index": 258,
+          "event_id": "401937115401",
+          "next_period_source_at": "2026-12-11T04:34:39Z",
+          "score": [
+            62,
+            64
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-11T05:02:51+00:00",
+          "index": 383,
+          "event_id": "401937115589",
+          "next_period_source_at": "2026-12-11T05:05:37Z",
+          "score": [
+            101,
+            87
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937115",
+      "sha256": "503a1fc05ee42c7145e34904c6b72cf9f8a7410add6495b0fcf572b657b5ad4d"
+    },
+    {
+      "game_id": "401937116",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-11T03:34:05+00:00",
+          "index": 113,
+          "event_id": "401937116167",
+          "next_period_source_at": "2026-12-11T03:36:56Z",
+          "score": [
+            24,
+            22
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-11T04:07:31+00:00",
+          "index": 238,
+          "event_id": "401937116347",
+          "next_period_source_at": "2026-12-11T04:22:50Z",
+          "score": [
+            50,
+            52
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-11T04:57:25+00:00",
+          "index": 385,
+          "event_id": "401937116546",
+          "next_period_source_at": "2026-12-11T05:00:27Z",
+          "score": [
+            73,
+            81
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937116",
+      "sha256": "7f0befcd645cf3cec073c8c98f54f813b6c816fae5b085f5d8c184774336a43b"
+    },
+    {
+      "game_id": "401937117",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-11T04:06:44+00:00",
+          "index": 121,
+          "event_id": "401937117176",
+          "next_period_source_at": "2026-12-11T04:09:22Z",
+          "score": [
+            28,
+            40
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-11T04:41:57+00:00",
+          "index": 259,
+          "event_id": "401937117373",
+          "next_period_source_at": "2026-12-11T04:57:27Z",
+          "score": [
+            55,
+            70
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-11T05:25:38+00:00",
+          "index": 384,
+          "event_id": "401937117559",
+          "next_period_source_at": "2026-12-11T05:28:21Z",
+          "score": [
+            82,
+            93
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937117",
+      "sha256": "99c82d62e2a1212e2c3488f0d13be3b44b342fd888da8b1be5d4532cf9c473dc"
+    },
+    {
+      "game_id": "401909456",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-12T01:37:54+00:00",
+          "index": 101,
+          "event_id": "401909456146",
+          "next_period_source_at": "2026-12-12T01:41:43Z",
+          "score": [
+            28,
+            21
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-12T02:13:52+00:00",
+          "index": 229,
+          "event_id": "401909456327",
+          "next_period_source_at": "2026-12-12T02:31:04Z",
+          "score": [
+            53,
+            40
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-12T02:58:55+00:00",
+          "index": 358,
+          "event_id": "401909456503",
+          "next_period_source_at": "2026-12-12T03:02:44Z",
+          "score": [
+            71,
+            59
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909456",
+      "sha256": "e4458bc78277b93d0581c3c81507f8ce1bc14d0039501c8f6916eea264e820df"
+    },
+    {
+      "game_id": "401910090",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-12T22:36:58+00:00",
+          "index": 110,
+          "event_id": "401910090164",
+          "next_period_source_at": "2026-12-12T22:40:05Z",
+          "score": [
+            28,
+            21
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-12T23:03:53+00:00",
+          "index": 225,
+          "event_id": "401910090339",
+          "next_period_source_at": "2026-12-12T23:19:48Z",
+          "score": [
+            67,
+            43
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-12T23:44:26+00:00",
+          "index": 338,
+          "event_id": "401910090506",
+          "next_period_source_at": "2026-12-12T23:47:09Z",
+          "score": [
+            98,
+            80
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910090",
+      "sha256": "ea124461cad5e181596e4578023c0eda20b861fead81f34c08cd7215b2f412d5"
+    },
+    {
+      "game_id": "401910091",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-13T00:39:56+00:00",
+          "index": 123,
+          "event_id": "401910091175",
+          "next_period_source_at": "2026-12-13T00:42:45Z",
+          "score": [
+            33,
+            19
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-13T01:09:39+00:00",
+          "index": 228,
+          "event_id": "401910091327",
+          "next_period_source_at": "2026-12-13T01:24:58Z",
+          "score": [
+            58,
+            43
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-13T01:49:16+00:00",
+          "index": 348,
+          "event_id": "401910091502",
+          "next_period_source_at": "2026-12-13T01:52:01Z",
+          "score": [
+            75,
+            72
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910091",
+      "sha256": "4274a3c9df4b3ee844b09efb3a6bdd4e4f40a70fc6bb5d07808e4b6d372a74eb"
+    },
+    {
+      "game_id": "401910092",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-13T01:06:09+00:00",
+          "index": 123,
+          "event_id": "401910092176",
+          "next_period_source_at": "2026-12-13T01:09:08Z",
+          "score": [
+            25,
+            37
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-13T01:43:10+00:00",
+          "index": 259,
+          "event_id": "401910092372",
+          "next_period_source_at": "2026-12-13T01:58:42Z",
+          "score": [
+            52,
+            68
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-13T02:38:56+00:00",
+          "index": 387,
+          "event_id": "401910092562",
+          "next_period_source_at": "2026-12-13T02:41:51Z",
+          "score": [
+            82,
+            98
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910092",
+      "sha256": "4bc8b08404101adc324b991be0e8df5a9e847ec06dbe37bfb0be6a282a17dfba"
+    },
+    {
+      "game_id": "401910093",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-13T01:43:35+00:00",
+          "index": 111,
+          "event_id": "401910093189",
+          "next_period_source_at": "2026-12-13T01:46:19Z",
+          "score": [
+            31,
+            23
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-13T02:14:13+00:00",
+          "index": 248,
+          "event_id": "401910093386",
+          "next_period_source_at": "2026-12-13T02:29:44Z",
+          "score": [
+            57,
+            48
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-13T02:56:28+00:00",
+          "index": 363,
+          "event_id": "401910093551",
+          "next_period_source_at": "2026-12-13T02:59:21Z",
+          "score": [
+            81,
+            83
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910093",
+      "sha256": "bc4f667eb0c189f27cdb13e2d283adb018856dc5239b5fe416060f8104beac57"
+    },
+    {
+      "game_id": "401910094",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-13T02:11:01+00:00",
+          "index": 133,
+          "event_id": "401910094179",
+          "next_period_source_at": "2026-12-13T02:14:50Z",
+          "score": [
+            27,
+            17
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-13T02:41:30+00:00",
+          "index": 249,
+          "event_id": "401910094347",
+          "next_period_source_at": "2026-12-13T02:58:50Z",
+          "score": [
+            54,
+            44
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-13T03:28:18+00:00",
+          "index": 365,
+          "event_id": "401910094510",
+          "next_period_source_at": "2026-12-13T03:32:05Z",
+          "score": [
+            83,
+            68
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910094",
+      "sha256": "157e9d7769d2784ec975c9d9a406909e13e6c5ccf4084de7a934a983b8ccc1dd"
+    },
+    {
+      "game_id": "401910095",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-13T02:35:45+00:00",
+          "index": 106,
+          "event_id": "401910095162",
+          "next_period_source_at": "2026-12-13T02:38:24Z",
+          "score": [
+            20,
+            43
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-13T03:05:29+00:00",
+          "index": 218,
+          "event_id": "401910095334",
+          "next_period_source_at": "2026-12-13T03:22:49Z",
+          "score": [
+            48,
+            71
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-13T03:51:59+00:00",
+          "index": 339,
+          "event_id": "401910095511",
+          "next_period_source_at": "2026-12-13T03:54:48Z",
+          "score": [
+            85,
+            103
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910095",
+      "sha256": "e8ea3805a0c1eb861004f5744ef8fca90ad09da82bd6757e2c71a6c48fec65f2"
+    },
+    {
+      "game_id": "401910096",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-13T03:09:56+00:00",
+          "index": 110,
+          "event_id": "401910096170",
+          "next_period_source_at": "2026-12-13T03:12:35Z",
+          "score": [
+            33,
+            38
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-13T03:43:37+00:00",
+          "index": 250,
+          "event_id": "401910096366",
+          "next_period_source_at": "2026-12-13T03:58:56Z",
+          "score": [
+            65,
+            70
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-13T04:28:01+00:00",
+          "index": 384,
+          "event_id": "401910096569",
+          "next_period_source_at": "2026-12-13T04:30:42Z",
+          "score": [
+            91,
+            106
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910096",
+      "sha256": "ce5827d92059e92bdfb4d0ce70ee921091114826cb5306c208f892ea2709d0b6"
+    },
+    {
+      "game_id": "401910097",
+      "checkpoints": [
+        {
+          "period": 1,
+          "source_at": "2026-12-13T03:43:23+00:00",
+          "index": 123,
+          "event_id": "401910097182",
+          "next_period_source_at": "2026-12-13T03:46:11Z",
+          "score": [
+            39,
+            24
+          ]
+        },
+        {
+          "period": 2,
+          "source_at": "2026-12-13T04:13:08+00:00",
+          "index": 241,
+          "event_id": "401910097354",
+          "next_period_source_at": "2026-12-13T04:28:25Z",
+          "score": [
+            61,
+            62
+          ]
+        },
+        {
+          "period": 3,
+          "source_at": "2026-12-13T04:54:19+00:00",
+          "index": 361,
+          "event_id": "401910097528",
+          "next_period_source_at": "2026-12-13T04:56:59Z",
+          "score": [
+            84,
+            100
+          ]
+        }
+      ],
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910097",
+      "sha256": "3ddf22efae6e26b6b411e11c3ed6f2a19258483fe4a8bc017f8d78e1f4f9026e"
+    }
+  ]
+}

@@ -78,7 +78,7 @@ def run(doc,spec):
     delay=timedelta(seconds=spec['execution_delay_seconds'])
     wait=timedelta(seconds=spec['execution_max_wait_seconds'])
     depth=D(spec['max_snapshot_depth_fraction'])
-    priority={'book':0,'checkpoint':1,'settlement':2}
+    priority={'book':0,'opening_fill':1,'checkpoint':2,'settlement':3}
     ordered=sorted(doc['events'],key=lambda e:(parse_time(e['at']),priority[e['kind']],e['id']))
     if len({e['id'] for e in ordered})!=len(ordered):
         raise ValueError('Duplicate input event identity')
@@ -118,7 +118,18 @@ def run(doc,spec):
         rate=D(contract['fee_rate'])
         if not rate.is_finite() or not 0<=rate<=1:
             raise ValueError('Invalid contract fee')
-        if e['kind']=='book':
+        if e['kind']=='opening_fill':
+            if doc['mode']!='historical_period_replay' or game in entered or game in settled:
+                raise ValueError('Invalid historical opening fill')
+            token,qty,cost,fee=e['token'],D(e['shares']),D(e['cost']),D(e['fees'])
+            if token not in contract['tokens'].values() or not 0<=fee<cost<=cash or qty<=0:
+                raise ValueError('Invalid historical opening fill balances')
+            cash-=cost
+            fees+=fee
+            positions[game]=dict(token=token,qty=qty,cost=cost,rate=rate)
+            entered.add(game)
+            push('opening_fill',now,game,token=token,shares=str(qty),cost=str(cost),fees=str(fee),cash=str(cash))
+        elif e['kind']=='book':
             token=e['token']
             source_at=parse_time(e['source_at'])
             if token not in contract['tokens'].values() or source_at>now:
@@ -249,7 +260,9 @@ def run(doc,spec):
     opportunities=len(planned)*len(spec['eligible_periods'])
     published=doc['mode']=='prospective_public_dry_run'
     observed=counts['observed_checkpoints']
-    profit=cash-opening if published and observed and not positions and not pending and counts['orders'] else None
+    complete=not positions and not pending
+    profit=cash-opening if complete and ((published and observed and counts['orders'])
+                                       or doc['mode']=='historical_period_replay') else None
     return dict(mode=doc['mode'],planned_games=planned,coverage=dict(expected_checkpoints=opportunities,
                 observed_checkpoints=observed,missing_checkpoints=max(0,opportunities-observed)),
                 counts=counts,net_profit=str(profit) if profit is not None else None,

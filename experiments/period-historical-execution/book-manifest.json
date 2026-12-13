@@ -1,0 +1,2004 @@
+{
+  "candidate_games": 148,
+  "resolved_games": 143,
+  "contract_gaps": [],
+  "hours": [
+    {
+      "hour": "2026-11-15T18",
+      "games": [
+        "401909985"
+      ],
+      "snapshots": 6,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-15T18.sports.p1.parquet",
+          "sha256": "79c380c8ae8258e575f6e652ead9d3ba4cfcd074ccc6d4c9b4a3d6910292905a",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-15/18/2026-11-15T18.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-15T18.sports.p2.parquet",
+          "sha256": "4c87f2594f9186b7c5b6c18cc0159d52996ff5e185127e7e77df9940d1db08c2",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-15/18/2026-11-15T18.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-15T19",
+      "games": [
+        "401909985"
+      ],
+      "snapshots": 14,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-15T19.sports.p1.parquet",
+          "sha256": "f9cbdcb8f2485aff5403fecab86e1912f9ee5c8a417bb0f50e1776d4a8c0893d",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-15/19/2026-11-15T19.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-15T19.sports.p2.parquet",
+          "sha256": "d839423335e424abbe56cbc06a7312fc11dfd6bf6030446fa1eeb28c209aa334",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-15/19/2026-11-15T19.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-15T21",
+      "games": [
+        "401909986"
+      ],
+      "snapshots": 4,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-15T21.sports.p1.parquet",
+          "sha256": "e9fb758a3a95f128d012611cd56822b368f401f11d7689c4135f216e15c72be7",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-15/21/2026-11-15T21.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-15T21.sports.p2.parquet",
+          "sha256": "1fd9972e3b067e9b09bcad42a5e6fe4a14bf5fc4ecd7a3a429664d17ec72e29b",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-15/21/2026-11-15T21.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-15T22",
+      "games": [
+        "401909986",
+        "401909987",
+        "401909988"
+      ],
+      "snapshots": 22,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-15T22.sports.p1.parquet",
+          "sha256": "6cab12250e01dedf522b6206dd0d90d773ea682737c3fa37c70acf17a081282b",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-15/22/2026-11-15T22.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-15T22.sports.p2.parquet",
+          "sha256": "27f37bee5d4f3065c04e5834fad742574e7b4b5b7ebb836134aa201b868cf428",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-15/22/2026-11-15T22.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-15T23",
+      "games": [
+        "401909986",
+        "401909987",
+        "401909988",
+        "401909989",
+        "401909990"
+      ],
+      "snapshots": 70,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-15T23.sports.p1.parquet",
+          "sha256": "c28fde9319ff8ec3878b7fcf2ddd61e13f12fd121881a7d61ea2112f2cade94f",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-15/23/2026-11-15T23.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-15T23.sports.p2.parquet",
+          "sha256": "e57d680ce18396228575c24c7fedeea41285333bddcf509d0ea661345ea43860",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-15/23/2026-11-15T23.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-16T00",
+      "games": [
+        "401909989",
+        "401909990",
+        "401909991"
+      ],
+      "snapshots": 41,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-16T00.sports.p1.parquet",
+          "sha256": "5854edc8902251795d79dd822f734131dc90bf0cf3c275ea45f5501af2349250",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-16/00/2026-11-16T00.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-16T00.sports.p2.parquet",
+          "sha256": "c929811ec32ca0d38093512f56c0f4d33f914d1724d22bb6c0028b3101767e19",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-16/00/2026-11-16T00.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-16T01",
+      "games": [
+        "401909990",
+        "401909991",
+        "401909992"
+      ],
+      "snapshots": 93,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-16T01.sports.parquet",
+          "sha256": "c3b1dad8dffbbb68c55cef6e20b61bb4cb01569fe7e2bb695adef01955e4c895",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-16/01/2026-11-16T01.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-16T02",
+      "games": [
+        "401909991",
+        "401909992",
+        "401909993"
+      ],
+      "snapshots": 65,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-16T02.sports.parquet",
+          "sha256": "a90c62e50a6fc28aec6d66b575a4e9348868b9302d38aa6d9ef47ee919869126",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-16/02/2026-11-16T02.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-16T03",
+      "games": [
+        "401909993"
+      ],
+      "snapshots": 23,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-16T03.sports.parquet",
+          "sha256": "f0823af77a7ae71ac7a600a83d350517a8ba3f6882916dee6788472cc7d50892",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-16/03/2026-11-16T03.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-17T00",
+      "games": [
+        "401909994",
+        "401909995",
+        "401909996"
+      ],
+      "snapshots": 54,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-17T00.sports.p1.parquet",
+          "sha256": "51e3510ee6779b321f8346788cb36660ed2946fb93328fb02dc9d475618c4c75",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-17/00/2026-11-17T00.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-17T00.sports.p2.parquet",
+          "sha256": "7d05d6ef8f1c030944ac8c2b90a5fd6671e485702b68be309a771e2a4fc1942d",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-17/00/2026-11-17T00.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-17T01",
+      "games": [
+        "401909994",
+        "401909995",
+        "401909996",
+        "401909997",
+        "401909998",
+        "401909999",
+        "401910000"
+      ],
+      "snapshots": 155,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-17T01.sports.p1.parquet",
+          "sha256": "5e79babc45410da8f5f05f6030c1df8050228636570f85ca67294fbc0474e7b8",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-17/01/2026-11-17T01.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-17T01.sports.p2.parquet",
+          "sha256": "571ef131bc916b9338fc42671da634273f43a20f87bab2eef9da92f5bff67f7c",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-17/01/2026-11-17T01.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-17T02",
+      "games": [
+        "401909997",
+        "401909998",
+        "401909999",
+        "401910000",
+        "401910001"
+      ],
+      "snapshots": 82,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-17T02.sports.p1.parquet",
+          "sha256": "64b7fecc21332bad163531b8ad65cb9c6facc436153d4a6dfe01e4781bf237a0",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-17/02/2026-11-17T02.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-17T02.sports.p2.parquet",
+          "sha256": "ade25cc9fcd89d9819fd2924caa2871df0b7c15fb29a0204db2d9ccda2f908ee",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-17/02/2026-11-17T02.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-17T03",
+      "games": [
+        "401910001"
+      ],
+      "snapshots": 71,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-17T03.sports.parquet",
+          "sha256": "b43ef6aba2b90b850f7fa79dd53be93f51e3098eb218d7120325829fe589670d",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-17/03/2026-11-17T03.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-18T01",
+      "games": [
+        "401910002",
+        "401910003",
+        "401910004"
+      ],
+      "snapshots": 59,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-18T01.sports.p1.parquet",
+          "sha256": "8209e586e62dc16842eabc67b941208706592abd10d84650d7f679f6fcfae9c3",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-18/01/2026-11-18T01.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-18T01.sports.p2.parquet",
+          "sha256": "8e326815abb6a3a913fa00c0f444964a7b5b79d70d123f94af441f7e7df920a2",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-18/01/2026-11-18T01.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-18T02",
+      "games": [
+        "401910002",
+        "401910003",
+        "401910004"
+      ],
+      "snapshots": 129,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-18T02.sports.p1.parquet",
+          "sha256": "0d129f02f80387553dd755004b3c5c4e0bdf52d3cafc3134b52e6ae02c0c0dac",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-18/02/2026-11-18T02.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-18T02.sports.p2.parquet",
+          "sha256": "11ae55c6c06e186b896d5e427aed3d5bb3f9c48bf47eea27f865f4977d7b78fd",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-18/02/2026-11-18T02.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-18T03",
+      "games": [
+        "401910003"
+      ],
+      "snapshots": 37,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-18T03.sports.parquet",
+          "sha256": "ede4822c6366c9bf51e96b730364cd928eef9eb110152e6d30752f4a09fcfb32",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-18/03/2026-11-18T03.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-18T04",
+      "games": [
+        "401910005",
+        "401910006"
+      ],
+      "snapshots": 76,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-18T04.sports.parquet",
+          "sha256": "aaeea8a963bd76e7572ec4b04b202023bcf78db08a865a33466144fb47c953c2",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-18/04/2026-11-18T04.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-18T05",
+      "games": [
+        "401910005",
+        "401910006"
+      ],
+      "snapshots": 56,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-18T05.sports.parquet",
+          "sha256": "109eb64022e44c9b689484828d0ab0365fdc7df9a22985aca98bb0e352d89a45",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-18/05/2026-11-18T05.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-18T06",
+      "games": [
+        "401910005"
+      ],
+      "snapshots": 54,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-18T06.sports.parquet",
+          "sha256": "519825e134e78d1d72b4d10c9fd8ab8e62aa559965aedb7e390f20535ca2da90",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-18/06/2026-11-18T06.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-20T01",
+      "games": [
+        "401910019",
+        "401910020",
+        "401910021",
+        "401910022"
+      ],
+      "snapshots": 46,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-20T01.sports.p1.parquet",
+          "sha256": "e29595185fb9edc8ada53a8d320351465cd7037aef916669ec13a509d9cbc6d8",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-20/01/2026-11-20T01.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-20T01.sports.p2.parquet",
+          "sha256": "add9d501ec1eef346e3749b71b575e361b35ebefb96efcd0d1690c2ceacbc8b7",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-20/01/2026-11-20T01.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-20T02",
+      "games": [
+        "401910019",
+        "401910020",
+        "401910021",
+        "401910022"
+      ],
+      "snapshots": 117,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-20T02.sports.p1.parquet",
+          "sha256": "a1af1c5d6c667118ed5c1b5d2d469d9fa03fa4b68f5495169149e09a00481226",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-20/02/2026-11-20T02.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-20T02.sports.p2.parquet",
+          "sha256": "0b48af91b3979960628e85b018bdfa50b1580f646061fdccd70e38e99a3514ee",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-20/02/2026-11-20T02.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-21T00",
+      "games": [
+        "401909305"
+      ],
+      "snapshots": 24,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-21T00.sports.p1.parquet",
+          "sha256": "c2d3e879f0560676dbfd89f5aecb6ad4fe18242c7418e41e7c298d3907069196",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/00/2026-11-21T00.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-21T00.sports.p2.parquet",
+          "sha256": "253bd6d9db4b8f451730f9cc6d9b2deadeb69b97648bf64ea56ad21f115a2d9c",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/00/2026-11-21T00.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-21T01",
+      "games": [
+        "401909305",
+        "401909306",
+        "401909307",
+        "401909308",
+        "401909309",
+        "401909310"
+      ],
+      "snapshots": 92,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-21T01.sports.p1.parquet",
+          "sha256": "37406b706f0743ba00c1c6f7ef1c6ef6cdad18fce35c551f3c1ed2ae0cdd49df",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/01/2026-11-21T01.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-21T01.sports.p2.parquet",
+          "sha256": "3c61dea085ace7600f178c2560a0530785bee256252147eadeb7f45bc326244c",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/01/2026-11-21T01.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-21T02",
+      "games": [
+        "401909306",
+        "401909307",
+        "401909308",
+        "401909309",
+        "401909310"
+      ],
+      "snapshots": 99,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-21T02.sports.p1.parquet",
+          "sha256": "63c283efea22a08691f58de5c64027751f96c527077f63c0c403c23013412d04",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/02/2026-11-21T02.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-21T02.sports.p2.parquet",
+          "sha256": "304ec42d303e19ef4c1e05c65370801074a2c47eefb3f9541a6e89510f6d10d5",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/02/2026-11-21T02.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-21T03",
+      "games": [
+        "401909311",
+        "401909312",
+        "401909313"
+      ],
+      "snapshots": 75,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-21T03.sports.p1.parquet",
+          "sha256": "25b474326157b3274c76816dc0c5185ef7751c46e42e6fc3ab86405a345d128c",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/03/2026-11-21T03.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-21T03.sports.p2.parquet",
+          "sha256": "a8cf899c5edf7d190db1f0d41c6ca84c674b35ba976bcd0408a7a24621c0ac60",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/03/2026-11-21T03.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-21T04",
+      "games": [
+        "401909311",
+        "401909312",
+        "401909313"
+      ],
+      "snapshots": 104,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-21T04.sports.p1.parquet",
+          "sha256": "d763f2b6b9c1bc2ffb41949485b07e4b38ff453a9ce56d52fb2c15e4fbb4dae6",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/04/2026-11-21T04.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-21T04.sports.p2.parquet",
+          "sha256": "b61815a3e648b2c50eafb45588c41b46dc748aab3dca762b6159342161b19d44",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/04/2026-11-21T04.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-21T18",
+      "games": [
+        "401910023"
+      ],
+      "snapshots": 8,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-21T18.sports.p1.parquet",
+          "sha256": "79342d644d974fde3a745a8b1db9a750b5cd95615ecff6007339654be5d2f4ef",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/18/2026-11-21T18.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-21T18.sports.p2.parquet",
+          "sha256": "18ca282664f7bb46003df00a9edec4650cf117bf72b0d9e0309c3642d222e65d",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/18/2026-11-21T18.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-21T19",
+      "games": [
+        "401910023"
+      ],
+      "snapshots": 22,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-21T19.sports.p1.parquet",
+          "sha256": "d68f6f1d24d7d4d4fe3c3a2795849cae3258115ef945a0524d7a15fb00246e79",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/19/2026-11-21T19.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-21T19.sports.p2.parquet",
+          "sha256": "98d4afd41958dbd69194cdd1092ec9aaf6e61337c871c22522976114dd9a8cba",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/19/2026-11-21T19.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-22T01",
+      "games": [
+        "401910024",
+        "401910025",
+        "401910026",
+        "401910027"
+      ],
+      "snapshots": 86,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-22T01.sports.p1.parquet",
+          "sha256": "1ea98764249f2667748fdab04e05a1546ba489ab4bc3ed38a704b5c5d569d437",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-22/01/2026-11-22T01.sports.p1.parquet"
+        },
+        {
+          "name": "2026-11-22T01.sports.p2.parquet",
+          "sha256": "cf938ea9b76575a9fa5e5df7f8112a5d7bfed5eff19f8f63b5d28170b97bfcd7",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-22/01/2026-11-22T01.sports.p2.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-22T02",
+      "games": [
+        "401910024",
+        "401910025",
+        "401910026",
+        "401910027"
+      ],
+      "snapshots": 74,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-22T02.sports.parquet",
+          "sha256": "ec40343173b076d83c3a0e4c62bae5e4e8b05ef3224d87c852debc1f4b5043aa",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-22/02/2026-11-22T02.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-22T03",
+      "games": [
+        "401910028"
+      ],
+      "snapshots": 29,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-22T03.sports.parquet",
+          "sha256": "90d175ab4890ad9485b5e18575a9743d53cd109a7c8d2460d6718fc4b17b44a6",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-22/03/2026-11-22T03.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-22T04",
+      "games": [
+        "401910028"
+      ],
+      "snapshots": 97,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-22T04.sports.parquet",
+          "sha256": "f1b9eaf1dbbddd8c628a61aef8df1750afd922e6039ae0d3a6a360e960670e75",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-22/04/2026-11-22T04.sports.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-24T00",
+      "games": [
+        "401910036",
+        "401910037"
+      ],
+      "snapshots": 43,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-24T00.sports.nba.parquet",
+          "sha256": "54ccf10298f89b095cc6eb0d35dc56a5187fb63b8d2af80c0d44ec50d09df203",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-24/00/2026-11-24T00.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-24T01",
+      "games": [
+        "401910036",
+        "401910037",
+        "401910038",
+        "401910039",
+        "401910040",
+        "401910041",
+        "401910042"
+      ],
+      "snapshots": 142,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-24T01.sports.nba.parquet",
+          "sha256": "ba2d83b5a9332a313ed2206bf000e9ea5462a6c55e1ebb74ee7fee51f78f96e2",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-24/01/2026-11-24T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-24T02",
+      "games": [
+        "401910038",
+        "401910039",
+        "401910040",
+        "401910041",
+        "401910042",
+        "401910043"
+      ],
+      "snapshots": 145,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-24T02.sports.nba.parquet",
+          "sha256": "584e9cf5072af08cb1e6f1a83e5aece18ed9aa42174610dc0e81587d0587ac38",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-24/02/2026-11-24T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-24T03",
+      "games": [
+        "401910043",
+        "401910044",
+        "401910045"
+      ],
+      "snapshots": 19,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-24T03.sports.nba.parquet",
+          "sha256": "65bd7031477fd046c29c13e51d8776b7212af5132a3a7d8822a55114a33195af",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-24/03/2026-11-24T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-24T04",
+      "games": [
+        "401910044",
+        "401910045"
+      ],
+      "snapshots": 51,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-24T04.sports.nba.parquet",
+          "sha256": "932582a7d9797992e2d2eda92872317a29ab34bb83a4f9987c4b3b328594eb51",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-24/04/2026-11-24T04.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-25T00",
+      "games": [
+        "401909314"
+      ],
+      "snapshots": 23,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-25T00.sports.nba.parquet",
+          "sha256": "b3e75f0b19646864b0361947451c9bb4bca8b47e6bb5f56932017feb5d402c0b",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-25/00/2026-11-25T00.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-25T01",
+      "games": [
+        "401909314",
+        "401909315"
+      ],
+      "snapshots": 51,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-25T01.sports.nba.parquet",
+          "sha256": "bdaea697bde43bbcb68ca15196030495b1da89109947f302815ad0418c7e53e1",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-25/01/2026-11-25T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-25T02",
+      "games": [
+        "401909315"
+      ],
+      "snapshots": 11,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-25T02.sports.nba.parquet",
+          "sha256": "02962077f85b38cee2187126a4912ef18a842fee941601554a7f8bff2415e7b6",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-25/02/2026-11-25T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-25T03",
+      "games": [
+        "401909316"
+      ],
+      "snapshots": 43,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-25T03.sports.nba.parquet",
+          "sha256": "4d7f021354d6f774f4c5167fa98259564292dc914a49efda09fe394b94812930",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-25/03/2026-11-25T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-25T04",
+      "games": [
+        "401909316"
+      ],
+      "snapshots": 63,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-25T04.sports.nba.parquet",
+          "sha256": "07061cdc12df3639ecdb6cfb2df73e8488ac72125d3b5589d394209b968fa73b",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-25/04/2026-11-25T04.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-28T00",
+      "games": [
+        "401909326"
+      ],
+      "snapshots": 41,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-28T00.sports.nba.parquet",
+          "sha256": "3031d343ef82addac6a25ecfb2be5146e8953b96121e0fd834b24e7984af1135",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-28/00/2026-11-28T00.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-28T01",
+      "games": [
+        "401909326",
+        "401909327",
+        "401909328",
+        "401909329",
+        "401909330"
+      ],
+      "snapshots": 74,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-28T01.sports.nba.parquet",
+          "sha256": "bc1274fa1c79ecb474befaa97c0eab6b11a8e42022132c10d8ed900ff95adaf1",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-28/01/2026-11-28T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-28T02",
+      "games": [
+        "401909327",
+        "401909328",
+        "401909329",
+        "401909330",
+        "401909331",
+        "401909332"
+      ],
+      "snapshots": 82,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-28T02.sports.nba.parquet",
+          "sha256": "25f5b5e93a908546b4fff4bcf46398d4002b246ca72d2f368e3b710dba039db6",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-28/02/2026-11-28T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-28T03",
+      "games": [
+        "401909331",
+        "401909332",
+        "401909333",
+        "401909334",
+        "401909335",
+        "401909336"
+      ],
+      "snapshots": 160,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-28T03.sports.nba.parquet",
+          "sha256": "1ed6b38b912624444af487bab64d808875ded497b88a98120131d21c67cd7e04",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-28/03/2026-11-28T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-28T04",
+      "games": [
+        "401909333",
+        "401909334",
+        "401909335",
+        "401909336"
+      ],
+      "snapshots": 76,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-28T04.sports.nba.parquet",
+          "sha256": "b2a998181f95160b06dd18d960a6dd8085f1483a7450e2218388ac0107106243",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-28/04/2026-11-28T04.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-28T22",
+      "games": [
+        "401910046"
+      ],
+      "snapshots": 18,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-28T22.sports.nba.parquet",
+          "sha256": "846ba588f242ce823e1a30d123658f6c21536fff8347598e1b18489dcf7d7159",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-28/22/2026-11-28T22.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-28T23",
+      "games": [
+        "401910046",
+        "401910047"
+      ],
+      "snapshots": 48,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-28T23.sports.nba.parquet",
+          "sha256": "3e4dd1c2ea732bd28380b9f8eb86bb102feb8b133982146fb92835ab06bca94a",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-28/23/2026-11-28T23.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-29T00",
+      "games": [
+        "401910047"
+      ],
+      "snapshots": 39,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-29T00.sports.nba.parquet",
+          "sha256": "ad728b147a8d861c9c00c83b0c38386020c6c7c9263569c3edb91d8e7163668c",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-29/00/2026-11-29T00.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-29T01",
+      "games": [
+        "401910048",
+        "401910049"
+      ],
+      "snapshots": 26,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-29T01.sports.nba.parquet",
+          "sha256": "985fafeb2de2d39c99853251aff5d988adc9db576ea56de7605fa8600e29ebed",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-29/01/2026-11-29T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-29T02",
+      "games": [
+        "401910048",
+        "401910049",
+        "401910050"
+      ],
+      "snapshots": 119,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-29T02.sports.nba.parquet",
+          "sha256": "4db7c16d6c95b6e329c57b87140f467623a23b0aa6b898cff7f2627c76f5f7ff",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-29/02/2026-11-29T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-29T03",
+      "games": [
+        "401910050"
+      ],
+      "snapshots": 12,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-29T03.sports.nba.parquet",
+          "sha256": "82cce62cf004988b6937d6d791af871c262bfa99f13598bc642fdef238e67595",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-29/03/2026-11-29T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-29T21",
+      "games": [
+        "401910051",
+        "401910052",
+        "401910054"
+      ],
+      "snapshots": 48,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-29T21.sports.nba.parquet",
+          "sha256": "93c835ad6ee6e37416487dd3c2326290830307fe8b5cafeb28aa6f001ea08054",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-29/21/2026-11-29T21.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-29T22",
+      "games": [
+        "401910051",
+        "401910052",
+        "401910053",
+        "401910054"
+      ],
+      "snapshots": 47,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-29T22.sports.nba.parquet",
+          "sha256": "1f6d5b7f8cbb8f15f1676b6d2294a39db66c595e8985166fef31e6593b694344",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-29/22/2026-11-29T22.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-29T23",
+      "games": [
+        "401910053",
+        "401910055",
+        "401910056",
+        "401910057",
+        "401910058"
+      ],
+      "snapshots": 100,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-29T23.sports.nba.parquet",
+          "sha256": "653ebfd826bfd7176708ed4f930b22646f8775ac4037f8cd434837e151b9166d",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-29/23/2026-11-29T23.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-30T00",
+      "games": [
+        "401910055",
+        "401910056",
+        "401910057",
+        "401910058"
+      ],
+      "snapshots": 86,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-30T00.sports.nba.parquet",
+          "sha256": "aa197bcf30a2de7e3a1af3aeccd2cebee3e99dd7ef2ad320310646c4f56b2f0a",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-30/00/2026-11-30T00.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-30T01",
+      "games": [
+        "401910058"
+      ],
+      "snapshots": 20,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-30T01.sports.nba.parquet",
+          "sha256": "a1b622f86d38f959287e6aeb1bd00bfb9b3d8baf74cb68215571e242e5c68bdb",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-30/01/2026-11-30T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-30T02",
+      "games": [
+        "401910059",
+        "401910060"
+      ],
+      "snapshots": 36,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-30T02.sports.nba.parquet",
+          "sha256": "da5718173e3fad0b67c6ad3e2dc8f9ec7ad866e0ff47e3e3a5e183977e74de26",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-30/02/2026-11-30T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-11-30T03",
+      "games": [
+        "401910059",
+        "401910060"
+      ],
+      "snapshots": 71,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-11-30T03.sports.nba.parquet",
+          "sha256": "2f01013e4e7fd0b1eaaf079e4fed44cd93bf83b64b7e995ea6f0470549a9f0d4",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-11-30/03/2026-11-30T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-01T00",
+      "games": [
+        "401910061",
+        "401910062"
+      ],
+      "snapshots": 42,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-01T00.sports.nba.parquet",
+          "sha256": "4da3022de8f9cee4569a1fcb0abd395bc07eb41a056927b73da54f95f9567f60",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-01/00/2026-12-01T00.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-01T01",
+      "games": [
+        "401910061",
+        "401910062",
+        "401910063",
+        "401910064",
+        "401910065",
+        "401910066"
+      ],
+      "snapshots": 149,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-01T01.sports.nba.parquet",
+          "sha256": "0c86f462053f7bc2d602f1d81278cbcaa5ba9ca1d9f204e36f997b5eb025b7de",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-01/01/2026-12-01T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-01T02",
+      "games": [
+        "401910063",
+        "401910064",
+        "401910065",
+        "401910066"
+      ],
+      "snapshots": 112,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-01T02.sports.nba.parquet",
+          "sha256": "7bfce5764182e91dca167db02731a9575a583e383fe543079ebf995ab2800445",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-01/02/2026-12-01T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-01T03",
+      "games": [
+        "401910067"
+      ],
+      "snapshots": 10,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-01T03.sports.nba.parquet",
+          "sha256": "ae73f5b4551dcda3d45ee06d0adad16051beb9db1b3660cbd4f041e5e26b296e",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-01/03/2026-12-01T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-01T04",
+      "games": [
+        "401910067"
+      ],
+      "snapshots": 110,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-01T04.sports.nba.parquet",
+          "sha256": "b8c2485af1cc879583a68840cfb3d1fd6cbacdb3cc67e8c576cba5449beae10b",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-01/04/2026-12-01T04.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-02T00",
+      "games": [
+        "401910068",
+        "401910069"
+      ],
+      "snapshots": 35,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-02T00.sports.nba.parquet",
+          "sha256": "a2a355d56d1bd2bcffc18fd28939a1a2258a54e4745611620457a9f987df7dcb",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-02/00/2026-12-02T00.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-02T01",
+      "games": [
+        "401910068",
+        "401910069",
+        "401910070",
+        "401910071"
+      ],
+      "snapshots": 77,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-02T01.sports.nba.parquet",
+          "sha256": "d6cb2d3b3d8d37b65737caa8334e2b5ab2d7381508e958102d6cee35cd253507",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-02/01/2026-12-02T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-02T02",
+      "games": [
+        "401910070",
+        "401910071",
+        "401910072",
+        "401910073"
+      ],
+      "snapshots": 55,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-02T02.sports.nba.parquet",
+          "sha256": "efbc1563a3574404d155d8f12549bc1010db2f9bc6067c82ccd00c67d75406ca",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-02/02/2026-12-02T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-02T03",
+      "games": [
+        "401910072",
+        "401910073",
+        "401910075"
+      ],
+      "snapshots": 86,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-02T03.sports.nba.parquet",
+          "sha256": "0c111078938f11a3397ae8e2fda4a7adc1d7a33a36b5988b551182a0c3337c76",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-02/03/2026-12-02T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-02T04",
+      "games": [
+        "401910074",
+        "401910075"
+      ],
+      "snapshots": 39,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-02T04.sports.nba.parquet",
+          "sha256": "eb2a8186a73b04d143452adc2e58b9d32203a501606357cc4b522fbd9bab51dd",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-02/04/2026-12-02T04.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-02T05",
+      "games": [
+        "401910074"
+      ],
+      "snapshots": 44,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-02T05.sports.nba.parquet",
+          "sha256": "1ebb7096c96ed7b83d3bffdb0acced4416d0e07d07ba62db352ca0961fc827ba",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-02/05/2026-12-02T05.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-03T00",
+      "games": [
+        "401910076",
+        "401910077"
+      ],
+      "snapshots": 19,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-03T00.sports.nba.parquet",
+          "sha256": "4ec3a9ab4c586b4442f2399da599d4abfd86b9f708f3a4a6ae29dfd73f08a88a",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-03/00/2026-12-03T00.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-03T01",
+      "games": [
+        "401910076",
+        "401910077",
+        "401910078",
+        "401910079",
+        "401910080",
+        "401910081",
+        "401910082",
+        "401910085",
+        "401910088"
+      ],
+      "snapshots": 122,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-03T01.sports.nba.parquet",
+          "sha256": "bd09e18522ef9cbb693fc77ac96327727dedfb9301a1100cee9cef40643fa7c1",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-03/01/2026-12-03T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-03T02",
+      "games": [
+        "401910078",
+        "401910079",
+        "401910080",
+        "401910081",
+        "401910082",
+        "401910083",
+        "401910085",
+        "401910088"
+      ],
+      "snapshots": 179,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-03T02.sports.nba.parquet",
+          "sha256": "7231282163fbca215650620063f2aab344c1188bed277b9ab03214647bb24909",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-03/02/2026-12-03T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-03T03",
+      "games": [
+        "401910083"
+      ],
+      "snapshots": 40,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-03T03.sports.nba.parquet",
+          "sha256": "5661d8a26c83c032d372c738b3de7caffe95ee143386335c113ada8131b3869b",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-03/03/2026-12-03T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-03T04",
+      "games": [
+        "401910084"
+      ],
+      "snapshots": 42,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-03T04.sports.nba.parquet",
+          "sha256": "76c117162481023b0fe368085f24c084e9b2bb02bfb2c43ccaeeb3ab9c844385",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-03/04/2026-12-03T04.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-03T05",
+      "games": [
+        "401910084"
+      ],
+      "snapshots": 30,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-03T05.sports.nba.parquet",
+          "sha256": "29e47c83501c7a377b420f571ebc8e9e391400a83066fe9eeb82b4097d17afcd",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-03/05/2026-12-03T05.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-04T01",
+      "games": [
+        "401910086",
+        "401910087"
+      ],
+      "snapshots": 65,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-04T01.sports.nba.parquet",
+          "sha256": "0cbdb2714b8fc12f19c46d481afde9c0e64768e972e2c35a127f1e20e3e6fd5c",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-04/01/2026-12-04T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-04T02",
+      "games": [
+        "401910086",
+        "401910087"
+      ],
+      "snapshots": 77,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-04T02.sports.nba.parquet",
+          "sha256": "e6387c7d909a982c5d32632169c329559224e4c840fc73f29def40590fd62b1e",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-04/02/2026-12-04T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-04T03",
+      "games": [
+        "401910089"
+      ],
+      "snapshots": 22,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-04T03.sports.nba.parquet",
+          "sha256": "b8ac8da1d678ba897063c3a3645ff2d6b62e105d2ca109bc3a2cda5672df5add",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-04/03/2026-12-04T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-04T04",
+      "games": [
+        "401910089"
+      ],
+      "snapshots": 69,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-04T04.sports.nba.parquet",
+          "sha256": "c35ac43c19681049b7d303d08812dd1bc5782c89fab319a20fa8914204d2de68",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-04/04/2026-12-04T04.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-05T00",
+      "games": [
+        "401909450"
+      ],
+      "snapshots": 14,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-05T00.sports.nba.parquet",
+          "sha256": "b41437b1e3506a2ee03baefb237771a09cbe66a7c06aa2dee6e2e0bcc8ae469d",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-05/00/2026-12-05T00.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-05T01",
+      "games": [
+        "401909450"
+      ],
+      "snapshots": 16,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-05T01.sports.nba.parquet",
+          "sha256": "3a089698528794ae2295f3fabe8ab1245dcdc1101961642774104c0302f64633",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-05/01/2026-12-05T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-05T02",
+      "games": [
+        "401909450"
+      ],
+      "snapshots": 19,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-05T02.sports.nba.parquet",
+          "sha256": "b9906de21bd8d71cd2b051921e98ff8591b85a95a80c1ef333121872b23026c6",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-05/02/2026-12-05T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-05T03",
+      "games": [
+        "401909451"
+      ],
+      "snapshots": 31,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-05T03.sports.nba.parquet",
+          "sha256": "7fb8107ec21a99bc7e7a28f246de777e0ca75f7d072238654792fe973f746653",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-05/03/2026-12-05T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-05T04",
+      "games": [
+        "401909451"
+      ],
+      "snapshots": 25,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-05T04.sports.nba.parquet",
+          "sha256": "a44e43bd0700e647a58bb8d78a6ddcc5b04625ddb46895e084fbd170038fc80a",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-05/04/2026-12-05T04.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-06T01",
+      "games": [
+        "401909452"
+      ],
+      "snapshots": 22,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-06T01.sports.nba.parquet",
+          "sha256": "fccca24664fc05372f9a633956f41c797d392805ec252c634143546320c08913",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-06/01/2026-12-06T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-06T02",
+      "games": [
+        "401909452"
+      ],
+      "snapshots": 29,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-06T02.sports.nba.parquet",
+          "sha256": "77c1961d7022e718c26fd9a7ac1ae6807a3534c30bdfe3651e37f6d234f53a0d",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-06/02/2026-12-06T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-06T03",
+      "games": [
+        "401909453"
+      ],
+      "snapshots": 3,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-06T03.sports.nba.parquet",
+          "sha256": "24b0990e3a9be73bba2d32dd34893f467c92a941fa234d4dccf9c3f1616501e5",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-06/03/2026-12-06T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-06T04",
+      "games": [
+        "401909453"
+      ],
+      "snapshots": 66,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-06T04.sports.nba.parquet",
+          "sha256": "92b7b2b0b96e2b9ca1790870f4d32d053eb13f136d92923984e83a3ebeee53b9",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-06/04/2026-12-06T04.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-06T21",
+      "games": [
+        "401937096"
+      ],
+      "snapshots": 31,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-06T21.sports.nba.parquet",
+          "sha256": "c1f2f8103085b3fb6c72cb8611aeab2c7a714e6f787c411c6a8157ab65632185",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-06/21/2026-12-06T21.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-06T22",
+      "games": [
+        "401937096",
+        "401937097"
+      ],
+      "snapshots": 17,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-06T22.sports.nba.parquet",
+          "sha256": "1a41e6310cb70ec6c52a171afb58d09b2cd852c9725237fcb1fb6f0ec1d502a0",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-06/22/2026-12-06T22.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-06T23",
+      "games": [
+        "401937097",
+        "401937098",
+        "401937099"
+      ],
+      "snapshots": 32,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-06T23.sports.nba.parquet",
+          "sha256": "9492301e82b0d67c59dc1993652c19a8d18dc67b960f8d854f349d7f5bec0be6",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-06/23/2026-12-06T23.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-07T00",
+      "games": [
+        "401937098",
+        "401937099",
+        "401937100",
+        "401937101"
+      ],
+      "snapshots": 44,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-07T00.sports.nba.parquet",
+          "sha256": "a8d35b92fe32608a67b21c36962dfe66b71b0fbec5f3b7f4d5a843e9586a1551",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-07/00/2026-12-07T00.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-07T01",
+      "games": [
+        "401937100",
+        "401937101"
+      ],
+      "snapshots": 60,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-07T01.sports.nba.parquet",
+          "sha256": "140d64faace0b9e1dbd875d9ca244246551b9302fd6437f42e4cf09082fe4d3b",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-07/01/2026-12-07T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-07T02",
+      "games": [
+        "401937102"
+      ],
+      "snapshots": 3,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-07T02.sports.nba.parquet",
+          "sha256": "b4c3fdad7087c4ee745efb419bb8a04480905f84a3234c6190482386861c9d93",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-07/02/2026-12-07T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-07T03",
+      "games": [
+        "401937102"
+      ],
+      "snapshots": 8,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-07T03.sports.nba.parquet",
+          "sha256": "6acb342d188ad8d096c3fd596e283db8419f95a96492c9d8be4a4f3251b9f4ac",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-07/03/2026-12-07T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-08T00",
+      "games": [
+        "401937103"
+      ],
+      "snapshots": 6,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-08T00.sports.nba.parquet",
+          "sha256": "229749768589cd79e7f4974551d92a2481194a435f9d486877b9b4b7c1660c09",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-08/00/2026-12-08T00.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-08T01",
+      "games": [
+        "401937103",
+        "401937104",
+        "401937105",
+        "401937106"
+      ],
+      "snapshots": 57,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-08T01.sports.nba.parquet",
+          "sha256": "f0be47958e243f7e436c01183317089318486f5d905fa74a10f934272281c881",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-08/01/2026-12-08T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-08T02",
+      "games": [
+        "401937104",
+        "401937105",
+        "401937106"
+      ],
+      "snapshots": 37,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-08T02.sports.nba.parquet",
+          "sha256": "9e24a9c57b7be56cbf259abd4d5f437668a67b68bee1828fc03c49e2517c1e81",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-08/02/2026-12-08T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-08T03",
+      "games": [
+        "401937106"
+      ],
+      "snapshots": 14,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-08T03.sports.nba.parquet",
+          "sha256": "571609c98825d0b7ef117696563915047476287dc60fd839025d79d1140d7dc9",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-08/03/2026-12-08T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-11T00",
+      "games": [
+        "401937107",
+        "401937108",
+        "401937109"
+      ],
+      "snapshots": 31,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-11T00.sports.nba.parquet",
+          "sha256": "9d4d6974b2653b033c586267c2627325a61ce04aae43847e9b03e5405cf0a8c1",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-11/00/2026-12-11T00.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-11T01",
+      "games": [
+        "401937107",
+        "401937108",
+        "401937109",
+        "401937110",
+        "401937111",
+        "401937112"
+      ],
+      "snapshots": 69,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-11T01.sports.nba.parquet",
+          "sha256": "46d8f062d57e8d574a2081819e3d11d7ea8b438e44522a6e11efa3947d7d8cac",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-11/01/2026-12-11T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-11T02",
+      "games": [
+        "401937107",
+        "401937110",
+        "401937111",
+        "401937112",
+        "401937113"
+      ],
+      "snapshots": 44,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-11T02.sports.nba.parquet",
+          "sha256": "8b710abacaaa6e7a1252befbeae115acd3b02f7400fcce981a606656136e7fe9",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-11/02/2026-12-11T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-11T03",
+      "games": [
+        "401937113",
+        "401937114",
+        "401937115",
+        "401937116"
+      ],
+      "snapshots": 37,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-11T03.sports.nba.parquet",
+          "sha256": "8dc5278cc5a1b03f6dd36adb47ea44bec75c290c95e5aaf1f029e35398b6cc47",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-11/03/2026-12-11T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-11T04",
+      "games": [
+        "401937114",
+        "401937115",
+        "401937116",
+        "401937117"
+      ],
+      "snapshots": 40,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-11T04.sports.nba.parquet",
+          "sha256": "5267feb1a135d50f0bfa8e31d2460f59627a510797436ef057628abecd323641",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-11/04/2026-12-11T04.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-11T05",
+      "games": [
+        "401937115",
+        "401937117"
+      ],
+      "snapshots": 16,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-11T05.sports.nba.parquet",
+          "sha256": "77b9d194c5ab674d8ecb4cd910e56a36864801f2d0e885b6cba7656b0de296c9",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-11/05/2026-12-11T05.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-12T22",
+      "games": [
+        "401910090"
+      ],
+      "snapshots": 6,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-12T22.sports.nba.parquet",
+          "sha256": "a27743160fe25a11930243f8579a07440c3054e258a8f097f285345a193a17cb",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-12/22/2026-12-12T22.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-12T23",
+      "games": [
+        "401910090"
+      ],
+      "snapshots": 38,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-12T23.sports.nba.parquet",
+          "sha256": "8f1f9c3c1d22f23a493df13913caa2acb7f45512454dd0f68eb406e3a5fda786",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-12/23/2026-12-12T23.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-13T00",
+      "games": [
+        "401910091"
+      ],
+      "snapshots": 11,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-13T00.sports.nba.parquet",
+          "sha256": "c97aa2136075f01f9883e3a8a4d81713a04168d71586de55e0b2fdb9b1f63875",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-13/00/2026-12-13T00.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-13T01",
+      "games": [
+        "401910091",
+        "401910092",
+        "401910093"
+      ],
+      "snapshots": 37,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-13T01.sports.nba.parquet",
+          "sha256": "2f163fc38829642b7a34f018a0dc851d1b26dc9da9f213e0e7dc43a356b207eb",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-13/01/2026-12-13T01.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-13T02",
+      "games": [
+        "401910092",
+        "401910093",
+        "401910094",
+        "401910095"
+      ],
+      "snapshots": 76,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-13T02.sports.nba.parquet",
+          "sha256": "182f4d8f388af1a268007f19b043b335f0c568825b3f7f81fb37ffac40f4a687",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-13/02/2026-12-13T02.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-13T03",
+      "games": [
+        "401910094",
+        "401910095",
+        "401910096",
+        "401910097"
+      ],
+      "snapshots": 61,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-13T03.sports.nba.parquet",
+          "sha256": "8c4627fa753d2866e883e345b437c6fb8d510dd93eeb940d613751b4a937bbf1",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-13/03/2026-12-13T03.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-13T04",
+      "games": [
+        "401910096",
+        "401910097"
+      ],
+      "snapshots": 81,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-13T04.sports.nba.parquet",
+          "sha256": "892032d0f85f8ef355a31a1634151f1d0466f309aafa33e2127d136a228c7c3d",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-13/04/2026-12-13T04.sports.nba.parquet"
+        }
+      ]
+    }
+  ]
+}

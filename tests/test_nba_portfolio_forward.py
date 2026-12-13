@@ -7,6 +7,32 @@ from nba_portfolio_forward import run
 
 
 class PortfolioTests(unittest.TestCase):
+    def test_historical_pregame_position_can_exit_without_reentry(self):
+        spec = json.loads((Path(__file__).resolve().parents[1]/
+                           'experiments/portfolio-forward/protocol.json').read_bytes())
+
+        def event(kind, sec, **payload):
+            return dict(kind=kind,id=f'{sec}:{kind}',game_id='g',
+                        at=f'2026-12-15T01:00:{sec:02d}Z',**payload)
+
+        def book(sec, source_sec):
+            return event('book',sec,source_at=f'2026-12-15T01:00:{source_sec:02d}Z',
+                         token='h',open=True,bids=[['.7','100']],asks=[['.8','100']])
+
+        doc = dict(mode='historical_period_replay',planned_games=['g'],
+                   evaluated_through='2026-12-15T01:01:00Z',
+                   contracts={'g':{'tokens':{'home':'h','away':'a'},'fee_rate':'0'}},
+                   events=[event('opening_fill',0,token='h',shares='10',cost='5.5',fees='.1'),
+                           book(2,2),event('checkpoint',3,period=1,p_home='.5'),
+                           book(4,3),book(5,5),event('checkpoint',6,period=2,p_home='.99'),
+                           event('settlement',10,payout={'h':'1','a':'0'})])
+        report = run(doc,spec)
+        fills = [row for row in report['journal'] if row['kind']=='fill']
+        self.assertEqual([(row['side'],row['book_id']) for row in fills],[('sell','5:book')])
+        self.assertEqual(report['counts']['orders'],1)
+        self.assertEqual(D(report['net_profit']),D('1.5'))
+        self.assertEqual(report['pending_positions'],0)
+
     def test_partial_exit_and_residual_settlement(self):
         spec=json.loads((Path(__file__).resolve().parents[1]/'experiments/portfolio-forward/protocol.json').read_bytes())
         def event(kind,sec,**payload):
