@@ -1,0 +1,1054 @@
+{
+  "next_period": {
+    "2025": {
+      "minutes": {
+        "team_windows": 2244,
+        "unlisted_actual_appearances": 163,
+        "metrics": {
+          "rotation": {
+            "player_minute_mae": 1.0909566606408798,
+            "top5_recall": 0.5227817389582095
+          },
+          "current_lineup": {
+            "player_minute_mae": 0.7565815558483663,
+            "top5_recall": 0.6188870497693989
+          },
+          "model": {
+            "player_minute_mae": 0.9395875299393235,
+            "top5_recall": 0.6187411580793896
+          }
+        }
+      },
+      "scores": {
+        "baseline": {
+          "games": 1320,
+          "events": 3960,
+          "accuracy": 0.5371212121212122,
+          "log_loss": 0.8496654154267079,
+          "brier": 0.5359215853117244
+        },
+        "rotation_recent": {
+          "games": 1320,
+          "events": 3960,
+          "accuracy": 0.5492424242424243,
+          "log_loss": 0.8440396010998367,
+          "brier": 0.5305306069324404
+        },
+        "current_lineup": {
+          "games": 1320,
+          "events": 3960,
+          "accuracy": 0.5512626262626265,
+          "log_loss": 0.8429232558522962,
+          "brier": 0.5294326573754584
+        },
+        "predicted_exposure": {
+          "games": 1320,
+          "events": 3960,
+          "accuracy": 0.5595959595959596,
+          "log_loss": 0.8430446877088597,
+          "brier": 0.5295464425322206
+        }
+      },
+      "paired": {
+        "delta": -0.0009949133909769585,
+        "interval": [
+          -0.003144883075491892,
+          0.0011303874597423968
+        ]
+      }
+    },
+    "2026": {
+      "minutes": {
+        "team_windows": 2532,
+        "unlisted_actual_appearances": 211,
+        "metrics": {
+          "rotation": {
+            "player_minute_mae": 1.083083526421734,
+            "top5_recall": 0.5367742677280591
+          },
+          "current_lineup": {
+            "player_minute_mae": 0.8346724517743344,
+            "top5_recall": 0.5880116186691987
+          },
+          "model": {
+            "player_minute_mae": 0.9654445623592386,
+            "top5_recall": 0.5880906076107468
+          }
+        }
+      },
+      "scores": {
+        "baseline": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5409711684370259,
+          "log_loss": 0.8320755542190125,
+          "brier": 0.5296673654393551
+        },
+        "rotation_recent": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5513404147698534,
+          "log_loss": 0.8288530689185168,
+          "brier": 0.5266848543109961
+        },
+        "current_lineup": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5513404147698534,
+          "log_loss": 0.828857019711829,
+          "brier": 0.5266313292477116
+        },
+        "predicted_exposure": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5498229640870007,
+          "log_loss": 0.8283605765016976,
+          "brier": 0.5262510960475035
+        }
+      },
+      "paired": {
+        "delta": -0.000492492416819353,
+        "interval": [
+          -0.002549166447745878,
+          0.0013539750605327592
+        ]
+      }
+    }
+  },
+  "full_game": {
+    "boundary": {
+      "1:close_0_5": {
+        "scores": {
+          "baseline": {
+            "games": 647,
+            "events": 647,
+            "accuracy": 0.642967542503864,
+            "log_loss": 0.6198369037243765,
+            "brier": 0.21570948723705297
+          },
+          "rotation_recent": {
+            "games": 647,
+            "events": 647,
+            "accuracy": 0.6553323029366306,
+            "log_loss": 0.615770146415466,
+            "brier": 0.21379330857396775
+          },
+          "current_lineup": {
+            "games": 647,
+            "events": 647,
+            "accuracy": 0.652241112828439,
+            "log_loss": 0.6178609367143647,
+            "brier": 0.21457313158089558
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.0040667573089105446,
+            "interval": [
+              -0.011097840306697465,
+              0.002925862342276862
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.0019759670100118194,
+            "interval": [
+              -0.011329283251241542,
+              0.007552167481386528
+            ]
+          }
+        }
+      },
+      "1:margin_11_plus": {
+        "scores": {
+          "baseline": {
+            "games": 297,
+            "events": 297,
+            "accuracy": 0.8282828282828283,
+            "log_loss": 0.4047207073968135,
+            "brier": 0.1274210476289522
+          },
+          "rotation_recent": {
+            "games": 297,
+            "events": 297,
+            "accuracy": 0.8282828282828283,
+            "log_loss": 0.39744975435441,
+            "brier": 0.12513909713880692
+          },
+          "current_lineup": {
+            "games": 297,
+            "events": 297,
+            "accuracy": 0.8282828282828283,
+            "log_loss": 0.39361881638571694,
+            "brier": 0.12429871037931521
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.007270953042403472,
+            "interval": [
+              -0.016431521411203992,
+              0.0023962247972191424
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.01110189101109646,
+            "interval": [
+              -0.02269190716866112,
+              0.0003563678858859409
+            ]
+          }
+        }
+      },
+      "1:margin_6_10": {
+        "scores": {
+          "baseline": {
+            "games": 374,
+            "events": 374,
+            "accuracy": 0.6844919786096256,
+            "log_loss": 0.5880061494108496,
+            "brier": 0.20246932534090487
+          },
+          "rotation_recent": {
+            "games": 374,
+            "events": 374,
+            "accuracy": 0.7005347593582888,
+            "log_loss": 0.5760196321744087,
+            "brier": 0.19693266805534856
+          },
+          "current_lineup": {
+            "games": 374,
+            "events": 374,
+            "accuracy": 0.6951871657754011,
+            "log_loss": 0.574339313589357,
+            "brier": 0.19677720876776683
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.01198651723644102,
+            "interval": [
+              -0.020606685849833106,
+              -0.0028811200603433627
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.013666835821492588,
+            "interval": [
+              -0.025248201760215777,
+              -0.0017663516792032366
+            ]
+          }
+        }
+      },
+      "2:close_0_5": {
+        "scores": {
+          "baseline": {
+            "games": 447,
+            "events": 447,
+            "accuracy": 0.6577181208053692,
+            "log_loss": 0.6254376293550067,
+            "brier": 0.21806063682180832
+          },
+          "rotation_recent": {
+            "games": 447,
+            "events": 447,
+            "accuracy": 0.6599552572706935,
+            "log_loss": 0.6220109557807793,
+            "brier": 0.21663694462786415
+          },
+          "current_lineup": {
+            "games": 447,
+            "events": 447,
+            "accuracy": 0.6577181208053692,
+            "log_loss": 0.6181502237630475,
+            "brier": 0.2151969086341519
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.003426673574227452,
+            "interval": [
+              -0.011820815275892748,
+              0.005123250258197195
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.0072874055919592,
+            "interval": [
+              -0.019076198058268448,
+              0.004502647115362172
+            ]
+          }
+        }
+      },
+      "2:margin_11_plus": {
+        "scores": {
+          "baseline": {
+            "games": 487,
+            "events": 487,
+            "accuracy": 0.8993839835728953,
+            "log_loss": 0.28899528627261234,
+            "brier": 0.08360981264691256
+          },
+          "rotation_recent": {
+            "games": 487,
+            "events": 487,
+            "accuracy": 0.8993839835728953,
+            "log_loss": 0.287284034154634,
+            "brier": 0.0835987628483039
+          },
+          "current_lineup": {
+            "games": 487,
+            "events": 487,
+            "accuracy": 0.8993839835728953,
+            "log_loss": 0.2865064021489224,
+            "brier": 0.0842235898725235
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.001711252117978339,
+            "interval": [
+              -0.0055854524288691115,
+              0.0022455685509534347
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.002488884123689975,
+            "interval": [
+              -0.008068935505612957,
+              0.00351158068005113
+            ]
+          }
+        }
+      },
+      "2:margin_6_10": {
+        "scores": {
+          "baseline": {
+            "games": 384,
+            "events": 384,
+            "accuracy": 0.7395833333333334,
+            "log_loss": 0.5362074658809085,
+            "brier": 0.17863049746417206
+          },
+          "rotation_recent": {
+            "games": 384,
+            "events": 384,
+            "accuracy": 0.7526041666666666,
+            "log_loss": 0.5279761850695959,
+            "brier": 0.1751881134193478
+          },
+          "current_lineup": {
+            "games": 384,
+            "events": 384,
+            "accuracy": 0.7473958333333334,
+            "log_loss": 0.5336683609224265,
+            "brier": 0.17725399964104546
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.008231280811312571,
+            "interval": [
+              -0.016055177205281976,
+              -0.0007414981024682198
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.002539104958481947,
+            "interval": [
+              -0.01216736128046898,
+              0.007244601319972296
+            ]
+          }
+        }
+      },
+      "3:close_0_5": {
+        "scores": {
+          "baseline": {
+            "games": 376,
+            "events": 376,
+            "accuracy": 0.6595744680851063,
+            "log_loss": 0.6303592295732171,
+            "brier": 0.2200809410923379
+          },
+          "rotation_recent": {
+            "games": 376,
+            "events": 376,
+            "accuracy": 0.6675531914893617,
+            "log_loss": 0.6271593533963699,
+            "brier": 0.21860869596503005
+          },
+          "current_lineup": {
+            "games": 376,
+            "events": 376,
+            "accuracy": 0.6781914893617021,
+            "log_loss": 0.6256987879742335,
+            "brier": 0.21806711747907526
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.0031998761768471497,
+            "interval": [
+              -0.011882639149427172,
+              0.005970761460560785
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.004660441598983466,
+            "interval": [
+              -0.016198627100225915,
+              0.0073157534793846435
+            ]
+          }
+        }
+      },
+      "3:margin_11_plus": {
+        "scores": {
+          "baseline": {
+            "games": 632,
+            "events": 632,
+            "accuracy": 0.9604430379746836,
+            "log_loss": 0.143701253145997,
+            "brier": 0.03641722232522406
+          },
+          "rotation_recent": {
+            "games": 632,
+            "events": 632,
+            "accuracy": 0.9604430379746836,
+            "log_loss": 0.14200085153297734,
+            "brier": 0.03631469859261236
+          },
+          "current_lineup": {
+            "games": 632,
+            "events": 632,
+            "accuracy": 0.9604430379746836,
+            "log_loss": 0.14022689947586794,
+            "brier": 0.03602814877099951
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.001700401613019656,
+            "interval": [
+              -0.004959375013236136,
+              0.001811002685257616
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.003474353670129022,
+            "interval": [
+              -0.006928792827382403,
+              -7.149854153523622e-05
+            ]
+          }
+        }
+      },
+      "3:margin_6_10": {
+        "scores": {
+          "baseline": {
+            "games": 310,
+            "events": 310,
+            "accuracy": 0.7774193548387097,
+            "log_loss": 0.49727781226883194,
+            "brier": 0.16266474796653493
+          },
+          "rotation_recent": {
+            "games": 310,
+            "events": 310,
+            "accuracy": 0.7774193548387097,
+            "log_loss": 0.4915154854315918,
+            "brier": 0.1611836868710712
+          },
+          "current_lineup": {
+            "games": 310,
+            "events": 310,
+            "accuracy": 0.7774193548387097,
+            "log_loss": 0.48881803243228283,
+            "brier": 0.16012848990471884
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.0057623268372401235,
+            "interval": [
+              -0.013261183918718772,
+              0.0018006666394986587
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.008459779836549023,
+            "interval": [
+              -0.019886687566033793,
+              0.002692663415205537
+            ]
+          }
+        }
+      },
+      "4:close_0_5": {
+        "scores": {
+          "baseline": {
+            "games": 60,
+            "events": 69,
+            "accuracy": 0.6,
+            "log_loss": 0.7082556791443346,
+            "brier": 0.25662592926706246
+          },
+          "rotation_recent": {
+            "games": 60,
+            "events": 69,
+            "accuracy": 0.5666666666666667,
+            "log_loss": 0.6976322617097159,
+            "brier": 0.2526019073666584
+          },
+          "current_lineup": {
+            "games": 60,
+            "events": 69,
+            "accuracy": 0.5333333333333333,
+            "log_loss": 0.7021918333325932,
+            "brier": 0.25446528413439873
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.010623417434618724,
+            "interval": [
+              -0.03919557842497741,
+              0.014895920486962588
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.006063845811741492,
+            "interval": [
+              -0.0383851414925259,
+              0.027913797048788564
+            ]
+          }
+        }
+      }
+    },
+    "midperiod": {
+      "1:close_0_5": {
+        "scores": {
+          "baseline": {
+            "games": 826,
+            "events": 826,
+            "accuracy": 0.6670702179176755,
+            "log_loss": 0.6103884482185957,
+            "brier": 0.21139186464422996
+          },
+          "rotation_recent": {
+            "games": 826,
+            "events": 826,
+            "accuracy": 0.6755447941888619,
+            "log_loss": 0.6041225838413777,
+            "brier": 0.2087610257314506
+          },
+          "current_lineup": {
+            "games": 826,
+            "events": 826,
+            "accuracy": 0.6646489104116223,
+            "log_loss": 0.6034345455208904,
+            "brier": 0.20864430243209908
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.006265864377217924,
+            "interval": [
+              -0.01325375068010035,
+              0.000722723126609406
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.006953902697705348,
+            "interval": [
+              -0.0156551885688347,
+              0.0020911493856340243
+            ]
+          }
+        }
+      },
+      "1:margin_11_plus": {
+        "scores": {
+          "baseline": {
+            "games": 99,
+            "events": 99,
+            "accuracy": 0.7474747474747475,
+            "log_loss": 0.5436253484191305,
+            "brier": 0.18181943116363142
+          },
+          "rotation_recent": {
+            "games": 99,
+            "events": 99,
+            "accuracy": 0.7171717171717171,
+            "log_loss": 0.5315387337809149,
+            "brier": 0.18003966485915765
+          },
+          "current_lineup": {
+            "games": 99,
+            "events": 99,
+            "accuracy": 0.7474747474747475,
+            "log_loss": 0.5257558743013114,
+            "brier": 0.17838845082721613
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.012086614638215703,
+            "interval": [
+              -0.04598583265993642,
+              0.01743559568438808
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.017869474117819122,
+            "interval": [
+              -0.055613459800279895,
+              0.015925999819597865
+            ]
+          }
+        }
+      },
+      "1:margin_6_10": {
+        "scores": {
+          "baseline": {
+            "games": 393,
+            "events": 393,
+            "accuracy": 0.7150127226463104,
+            "log_loss": 0.5521836469193636,
+            "brier": 0.18693710656144544
+          },
+          "rotation_recent": {
+            "games": 393,
+            "events": 393,
+            "accuracy": 0.7379134860050891,
+            "log_loss": 0.5444283480371114,
+            "brier": 0.1830075584444391
+          },
+          "current_lineup": {
+            "games": 393,
+            "events": 393,
+            "accuracy": 0.7404580152671756,
+            "log_loss": 0.5398335551766522,
+            "brier": 0.18085572882972287
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.007755298882252169,
+            "interval": [
+              -0.020075787209720346,
+              0.003936331617038296
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.012350091742711287,
+            "interval": [
+              -0.028127736972573477,
+              0.0009656415262685902
+            ]
+          }
+        }
+      },
+      "2:close_0_5": {
+        "scores": {
+          "baseline": {
+            "games": 539,
+            "events": 539,
+            "accuracy": 0.6437847866419295,
+            "log_loss": 0.6273897043854498,
+            "brier": 0.21896592916730956
+          },
+          "rotation_recent": {
+            "games": 539,
+            "events": 539,
+            "accuracy": 0.6363636363636364,
+            "log_loss": 0.6241862108738089,
+            "brier": 0.21774030890251284
+          },
+          "current_lineup": {
+            "games": 539,
+            "events": 539,
+            "accuracy": 0.6419294990723562,
+            "log_loss": 0.6345598456258249,
+            "brier": 0.22181341210340008
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.003203493511641019,
+            "interval": [
+              -0.01135629390262277,
+              0.004673062675085213
+            ]
+          },
+          "current_lineup": {
+            "delta": 0.007170141240375066,
+            "interval": [
+              -0.0038125049626207106,
+              0.018967313123373006
+            ]
+          }
+        }
+      },
+      "2:margin_11_plus": {
+        "scores": {
+          "baseline": {
+            "games": 413,
+            "events": 413,
+            "accuracy": 0.8692493946731235,
+            "log_loss": 0.34810951145422125,
+            "brier": 0.10481015448147447
+          },
+          "rotation_recent": {
+            "games": 413,
+            "events": 413,
+            "accuracy": 0.8692493946731235,
+            "log_loss": 0.34022218821583317,
+            "brier": 0.10287189786700031
+          },
+          "current_lineup": {
+            "games": 413,
+            "events": 413,
+            "accuracy": 0.8716707021791767,
+            "log_loss": 0.33767127256478346,
+            "brier": 0.10250974831026617
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.007887323238387998,
+            "interval": [
+              -0.013164793869511377,
+              -0.0026187888070371462
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.010438238889437804,
+            "interval": [
+              -0.018583023604025826,
+              -0.0022363415040218466
+            ]
+          }
+        }
+      },
+      "2:margin_6_10": {
+        "scores": {
+          "baseline": {
+            "games": 366,
+            "events": 366,
+            "accuracy": 0.7076502732240437,
+            "log_loss": 0.5475147572453917,
+            "brier": 0.18446670571793672
+          },
+          "rotation_recent": {
+            "games": 366,
+            "events": 366,
+            "accuracy": 0.7185792349726776,
+            "log_loss": 0.5471954472666639,
+            "brier": 0.18451375131835782
+          },
+          "current_lineup": {
+            "games": 366,
+            "events": 366,
+            "accuracy": 0.7185792349726776,
+            "log_loss": 0.5498891615521937,
+            "brier": 0.1852227799210435
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.0003193099787278555,
+            "interval": [
+              -0.00844344164464197,
+              0.008427796474323039
+            ]
+          },
+          "current_lineup": {
+            "delta": 0.002374404306801965,
+            "interval": [
+              -0.010270093710967093,
+              0.014661690461004576
+            ]
+          }
+        }
+      },
+      "3:close_0_5": {
+        "scores": {
+          "baseline": {
+            "games": 415,
+            "events": 415,
+            "accuracy": 0.655421686746988,
+            "log_loss": 0.6281246479158791,
+            "brier": 0.21903348666830913
+          },
+          "rotation_recent": {
+            "games": 415,
+            "events": 415,
+            "accuracy": 0.6602409638554216,
+            "log_loss": 0.6172813807500128,
+            "brier": 0.21437929097695388
+          },
+          "current_lineup": {
+            "games": 415,
+            "events": 415,
+            "accuracy": 0.6385542168674698,
+            "log_loss": 0.618287314523977,
+            "brier": 0.215072804642923
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.010843267165866166,
+            "interval": [
+              -0.01998606471956543,
+              -0.0014742956734657953
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.009837333391901881,
+            "interval": [
+              -0.021893197405192442,
+              0.0030944856690616703
+            ]
+          }
+        }
+      },
+      "3:margin_11_plus": {
+        "scores": {
+          "baseline": {
+            "games": 583,
+            "events": 583,
+            "accuracy": 0.9262435677530018,
+            "log_loss": 0.22252829092009116,
+            "brier": 0.06207769242008897
+          },
+          "rotation_recent": {
+            "games": 583,
+            "events": 583,
+            "accuracy": 0.9262435677530018,
+            "log_loss": 0.22026469485885966,
+            "brier": 0.06162154701822813
+          },
+          "current_lineup": {
+            "games": 583,
+            "events": 583,
+            "accuracy": 0.9262435677530018,
+            "log_loss": 0.2195611000465009,
+            "brier": 0.06155393403316251
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.0022635960612315017,
+            "interval": [
+              -0.0055959157302727745,
+              0.0014083982691638207
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.0029671908735902208,
+            "interval": [
+              -0.008261615618673408,
+              0.002576238865667445
+            ]
+          }
+        }
+      },
+      "3:margin_6_10": {
+        "scores": {
+          "baseline": {
+            "games": 320,
+            "events": 320,
+            "accuracy": 0.775,
+            "log_loss": 0.5072072105172989,
+            "brier": 0.16517599990547618
+          },
+          "rotation_recent": {
+            "games": 320,
+            "events": 320,
+            "accuracy": 0.76875,
+            "log_loss": 0.5061988381123037,
+            "brier": 0.16577209965287476
+          },
+          "current_lineup": {
+            "games": 320,
+            "events": 320,
+            "accuracy": 0.759375,
+            "log_loss": 0.5046721831516054,
+            "brier": 0.16625861602523778
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.0010083724049952504,
+            "interval": [
+              -0.010353513507209722,
+              0.008399046684265622
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.002535027365693506,
+            "interval": [
+              -0.014175958227914254,
+              0.009162876630372763
+            ]
+          }
+        }
+      },
+      "4:close_0_5": {
+        "scores": {
+          "baseline": {
+            "games": 353,
+            "events": 353,
+            "accuracy": 0.6572237960339944,
+            "log_loss": 0.6176397383478478,
+            "brier": 0.215046919764283
+          },
+          "rotation_recent": {
+            "games": 353,
+            "events": 353,
+            "accuracy": 0.6713881019830028,
+            "log_loss": 0.619663807200586,
+            "brier": 0.21573623629725228
+          },
+          "current_lineup": {
+            "games": 353,
+            "events": 353,
+            "accuracy": 0.6742209631728046,
+            "log_loss": 0.6167193649485662,
+            "brier": 0.21381885150167448
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": 0.002024068852738201,
+            "interval": [
+              -0.008019327703485441,
+              0.012142671616795157
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.0009203733992817147,
+            "interval": [
+              -0.014048976295139045,
+              0.012483785036376415
+            ]
+          }
+        }
+      },
+      "4:margin_11_plus": {
+        "scores": {
+          "baseline": {
+            "games": 687,
+            "events": 687,
+            "accuracy": 0.9898107714701602,
+            "log_loss": 0.053171303840326124,
+            "brier": 0.010175180412426694
+          },
+          "rotation_recent": {
+            "games": 687,
+            "events": 687,
+            "accuracy": 0.9898107714701602,
+            "log_loss": 0.05164107804149606,
+            "brier": 0.009990655015317903
+          },
+          "current_lineup": {
+            "games": 687,
+            "events": 687,
+            "accuracy": 0.9898107714701602,
+            "log_loss": 0.051386640822465114,
+            "brier": 0.009944956455027562
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.0015302257988300582,
+            "interval": [
+              -0.00300726095080399,
+              -4.5727366912699765e-05
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.001784663017861019,
+            "interval": [
+              -0.0037390593687169995,
+              -3.157264096794851e-05
+            ]
+          }
+        }
+      },
+      "4:margin_6_10": {
+        "scores": {
+          "baseline": {
+            "games": 278,
+            "events": 278,
+            "accuracy": 0.8561151079136691,
+            "log_loss": 0.39469120149915643,
+            "brier": 0.11897120091002228
+          },
+          "rotation_recent": {
+            "games": 278,
+            "events": 278,
+            "accuracy": 0.8669064748201439,
+            "log_loss": 0.39084686274290226,
+            "brier": 0.1181114225558484
+          },
+          "current_lineup": {
+            "games": 278,
+            "events": 278,
+            "accuracy": 0.8633093525179856,
+            "log_loss": 0.38594156671363866,
+            "brier": 0.11598310876600623
+          }
+        },
+        "paired": {
+          "rotation_recent": {
+            "delta": -0.0038443387562541354,
+            "interval": [
+              -0.013780282490892996,
+              0.005468756826822159
+            ]
+          },
+          "current_lineup": {
+            "delta": -0.00874963478551776,
+            "interval": [
+              -0.020162919820205006,
+              0.0028249266878030365
+            ]
+          }
+        }
+      }
+    }
+  },
+  "historical_inputs": {
+    "2023": [
+      "f3fac3a58cf1be8813f1f4332edb7fc8d83936df703892a700095d62f71da886",
+      "3a3c9212f3efd478911fca2e150ae51e8fcf400e7f6d353c14eff8695cb94a7b",
+      "968d835cd04b10533c5b5af8c0e41bf0154a73782e9446c76f765109223e8679",
+      "99703fe37996bf1638d0a1eeb0dfca25fff3cbf9701e283f43f4f0adb27458ac"
+    ],
+    "2024": [
+      "bda57bcb4f8aae57428979ac4a0f766f67c52c770d85b0e7fcf7237a333704b0",
+      "f9e48a0280cd217d100b6de1112d38a95209b08683c42bf77bf6c658b7fd8303",
+      "1e500a538ec45ddbcb58d9789b5494f8db4f25658eafd01d90f2d09600921665",
+      "45a17a7d996aaf878c9d800c863a8de0c5f2d5654dc9ebf6749d18b2512126a7"
+    ],
+    "2025": [
+      "71d7d02671268f793f13a13d1a8a271cba1241cd9ba28c3a363a3f16ad56acc7",
+      "2cbd73b08fd3f6e3e1e886859cab3a1927b8afe37a9e59210e8aa59b23e747ee",
+      "e89f7fbc1124092c715b722e6d72d9dd1b9d28776ca6888b508fd2831cd705e2",
+      "43a0d5db9fdd196528db33189c6f54adea23ebebe32a9ac959c0fa603a7ce633"
+    ],
+    "2026": [
+      "f7051c5c0c5b605419fcc0e0c13dd90df7803f96dab290554c1ef737433a98b2",
+      "efd137f95a41633d944ef13a78b5442560165eefc99e4d325901134bce11ce2f",
+      "29a29dc9efd055a93e069a0382ac830d98a13274bee655beba69d95cff099713",
+      "b1b08532bd365e5027c0729be191d7bb7ff86f24e4a1bcd088a3175a83e9d785"
+    ]
+  },
+  "schedule_sha256": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+  "source_predictions_sha256": "919f94351740eb6d4714d0b65f1103d37ef1ef7728d196d9ceb48b548a2ec5cd"
+}

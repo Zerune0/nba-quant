@@ -117,7 +117,7 @@ def information(state, prior, history, target):
                 seq=[0.]*(width-len(sequence))+sequence)
 
 
-def build(schedule, context, players, pregame, historical_state=None):
+def build(schedule, context, players, pregame, historical_state=None, observer=None):
     fixtures = json.loads(schedule.read_bytes())['games']
     totals = defaultdict(lambda:np.zeros(3))
     banks = {}
@@ -155,7 +155,8 @@ def build(schedule, context, players, pregame, historical_state=None):
                     audit['missing_events_or_prior'] += 1
                     continue
                 try:
-                    states = list(replay(ordered(events[gid]),starters.get(gid),
+                    plays = list(ordered(events[gid]))
+                    states = list(replay(plays,starters.get(gid),
                                          recover_lineups=True,actor_evidence=True))
                     ends = {s['period']:s for s in states if s['seconds_left']==0
                             and s['event_kind'] in ('end period','end game')}
@@ -194,6 +195,9 @@ def build(schedule, context, players, pregame, historical_state=None):
                         data = information(s,prior[gid],history,target)
                         data.update(player_inputs(s,sides,rotations,elapsed,totals,weighted,adjusted,target!='game'))
                         rows[(target,checkpoint)].append((gid,q,known,label,data))
+                        if observer is not None:
+                            observer(year,target,checkpoint,gid,s,label,data,sides,rotations,
+                                     elapsed,weighted,plays,states)
                 stints.extend((lineup,*values) for lineup,values in game_stints.items() if values[0]>=24)
                 updated.extend((team,q,lab) for q,end in ends.items()
                                for team,lab in zip(sides,(outcome(end['period_score']),2-outcome(end['period_score']))))
