@@ -1,0 +1,8 @@
+{
+  "frozen_lock_sha256": "3c382892d1145d249c008206f1d446405a5d6c919458db87e36d0cf0d174ba79",
+  "original_predictions_sha256": "c97d89ab32a7b720a32147bd703f6a798177628f85ef03f60ad2e357b97408f7",
+  "last_original_date": "2026-11-25",
+  "unchanged_original_forecasts": 54,
+  "new_historical_forecasts": 94,
+  "schedule_exclusions": []
+}

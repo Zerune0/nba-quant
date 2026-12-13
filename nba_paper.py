@@ -23,8 +23,8 @@ def contracts(root, prediction_file):
     assets, skipped = {},[]
     for entry in manifest:
         gid=entry['game_id']
-        g=games[gid]
-        if 'error' in entry or gid not in preds:
+        g=games.get(gid)
+        if g is None or 'error' in entry or gid not in preds:
             skipped.append(dict(game_id=gid,reason='missing_metadata_or_prediction'))
             continue
         raw=(root/'events'/(gid+'.json')).read_bytes()

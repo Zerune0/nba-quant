@@ -1,0 +1,8 @@
+{
+  "first_date": "2026-11-14",
+  "last_date": "2026-12-12",
+  "exclude_original_dates": ["2026-11-14", "2026-11-18", "2026-11-22", "2026-11-25"],
+  "minimum_independent_games": 100,
+  "original_protocol": "experiments/2026-11-27/market_protocol.json",
+  "scope": "One-time historical holdout, same 22 UTC archive window and original primary rule; no score-based game selection"
+}

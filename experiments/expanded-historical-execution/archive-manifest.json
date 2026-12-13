@@ -1,0 +1,131 @@
+{
+  "files": [
+    {
+      "name": "2026-11-15T22.sports.p1.parquet",
+      "sha256": "6cab12250e01dedf522b6206dd0d90d773ea682737c3fa37c70acf17a081282b",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-15/22/2026-11-15T22.sports.p1.parquet"
+    },
+    {
+      "name": "2026-11-15T22.sports.p2.parquet",
+      "sha256": "27f37bee5d4f3065c04e5834fad742574e7b4b5b7ebb836134aa201b868cf428",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-15/22/2026-11-15T22.sports.p2.parquet"
+    },
+    {
+      "name": "2026-11-16T22.sports.parquet",
+      "sha256": "17ef9fe336cfb51ecc0c681769c9e9aef2daa213df88ea7b28e5291a6052bdd6",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-16/22/2026-11-16T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-17T22.sports.parquet",
+      "sha256": "3749fb935535d45dbba2aa9a831e5b59d5bc10f2a2f8e50ad649983add921c7a",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-17/22/2026-11-17T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-19T22.sports.parquet",
+      "sha256": "da04cf8d331dcc0eef7b3bfcbc756b3a3006c7523c68e01f0103e4a7dd8a42eb",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-19/22/2026-11-19T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-20T22.sports.parquet",
+      "sha256": "4b6e0359263336a973088732681330a0ff965ff014170023b0e3c37bb6ba8a1f",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-20/22/2026-11-20T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-21T22.sports.p1.parquet",
+      "sha256": "6f8ef04c33bc50d636e4893350b925adcd1409f2d922ac6baab45b2be6c299d6",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/22/2026-11-21T22.sports.p1.parquet"
+    },
+    {
+      "name": "2026-11-21T22.sports.p2.parquet",
+      "sha256": "886a9eb96ee88dfb6d774bd58c1684b3d5c4431f27a7475b6c44812aaf0dc943",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-21/22/2026-11-21T22.sports.p2.parquet"
+    },
+    {
+      "name": "2026-11-23T22.sports.nba.parquet",
+      "sha256": "c9b2f7493ef7a4ef5cf4ffa8a33fb807dad54e18a1cfe0c5a48757b948e2222e",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-23/22/2026-11-23T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-11-24T22.sports.nba.parquet",
+      "sha256": "eed82ca6ceeb768b3ef982b16211fa1cc7bd38a47b5c1742c03377d107f18e58",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-24/22/2026-11-24T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-11-27T22.sports.nba.parquet",
+      "sha256": "154c4760a7b7bcecb7589c92c6ef6e707d8dac1d9ddcac49e9af3b2513a2f15e",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-27/22/2026-11-27T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-11-28T22.sports.nba.parquet",
+      "sha256": "846ba588f242ce823e1a30d123658f6c21536fff8347598e1b18489dcf7d7159",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-28/22/2026-11-28T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-11-29T22.sports.nba.parquet",
+      "sha256": "1f6d5b7f8cbb8f15f1676b6d2294a39db66c595e8985166fef31e6593b694344",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-29/22/2026-11-29T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-11-30T22.sports.nba.parquet",
+      "sha256": "caed9d754ada7888228d45b8d3ae69ea0fdd4a9ef901f03ce28f67da48d5bb08",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-30/22/2026-11-30T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-12-01T22.sports.nba.parquet",
+      "sha256": "436cbe86b8aa76a27efd3b49c5da93c4db27e35fb1cbdf710177c15b2e8994af",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-12-01/22/2026-12-01T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-12-02T22.sports.nba.parquet",
+      "sha256": "509168d6f33ade8ce0e0f538d6c94a23a4e47968aaab89f546442d4a3a766d3d",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-12-02/22/2026-12-02T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-12-03T22.sports.nba.parquet",
+      "sha256": "f985f86f766c01d4e4577397970bca42be65884d54a76b4f058c9c2b9aecdfde",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-12-03/22/2026-12-03T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-12-04T22.sports.nba.parquet",
+      "sha256": "c38cd7f94a04c21058093b599a53d72cf808046444b30184412750d7143e557d",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-12-04/22/2026-12-04T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-12-05T22.sports.nba.parquet",
+      "sha256": "811b9b799e6c1cb0939d5eb1251f1e347d0348bfe47022fd41c38e6b7439bc8d",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-12-05/22/2026-12-05T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-12-06T22.sports.nba.parquet",
+      "sha256": "1a41e6310cb70ec6c52a171afb58d09b2cd852c9725237fcb1fb6f0ec1d502a0",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-12-06/22/2026-12-06T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-12-07T22.sports.nba.parquet",
+      "sha256": "58e8ad714aa9fa82f1fb92b182be7a44fbec39c6f80217b5c0c588853fe6a353",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-12-07/22/2026-12-07T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-12-08T22.sports.nba.parquet",
+      "sha256": "1c11f72efb11062fe7b6df9342d0419c03646b6fa46e1c69b2688479a3cc2561",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-12-08/22/2026-12-08T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-12-10T22.sports.nba.parquet",
+      "sha256": "7ca8a7b93a366e0eae465eb7e6f506e5dcfdd000d35d5f9773acf37f915688d9",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-12-10/22/2026-12-10T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-12-11T22.sports.nba.parquet",
+      "sha256": "86c07aa39220a20d0d4b6247721c8ac27fff7ca30d187b08f7fc47165d075580",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-12-11/22/2026-12-11T22.sports.nba.parquet"
+    },
+    {
+      "name": "2026-12-12T22.sports.nba.parquet",
+      "sha256": "a27743160fe25a11930243f8579a07440c3054e258a8f097f285345a193a17cb",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-12-12/22/2026-12-12T22.sports.nba.parquet"
+    }
+  ],
+  "source": "PendulumFlow v3.1",
+  "license": "CC BY-NC 4.0"
+}

@@ -1,0 +1,8 @@
+{
+  "unique_scored_games": 130,
+  "unique_filled_games": 57,
+  "original_dates_excluded": true,
+  "paired_log_loss_recomputed": true,
+  "trade_pnl_recomputed": true,
+  "ending_equity_reconciled": true
+}
