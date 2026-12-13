@@ -1,0 +1,129 @@
+{
+  "mode": "synthetic_learning_fixture",
+  "protocol_sha256": "edd918e1dcbf9a7a93a358ee99aae949ed4a2762d1f09f075fd95cc3dfbaed18",
+  "planned_games": [
+    "synthetic-1"
+  ],
+  "evaluated_through": "2026-12-15T01:01:00Z",
+  "contracts": {
+    "synthetic-1": {
+      "tokens": {
+        "home": "home",
+        "away": "away"
+      },
+      "fee_rate": "0.05"
+    }
+  },
+  "events": [
+    {
+      "kind": "book",
+      "id": "0:book",
+      "game_id": "synthetic-1",
+      "at": "2026-12-15T01:00:00Z",
+      "source_at": "2026-12-15T01:00:00Z",
+      "token": "home",
+      "open": true,
+      "bids": [
+        [
+          ".40",
+          "20"
+        ]
+      ],
+      "asks": [
+        [
+          ".50",
+          "20"
+        ]
+      ]
+    },
+    {
+      "kind": "checkpoint",
+      "id": "1:checkpoint",
+      "game_id": "synthetic-1",
+      "at": "2026-12-15T01:00:01Z",
+      "period": 1,
+      "p_home": ".9"
+    },
+    {
+      "kind": "book",
+      "id": "3:book",
+      "game_id": "synthetic-1",
+      "at": "2026-12-15T01:00:03Z",
+      "source_at": "2026-12-15T01:00:03Z",
+      "token": "home",
+      "open": true,
+      "bids": [
+        [
+          ".40",
+          "20"
+        ]
+      ],
+      "asks": [
+        [
+          ".50",
+          "20"
+        ]
+      ]
+    },
+    {
+      "kind": "book",
+      "id": "5:book",
+      "game_id": "synthetic-1",
+      "at": "2026-12-15T01:00:05Z",
+      "source_at": "2026-12-15T01:00:05Z",
+      "token": "home",
+      "open": true,
+      "bids": [
+        [
+          ".60",
+          "4"
+        ]
+      ],
+      "asks": [
+        [
+          ".70",
+          "4"
+        ]
+      ]
+    },
+    {
+      "kind": "checkpoint",
+      "id": "6:checkpoint",
+      "game_id": "synthetic-1",
+      "at": "2026-12-15T01:00:06Z",
+      "period": 2,
+      "p_home": ".4"
+    },
+    {
+      "kind": "book",
+      "id": "8:book",
+      "game_id": "synthetic-1",
+      "at": "2026-12-15T01:00:08Z",
+      "source_at": "2026-12-15T01:00:08Z",
+      "token": "home",
+      "open": true,
+      "bids": [
+        [
+          ".60",
+          "4"
+        ]
+      ],
+      "asks": [
+        [
+          ".70",
+          "4"
+        ]
+      ]
+    },
+    {
+      "kind": "settlement",
+      "id": "10:settlement",
+      "game_id": "synthetic-1",
+      "at": "2026-12-15T01:00:10Z",
+      "payout": {
+        "home": "1",
+        "away": "0"
+      }
+    }
+  ]
+}

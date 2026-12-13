@@ -67,6 +67,8 @@ def run(doc,spec):
     journal=[]
     marks=[opening]
     realized=[opening]
+    valuation=[]
+    realized_timeline=[]
     fees=D(0)
     max_cost=D(0)
     max_game_cost=D(0)
@@ -105,6 +107,7 @@ def run(doc,spec):
                 return
             value+=sum(px*qty-fee for px,qty,fee in fills)
         marks.append(value)
+        valuation.append(dict(at=now.isoformat(),equity=str(value)))
     for e in ordered:
         now=parse_time(e['at'])
         expire(now)
@@ -156,6 +159,7 @@ def run(doc,spec):
                         if not position['qty']:
                             positions.pop(game)
                         realized.append(cash+sum(p['cost'] for p in positions.values()))
+                        realized_timeline.append(dict(at=now.isoformat(),equity=str(realized[-1])))
                     counts['filled_orders']+=1
                     counts['partial_orders']+=remaining>=QUANTUM
                     counts[f'{side}_fills']+=1
@@ -227,6 +231,7 @@ def run(doc,spec):
                 cash+=position['qty']*payout
                 push('settlement',now,game,payout=str(payout),shares=str(position['qty']),cash=str(cash),source=e.get('source'))
                 realized.append(cash+sum(p['cost'] for p in positions.values()))
+                realized_timeline.append(dict(at=now.isoformat(),equity=str(realized[-1])))
             mark(now)
         open_cost=sum(o['cost'] for o in positions.values())
         reserved_cash=sum(o['amount'] for o in pending.values() if o['side']=='buy')
@@ -254,7 +259,8 @@ def run(doc,spec):
                 mark_count=len(marks)-1,max_open_cost=str(max_cost),max_game_open_cost=str(max_game_cost),
                 max_reserved_cash=str(max_reserved),max_capital_committed=str(max_capital),
                 pending_positions=len(positions),fees=str(fees),ending_cash=str(cash),
-                journal=journal,orders_submitted=0)
+                journal=journal,marked_equity=valuation,realized_equity=realized_timeline,
+                data_gaps=doc.get('data_gaps',[]),orders_submitted=0)
 
 
 if __name__=='__main__':

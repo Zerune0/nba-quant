@@ -1,0 +1,12 @@
+{
+  "purpose": "Synthetic learning fixture. Never use it for sports or trading research.",
+  "games": [
+    {"game_id":"a","status":"final","home":"BOS","away":"PHI","home_score":126,"away_score":117},
+    {"game_id":"b","status":"final","home":"TOR","away":"CHA","home_score":100,"away_score":103},
+    {"game_id":"c","status":"scheduled","home":"DET","away":"BKN","home_score":null,"away_score":null}
+  ],
+  "predictions": [
+    {"game_id":"a","p_home":0.75},
+    {"game_id":"b","p_home":0.25}
+  ]
+}

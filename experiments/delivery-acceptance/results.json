@@ -1,0 +1,87 @@
+{
+  "date_et": "2026-12-13",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "macOS arm64",
+    "isolated_venv": true,
+    "fresh_source_copy": true,
+    "network_collection_enabled": false
+  },
+  "tests": {
+    "status": "passed",
+    "count": 163
+  },
+  "historical_full_replay": {
+    "status": "passed",
+    "steps": {
+      "development": 0,
+      "test-development": 0,
+      "replica": 0,
+      "test-replica": 0,
+      "injury-study": 0,
+      "clock": 0,
+      "availability": 0,
+      "snapshot": 0,
+      "market": 0,
+      "verification": 0
+    },
+    "verification_sha256": "35717998d66063eeb45e98af2c4e31f154972860d43c8874839991d56042361a"
+  },
+  "published_reconciliation": {
+    "event_execution": {
+      "shares": "59.98080614",
+      "fee": "0.403071017260800000",
+      "probe_cash": "990.000000000339200000",
+      "strategy_orders": 0,
+      "verification_scope": "published receipts; use event-replay for raw-input verification"
+    },
+    "ensembles": {
+      "game": {
+        "games": 1318,
+        "states": 3954,
+        "singles": 10,
+        "pairs": 45
+      },
+      "next_period": {
+        "games": 1318,
+        "states": 3954,
+        "singles": 10,
+        "pairs": 45
+      }
+    },
+    "portfolio": {
+      "status": "no_forward_report_supplied",
+      "protocol_sha256": "edd918e1dcbf9a7a93a358ee99aae949ed4a2762d1f09f075fd95cc3dfbaed18"
+    }
+  },
+  "raw_market_replay": {
+    "status": "passed",
+    "raw_book_sha256": {
+      "2026-12-12T01.sports.nba.parquet": "fcadd6387d5174b54c5148293408ec65b615e9678320aa29bf78f729050b7c67",
+      "2026-12-12T02.sports.nba.parquet": "c398e250820aedf85860ff31655fddde9ceafc48b052984dbdd527aba3f11732",
+      "2026-12-12T03.sports.nba.parquet": "a896365fae6451f4e96477f9af347c0fd45a023c6a974faca2836060080c1d6c"
+    },
+    "decision_input_fingerprint": "8dc968f9479a58da68691f5d098cd8a1002ac365e00159900894310c70368479",
+    "probe_settlement": {
+      "settled_at": "2026-12-12T04:31:39.306016+00:00",
+      "payout": "0E-8",
+      "cash_after": "990.000000000339200000",
+      "profit": "-9.999999999660800000"
+    },
+    "restart_new_entries": 0
+  },
+  "learning_fixture": {
+    "ending_cash": "1002.02550000000000",
+    "excluded_from_strategy": true
+  },
+  "frozen_gru_load": {
+    "status": "passed",
+    "package": "torch 2.15.0",
+    "weight": 0.9
+  },
+  "pending": [
+    "new prospective games while automatic collection is paused",
+    "Polymates executable book verification"
+  ],
+  "protocol_sha256": "edd918e1dcbf9a7a93a358ee99aae949ed4a2762d1f09f075fd95cc3dfbaed18"
+}
