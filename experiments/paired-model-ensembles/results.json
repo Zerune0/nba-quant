@@ -1,0 +1,2844 @@
+{
+  "results": {
+    "game": {
+      "singles": {
+        "baseline": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.7673242286292363,
+          "log_loss": 0.4666622831679162,
+          "brier": 0.15544904571001583
+        },
+        "rotation_recent": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.7721294891249368,
+          "log_loss": 0.4627815306879188,
+          "brier": 0.1540240375108886
+        },
+        "current_lineup": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.7731411229135055,
+          "log_loss": 0.46205523353668915,
+          "brier": 0.15402333628814005
+        },
+        "logistic": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.7622660596863936,
+          "log_loss": 0.472901992386714,
+          "brier": 0.1581226648292863
+        },
+        "forest": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.7680829539706627,
+          "log_loss": 0.4719924756873472,
+          "brier": 0.15661938649860332
+        },
+        "lightgbm": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.7701062215477998,
+          "log_loss": 0.46747116311642456,
+          "brier": 0.15544637567550146
+        },
+        "xgboost": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.7696004046535155,
+          "log_loss": 0.468323256870728,
+          "brier": 0.15596078671553779
+        },
+        "gru": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.7711178553363685,
+          "log_loss": 0.46310031400905666,
+          "brier": 0.154240297371914
+        },
+        "gam": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.7678300455235206,
+          "log_loss": 0.465632300317513,
+          "brier": 0.15519788813643287
+        },
+        "gam_players": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.7736469398077898,
+          "log_loss": 0.46025269238054667,
+          "brier": 0.15326230581829253
+        }
+      },
+      "pairs": {
+        "baseline+current_lineup": {
+          "weight": 0.25,
+          "reference": "current_lineup",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7726353060192211,
+            "log_loss": 0.4622932064162026,
+            "brier": 0.15400582236384308
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7698533131006576,
+            "log_loss": 0.46314273182782867,
+            "brier": 0.1542376026260567
+          },
+          "paired": {
+            "delta": 0.00023797287951352395,
+            "interval": [
+              -0.0009289304595820709,
+              0.0013666839462181206
+            ]
+          },
+          "disagreement": 0.044764795144157814,
+          "first_only_correct": 0.01947395042994436,
+          "second_only_correct": 0.025290844714213456
+        },
+        "baseline+forest": {
+          "weight": 0.9,
+          "reference": "baseline",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.766818411734952,
+            "log_loss": 0.4664574038526956,
+            "brier": 0.15530495471453884
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7690945877592312,
+            "log_loss": 0.46736400195419836,
+            "brier": 0.15530886867559915
+          },
+          "paired": {
+            "delta": -0.00020487931522056315,
+            "interval": [
+              -0.000767372726107249,
+              0.0003449260260531433
+            ]
+          },
+          "disagreement": 0.04375316135558928,
+          "first_only_correct": 0.021497218007081438,
+          "second_only_correct": 0.02225594334850784
+        },
+        "baseline+gam": {
+          "weight": 0.5,
+          "reference": "baseline",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7660596863935256,
+            "log_loss": 0.466048964766135,
+            "brier": 0.15528770116940033
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7660596863935256,
+            "log_loss": 0.466048964766135,
+            "brier": 0.15528770116940033
+          },
+          "paired": {
+            "delta": -0.0006133184017811164,
+            "interval": [
+              -0.0011951190685551226,
+              -6.187516914366976e-05
+            ]
+          },
+          "disagreement": 0.008598887202832575,
+          "first_only_correct": 0.004046535154274153,
+          "second_only_correct": 0.004552352048558422
+        },
+        "baseline+gam_players": {
+          "weight": 0.1,
+          "reference": "gam_players",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.774152756702074,
+            "log_loss": 0.46047131276767067,
+            "brier": 0.15330880823345175
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7711178553363683,
+            "log_loss": 0.4622778191453578,
+            "brier": 0.1538774213918955
+          },
+          "paired": {
+            "delta": 0.00021862038712398588,
+            "interval": [
+              -0.00024465853726587076,
+              0.0006775000187364365
+            ]
+          },
+          "disagreement": 0.042235710672736466,
+          "first_only_correct": 0.017956499747091553,
+          "second_only_correct": 0.024279210925644917
+        },
+        "baseline+gru": {
+          "weight": 0.25,
+          "reference": "gru",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7690945877592312,
+            "log_loss": 0.46236492744566277,
+            "brier": 0.15392996390483046
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7716236722306526,
+            "log_loss": 0.46274794599476443,
+            "brier": 0.1540279774721529
+          },
+          "paired": {
+            "delta": -0.0007353865633938464,
+            "interval": [
+              -0.002207718122645113,
+              0.000723368372179733
+            ]
+          },
+          "disagreement": 0.056398583712696,
+          "first_only_correct": 0.026302478502781994,
+          "second_only_correct": 0.03009610520991401
+        },
+        "baseline+lightgbm": {
+          "weight": 0.75,
+          "reference": "baseline",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7675771370763783,
+            "log_loss": 0.4653694441272651,
+            "brier": 0.15487878540322664
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7713707637835104,
+            "log_loss": 0.46510107296071607,
+            "brier": 0.1546882536285445
+          },
+          "paired": {
+            "delta": -0.0012928390406510553,
+            "interval": [
+              -0.002668418478483352,
+              4.082601152432466e-05
+            ]
+          },
+          "disagreement": 0.060950935761254425,
+          "first_only_correct": 0.029084471421345473,
+          "second_only_correct": 0.03186646433990895
+        },
+        "baseline+logistic": {
+          "weight": 0.75,
+          "reference": "baseline",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7678300455235206,
+            "log_loss": 0.46477563831050384,
+            "brier": 0.15480122043276653
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7670713201820942,
+            "log_loss": 0.4651195038611529,
+            "brier": 0.1550308818602285
+          },
+          "paired": {
+            "delta": -0.0018866448574122584,
+            "interval": [
+              -0.003572607535230635,
+              -0.00020413135474924463
+            ]
+          },
+          "disagreement": 0.0819423368740516,
+          "first_only_correct": 0.04350025290844714,
+          "second_only_correct": 0.03844208396560445
+        },
+        "baseline+rotation_recent": {
+          "weight": 0.25,
+          "reference": "rotation_recent",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7723823975720789,
+            "log_loss": 0.4632251000632692,
+            "brier": 0.15415334100994166
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7713707637835104,
+            "log_loss": 0.4640169154638281,
+            "brier": 0.15443394354281387
+          },
+          "paired": {
+            "delta": 0.00044356937535049406,
+            "interval": [
+              -0.0005060543394333138,
+              0.0013936695477525499
+            ]
+          },
+          "disagreement": 0.03110773899848255,
+          "first_only_correct": 0.013151239251390997,
+          "second_only_correct": 0.017956499747091553
+        },
+        "baseline+xgboost": {
+          "weight": 0.5,
+          "reference": "baseline",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7708649468892262,
+            "log_loss": 0.46526185781982526,
+            "brier": 0.15487869445877858
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7708649468892262,
+            "log_loss": 0.46526185781982526,
+            "brier": 0.15487869445877858
+          },
+          "paired": {
+            "delta": -0.0014004253480908286,
+            "interval": [
+              -0.004192066913675603,
+              0.0014679681322099806
+            ]
+          },
+          "disagreement": 0.05589276681841174,
+          "first_only_correct": 0.02680829539706626,
+          "second_only_correct": 0.029084471421345473
+        },
+        "current_lineup+forest": {
+          "weight": 0.9,
+          "reference": "current_lineup",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7736469398077896,
+            "log_loss": 0.4622359175608432,
+            "brier": 0.1539705876512158
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7733940313606475,
+            "log_loss": 0.4648421186958599,
+            "brier": 0.15445371234345337
+          },
+          "paired": {
+            "delta": 0.00018068402415412945,
+            "interval": [
+              -0.0004268585020195098,
+              0.0007890502357790691
+            ]
+          },
+          "disagreement": 0.048052604957005564,
+          "first_only_correct": 0.026555386949924126,
+          "second_only_correct": 0.021497218007081438
+        },
+        "current_lineup+gam": {
+          "weight": 0.75,
+          "reference": "current_lineup",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7718765806777947,
+            "log_loss": 0.46197757935095907,
+            "brier": 0.15392067958399425
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.770612038442084,
+            "log_loss": 0.46255591992155,
+            "brier": 0.15408221932399446
+          },
+          "paired": {
+            "delta": -7.765418573002789e-05,
+            "interval": [
+              -0.0012723441418640452,
+              0.0010790911505210755
+            ]
+          },
+          "disagreement": 0.04274152756702074,
+          "first_only_correct": 0.024026302478502782,
+          "second_only_correct": 0.018715225088517955
+        },
+        "current_lineup+gam_players": {
+          "weight": 0.1,
+          "reference": "gam_players",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.774405665149216,
+            "log_loss": 0.46039779512937,
+            "brier": 0.15332578139290837
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7749114820435005,
+            "log_loss": 0.4610556220291053,
+            "brier": 0.15360774474108038
+          },
+          "paired": {
+            "delta": 0.0001451027488233343,
+            "interval": [
+              2.2927007534346196e-05,
+              0.00026160100875710965
+            ]
+          },
+          "disagreement": 0.010622154779969651,
+          "first_only_correct": 0.005058168942842691,
+          "second_only_correct": 0.00556398583712696
+        },
+        "current_lineup+gru": {
+          "weight": 0.25,
+          "reference": "gru",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.774152756702074,
+            "log_loss": 0.4623420878402745,
+            "brier": 0.15401125751024825
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7746585735963583,
+            "log_loss": 0.46192465331690574,
+            "brier": 0.153898750709064
+          },
+          "paired": {
+            "delta": -0.000758226168782115,
+            "interval": [
+              -0.0014130504529282126,
+              -0.0001200544774819854
+            ]
+          },
+          "disagreement": 0.03136064744562468,
+          "first_only_correct": 0.01669195751138088,
+          "second_only_correct": 0.014668689934243804
+        },
+        "current_lineup+lightgbm": {
+          "weight": 0.9,
+          "reference": "current_lineup",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7738998482549319,
+            "log_loss": 0.4620739834244265,
+            "brier": 0.1539729810333983
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7738998482549317,
+            "log_loss": 0.463340709577561,
+            "brier": 0.15419969155549318
+          },
+          "paired": {
+            "delta": 1.87498877373915e-05,
+            "interval": [
+              -0.0004350825531623182,
+              0.00047762721265458784
+            ]
+          },
+          "disagreement": 0.041982802225594334,
+          "first_only_correct": 0.022508851795649976,
+          "second_only_correct": 0.01947395042994436
+        },
+        "current_lineup+logistic": {
+          "weight": 0.9,
+          "reference": "current_lineup",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7736469398077896,
+            "log_loss": 0.4619399471660474,
+            "brier": 0.15397178679362644
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7690945877592312,
+            "log_loss": 0.4640509311963023,
+            "brier": 0.154791105145857
+          },
+          "paired": {
+            "delta": -0.00011528637064160806,
+            "interval": [
+              -0.000606651173377994,
+              0.0003911134305587569
+            ]
+          },
+          "disagreement": 0.07005563985837127,
+          "first_only_correct": 0.04046535154274153,
+          "second_only_correct": 0.02959028831562974
+        },
+        "current_lineup+rotation_recent": {
+          "weight": 0.5,
+          "reference": "current_lineup",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7716236722306526,
+            "log_loss": 0.4617602005014358,
+            "brier": 0.15375895695132263
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7716236722306526,
+            "log_loss": 0.4617602005014358,
+            "brier": 0.15375895695132263
+          },
+          "paired": {
+            "delta": -0.00029503303525326417,
+            "interval": [
+              -0.0017855241763833306,
+              0.0011494819330881126
+            ]
+          },
+          "disagreement": 0.03237228123419322,
+          "first_only_correct": 0.01669195751138088,
+          "second_only_correct": 0.01568032372281234
+        },
+        "current_lineup+xgboost": {
+          "weight": 0.75,
+          "reference": "current_lineup",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7718765806777947,
+            "log_loss": 0.462499956369575,
+            "brier": 0.1540994057139998
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7726353060192213,
+            "log_loss": 0.46369317495079737,
+            "brier": 0.1544476705938527
+          },
+          "paired": {
+            "delta": 0.0004447228328859132,
+            "interval": [
+              -0.0006641582057505498,
+              0.001523313054045577
+            ]
+          },
+          "disagreement": 0.041982802225594334,
+          "first_only_correct": 0.02276176024279211,
+          "second_only_correct": 0.019221041982802226
+        },
+        "forest+gam": {
+          "weight": 0.1,
+          "reference": "gam",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7683358624178048,
+            "log_loss": 0.4655899675328982,
+            "brier": 0.15508855818410278
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7698533131006576,
+            "log_loss": 0.46701040141856465,
+            "brier": 0.1552100823493315
+          },
+          "paired": {
+            "delta": -4.2332784614796746e-05,
+            "interval": [
+              -0.0005849662534406248,
+              0.0004951134220675362
+            ]
+          },
+          "disagreement": 0.045270612038442085,
+          "first_only_correct": 0.02276176024279211,
+          "second_only_correct": 0.022508851795649976
+        },
+        "forest+gam_players": {
+          "weight": 0.1,
+          "reference": "gam_players",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7736469398077896,
+            "log_loss": 0.4606953721478657,
+            "brier": 0.1533086629820596
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7744056651492162,
+            "log_loss": 0.464141953333623,
+            "brier": 0.1541370936466034
+          },
+          "paired": {
+            "delta": 0.0004426797673190416,
+            "interval": [
+              -0.0001415834450366289,
+              0.0010239796393284315
+            ]
+          },
+          "disagreement": 0.04754678806272129,
+          "first_only_correct": 0.020991401112797167,
+          "second_only_correct": 0.026555386949924126
+        },
+        "forest+gru": {
+          "weight": 0.1,
+          "reference": "gru",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7736469398077896,
+            "log_loss": 0.46278490300351877,
+            "brier": 0.1540535713431762
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7716236722306525,
+            "log_loss": 0.46443844575772997,
+            "brier": 0.15425030043135113
+          },
+          "paired": {
+            "delta": -0.00031541100553792947,
+            "interval": [
+              -0.0010864282377176055,
+              0.0004483501307958909
+            ]
+          },
+          "disagreement": 0.057663125948406675,
+          "first_only_correct": 0.027314112291350532,
+          "second_only_correct": 0.030349013657056147
+        },
+        "forest+lightgbm": {
+          "weight": 0.25,
+          "reference": "lightgbm",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.770612038442084,
+            "log_loss": 0.46778917826095495,
+            "brier": 0.15539016761500346
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7718765806777947,
+            "log_loss": 0.4686598692092907,
+            "brier": 0.15556693339868777
+          },
+          "paired": {
+            "delta": 0.00031801514453033117,
+            "interval": [
+              -0.0007045567243312217,
+              0.0013193981135416178
+            ]
+          },
+          "disagreement": 0.04046535154274153,
+          "first_only_correct": 0.019221041982802226,
+          "second_only_correct": 0.021244309559939303
+        },
+        "forest+logistic": {
+          "weight": 0.5,
+          "reference": "forest",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7645422357106729,
+            "log_loss": 0.46676402173832343,
+            "brier": 0.15531356949315836
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7645422357106729,
+            "log_loss": 0.46676402173832343,
+            "brier": 0.15531356949315836
+          },
+          "paired": {
+            "delta": -0.005228453949023713,
+            "interval": [
+              -0.008883334379055247,
+              -0.0016016303473457049
+            ]
+          },
+          "disagreement": 0.082701062215478,
+          "first_only_correct": 0.04425897824987354,
+          "second_only_correct": 0.03844208396560445
+        },
+        "forest+rotation_recent": {
+          "weight": 0.1,
+          "reference": "rotation_recent",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7718765806777947,
+            "log_loss": 0.4629633772532982,
+            "brier": 0.15402063980543435
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7736469398077898,
+            "log_loss": 0.46542550524140774,
+            "brier": 0.15459134365967445
+          },
+          "paired": {
+            "delta": 0.00018184656537952574,
+            "interval": [
+              -0.00043772465344424805,
+              0.0007747046395945954
+            ]
+          },
+          "disagreement": 0.041982802225594334,
+          "first_only_correct": 0.01896813353566009,
+          "second_only_correct": 0.023014668689934244
+        },
+        "forest+xgboost": {
+          "weight": 0.25,
+          "reference": "xgboost",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7701062215477998,
+            "log_loss": 0.4682274125866114,
+            "brier": 0.1556965836728378
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7711178553363683,
+            "log_loss": 0.4688338631877852,
+            "brier": 0.15571828276691765
+          },
+          "paired": {
+            "delta": -9.584428411660063e-05,
+            "interval": [
+              -0.0012609133783391027,
+              0.0010421836113547274
+            ]
+          },
+          "disagreement": 0.0409711684370258,
+          "first_only_correct": 0.019726858877086494,
+          "second_only_correct": 0.021244309559939303
+        },
+        "gam+gam_players": {
+          "weight": 0.1,
+          "reference": "gam_players",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7738998482549317,
+            "log_loss": 0.46038607751965976,
+            "brier": 0.15328985248759638
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.772382397572079,
+            "log_loss": 0.46182147272849516,
+            "brier": 0.15376895374816776
+          },
+          "paired": {
+            "delta": 0.00013338513911312065,
+            "interval": [
+              -0.00031166286898082993,
+              0.0005738264232391233
+            ]
+          },
+          "disagreement": 0.039706626201315126,
+          "first_only_correct": 0.016944865958523014,
+          "second_only_correct": 0.02276176024279211
+        },
+        "gam+gru": {
+          "weight": 0.25,
+          "reference": "gru",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7701062215477998,
+            "log_loss": 0.4620281832746393,
+            "brier": 0.15383725576396604
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7708649468892261,
+            "log_loss": 0.4621412897308641,
+            "brier": 0.15386250702206988
+          },
+          "paired": {
+            "delta": -0.0010721307344172207,
+            "interval": [
+              -0.0026043754392141103,
+              0.00036475175254583263
+            ]
+          },
+          "disagreement": 0.054375316135558925,
+          "first_only_correct": 0.02554375316135559,
+          "second_only_correct": 0.028831562974203338
+        },
+        "gam+lightgbm": {
+          "weight": 0.75,
+          "reference": "gam",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7698533131006576,
+            "log_loss": 0.46471807019295314,
+            "brier": 0.15470805953260552
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7718765806777947,
+            "log_loss": 0.4647456597871745,
+            "brier": 0.15458619792117448
+          },
+          "paired": {
+            "delta": -0.0009142301245599527,
+            "interval": [
+              -0.0022256977813993935,
+              0.0003884065097707652
+            ]
+          },
+          "disagreement": 0.057916034395548814,
+          "first_only_correct": 0.0278199291856348,
+          "second_only_correct": 0.03009610520991401
+        },
+        "gam+logistic": {
+          "weight": 0.75,
+          "reference": "gam",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7673242286292363,
+            "log_loss": 0.46395876567029914,
+            "brier": 0.15459129541507546
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.768588770864947,
+            "log_loss": 0.46452838559674353,
+            "brier": 0.15487656062343194
+          },
+          "paired": {
+            "delta": -0.0016735346472139226,
+            "interval": [
+              -0.0033583977790021726,
+              7.283855433324494e-05
+            ]
+          },
+          "disagreement": 0.08244815376833586,
+          "first_only_correct": 0.04400606980273141,
+          "second_only_correct": 0.03844208396560445
+        },
+        "gam+rotation_recent": {
+          "weight": 0.25,
+          "reference": "rotation_recent",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7718765806777946,
+            "log_loss": 0.46290257545041447,
+            "brier": 0.15406450120917883
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7706120384420841,
+            "log_loss": 0.46341892447230965,
+            "brier": 0.15427363087953294
+          },
+          "paired": {
+            "delta": 0.00012104476249574351,
+            "interval": [
+              -0.0008630110534145804,
+              0.0011323323456120947
+            ]
+          },
+          "disagreement": 0.03161355589276682,
+          "first_only_correct": 0.013657056145675266,
+          "second_only_correct": 0.017956499747091553
+        },
+        "gam+xgboost": {
+          "weight": 0.75,
+          "reference": "gam",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7680829539706627,
+            "log_loss": 0.46474600230210433,
+            "brier": 0.1547853122301437
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7713707637835104,
+            "log_loss": 0.46490790706838986,
+            "brier": 0.15477493669123144
+          },
+          "paired": {
+            "delta": -0.0008862980154087013,
+            "interval": [
+              -0.0023005081941087223,
+              0.0005168429617484271
+            ]
+          },
+          "disagreement": 0.05285786545270612,
+          "first_only_correct": 0.02554375316135559,
+          "second_only_correct": 0.027314112291350532
+        },
+        "gam_players+gru": {
+          "weight": 0.5,
+          "reference": "gam_players",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7738998482549319,
+            "log_loss": 0.460933341097854,
+            "brier": 0.15349345647590207
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7738998482549319,
+            "log_loss": 0.460933341097854,
+            "brier": 0.15349345647590207
+          },
+          "paired": {
+            "delta": 0.0006806487173073259,
+            "interval": [
+              -0.0006040687581748932,
+              0.0019776756673206297
+            ]
+          },
+          "disagreement": 0.028831562974203338,
+          "first_only_correct": 0.01568032372281234,
+          "second_only_correct": 0.013151239251390997
+        },
+        "gam_players+lightgbm": {
+          "weight": 0.9,
+          "reference": "gam_players",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7738998482549319,
+            "log_loss": 0.46052743003770574,
+            "brier": 0.15330720943304088
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7749114820435004,
+            "log_loss": 0.4626367492587589,
+            "brier": 0.15387238693863997
+          },
+          "paired": {
+            "delta": 0.0002747376571590646,
+            "interval": [
+              -0.0001506396661569538,
+              0.0006895776029030768
+            ]
+          },
+          "disagreement": 0.04046535154274153,
+          "first_only_correct": 0.022003034901365705,
+          "second_only_correct": 0.018462316641375823
+        },
+        "gam_players+logistic": {
+          "weight": 0.9,
+          "reference": "gam_players",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.774405665149216,
+            "log_loss": 0.4603033157265713,
+            "brier": 0.15328489114180113
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7685887708649469,
+            "log_loss": 0.46308741251588675,
+            "brier": 0.15440512260825945
+          },
+          "paired": {
+            "delta": 5.062334602461754e-05,
+            "interval": [
+              -0.0004229500116784941,
+              0.0005569722279413012
+            ]
+          },
+          "disagreement": 0.07207890743550835,
+          "first_only_correct": 0.0417298937784522,
+          "second_only_correct": 0.030349013657056147
+        },
+        "gam_players+rotation_recent": {
+          "weight": 0.9,
+          "reference": "gam_players",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7733940313606475,
+            "log_loss": 0.4603015967618326,
+            "brier": 0.15325723581267733
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7713707637835104,
+            "log_loss": 0.46094693475168647,
+            "brier": 0.15341749617882722
+          },
+          "paired": {
+            "delta": 4.890438128588167e-05,
+            "interval": [
+              -0.00021570706606049574,
+              0.0003166405861787482
+            ]
+          },
+          "disagreement": 0.029843196762771876,
+          "first_only_correct": 0.01568032372281234,
+          "second_only_correct": 0.014162873039959535
+        },
+        "gam_players+xgboost": {
+          "weight": 0.9,
+          "reference": "gam_players",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.774405665149216,
+            "log_loss": 0.4605912015735111,
+            "brier": 0.15335572475234227
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7728882144663632,
+            "log_loss": 0.4629825898661877,
+            "brier": 0.15412146527077258
+          },
+          "paired": {
+            "delta": 0.00033850919296438765,
+            "interval": [
+              -6.696935166738532e-05,
+              0.000745084074300376
+            ]
+          },
+          "disagreement": 0.03945371775417299,
+          "first_only_correct": 0.02175012645422357,
+          "second_only_correct": 0.017703591299949417
+        },
+        "gru+lightgbm": {
+          "weight": 0.9,
+          "reference": "gru",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7718765806777947,
+            "log_loss": 0.46272593806792917,
+            "brier": 0.15408540847215899
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7731411229135055,
+            "log_loss": 0.4631588559341214,
+            "brier": 0.15407806782894734
+          },
+          "paired": {
+            "delta": -0.00037437594112744044,
+            "interval": [
+              -0.0009712121138344128,
+              0.00018068734905584652
+            ]
+          },
+          "disagreement": 0.05260495700556399,
+          "first_only_correct": 0.02680829539706626,
+          "second_only_correct": 0.025796661608497723
+        },
+        "gru+logistic": {
+          "weight": 0.9,
+          "reference": "gru",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7716236722306526,
+            "log_loss": 0.4629542231417486,
+            "brier": 0.15419082296508388
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7673242286292363,
+            "log_loss": 0.4648514306859514,
+            "brier": 0.15496561678791318
+          },
+          "paired": {
+            "delta": -0.0001460908673079399,
+            "interval": [
+              -0.0006475928917457275,
+              0.000351536981263416
+            ]
+          },
+          "disagreement": 0.07005563985837127,
+          "first_only_correct": 0.03945371775417299,
+          "second_only_correct": 0.03060192210419828
+        },
+        "gru+rotation_recent": {
+          "weight": 0.75,
+          "reference": "gru",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7721294891249368,
+            "log_loss": 0.4619755534078612,
+            "brier": 0.15379300970553061
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7721294891249368,
+            "log_loss": 0.46156741476119534,
+            "brier": 0.15360787050656527
+          },
+          "paired": {
+            "delta": -0.00112476060119546,
+            "interval": [
+              -0.002174952478459214,
+              -0.00014131498047629978
+            ]
+          },
+          "disagreement": 0.04602933737986849,
+          "first_only_correct": 0.022508851795649976,
+          "second_only_correct": 0.023520485584218515
+        },
+        "gru+xgboost": {
+          "weight": 0.75,
+          "reference": "gru",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.770612038442084,
+            "log_loss": 0.4627927045880944,
+            "brier": 0.15410827830414758
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7713707637835104,
+            "log_loss": 0.46361032596205576,
+            "brier": 0.15435102017216273
+          },
+          "paired": {
+            "delta": -0.000307609420962185,
+            "interval": [
+              -0.0016685519020948694,
+              0.0009851500127672894
+            ]
+          },
+          "disagreement": 0.05108750632271118,
+          "first_only_correct": 0.026302478502781994,
+          "second_only_correct": 0.024785027819929185
+        },
+        "lightgbm+logistic": {
+          "weight": 0.5,
+          "reference": "lightgbm",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7635306019221043,
+            "log_loss": 0.4653719243656558,
+            "brier": 0.15506635637076568
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7635306019221043,
+            "log_loss": 0.4653719243656558,
+            "brier": 0.15506635637076568
+          },
+          "paired": {
+            "delta": -0.002099238750768751,
+            "interval": [
+              -0.00527224361455991,
+              0.001234707536194113
+            ]
+          },
+          "disagreement": 0.08118361153262518,
+          "first_only_correct": 0.04451188669701568,
+          "second_only_correct": 0.03667172483560951
+        },
+        "lightgbm+rotation_recent": {
+          "weight": 0.25,
+          "reference": "rotation_recent",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7718765806777947,
+            "log_loss": 0.46275199660926686,
+            "brier": 0.1539514412195134
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7728882144663632,
+            "log_loss": 0.4635530850112121,
+            "brier": 0.15416429881649046
+          },
+          "paired": {
+            "delta": -2.9534078651742978e-05,
+            "interval": [
+              -0.001261541395124804,
+              0.0012016959186555661
+            ]
+          },
+          "disagreement": 0.04704097116843703,
+          "first_only_correct": 0.022508851795649976,
+          "second_only_correct": 0.024532119372787053
+        },
+        "lightgbm+xgboost": {
+          "weight": 0.25,
+          "reference": "xgboost",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.770612038442084,
+            "log_loss": 0.4679655865911825,
+            "brier": 0.15578013826315384
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7718765806777947,
+            "log_loss": 0.4677059092671408,
+            "brier": 0.15563418708800122
+          },
+          "paired": {
+            "delta": -0.0003576702795455091,
+            "interval": [
+              -0.0007727204465042296,
+              5.827909133120618e-05
+            ]
+          },
+          "disagreement": 0.014162873039959535,
+          "first_only_correct": 0.007334344967121902,
+          "second_only_correct": 0.006828528072837633
+        },
+        "logistic+rotation_recent": {
+          "weight": 0.25,
+          "reference": "rotation_recent",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7673242286292363,
+            "log_loss": 0.4624319020532576,
+            "brier": 0.15394167964565833
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7655538694992414,
+            "log_loss": 0.4639347842898971,
+            "brier": 0.1545973315769812
+          },
+          "paired": {
+            "delta": -0.00034962863466112275,
+            "interval": [
+              -0.0017440712496686243,
+              0.0010462512058961517
+            ]
+          },
+          "disagreement": 0.0761254425897825,
+          "first_only_correct": 0.033131006575619626,
+          "second_only_correct": 0.042994436014162876
+        },
+        "logistic+xgboost": {
+          "weight": 0.25,
+          "reference": "xgboost",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7660596863935256,
+            "log_loss": 0.4659807663685816,
+            "brier": 0.15522124080248592
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.76302478502782,
+            "log_loss": 0.4658398714346328,
+            "brier": 0.1553350386738191
+          },
+          "paired": {
+            "delta": -0.0023424905021463974,
+            "interval": [
+              -0.003954594445789756,
+              -0.0006978885559386317
+            ]
+          },
+          "disagreement": 0.07966616084977238,
+          "first_only_correct": 0.03616590794132524,
+          "second_only_correct": 0.04350025290844714
+        },
+        "rotation_recent+xgboost": {
+          "weight": 0.75,
+          "reference": "rotation_recent",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.7708649468892261,
+            "log_loss": 0.4628788328826079,
+            "brier": 0.1540647567238339
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.770612038442084,
+            "log_loss": 0.46385321987075223,
+            "brier": 0.15440112132892386
+          },
+          "paired": {
+            "delta": 9.730219468913557e-05,
+            "interval": [
+              -0.001143065714977054,
+              0.0013332847478485866
+            ]
+          },
+          "disagreement": 0.041982802225594334,
+          "first_only_correct": 0.02225594334850784,
+          "second_only_correct": 0.019726858877086494
+        }
+      },
+      "selected_pair": "gam_players+gru",
+      "best_single": "gam_players",
+      "selected_vs_best": {
+        "delta": 0.0006806487173073259,
+        "interval": [
+          -0.0006040687581748932,
+          0.0019776756673206297
+        ]
+      },
+      "first_half_close": {
+        "ensemble": {
+          "games": 808,
+          "events": 1094,
+          "accuracy": 0.650990099009901,
+          "log_loss": 0.6175162797276273,
+          "brier": 0.21472333742359231
+        },
+        "best_single": {
+          "games": 808,
+          "events": 1094,
+          "accuracy": 0.6590346534653465,
+          "log_loss": 0.6158762176788566,
+          "brier": 0.21398690516045918
+        },
+        "paired": {
+          "delta": 0.0016400620487708264,
+          "interval": [
+            -0.0010805522078048619,
+            0.004382809692751467
+          ]
+        }
+      }
+    },
+    "next_period": {
+      "singles": {
+        "baseline": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5407182599898838,
+          "log_loss": 0.8321346259447311,
+          "brier": 0.5295628027152288
+        },
+        "rotation_recent": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5520991401112798,
+          "log_loss": 0.8289889239134426,
+          "brier": 0.5264875579045613
+        },
+        "current_lineup": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5490642387455742,
+          "log_loss": 0.8288016276210372,
+          "brier": 0.5263204504190324
+        },
+        "logistic": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5409711684370259,
+          "log_loss": 0.8503703477562221,
+          "brier": 0.5400946889531243
+        },
+        "forest": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5442589782498736,
+          "log_loss": 0.8296153638926935,
+          "brier": 0.5269583934010665
+        },
+        "lightgbm": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5435002529084472,
+          "log_loss": 0.8322937037759549,
+          "brier": 0.5288259681095412
+        },
+        "xgboost": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5483055134041478,
+          "log_loss": 0.8328027174622953,
+          "brier": 0.5287091187300447
+        },
+        "gru": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5485584218512899,
+          "log_loss": 0.8307204227328311,
+          "brier": 0.5274576193979501
+        },
+        "conditional_margin": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5528578654527062,
+          "log_loss": 0.8281526477937309,
+          "brier": 0.5259042959784376
+        },
+        "constant_margin": {
+          "games": 1318,
+          "events": 3954,
+          "accuracy": 0.5528578654527062,
+          "log_loss": 0.8281615104589177,
+          "brier": 0.5259096748122541
+        }
+      },
+      "pairs": {
+        "baseline+conditional_margin": {
+          "weight": 0.1,
+          "reference": "conditional_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5510875063227112,
+            "log_loss": 0.8277874052882768,
+            "brier": 0.5256176531013004
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5536165907941326,
+            "log_loss": 0.8280616948678617,
+            "brier": 0.5259210672612322
+          },
+          "paired": {
+            "delta": -0.0003652425054543659,
+            "interval": [
+              -0.0008167241594461935,
+              5.1838665108334965e-05
+            ]
+          },
+          "disagreement": 0.2109256449165402,
+          "first_only_correct": 0.09458775923115832,
+          "second_only_correct": 0.10672736469398078
+        },
+        "baseline+constant_margin": {
+          "weight": 0.1,
+          "reference": "constant_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5510875063227112,
+            "log_loss": 0.8277949580532419,
+            "brier": 0.5256222843561288
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5533636823469904,
+            "log_loss": 0.8280650871478538,
+            "brier": 0.5259231741903445
+          },
+          "paired": {
+            "delta": -0.0003665524056758242,
+            "interval": [
+              -0.0008176477176927292,
+              5.087692351073865e-05
+            ]
+          },
+          "disagreement": 0.2109256449165402,
+          "first_only_correct": 0.09458775923115832,
+          "second_only_correct": 0.10672736469398078
+        },
+        "baseline+current_lineup": {
+          "weight": 0.1,
+          "reference": "current_lineup",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5510875063227112,
+            "log_loss": 0.8283000056626747,
+            "brier": 0.5259356760447359
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5548811330298432,
+            "log_loss": 0.8282015225833772,
+            "brier": 0.525972155445141
+          },
+          "paired": {
+            "delta": -0.0005016219583625735,
+            "interval": [
+              -0.0009779314297317233,
+              -5.6656352500786143e-05
+            ]
+          },
+          "disagreement": 0.21143146181082448,
+          "first_only_correct": 0.09686393525543753,
+          "second_only_correct": 0.10520991401112798
+        },
+        "baseline+forest": {
+          "weight": 0.1,
+          "reference": "forest",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5467880627212951,
+            "log_loss": 0.8292244456928284,
+            "brier": 0.5266427869176055
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5495700556398585,
+            "log_loss": 0.8291025453045596,
+            "brier": 0.5266604663501551
+          },
+          "paired": {
+            "delta": -0.0003909181998650606,
+            "interval": [
+              -0.0007554657537449067,
+              -2.2029700755502726e-05
+            ]
+          },
+          "disagreement": 0.2597369752149722,
+          "first_only_correct": 0.12164896307536671,
+          "second_only_correct": 0.1251896813353566
+        },
+        "baseline+gru": {
+          "weight": 0.25,
+          "reference": "gru",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5523520485584219,
+            "log_loss": 0.8294317118076011,
+            "brier": 0.5266345900732216
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5503287809812848,
+            "log_loss": 0.8292554785872817,
+            "brier": 0.5267111108511918
+          },
+          "paired": {
+            "delta": -0.0012887109252299738,
+            "interval": [
+              -0.002383768926252191,
+              -0.00020367161878357057
+            ]
+          },
+          "disagreement": 0.2078907435508346,
+          "first_only_correct": 0.09433485078401618,
+          "second_only_correct": 0.10217501264542236
+        },
+        "baseline+lightgbm": {
+          "weight": 0.25,
+          "reference": "lightgbm",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5452706120384422,
+            "log_loss": 0.8301619342289741,
+            "brier": 0.5273014019599089
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5422357106727366,
+            "log_loss": 0.8294564051238007,
+            "brier": 0.5269160190109795
+          },
+          "paired": {
+            "delta": -0.0021317695469807193,
+            "interval": [
+              -0.0033098771720063,
+              -0.0009750263741259996
+            ]
+          },
+          "disagreement": 0.26530096105209916,
+          "first_only_correct": 0.12468386444107234,
+          "second_only_correct": 0.1274658573596358
+        },
+        "baseline+logistic": {
+          "weight": 0.9,
+          "reference": "baseline",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5470409711684371,
+            "log_loss": 0.8309121073845818,
+            "brier": 0.5285240107969253
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.550581689428427,
+            "log_loss": 0.832523361793142,
+            "brier": 0.529017688772807
+          },
+          "paired": {
+            "delta": -0.0012225185601494187,
+            "interval": [
+              -0.002044667091101274,
+              -0.0004292413409813147
+            ]
+          },
+          "disagreement": 0.2835103692463328,
+          "first_only_correct": 0.13353566009104703,
+          "second_only_correct": 0.13378856853818918
+        },
+        "baseline+rotation_recent": {
+          "weight": 0.1,
+          "reference": "rotation_recent",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5515933232169955,
+            "log_loss": 0.8286231118019004,
+            "brier": 0.5262030370654309
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5498229640870006,
+            "log_loss": 0.8287099230703251,
+            "brier": 0.5263806099760143
+          },
+          "paired": {
+            "delta": -0.00036581211154228,
+            "interval": [
+              -0.0008048633278278541,
+              3.625623338694821e-05
+            ]
+          },
+          "disagreement": 0.19372787051087506,
+          "first_only_correct": 0.08674759736975216,
+          "second_only_correct": 0.09812847749114821
+        },
+        "baseline+xgboost": {
+          "weight": 0.25,
+          "reference": "xgboost",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5483055134041478,
+            "log_loss": 0.8305810924120868,
+            "brier": 0.5272603602906717
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5424886191198787,
+            "log_loss": 0.8297593479939016,
+            "brier": 0.5269197210370832
+          },
+          "paired": {
+            "delta": -0.0022216250502085817,
+            "interval": [
+              -0.0034324467628244334,
+              -0.0010926728981417795
+            ]
+          },
+          "disagreement": 0.26176024279210924,
+          "first_only_correct": 0.12063732928679818,
+          "second_only_correct": 0.1282245827010622
+        },
+        "conditional_margin+constant_margin": {
+          "weight": 0.1,
+          "reference": "constant_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5528578654527062,
+            "log_loss": 0.828160618851542,
+            "brier": 0.5259091341059203
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5528578654527062,
+            "log_loss": 0.8281570642923534,
+            "brier": 0.5259069775538122
+          },
+          "paired": {
+            "delta": -8.916073755932295e-07,
+            "interval": [
+              -1.9497355318405044e-06,
+              1.2459283096465028e-07
+            ]
+          },
+          "disagreement": 0.0,
+          "first_only_correct": 0.0,
+          "second_only_correct": 0.0
+        },
+        "conditional_margin+current_lineup": {
+          "weight": 0.9,
+          "reference": "conditional_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5523520485584219,
+            "log_loss": 0.828121740259483,
+            "brier": 0.5259090888563698
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5485584218512899,
+            "log_loss": 0.8282208126940829,
+            "brier": 0.5260100882928258
+          },
+          "paired": {
+            "delta": -3.090753424802067e-05,
+            "interval": [
+              -0.00019504421807243558,
+              0.00011613936142521499
+            ]
+          },
+          "disagreement": 0.035407182599898834,
+          "first_only_correct": 0.019221041982802226,
+          "second_only_correct": 0.015427415275670207
+        },
+        "conditional_margin+forest": {
+          "weight": 0.5,
+          "reference": "conditional_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5460293373798686,
+            "log_loss": 0.8276703200987537,
+            "brier": 0.5253618309687708
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5460293373798686,
+            "log_loss": 0.8276703200987537,
+            "brier": 0.5253618309687708
+          },
+          "paired": {
+            "delta": -0.00048232769497718334,
+            "interval": [
+              -0.0021118577584885146,
+              0.0010565971988198996
+            ]
+          },
+          "disagreement": 0.16211431461810824,
+          "first_only_correct": 0.08244815376833586,
+          "second_only_correct": 0.0738492665655033
+        },
+        "conditional_margin+gru": {
+          "weight": 0.9,
+          "reference": "conditional_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5546282245827011,
+            "log_loss": 0.8281316474416656,
+            "brier": 0.5259273027299263
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.550581689428427,
+            "log_loss": 0.8287000590090844,
+            "brier": 0.5263133866035757
+          },
+          "paired": {
+            "delta": -2.1000352065433033e-05,
+            "interval": [
+              -0.0002995883233067592,
+              0.00024151130805642902
+            ]
+          },
+          "disagreement": 0.07283763277693475,
+          "first_only_correct": 0.03692463328275165,
+          "second_only_correct": 0.032625189681335355
+        },
+        "conditional_margin+lightgbm": {
+          "weight": 0.75,
+          "reference": "conditional_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5528578654527062,
+            "log_loss": 0.8280051991473437,
+            "brier": 0.5257679834434213
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5467880627212951,
+            "log_loss": 0.8286677556743614,
+            "brier": 0.526209491286933
+          },
+          "paired": {
+            "delta": -0.0001474486463873894,
+            "interval": [
+              -0.0010709965177865383,
+              0.0007826140799676403
+            ]
+          },
+          "disagreement": 0.148457258472433,
+          "first_only_correct": 0.07561962569549822,
+          "second_only_correct": 0.06626201315123925
+        },
+        "conditional_margin+logistic": {
+          "weight": 0.9,
+          "reference": "conditional_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5533636823469904,
+            "log_loss": 0.8280927342903878,
+            "brier": 0.5259503045338615
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5538694992412747,
+            "log_loss": 0.8328770917378229,
+            "brier": 0.5291855181823233
+          },
+          "paired": {
+            "delta": -5.991350334314969e-05,
+            "interval": [
+              -0.0007963464971970144,
+              0.0006750671917123511
+            ]
+          },
+          "disagreement": 0.21775417298937785,
+          "first_only_correct": 0.10976226605968639,
+          "second_only_correct": 0.09787556904400607
+        },
+        "conditional_margin+rotation_recent": {
+          "weight": 0.9,
+          "reference": "conditional_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.552604957005564,
+            "log_loss": 0.8280712802269034,
+            "brier": 0.525852519899724
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5520991401112798,
+            "log_loss": 0.8281193014824001,
+            "brier": 0.5258900872989273
+          },
+          "paired": {
+            "delta": -8.136756682767289e-05,
+            "interval": [
+              -0.0002688610848192469,
+              0.00011259731466999157
+            ]
+          },
+          "disagreement": 0.07334344967121902,
+          "first_only_correct": 0.03616590794132524,
+          "second_only_correct": 0.035407182599898834
+        },
+        "conditional_margin+xgboost": {
+          "weight": 0.75,
+          "reference": "conditional_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5500758725341427,
+            "log_loss": 0.828090963200571,
+            "brier": 0.5257602022131682
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5500758725341427,
+            "log_loss": 0.8288794745481785,
+            "brier": 0.5261796414166796
+          },
+          "paired": {
+            "delta": -6.16845931599686e-05,
+            "interval": [
+              -0.0010628742862967475,
+              0.0008559025822116817
+            ]
+          },
+          "disagreement": 0.14441072331815882,
+          "first_only_correct": 0.07157309054122407,
+          "second_only_correct": 0.06702073849266565
+        },
+        "constant_margin+current_lineup": {
+          "weight": 0.9,
+          "reference": "constant_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5523520485584219,
+            "log_loss": 0.8281296214710862,
+            "brier": 0.5259138680573636
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5485584218512899,
+            "log_loss": 0.8282249776879327,
+            "brier": 0.5260126061835091
+          },
+          "paired": {
+            "delta": -3.188898783133114e-05,
+            "interval": [
+              -0.00019613866207345208,
+              0.00011505194998971247
+            ]
+          },
+          "disagreement": 0.035407182599898834,
+          "first_only_correct": 0.019221041982802226,
+          "second_only_correct": 0.015427415275670207
+        },
+        "constant_margin+forest": {
+          "weight": 0.5,
+          "reference": "constant_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5460293373798686,
+            "log_loss": 0.8276746115736248,
+            "brier": 0.5253643735387041
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5460293373798686,
+            "log_loss": 0.8276746115736248,
+            "brier": 0.5253643735387041
+          },
+          "paired": {
+            "delta": -0.0004868988852928305,
+            "interval": [
+              -0.002117897390292838,
+              0.0010531597197330055
+            ]
+          },
+          "disagreement": 0.16211431461810824,
+          "first_only_correct": 0.08244815376833586,
+          "second_only_correct": 0.0738492665655033
+        },
+        "constant_margin+gru": {
+          "weight": 0.9,
+          "reference": "constant_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5546282245827011,
+            "log_loss": 0.8281392657859761,
+            "brier": 0.5259320780515809
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.550581689428427,
+            "log_loss": 0.8287036227808607,
+            "brier": 0.5263158937183167
+          },
+          "paired": {
+            "delta": -2.2244672941355494e-05,
+            "interval": [
+              -0.00030063577662590865,
+              0.0002399004216743342
+            ]
+          },
+          "disagreement": 0.07283763277693475,
+          "first_only_correct": 0.03692463328275165,
+          "second_only_correct": 0.032625189681335355
+        },
+        "constant_margin+lightgbm": {
+          "weight": 0.75,
+          "reference": "constant_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5528578654527062,
+            "log_loss": 0.8280121816694989,
+            "brier": 0.5257721199805315
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5467880627212951,
+            "log_loss": 0.8286726078837328,
+            "brier": 0.5262123172528386
+          },
+          "paired": {
+            "delta": -0.00014932878941867694,
+            "interval": [
+              -0.0010716924968746213,
+              0.0007797896259715293
+            ]
+          },
+          "disagreement": 0.148457258472433,
+          "first_only_correct": 0.07561962569549822,
+          "second_only_correct": 0.06626201315123925
+        },
+        "constant_margin+logistic": {
+          "weight": 0.9,
+          "reference": "constant_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5533636823469904,
+            "log_loss": 0.8281006249392009,
+            "brier": 0.5259550202093175
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5538694992412747,
+            "log_loss": 0.8328814454003554,
+            "brier": 0.5291878596131792
+          },
+          "paired": {
+            "delta": -6.088551971664019e-05,
+            "interval": [
+              -0.0007975408640125381,
+              0.0006741393526537309
+            ]
+          },
+          "disagreement": 0.21775417298937785,
+          "first_only_correct": 0.10976226605968639,
+          "second_only_correct": 0.09787556904400607
+        },
+        "constant_margin+rotation_recent": {
+          "weight": 0.9,
+          "reference": "constant_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.552604957005564,
+            "log_loss": 0.828079111019258,
+            "brier": 0.5258572978926872
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5520991401112798,
+            "log_loss": 0.8281233388834861,
+            "brier": 0.52589260183397
+          },
+          "paired": {
+            "delta": -8.239943965959665e-05,
+            "interval": [
+              -0.000269638847735178,
+              0.00011156207710348076
+            ]
+          },
+          "disagreement": 0.07334344967121902,
+          "first_only_correct": 0.03616590794132524,
+          "second_only_correct": 0.035407182599898834
+        },
+        "constant_margin+xgboost": {
+          "weight": 0.75,
+          "reference": "constant_margin",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5500758725341427,
+            "log_loss": 0.8280978638986068,
+            "brier": 0.5257642989441252
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5500758725341427,
+            "log_loss": 0.8288842054969336,
+            "brier": 0.526182414307714
+          },
+          "paired": {
+            "delta": -6.364656031077912e-05,
+            "interval": [
+              -0.001064289922805431,
+              0.0008549431917212031
+            ]
+          },
+          "disagreement": 0.14441072331815882,
+          "first_only_correct": 0.07157309054122407,
+          "second_only_correct": 0.06702073849266565
+        },
+        "current_lineup+forest": {
+          "weight": 0.5,
+          "reference": "forest",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5475467880627215,
+            "log_loss": 0.8277607210407087,
+            "brier": 0.5254452930590582
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5475467880627215,
+            "log_loss": 0.8277607210407087,
+            "brier": 0.5254452930590582
+          },
+          "paired": {
+            "delta": -0.001854642851984668,
+            "interval": [
+              -0.0034923728003995198,
+              -0.00011902797723923109
+            ]
+          },
+          "disagreement": 0.1595852301466869,
+          "first_only_correct": 0.07941325240263025,
+          "second_only_correct": 0.0746079919069297
+        },
+        "current_lineup+gru": {
+          "weight": 0.9,
+          "reference": "current_lineup",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.548811330298432,
+            "log_loss": 0.8288033545443834,
+            "brier": 0.5263098546035334
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5510875063227112,
+            "log_loss": 0.8292409199353914,
+            "brier": 0.526543721815739
+          },
+          "paired": {
+            "delta": 1.7269233461982482e-06,
+            "interval": [
+              -0.0002114464884198242,
+              0.00021311933366567856
+            ]
+          },
+          "disagreement": 0.07081436519979767,
+          "first_only_correct": 0.03388973191704603,
+          "second_only_correct": 0.03338391502276176
+        },
+        "current_lineup+lightgbm": {
+          "weight": 0.75,
+          "reference": "current_lineup",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.550581689428427,
+            "log_loss": 0.82847116010018,
+            "brier": 0.52604366231244
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5465351542741529,
+            "log_loss": 0.8289568264445286,
+            "brier": 0.526368985891994
+          },
+          "paired": {
+            "delta": -0.00033046752085729185,
+            "interval": [
+              -0.0012701766756731412,
+              0.0005958680013885254
+            ]
+          },
+          "disagreement": 0.14592817400101163,
+          "first_only_correct": 0.07258472432979261,
+          "second_only_correct": 0.06702073849266565
+        },
+        "current_lineup+logistic": {
+          "weight": 0.9,
+          "reference": "current_lineup",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5498229640870007,
+            "log_loss": 0.8287311910092653,
+            "brier": 0.5263490595314618
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.552604957005564,
+            "log_loss": 0.8332150802721917,
+            "brier": 0.5294608620722455
+          },
+          "paired": {
+            "delta": -7.043661177185739e-05,
+            "interval": [
+              -0.000749170066810937,
+              0.0006062930922382932
+            ]
+          },
+          "disagreement": 0.21067273646939808,
+          "first_only_correct": 0.10445118866970157,
+          "second_only_correct": 0.09635811836115327
+        },
+        "current_lineup+rotation_recent": {
+          "weight": 0.75,
+          "reference": "current_lineup",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5513404147698534,
+            "log_loss": 0.8285042045576233,
+            "brier": 0.526067046119992
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5490642387455742,
+            "log_loss": 0.828436622042793,
+            "brier": 0.5260104292678999
+          },
+          "paired": {
+            "delta": -0.0002974230634138984,
+            "interval": [
+              -0.0007418610757883959,
+              0.00015355584736944928
+            ]
+          },
+          "disagreement": 0.0900354071825999,
+          "first_only_correct": 0.042235710672736466,
+          "second_only_correct": 0.045270612038442085
+        },
+        "current_lineup+xgboost": {
+          "weight": 0.75,
+          "reference": "current_lineup",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5508345978755691,
+            "log_loss": 0.8286435232650043,
+            "brier": 0.526048253629435
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5495700556398584,
+            "log_loss": 0.829275601201971,
+            "brier": 0.5263556327514045
+          },
+          "paired": {
+            "delta": -0.0001581043560328984,
+            "interval": [
+              -0.001093915879650162,
+              0.0007345680096461196
+            ]
+          },
+          "disagreement": 0.14289327263530602,
+          "first_only_correct": 0.0687910976226606,
+          "second_only_correct": 0.0680323722812342
+        },
+        "forest+gru": {
+          "weight": 0.75,
+          "reference": "forest",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5470409711684371,
+            "log_loss": 0.8285648794596439,
+            "brier": 0.5260553901445661
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5503287809812848,
+            "log_loss": 0.8284015812246655,
+            "brier": 0.5258375933918802
+          },
+          "paired": {
+            "delta": -0.0010504844330495684,
+            "interval": [
+              -0.002006605194459662,
+              -9.086762612338028e-05
+            ]
+          },
+          "disagreement": 0.18335862417804755,
+          "first_only_correct": 0.08548305513404147,
+          "second_only_correct": 0.08978249873545777
+        },
+        "forest+lightgbm": {
+          "weight": 0.75,
+          "reference": "forest",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5447647951441579,
+            "log_loss": 0.8295365398463347,
+            "brier": 0.526916645287032
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5440060698027315,
+            "log_loss": 0.8299562408490446,
+            "brier": 0.5272139917004329
+          },
+          "paired": {
+            "delta": -7.88240463587336e-05,
+            "interval": [
+              -0.0007673455405637866,
+              0.0006235847069072866
+            ]
+          },
+          "disagreement": 0.09711684370257967,
+          "first_only_correct": 0.048052604957005564,
+          "second_only_correct": 0.04729387961557916
+        },
+        "forest+logistic": {
+          "weight": 0.9,
+          "reference": "forest",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5485584218512899,
+            "log_loss": 0.8289693284873394,
+            "brier": 0.5265105066177161
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5495700556398585,
+            "log_loss": 0.8322489029315371,
+            "brier": 0.5286334402366619
+          },
+          "paired": {
+            "delta": -0.0006460354053541274,
+            "interval": [
+              -0.001389276783400422,
+              8.768931433837265e-05
+            ]
+          },
+          "disagreement": 0.26100151745068284,
+          "first_only_correct": 0.12721294891249368,
+          "second_only_correct": 0.12392513909964593
+        },
+        "forest+rotation_recent": {
+          "weight": 0.75,
+          "reference": "forest",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5470409711684371,
+            "log_loss": 0.8285217772197373,
+            "brier": 0.5260481399422616
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5477996965098635,
+            "log_loss": 0.8280474505516713,
+            "brier": 0.5256662495399091
+          },
+          "paired": {
+            "delta": -0.001093586672956126,
+            "interval": [
+              -0.0018568571936584614,
+              -0.0002746617364279117
+            ]
+          },
+          "disagreement": 0.1565503287809813,
+          "first_only_correct": 0.07106727364693981,
+          "second_only_correct": 0.07890743550834597
+        },
+        "forest+xgboost": {
+          "weight": 0.9,
+          "reference": "forest",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5435002529084472,
+            "log_loss": 0.8295819863848913,
+            "brier": 0.5269034080193022
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5465351542741528,
+            "log_loss": 0.83025039949163,
+            "brier": 0.5271947062278949
+          },
+          "paired": {
+            "delta": -3.337750780204153e-05,
+            "interval": [
+              -0.0003186150062940505,
+              0.00024035322208609095
+            ]
+          },
+          "disagreement": 0.09256449165402124,
+          "first_only_correct": 0.04324734446130501,
+          "second_only_correct": 0.04729387961557916
+        },
+        "gru+lightgbm": {
+          "weight": 0.5,
+          "reference": "gru",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5495700556398584,
+            "log_loss": 0.8295657694718948,
+            "brier": 0.5267764517889705
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5495700556398584,
+            "log_loss": 0.8295657694718948,
+            "brier": 0.5267764517889705
+          },
+          "paired": {
+            "delta": -0.0011546532609364127,
+            "interval": [
+              -0.003137410454266138,
+              0.0008378751301882836
+            ]
+          },
+          "disagreement": 0.1661608497723824,
+          "first_only_correct": 0.08168942842690946,
+          "second_only_correct": 0.07663125948406677
+        },
+        "gru+logistic": {
+          "weight": 0.9,
+          "reference": "gru",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5495700556398584,
+            "log_loss": 0.8304225861338485,
+            "brier": 0.5273619969281897
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5520991401112799,
+            "log_loss": 0.8339409583783998,
+            "brier": 0.530000239105321
+          },
+          "paired": {
+            "delta": -0.0002978365989826188,
+            "interval": [
+              -0.0009727487563277512,
+              0.0003792185588124392
+            ]
+          },
+          "disagreement": 0.21471927162367224,
+          "first_only_correct": 0.10672736469398078,
+          "second_only_correct": 0.09914011127971674
+        },
+        "gru+rotation_recent": {
+          "weight": 0.5,
+          "reference": "rotation_recent",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5531107738998483,
+            "log_loss": 0.8289611578974309,
+            "brier": 0.5262793677688756
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5531107738998483,
+            "log_loss": 0.8289611578974309,
+            "brier": 0.5262793677688756
+          },
+          "paired": {
+            "delta": -2.7766016011832907e-05,
+            "interval": [
+              -0.0013799876852627457,
+              0.0012831669643174823
+            ]
+          },
+          "disagreement": 0.11482043500252909,
+          "first_only_correct": 0.05336368234699039,
+          "second_only_correct": 0.05690440060698027
+        },
+        "gru+xgboost": {
+          "weight": 0.5,
+          "reference": "gru",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5515933232169955,
+            "log_loss": 0.8300243658230961,
+            "brier": 0.5267900596873505
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5515933232169955,
+            "log_loss": 0.8300243658230961,
+            "brier": 0.5267900596873505
+          },
+          "paired": {
+            "delta": -0.0006960569097348856,
+            "interval": [
+              -0.002606427763242518,
+              0.0012323250362659488
+            ]
+          },
+          "disagreement": 0.1661608497723824,
+          "first_only_correct": 0.07966616084977238,
+          "second_only_correct": 0.07941325240263025
+        },
+        "lightgbm+logistic": {
+          "weight": 0.9,
+          "reference": "lightgbm",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5412240768841681,
+            "log_loss": 0.8316512292640538,
+            "brier": 0.5284041872233488
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5447647951441579,
+            "log_loss": 0.8343120895483169,
+            "brier": 0.5301585147242475
+          },
+          "paired": {
+            "delta": -0.0006424745119011019,
+            "interval": [
+              -0.0013880187893813775,
+              7.235164950864611e-05
+            ]
+          },
+          "disagreement": 0.2402630247850278,
+          "first_only_correct": 0.11684370257966616,
+          "second_only_correct": 0.11431461810824481
+        },
+        "lightgbm+rotation_recent": {
+          "weight": 0.5,
+          "reference": "rotation_recent",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5475467880627215,
+            "log_loss": 0.8288813294553001,
+            "brier": 0.5262852763715626
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5475467880627215,
+            "log_loss": 0.8288813294553001,
+            "brier": 0.5262852763715626
+          },
+          "paired": {
+            "delta": -0.00010759445814258282,
+            "interval": [
+              -0.0020202266014422905,
+              0.0016503942170817208
+            ]
+          },
+          "disagreement": 0.15553869499241274,
+          "first_only_correct": 0.06980273141122914,
+          "second_only_correct": 0.07840161861406171
+        },
+        "lightgbm+xgboost": {
+          "weight": 0.5,
+          "reference": "xgboost",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5465351542741529,
+            "log_loss": 0.8322731733175005,
+            "brier": 0.5286144579773178
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5465351542741529,
+            "log_loss": 0.8322731733175005,
+            "brier": 0.5286144579773178
+          },
+          "paired": {
+            "delta": -0.000529544144794769,
+            "interval": [
+              -0.0012404800172709407,
+              0.00017917861900257356
+            ]
+          },
+          "disagreement": 0.0409711684370258,
+          "first_only_correct": 0.01719777440566515,
+          "second_only_correct": 0.022003034901365705
+        },
+        "logistic+rotation_recent": {
+          "weight": 0.1,
+          "reference": "rotation_recent",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5505816894284271,
+            "log_loss": 0.8287748021743763,
+            "brier": 0.5263782847192876
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5548811330298432,
+            "log_loss": 0.832944901218294,
+            "brier": 0.5292078281784818
+          },
+          "paired": {
+            "delta": -0.00021412173906650334,
+            "interval": [
+              -0.0009152216212197883,
+              0.0005036620403529978
+            ]
+          },
+          "disagreement": 0.22534142640364188,
+          "first_only_correct": 0.10166919575113809,
+          "second_only_correct": 0.112797167425392
+        },
+        "logistic+xgboost": {
+          "weight": 0.1,
+          "reference": "xgboost",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5493171471927163,
+            "log_loss": 0.8320672957089448,
+            "brier": 0.5282940002560129
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5447647951441579,
+            "log_loss": 0.8343293150071095,
+            "brier": 0.5300861397173376
+          },
+          "paired": {
+            "delta": -0.0007354217533503988,
+            "interval": [
+              -0.0014573302525869305,
+              -2.8195290237357118e-05
+            ]
+          },
+          "disagreement": 0.23773394031360648,
+          "first_only_correct": 0.11026808295397066,
+          "second_only_correct": 0.11760242792109256
+        },
+        "rotation_recent+xgboost": {
+          "weight": 0.5,
+          "reference": "rotation_recent",
+          "selected": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5457764289327264,
+            "log_loss": 0.8291842878511875,
+            "brier": 0.5262753372097839
+          },
+          "equal_weight": {
+            "games": 1318,
+            "events": 3954,
+            "accuracy": 0.5457764289327264,
+            "log_loss": 0.8291842878511875,
+            "brier": 0.5262753372097839
+          },
+          "paired": {
+            "delta": 0.0001953639377446654,
+            "interval": [
+              -0.0017494393840730394,
+              0.00200122519733181
+            ]
+          },
+          "disagreement": 0.1530096105209914,
+          "first_only_correct": 0.07511380880121396,
+          "second_only_correct": 0.07132018209408195
+        }
+      },
+      "selected_pair": "constant_margin+forest",
+      "best_single": "constant_margin",
+      "selected_vs_best": {
+        "delta": -0.0004868988852928305,
+        "interval": [
+          -0.002117897390292838,
+          0.0010531597197330055
+        ]
+      }
+    }
+  },
+  "inputs": {
+    "2023": [
+      "f3fac3a58cf1be8813f1f4332edb7fc8d83936df703892a700095d62f71da886",
+      "3a3c9212f3efd478911fca2e150ae51e8fcf400e7f6d353c14eff8695cb94a7b",
+      "968d835cd04b10533c5b5af8c0e41bf0154a73782e9446c76f765109223e8679",
+      "99703fe37996bf1638d0a1eeb0dfca25fff3cbf9701e283f43f4f0adb27458ac"
+    ],
+    "2024": [
+      "bda57bcb4f8aae57428979ac4a0f766f67c52c770d85b0e7fcf7237a333704b0",
+      "f9e48a0280cd217d100b6de1112d38a95209b08683c42bf77bf6c658b7fd8303",
+      "1e500a538ec45ddbcb58d9789b5494f8db4f25658eafd01d90f2d09600921665",
+      "45a17a7d996aaf878c9d800c863a8de0c5f2d5654dc9ebf6749d18b2512126a7"
+    ],
+    "2025": [
+      "71d7d02671268f793f13a13d1a8a271cba1241cd9ba28c3a363a3f16ad56acc7",
+      "2cbd73b08fd3f6e3e1e886859cab3a1927b8afe37a9e59210e8aa59b23e747ee",
+      "e89f7fbc1124092c715b722e6d72d9dd1b9d28776ca6888b508fd2831cd705e2",
+      "43a0d5db9fdd196528db33189c6f54adea23ebebe32a9ac959c0fa603a7ce633"
+    ],
+    "2026": [
+      "f7051c5c0c5b605419fcc0e0c13dd90df7803f96dab290554c1ef737433a98b2",
+      "efd137f95a41633d944ef13a78b5442560165eefc99e4d325901134bce11ce2f",
+      "29a29dc9efd055a93e069a0382ac830d98a13274bee655beba69d95cff099713",
+      "b1b08532bd365e5027c0729be191d7bb7ff86f24e4a1bcd088a3175a83e9d785"
+    ]
+  },
+  "coverage": {
+    "2023": {
+      "rapm_training_stints": 0,
+      "rapm_players": 0,
+      "games": 1315,
+      "midperiod_q1_total": 1315,
+      "midperiod_q1_known": 1315,
+      "boundary_q1_total": 1315,
+      "boundary_q1_known": 1313,
+      "midperiod_q2_total": 1315,
+      "midperiod_q2_known": 1230,
+      "boundary_q2_total": 1315,
+      "boundary_q2_known": 1313,
+      "midperiod_q3_total": 1315,
+      "midperiod_q3_known": 1060,
+      "boundary_q3_total": 1315,
+      "boundary_q3_known": 1310,
+      "midperiod_q4_total": 1315,
+      "midperiod_q4_known": 1176,
+      "boundary_q4_total": 83,
+      "boundary_q4_known": 81,
+      "rejected": 5,
+      "boundary_q5_total": 9,
+      "boundary_q5_known": 5
+    },
+    "2024": {
+      "rapm_training_stints": 25304,
+      "rapm_players": 541,
+      "games": 1313,
+      "midperiod_q1_total": 1313,
+      "midperiod_q1_known": 1313,
+      "boundary_q1_total": 1313,
+      "boundary_q1_known": 1312,
+      "midperiod_q2_total": 1313,
+      "midperiod_q2_known": 1234,
+      "boundary_q2_total": 1313,
+      "boundary_q2_known": 1310,
+      "midperiod_q3_total": 1313,
+      "midperiod_q3_known": 1039,
+      "boundary_q3_total": 1313,
+      "boundary_q3_known": 1310,
+      "midperiod_q4_total": 1313,
+      "midperiod_q4_known": 1166,
+      "boundary_q4_total": 62,
+      "boundary_q4_known": 61,
+      "rejected": 6,
+      "boundary_q5_total": 8,
+      "boundary_q5_known": 4
+    },
+    "2025": {
+      "rapm_training_stints": 50214,
+      "rapm_players": 661,
+      "games": 1320,
+      "midperiod_q1_total": 1320,
+      "midperiod_q1_known": 1320,
+      "boundary_q1_total": 1320,
+      "boundary_q1_known": 1318,
+      "midperiod_q2_total": 1320,
+      "midperiod_q2_known": 1261,
+      "boundary_q2_total": 1320,
+      "boundary_q2_known": 1316,
+      "midperiod_q3_total": 1320,
+      "midperiod_q3_known": 1117,
+      "boundary_q3_total": 1320,
+      "boundary_q3_known": 1315,
+      "midperiod_q4_total": 1320,
+      "midperiod_q4_known": 1190,
+      "boundary_q4_total": 66,
+      "boundary_q4_known": 66,
+      "rejected": 1,
+      "boundary_q5_total": 4,
+      "boundary_q5_known": 2
+    },
+    "2026": {
+      "rapm_training_stints": 76345,
+      "rapm_players": 771,
+      "games": 1318,
+      "midperiod_q1_total": 1318,
+      "midperiod_q1_known": 1318,
+      "boundary_q1_total": 1318,
+      "boundary_q1_known": 1318,
+      "midperiod_q2_total": 1318,
+      "midperiod_q2_known": 1268,
+      "boundary_q2_total": 1318,
+      "boundary_q2_known": 1316,
+      "midperiod_q3_total": 1318,
+      "midperiod_q3_known": 1128,
+      "boundary_q3_total": 1318,
+      "boundary_q3_known": 1313,
+      "midperiod_q4_total": 1318,
+      "midperiod_q4_known": 1207,
+      "boundary_q4_total": 60,
+      "boundary_q4_known": 60,
+      "boundary_q5_total": 9,
+      "boundary_q5_known": 5,
+      "rejected": 3,
+      "missing_events_or_prior": 1
+    }
+  },
+  "schedule_sha256": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+  "code_sha256": "f0291ce572437356e63af4eb2acf708c1012edd8785d4e3f7ffd0e2e7d52f1b0"
+}

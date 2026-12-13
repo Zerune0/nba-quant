@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "game": {
+      "games": 1318,
+      "states": 3954,
+      "singles": 10,
+      "pairs": 45
+    },
+    "next_period": {
+      "games": 1318,
+      "states": 3954,
+      "singles": 10,
+      "pairs": 45
+    }
+  },
+  "predictions_sha256": "2c7dd31d014785a5f70ddddfd972aa53d28d430607e44b2fb44cb301d00d81b2",
+  "schedule_season": 2026
+}
