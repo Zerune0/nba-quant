@@ -1,0 +1,47 @@
+{
+  "checked_at_utc": "2026-12-13T14:56:40.913552+00:00",
+  "mode": "manual_read_only",
+  "polymates": {
+    "home": {
+      "url": "https://poly.floatingkeys.com/",
+      "status": 200,
+      "sha256": "89f380877bff40aa6d6c4f21abb659b1898fd78ef3a148e46973bf9d8d3f9640"
+    },
+    "developers": {
+      "url": "https://poly.floatingkeys.com/developers",
+      "status": 404,
+      "sha256": "3cac13ae1a84f606e25e671d9dd68d10675fced9cdced77cd7df057beedfbd6d"
+    },
+    "frontend": {
+      "url": "https://poly.floatingkeys.com/assets/index-D5k-Yyr2.js",
+      "sha256": "06e1c0f8c93662fcb5cb5fc1d7c1a720a757aa2d42c99fb8cd86786eba462410",
+      "references_api": "https://polymates-api-3px2gz5ida-ue.a.run.app"
+    },
+    "nba_events": {
+      "url": "https://polymates-api-3px2gz5ida-ue.a.run.app/api/events?tag=nba&limit=1&offset=0",
+      "status": 503,
+      "message": "Service is disabled",
+      "sha256": "f9c576e27c43c3f8921c5027d54aac285586525983742e9552551972359d490d"
+    },
+    "verified_books": 0,
+    "acceptance": "blocked"
+  },
+  "prospective": {
+    "protocol_sha256": "edd918e1dcbf9a7a93a358ee99aae949ed4a2762d1f09f075fd95cc3dfbaed18",
+    "dates_et": [
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19"
+    ],
+    "scored_games": 0,
+    "net_profit": null,
+    "fill_rate": null,
+    "max_drawdown": null,
+    "status": "before_cohort"
+  },
+  "nba_scheduled_tasks_paused": true,
+  "orders_submitted": 0
+}
