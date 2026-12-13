@@ -1,0 +1,339 @@
+{
+  "game_id": "401910090",
+  "checked_final": [
+    136,
+    103
+  ],
+  "metrics": {
+    "game": null,
+    "quarter": null
+  },
+  "layer_metrics": {},
+  "advanced_boundary_rows": [],
+  "advanced_lock_sha256": "b2256871ce6911192b76a66dcb69cd267bf597b3131793876e1a0e7b08e34ce2",
+  "coverage": {
+    "verified_snapshots": 1,
+    "live_snapshots": 0,
+    "first_live": null,
+    "last_live": null,
+    "final_received_at": "2026-12-13T00:26:09.936587+00:00",
+    "max_successful_poll_gap_seconds": 0,
+    "failed_polls": 0,
+    "revised_live_prefixes": 0,
+    "observed_periods": [],
+    "by_period": {
+      "1": {
+        "live_polls": 0,
+        "unique_live_states": 0,
+        "lineup_confirmed_states": 0,
+        "final_substitutions": 16,
+        "substitutions_seen_live": 0
+      },
+      "2": {
+        "live_polls": 0,
+        "unique_live_states": 0,
+        "lineup_confirmed_states": 0,
+        "final_substitutions": 17,
+        "substitutions_seen_live": 0
+      },
+      "3": {
+        "live_polls": 0,
+        "unique_live_states": 0,
+        "lineup_confirmed_states": 0,
+        "final_substitutions": 17,
+        "substitutions_seen_live": 0
+      },
+      "4": {
+        "live_polls": 0,
+        "unique_live_states": 0,
+        "lineup_confirmed_states": 0,
+        "final_substitutions": 18,
+        "substitutions_seen_live": 0
+      }
+    },
+    "captured_boundaries": [],
+    "missing_boundaries": [
+      1,
+      2,
+      3
+    ],
+    "final_substitutions": 68,
+    "substitutions_seen_live": 0,
+    "substitutions_missing_live": [
+      {
+        "id": "401910090107",
+        "period": 1
+      },
+      {
+        "id": "401910090108",
+        "period": 1
+      },
+      {
+        "id": "401910090122",
+        "period": 1
+      },
+      {
+        "id": "401910090128",
+        "period": 1
+      },
+      {
+        "id": "401910090142",
+        "period": 1
+      },
+      {
+        "id": "401910090143",
+        "period": 1
+      },
+      {
+        "id": "401910090144",
+        "period": 1
+      },
+      {
+        "id": "401910090145",
+        "period": 1
+      },
+      {
+        "id": "401910090187",
+        "period": 2
+      },
+      {
+        "id": "401910090190",
+        "period": 2
+      },
+      {
+        "id": "401910090191",
+        "period": 2
+      },
+      {
+        "id": "401910090209",
+        "period": 2
+      },
+      {
+        "id": "401910090228",
+        "period": 2
+      },
+      {
+        "id": "401910090229",
+        "period": 2
+      },
+      {
+        "id": "401910090230",
+        "period": 2
+      },
+      {
+        "id": "401910090232",
+        "period": 2
+      },
+      {
+        "id": "401910090246",
+        "period": 2
+      },
+      {
+        "id": "401910090263",
+        "period": 2
+      },
+      {
+        "id": "401910090264",
+        "period": 2
+      },
+      {
+        "id": "401910090279",
+        "period": 2
+      },
+      {
+        "id": "401910090289",
+        "period": 2
+      },
+      {
+        "id": "401910090290",
+        "period": 2
+      },
+      {
+        "id": "401910090313",
+        "period": 2
+      },
+      {
+        "id": "401910090316",
+        "period": 2
+      },
+      {
+        "id": "401910090317",
+        "period": 2
+      },
+      {
+        "id": "401910090341",
+        "period": 3
+      },
+      {
+        "id": "401910090345",
+        "period": 3
+      },
+      {
+        "id": "401910090346",
+        "period": 3
+      },
+      {
+        "id": "40191009039",
+        "period": 1
+      },
+      {
+        "id": "401910090391",
+        "period": 3
+      },
+      {
+        "id": "401910090392",
+        "period": 3
+      },
+      {
+        "id": "401910090393",
+        "period": 3
+      },
+      {
+        "id": "401910090411",
+        "period": 3
+      },
+      {
+        "id": "401910090412",
+        "period": 3
+      },
+      {
+        "id": "401910090436",
+        "period": 3
+      },
+      {
+        "id": "401910090437",
+        "period": 3
+      },
+      {
+        "id": "401910090447",
+        "period": 3
+      },
+      {
+        "id": "401910090461",
+        "period": 3
+      },
+      {
+        "id": "401910090473",
+        "period": 3
+      },
+      {
+        "id": "401910090474",
+        "period": 3
+      },
+      {
+        "id": "401910090475",
+        "period": 3
+      },
+      {
+        "id": "401910090487",
+        "period": 3
+      },
+      {
+        "id": "401910090488",
+        "period": 3
+      },
+      {
+        "id": "401910090508",
+        "period": 4
+      },
+      {
+        "id": "40191009052",
+        "period": 1
+      },
+      {
+        "id": "40191009053",
+        "period": 1
+      },
+      {
+        "id": "401910090532",
+        "period": 4
+      },
+      {
+        "id": "401910090533",
+        "period": 4
+      },
+      {
+        "id": "40191009054",
+        "period": 1
+      },
+      {
+        "id": "401910090545",
+        "period": 4
+      },
+      {
+        "id": "401910090546",
+        "period": 4
+      },
+      {
+        "id": "401910090590",
+        "period": 4
+      },
+      {
+        "id": "401910090591",
+        "period": 4
+      },
+      {
+        "id": "401910090593",
+        "period": 4
+      },
+      {
+        "id": "401910090603",
+        "period": 4
+      },
+      {
+        "id": "401910090604",
+        "period": 4
+      },
+      {
+        "id": "401910090606",
+        "period": 4
+      },
+      {
+        "id": "401910090612",
+        "period": 4
+      },
+      {
+        "id": "401910090615",
+        "period": 4
+      },
+      {
+        "id": "401910090616",
+        "period": 4
+      },
+      {
+        "id": "401910090631",
+        "period": 4
+      },
+      {
+        "id": "401910090632",
+        "period": 4
+      },
+      {
+        "id": "401910090633",
+        "period": 4
+      },
+      {
+        "id": "401910090635",
+        "period": 4
+      },
+      {
+        "id": "40191009068",
+        "period": 1
+      },
+      {
+        "id": "40191009084",
+        "period": 1
+      },
+      {
+        "id": "40191009085",
+        "period": 1
+      },
+      {
+        "id": "40191009087",
+        "period": 1
+      }
+    ],
+    "confirmed_live_lineup_snapshots": 0
+  },
+  "result_receipt_sha256": "9d1f19a0a9a515ecb5b4db17208f7b6e2d22aec77e635c8b48891b91302b7878"
+}
