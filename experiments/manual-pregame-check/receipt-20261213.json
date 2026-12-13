@@ -1,0 +1,94 @@
+{
+  "mode": "manual_read_only_preflight",
+  "checked_at": "2026-12-13T14:58:42.359927+00:00",
+  "date_et": "2026-12-14",
+  "game_id": "401910104",
+  "polymarket_slug": "nba-tor-cha-2026-12-14",
+  "protocol_sha256": "edd918e1dcbf9a7a93a358ee99aae949ed4a2762d1f09f075fd95cc3dfbaed18",
+  "on_frozen_batch_date": true,
+  "source_checks_passed": true,
+  "enrollment_verified": false,
+  "continuous_capture_verified": false,
+  "checks": {
+    "espn": {
+      "requested_at": "2026-12-13T14:58:41.597646+00:00",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261214&limit=100",
+      "received_at": "2026-12-13T14:58:41.745900+00:00",
+      "http_status": 200,
+      "sha256": "2d8079b11cf96615fbe51f098938bfa50c091580e531ebc1e3bbbfc91248c19c",
+      "status": "passed",
+      "details": {
+        "game_id": "401910104",
+        "date": "2026-12-14",
+        "start_utc": "2026-12-15T00:00:00+00:00",
+        "home": "CHA",
+        "away": "TOR"
+      }
+    },
+    "contract": {
+      "requested_at": "2026-12-13T14:58:41.747857+00:00",
+      "url": "https://gamma-api.polymarket.com/events/slug/nba-tor-cha-2026-12-14",
+      "received_at": "2026-12-13T14:58:41.981483+00:00",
+      "http_status": 200,
+      "sha256": "339f0d6503910b5602dc24b15695d5ba19b37b7dc453fc9656f01fbc7b19bb76",
+      "status": "passed",
+      "details": {
+        "condition": "0x96e5cafb5e1111f3ab229f98ebac5ed814a68199e472622093f9196d80cd0d87",
+        "tokens": {
+          "home": "89377500250629166457802253111201185830387079766288284321863627274680656512894",
+          "away": "10787282039819033418548831858998190665254763701498322436075546554800282475005"
+        },
+        "fee_rate": 0.05
+      }
+    },
+    "book_home": {
+      "requested_at": "2026-12-13T14:58:41.982952+00:00",
+      "url": "https://clob.polymarket.com/book?token_id=89377500250629166457802253111201185830387079766288284321863627274680656512894",
+      "received_at": "2026-12-13T14:58:42.142643+00:00",
+      "http_status": 200,
+      "sha256": "60634dca5208591e5deadcfa4eb73db2e4200dfa597992ab70a1516337584311",
+      "status": "passed",
+      "details": {
+        "source_at": "2026-12-13T14:58:28.230000+00:00",
+        "age_seconds": 13.913669,
+        "bid_levels": 27,
+        "ask_levels": 22,
+        "best_bid": "0.45",
+        "best_ask": "0.48"
+      }
+    },
+    "book_away": {
+      "requested_at": "2026-12-13T14:58:42.144137+00:00",
+      "url": "https://clob.polymarket.com/book?token_id=10787282039819033418548831858998190665254763701498322436075546554800282475005",
+      "received_at": "2026-12-13T14:58:42.301204+00:00",
+      "http_status": 200,
+      "sha256": "68a7c612774dc5404a270bef58aeaf4a1ddc5894426a880e02a809d1afa6723e",
+      "status": "passed",
+      "details": {
+        "source_at": "2026-12-13T14:58:28.230000+00:00",
+        "age_seconds": 14.072181,
+        "bid_levels": 22,
+        "ask_levels": 27,
+        "best_bid": "0.52",
+        "best_ask": "0.55"
+      }
+    },
+    "enrollment": {
+      "status": "not_checked",
+      "error": "Provide the matching manually frozen sports directory"
+    },
+    "polymates_public_nba": {
+      "requested_at": "2026-12-13T14:58:42.302622+00:00",
+      "url": "https://polymates-api-3px2gz5ida-ue.a.run.app/api/events?tag=nba&limit=1&offset=0",
+      "status": "failed",
+      "error": "HTTP Error 503: Service Unavailable",
+      "http_status": 503
+    }
+  },
+  "missing": [
+    "enrollment",
+    "polymates_public_nba"
+  ],
+  "counts_for_forward": false,
+  "orders_submitted": 0
+}

@@ -9,6 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 COMMANDS = {
+    'pregame-check': ('nba_pregame_check.py', 'Check an upcoming NBA fixture, contract and both books once'),
     'schedule': ('sdv_data.py', 'Refresh an independent public NBA schedule'),
     'pregame': ('nba_expanded_forecast.py', 'Freeze or fit a pregame model'),
     'results': ('nba_result_snapshot.py', 'Capture an independent ESPN finals receipt'),

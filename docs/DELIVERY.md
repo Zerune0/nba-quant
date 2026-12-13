@@ -66,3 +66,12 @@ python3.13 -m venv .venv
 - 独立新比赛的采集已按用户要求暂停。发布准备代码和本地历史验收可运行，缺少的新直播样本与 Polymates 撮合状态仍需分别验证。
 
 [从零复现学习包](../learning/README.md) · [成品交付计划](NBA_QUANT_PROJECT_PLAN.md)
+
+## 手动赛前检查
+
+```bash
+.venv/bin/python nba_quant.py pregame-check 2026-12-14 401910104 \
+  nba-tor-cha-2026-12-14 OUT-PREFLIGHT --sports GAME_FOLDER --probe-polymates
+```
+
+该命令只执行一次。分别核对 ESPN 待开赛比赛、Polymarket 全场胜负合约、两侧订单簿的 token、深度和时效，以及本地冻结登记。可省略 `--sports` 做数据源诊断，或省略 `--probe-polymates` 只检查 Polymarket。缺项逐条写入 `receipt.json`，退出码 2 表示存在未通过项。正式开赛前仍需检查手动采集是否持续写入实际快照，预检回执不纳入前向计分。
