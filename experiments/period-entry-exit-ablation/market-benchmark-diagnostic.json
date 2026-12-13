@@ -1,0 +1,25 @@
+{
+  "scope": "Original earlier development set only; diagnostic after freezing, excluded from policy selection",
+  "tournament": "Equal game weighted Log Loss",
+  "rows": [
+    {
+      "weight": 0,
+      "games": 38,
+      "checkpoints": 101,
+      "log_loss": 0.46628828336650924
+    },
+    {
+      "weight": 0.75,
+      "games": 38,
+      "checkpoints": 101,
+      "log_loss": 0.41892662099392936
+    },
+    {
+      "weight": 1,
+      "games": 38,
+      "checkpoints": 101,
+      "log_loss": 0.406651120199423
+    }
+  ],
+  "frozen_policy_sha256": "681cdfd0e73ccf5b9c74f9ccb5d7ab501cfc250abf0cf39d5d8ef2ded3ca53e2"
+}

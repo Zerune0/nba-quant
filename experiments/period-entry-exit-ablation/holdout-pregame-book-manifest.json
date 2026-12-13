@@ -1,0 +1,61 @@
+{
+  "files": [
+    {
+      "name": "2026-11-02T22.sports.parquet",
+      "sha256": "033065bd9a9600b98a4a62c0e60c3071d2112e04469dfaa9507fbb6296775642",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-02/22/2026-11-02T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-04T22.sports.parquet",
+      "sha256": "d2779c40c49d30b0cacdde611c2404b566b927d81f1250c925dd565ef204442a",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-04/22/2026-11-04T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-05T22.sports.parquet",
+      "sha256": "3fa66568c754fe6b43dbcbba454a09bd2c225a80f8dcb4af93187d68c5901de4",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-05/22/2026-11-05T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-06T22.sports.parquet",
+      "sha256": "15922c03e5d4ca1d1886a299d9a468b713936ec6e406a1786126fd2cc3f721d9",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-06/22/2026-11-06T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-07T22.sports.parquet",
+      "sha256": "bfff0ab34fdde6d498007b49f2134564d1f07240ae065734261e7e88dddc3141",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-07/22/2026-11-07T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-08T22.sports.parquet",
+      "sha256": "9aa9903f2b51a6ad34e4bb0f297d945b86eebda093d63a1422bcde1a7ef43cbc",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-08/22/2026-11-08T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-09T22.sports.parquet",
+      "sha256": "a85a26cf0c9a3a6d2f5fe77001245ee7174000743933256a77fd77364624cded",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-09/22/2026-11-09T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-10T22.sports.parquet",
+      "sha256": "16720c80b5adf6f84bfc2a2ac8ad1f918575e2ea49110ab9a02f66a392ed780a",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-10/22/2026-11-10T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-11T22.sports.parquet",
+      "sha256": "dd20f8abe2fe641c0a29a6469ae6fcdc33c7be393e9e6a11b77aacc36972ea82",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-11/22/2026-11-11T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-12T22.sports.parquet",
+      "sha256": "3c3ded64826e80937663897528781c9b74edbda5487ac09adcda52bf49f0c7cc",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-12/22/2026-11-12T22.sports.parquet"
+    },
+    {
+      "name": "2026-11-13T22.sports.parquet",
+      "sha256": "7dc21a48e566d5409e120c3556be7ef2935f305f6c4698ac8b8271493fc097a5",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-13/22/2026-11-13T22.sports.parquet"
+    }
+  ],
+  "source": "PendulumFlow v3.1",
+  "license": "CC BY-NC 4.0"
+}

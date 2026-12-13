@@ -1,0 +1,24 @@
+{
+  "frozen_policy_sha256": "681cdfd0e73ccf5b9c74f9ccb5d7ab501cfc250abf0cf39d5d8ef2ded3ca53e2",
+  "previously_used_overlap": 0,
+  "development_overlap": 0,
+  "paused_automations": 4,
+  "scoreboard_recheck": {
+    "date": "2026-12-13",
+    "schedule_count": 6,
+    "finals": 0,
+    "at": "2026-12-13T21:40:53.443166+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261213&limit=100",
+    "sha256": "d90a408ce7587d1e89bdc6e7b5304c874d888eddad014537f826aa4d1d715a67"
+  },
+  "frozen_gate": {
+    "eligible": 60,
+    "needed": 100,
+    "still_needed": 40,
+    "metrics": null
+  },
+  "prefix_error": {
+    "game_id": "401909977",
+    "reason": "Invalid score or correction to a closed period"
+  }
+}
