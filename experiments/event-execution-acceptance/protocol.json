@@ -1,0 +1,20 @@
+{
+  "game_id": "401909456",
+  "period": 3,
+  "control_period": 2,
+  "forecast_family": "selected",
+  "book_max_age_seconds": 15,
+  "execution_delay_seconds": 1,
+  "execution_snapshot_wait_seconds": 30,
+  "minimum_net_edge": "0.03",
+  "max_cash_per_signal": "10",
+  "fee_rate_scenario": "0.05",
+  "starting_cash": "1000",
+  "execution": "trade only at levels below the frozen all-in limit; IOC with no assumed queue priority",
+  "fee": "illustrative per-share fee rate * price * (1-price); historical fee not assumed verified",
+  "no_trade_control": "intentionally withhold the market feed for the second-quarter checkpoint",
+  "orders_submitted": 0,
+  "execution_probe_side": "away",
+  "probe_max_unit_cost": "0.99",
+  "execution_probe": "Away-side mechanical IOC, chosen for its verified decision-time book; excluded from strategy results"
+}

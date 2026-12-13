@@ -1,0 +1,17 @@
+{
+  "restart": {
+    "independent_process": true,
+    "added_entries": 0,
+    "duplicate_entries": 0,
+    "same_probe_cash": "990.000000000339200000",
+    "ledger_rows": 5
+  },
+  "polymates": {
+    "date_et": "2026-12-13",
+    "http_status": 503,
+    "response_excerpt": "Service is disabled",
+    "response_sha256": "f9c576e27c43c3f8921c5027d54aac285586525983742e9552551972359d490d",
+    "orders_submitted": 0
+  },
+  "tests_passed": 162
+}

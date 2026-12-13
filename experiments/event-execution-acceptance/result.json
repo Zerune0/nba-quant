@@ -1,0 +1,202 @@
+{
+  "market": {
+    "id": "0x018ae231aed3f7043d461c9971412bc5d4000000000000000000000000000000",
+    "tokens": {
+      "home": "697698877645980839688543441283969136008751713719430680351219554467008479233",
+      "away": "697698877645980839688543441283969136008751713719430680351219554467008479232"
+    },
+    "payout": {
+      "697698877645980839688543441283969136008751713719430680351219554467008479232": "0",
+      "697698877645980839688543441283969136008751713719430680351219554467008479233": "1"
+    },
+    "closed": "2026-12-12T04:31:39.306016+00:00",
+    "independent_final": [
+      94,
+      84
+    ],
+    "rules": "In the upcoming NBA game between Spurs and Celtics, originally scheduled for Friday, December 11, 2026 at 8:00 PM ET (as of creation of the first market related to the event):\nIf the Spurs win, the market will resolve to \"Spurs\".\nIf the Celtics win, the market will resolve to \"Celtics\".\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Sunday, December 13, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.\nThe result will be determined based on the final score including any overtime periods.",
+    "market_metadata_sha256": "3faf6880254999a0ed9668aee05021528eeaf5685c830213a9b01a7d5b9ff238",
+    "result_receipt_sha256": "ed9dea310aa852864053556f3ef0521725d214cec616052db61205e9693d327d",
+    "archived_fee_schedule": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.15
+    }
+  },
+  "book_files": {
+    "2026-12-12T01.sports.nba.parquet": "fcadd6387d5174b54c5148293408ec65b615e9678320aa29bf78f729050b7c67",
+    "2026-12-12T02.sports.nba.parquet": "c398e250820aedf85860ff31655fddde9ceafc48b052984dbdd527aba3f11732",
+    "2026-12-12T03.sports.nba.parquet": "a896365fae6451f4e96477f9af347c0fd45a023c6a974faca2836060080c1d6c"
+  },
+  "protocol_sha256": "f35c2365861f7f4ee736a3431903ae9f913b6eee174e037fceb0fb41269b750d",
+  "primary": {
+    "event": {
+      "at": "2026-12-12T02:59:16.023022+00:00",
+      "period": 3,
+      "seconds": 0.0,
+      "score": [
+        71,
+        59
+      ],
+      "event": "401909456503",
+      "clock": "0.0",
+      "source_event_time": "2026-12-12T02:58:58Z",
+      "source_sha256": "c8bdeb52c93751ee4fa19d03d3f623c78e3b529fef9150e3dc844ed4be929e48",
+      "observation_sha256": "6c490ad5f35c9b666b53df5a7571464571c2bccdaa7c6a91274dfa5849640958",
+      "p_home": "0.8674362507147915",
+      "start": "2026-12-12T01:00:00+00:00",
+      "teams": {
+        "home": "BOS",
+        "away": "SAS"
+      }
+    },
+    "simulated_signal_at": "2026-12-12T02:59:16.023022+00:00",
+    "simulated_arrival_at": "2026-12-12T02:59:17.023022+00:00",
+    "token": "697698877645980839688543441283969136008751713719430680351219554467008479232",
+    "probability": "0.1325637492852085",
+    "signal_net_edge": "-0.0341562507147915",
+    "signal_book": {
+      "received": "2026-12-12T02:59:13.822000+00:00",
+      "event": "2026-12-12T02:59:13.807000+00:00",
+      "best_bid": "0.1500",
+      "best_ask": "0.1600",
+      "file": "2026-12-12T02.sports.nba.parquet",
+      "ordinal": 10809331
+    },
+    "status": "no_trade",
+    "reason": "edge_below_threshold"
+  },
+  "no_feed_control": {
+    "event": {
+      "at": "2026-12-12T02:14:26.431494+00:00",
+      "period": 2,
+      "seconds": 0.0,
+      "score": [
+        53,
+        40
+      ],
+      "event": "401909456327",
+      "clock": "0.0",
+      "source_event_time": "2026-12-12T02:13:52Z",
+      "source_sha256": "99ccced165ae1f89cd4b1183f9cfbccad724e40808465d985f0fb08451ce4b31",
+      "observation_sha256": "2e7bc64eb9c8ec1a102debe7b9472ac4029d0df9d98f2c4bf03865981d1d4539",
+      "p_home": "0.8086179828043992",
+      "start": "2026-12-12T01:00:00+00:00",
+      "teams": {
+        "home": "BOS",
+        "away": "SAS"
+      }
+    },
+    "simulated_signal_at": "2026-12-12T02:14:26.431494+00:00",
+    "simulated_arrival_at": "2026-12-12T02:14:27.431494+00:00",
+    "status": "no_trade",
+    "reason": "no_fresh_decision_book"
+  },
+  "previous": {
+    "at": "2026-12-12T02:59:00.833711+00:00",
+    "period": 3,
+    "seconds": 3.5,
+    "score": [
+      71,
+      59
+    ],
+    "event": "401909456497",
+    "clock": "3.5",
+    "source_event_time": "2026-12-12T02:58:10Z",
+    "source_sha256": "320f0b6168d48a31495dc557109651ff387c4d2d404a6bb0d3389f7659d0d5d5",
+    "observation_sha256": "681d95a2ebde942d753e944e484c9027e4fe81e28f85034202d0d3dc6eef1e51",
+    "p_home": "0.8637395040048805",
+    "start": "2026-12-12T01:00:00+00:00",
+    "teams": {
+      "home": "BOS",
+      "away": "SAS"
+    }
+  },
+  "execution_probe": {
+    "event": {
+      "at": "2026-12-12T02:59:16.023022+00:00",
+      "period": 3,
+      "seconds": 0.0,
+      "score": [
+        71,
+        59
+      ],
+      "event": "401909456503",
+      "clock": "0.0",
+      "source_event_time": "2026-12-12T02:58:58Z",
+      "source_sha256": "c8bdeb52c93751ee4fa19d03d3f623c78e3b529fef9150e3dc844ed4be929e48",
+      "observation_sha256": "6c490ad5f35c9b666b53df5a7571464571c2bccdaa7c6a91274dfa5849640958",
+      "p_home": "0.8674362507147915",
+      "start": "2026-12-12T01:00:00+00:00",
+      "teams": {
+        "home": "BOS",
+        "away": "SAS"
+      }
+    },
+    "simulated_signal_at": "2026-12-12T02:59:16.023022+00:00",
+    "simulated_arrival_at": "2026-12-12T02:59:17.023022+00:00",
+    "token": "697698877645980839688543441283969136008751713719430680351219554467008479232",
+    "probability": "0.1325637492852085",
+    "signal_net_edge": "-0.0341562507147915",
+    "signal_book": {
+      "received": "2026-12-12T02:59:13.822000+00:00",
+      "event": "2026-12-12T02:59:13.807000+00:00",
+      "best_bid": "0.1500",
+      "best_ask": "0.1600",
+      "file": "2026-12-12T02.sports.nba.parquet",
+      "ordinal": 10809331
+    },
+    "execution_book": {
+      "received": "2026-12-12T02:59:18.039000+00:00",
+      "event": "2026-12-12T02:59:18.025000+00:00",
+      "best_bid": "0.1500",
+      "best_ask": "0.1600",
+      "file": "2026-12-12T02.sports.nba.parquet",
+      "ordinal": 10809332
+    },
+    "execution_top_net_edge": "-0.0341562507147915",
+    "status": "filled",
+    "shares": "59.98080614",
+    "cash_cost": "9.999999999660800000",
+    "fee": "0.403071017260800000",
+    "fills": [
+      {
+        "px": "0.1600",
+        "available": "3471.070000",
+        "shares": "59.98080614",
+        "fee": "0.403071017260800000"
+      }
+    ],
+    "cash_unspent": "3.39200000E-10",
+    "execution_status": "budget_filled",
+    "attribution": {
+      "spread": "0.299904030700",
+      "delay": "0E-12",
+      "depth": "0E-12",
+      "fee": "0.403071017260800000"
+    }
+  },
+  "decision_input_fingerprint": "8dc968f9479a58da68691f5d098cd8a1002ac365e00159900894310c70368479",
+  "probability_change_home": "0.0036967467099110",
+  "previous_book": {
+    "received": "2026-12-12T02:59:00.528000+00:00",
+    "event": "2026-12-12T02:59:00.514000+00:00",
+    "best_bid": "0.1500",
+    "best_ask": "0.1600",
+    "file": "2026-12-12T02.sports.nba.parquet",
+    "ordinal": 10809323
+  },
+  "probe_settlement": {
+    "settled_at": "2026-12-12T04:31:39.306016+00:00",
+    "payout": "0E-8",
+    "cash_after": "990.000000000339200000",
+    "profit": "-9.999999999660800000"
+  },
+  "probe_starting_cash": "1000",
+  "probe_ending_cash": "990.000000000339200000",
+  "strategy_profit": null,
+  "inserted_records": 4,
+  "restart_duplicate_records": 0,
+  "orders_submitted": 0
+}
