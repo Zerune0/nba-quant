@@ -1,0 +1,521 @@
+{
+  "metrics": {
+    "game": {
+      "selected": 0.1,
+      "validation": {
+        "0.01": {
+          "games": 1320,
+          "events": 9310,
+          "accuracy": 0.7616943241943241,
+          "log_loss": 0.4675977202483518,
+          "brier": 0.15651721579906033
+        },
+        "0.1": {
+          "games": 1320,
+          "events": 9310,
+          "accuracy": 0.7637776575276574,
+          "log_loss": 0.4675508676904559,
+          "brier": 0.1565388742010875
+        },
+        "1.0": {
+          "games": 1320,
+          "events": 9310,
+          "accuracy": 0.7633582852332851,
+          "log_loss": 0.46761698325265527,
+          "brier": 0.1565513594201592
+        }
+      },
+      "metrics": {
+        "boundary": {
+          "scores": {
+            "linear_baseline": {
+              "games": 1318,
+              "events": 4023,
+              "accuracy": 0.768462316641376,
+              "log_loss": 0.4650454545911955,
+              "brier": 0.1549094220918401
+            },
+            "linear_players": {
+              "games": 1318,
+              "events": 4023,
+              "accuracy": 0.7753034901365706,
+              "log_loss": 0.45923328967656507,
+              "brier": 0.15291888268388906
+            },
+            "gam": {
+              "games": 1318,
+              "events": 4023,
+              "accuracy": 0.7671851289833083,
+              "log_loss": 0.4636497327826894,
+              "brier": 0.15450456023312095
+            },
+            "gam_players": {
+              "games": 1318,
+              "events": 4023,
+              "accuracy": 0.7766818411734954,
+              "log_loss": 0.4581758518026224,
+              "brier": 0.152641039028123
+            }
+          },
+          "paired": {
+            "linear_players": {
+              "delta": -0.005812164914630492,
+              "interval": [
+                -0.0106222289377157,
+                -0.0009450765944853801
+              ]
+            },
+            "gam": {
+              "delta": -0.0013957218085061715,
+              "interval": [
+                -0.0024888645868305073,
+                -0.00033669299074293537
+              ]
+            },
+            "gam_players": {
+              "delta": -0.006869602788573152,
+              "interval": [
+                -0.011718085725293738,
+                -0.002108433600774776
+              ]
+            },
+            "gam_players_vs_linear_players": {
+              "delta": -0.0010574378739426579,
+              "interval": [
+                -0.002107084039197737,
+                -4.904368973228757e-05
+              ]
+            }
+          }
+        },
+        "boundary:first_half_close": {
+          "scores": {
+            "linear_baseline": {
+              "games": 808,
+              "events": 1094,
+              "accuracy": 0.6478960396039604,
+              "log_loss": 0.622405752291505,
+              "brier": 0.21686978626516948
+            },
+            "linear_players": {
+              "games": 808,
+              "events": 1094,
+              "accuracy": 0.6621287128712872,
+              "log_loss": 0.6168982871091263,
+              "brier": 0.21442330063787193
+            },
+            "gam": {
+              "games": 808,
+              "events": 1094,
+              "accuracy": 0.6522277227722773,
+              "log_loss": 0.6211057133022949,
+              "brier": 0.2163154020298617
+            },
+            "gam_players": {
+              "games": 808,
+              "events": 1094,
+              "accuracy": 0.6639851485148515,
+              "log_loss": 0.6155637756720058,
+              "brier": 0.21385689820971304
+            }
+          },
+          "paired": {
+            "linear_players": {
+              "delta": -0.005507465182378668,
+              "interval": [
+                -0.014227158984505056,
+                0.003172700812317043
+              ]
+            },
+            "gam": {
+              "delta": -0.0013000389892101286,
+              "interval": [
+                -0.0029147173123176286,
+                0.0003250600643877412
+              ]
+            },
+            "gam_players": {
+              "delta": -0.006841976619499109,
+              "interval": [
+                -0.015826009028581795,
+                0.0018342788403342876
+              ]
+            },
+            "gam_players_vs_linear_players": {
+              "delta": -0.0013345114371204397,
+              "interval": [
+                -0.0029227772473135673,
+                0.0002210484253307558
+              ]
+            }
+          }
+        },
+        "midperiod": {
+          "scores": {
+            "linear_baseline": {
+              "games": 1318,
+              "events": 5272,
+              "accuracy": 0.7750379362670713,
+              "log_loss": 0.4488460044196835,
+              "brier": 0.1496848965369977
+            },
+            "linear_players": {
+              "games": 1318,
+              "events": 5272,
+              "accuracy": 0.77902124430956,
+              "log_loss": 0.444137296725761,
+              "brier": 0.14804065747520492
+            },
+            "gam": {
+              "games": 1318,
+              "events": 5272,
+              "accuracy": 0.7754172989377845,
+              "log_loss": 0.4477397058837227,
+              "brier": 0.14936176537619666
+            },
+            "gam_players": {
+              "games": 1318,
+              "events": 5272,
+              "accuracy": 0.7778831562974203,
+              "log_loss": 0.44320420071121575,
+              "brier": 0.1477784532946385
+            }
+          },
+          "paired": {
+            "linear_players": {
+              "delta": -0.0047087076939225266,
+              "interval": [
+                -0.009313540071978231,
+                9.202832775012169e-05
+              ]
+            },
+            "gam": {
+              "delta": -0.0011062985359608505,
+              "interval": [
+                -0.0021298960412013458,
+                -0.00016914926021326806
+              ]
+            },
+            "gam_players": {
+              "delta": -0.005641803708467862,
+              "interval": [
+                -0.010246210901984548,
+                -0.0007811233220137196
+              ]
+            },
+            "gam_players_vs_linear_players": {
+              "delta": -0.0009330960145453359,
+              "interval": [
+                -0.0018156343810818644,
+                -5.1036352337585307e-05
+              ]
+            }
+          }
+        },
+        "midperiod:first_half_close": {
+          "scores": {
+            "linear_baseline": {
+              "games": 980,
+              "events": 1365,
+              "accuracy": 0.6668367346938775,
+              "log_loss": 0.6089299448773323,
+              "brier": 0.21067669746196177
+            },
+            "linear_players": {
+              "games": 980,
+              "events": 1365,
+              "accuracy": 0.6724489795918367,
+              "log_loss": 0.6019918687022079,
+              "brier": 0.2076632490535953
+            },
+            "gam": {
+              "games": 980,
+              "events": 1365,
+              "accuracy": 0.6704081632653062,
+              "log_loss": 0.6079082488629768,
+              "brier": 0.21014848340506626
+            },
+            "gam_players": {
+              "games": 980,
+              "events": 1365,
+              "accuracy": 0.6719387755102041,
+              "log_loss": 0.600912969951157,
+              "brier": 0.20715052584984522
+            }
+          },
+          "paired": {
+            "linear_players": {
+              "delta": -0.006938076175124553,
+              "interval": [
+                -0.014237664810714782,
+                0.0004697810235540759
+              ]
+            },
+            "gam": {
+              "delta": -0.001021696014355655,
+              "interval": [
+                -0.002544354040019045,
+                0.000513055473074669
+              ]
+            },
+            "gam_players": {
+              "delta": -0.008016974926175435,
+              "interval": [
+                -0.015279955100645844,
+                -0.0003048705437581872
+              ]
+            },
+            "gam_players_vs_linear_players": {
+              "delta": -0.0010788987510508819,
+              "interval": [
+                -0.002364563244209719,
+                0.00013619417885808542
+              ]
+            }
+          }
+        }
+      }
+    },
+    "next_period": {
+      "selected": [
+        100.0,
+        100.0
+      ],
+      "validation": {
+        "10,1": {
+          "games": 1320,
+          "events": 3960,
+          "accuracy": 0.5563131313131313,
+          "log_loss": 0.8420145930031727,
+          "brier": 0.5290632830917101
+        },
+        "10,10": {
+          "games": 1320,
+          "events": 3960,
+          "accuracy": 0.5563131313131313,
+          "log_loss": 0.8418022312352611,
+          "brier": 0.5290034902944399
+        },
+        "10,100": {
+          "games": 1320,
+          "events": 3960,
+          "accuracy": 0.5563131313131313,
+          "log_loss": 0.8417000279140101,
+          "brier": 0.5289691471826772
+        },
+        "100,1": {
+          "games": 1320,
+          "events": 3960,
+          "accuracy": 0.5560606060606061,
+          "log_loss": 0.8420041276569823,
+          "brier": 0.5290570257199161
+        },
+        "100,10": {
+          "games": 1320,
+          "events": 3960,
+          "accuracy": 0.5560606060606061,
+          "log_loss": 0.8417915541332859,
+          "brier": 0.5289974178316629
+        },
+        "100,100": {
+          "games": 1320,
+          "events": 3960,
+          "accuracy": 0.5560606060606061,
+          "log_loss": 0.8416896602549905,
+          "brier": 0.5289634315327503
+        },
+        "1000,1": {
+          "games": 1320,
+          "events": 3960,
+          "accuracy": 0.5560606060606061,
+          "log_loss": 0.8421374261338175,
+          "brier": 0.5291940254601919
+        },
+        "1000,10": {
+          "games": 1320,
+          "events": 3960,
+          "accuracy": 0.5560606060606061,
+          "log_loss": 0.8419217418676775,
+          "brier": 0.5291344720685132
+        },
+        "1000,100": {
+          "games": 1320,
+          "events": 3960,
+          "accuracy": 0.5560606060606061,
+          "log_loss": 0.8418219451504674,
+          "brier": 0.5291027709547783
+        }
+      },
+      "metrics": {
+        "boundary": {
+          "scores": {
+            "logistic_players": {
+              "games": 1318,
+              "events": 3954,
+              "accuracy": 0.5495700556398584,
+              "log_loss": 0.8288167838321152,
+              "brier": 0.5263693969527566
+            },
+            "constant_margin": {
+              "games": 1318,
+              "events": 3954,
+              "accuracy": 0.5528578654527062,
+              "log_loss": 0.8281615104589177,
+              "brier": 0.5259096748122541
+            },
+            "conditional_margin": {
+              "games": 1318,
+              "events": 3954,
+              "accuracy": 0.5528578654527062,
+              "log_loss": 0.8281526477937309,
+              "brier": 0.5259042959784376
+            }
+          },
+          "paired": {
+            "constant_margin": {
+              "delta": -0.0006552733731975643,
+              "interval": [
+                -0.0018662356049547308,
+                0.0007156260094008397
+              ]
+            },
+            "conditional_margin": {
+              "delta": -0.0006641360383842083,
+              "interval": [
+                -0.0018750961835825042,
+                0.0007060687458659139
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "coverage": {
+    "2023": {
+      "rapm_training_stints": 0,
+      "rapm_players": 0,
+      "games": 1315,
+      "midperiod_q1_total": 1315,
+      "midperiod_q1_known": 1315,
+      "boundary_q1_total": 1315,
+      "boundary_q1_known": 1313,
+      "midperiod_q2_total": 1315,
+      "midperiod_q2_known": 1230,
+      "boundary_q2_total": 1315,
+      "boundary_q2_known": 1313,
+      "midperiod_q3_total": 1315,
+      "midperiod_q3_known": 1060,
+      "boundary_q3_total": 1315,
+      "boundary_q3_known": 1310,
+      "midperiod_q4_total": 1315,
+      "midperiod_q4_known": 1176,
+      "boundary_q4_total": 83,
+      "boundary_q4_known": 81,
+      "rejected": 5,
+      "boundary_q5_total": 9,
+      "boundary_q5_known": 5
+    },
+    "2024": {
+      "rapm_training_stints": 25304,
+      "rapm_players": 541,
+      "games": 1313,
+      "midperiod_q1_total": 1313,
+      "midperiod_q1_known": 1313,
+      "boundary_q1_total": 1313,
+      "boundary_q1_known": 1312,
+      "midperiod_q2_total": 1313,
+      "midperiod_q2_known": 1234,
+      "boundary_q2_total": 1313,
+      "boundary_q2_known": 1310,
+      "midperiod_q3_total": 1313,
+      "midperiod_q3_known": 1039,
+      "boundary_q3_total": 1313,
+      "boundary_q3_known": 1310,
+      "midperiod_q4_total": 1313,
+      "midperiod_q4_known": 1166,
+      "boundary_q4_total": 62,
+      "boundary_q4_known": 61,
+      "rejected": 6,
+      "boundary_q5_total": 8,
+      "boundary_q5_known": 4
+    },
+    "2025": {
+      "rapm_training_stints": 50214,
+      "rapm_players": 661,
+      "games": 1320,
+      "midperiod_q1_total": 1320,
+      "midperiod_q1_known": 1320,
+      "boundary_q1_total": 1320,
+      "boundary_q1_known": 1318,
+      "midperiod_q2_total": 1320,
+      "midperiod_q2_known": 1261,
+      "boundary_q2_total": 1320,
+      "boundary_q2_known": 1316,
+      "midperiod_q3_total": 1320,
+      "midperiod_q3_known": 1117,
+      "boundary_q3_total": 1320,
+      "boundary_q3_known": 1315,
+      "midperiod_q4_total": 1320,
+      "midperiod_q4_known": 1190,
+      "boundary_q4_total": 66,
+      "boundary_q4_known": 66,
+      "rejected": 1,
+      "boundary_q5_total": 4,
+      "boundary_q5_known": 2
+    },
+    "2026": {
+      "rapm_training_stints": 76345,
+      "rapm_players": 771,
+      "games": 1318,
+      "midperiod_q1_total": 1318,
+      "midperiod_q1_known": 1318,
+      "boundary_q1_total": 1318,
+      "boundary_q1_known": 1318,
+      "midperiod_q2_total": 1318,
+      "midperiod_q2_known": 1268,
+      "boundary_q2_total": 1318,
+      "boundary_q2_known": 1316,
+      "midperiod_q3_total": 1318,
+      "midperiod_q3_known": 1128,
+      "boundary_q3_total": 1318,
+      "boundary_q3_known": 1313,
+      "midperiod_q4_total": 1318,
+      "midperiod_q4_known": 1207,
+      "boundary_q4_total": 60,
+      "boundary_q4_known": 60,
+      "boundary_q5_total": 9,
+      "boundary_q5_known": 5,
+      "rejected": 3,
+      "missing_events_or_prior": 1
+    }
+  },
+  "historical_inputs": {
+    "2023": [
+      "f3fac3a58cf1be8813f1f4332edb7fc8d83936df703892a700095d62f71da886",
+      "3a3c9212f3efd478911fca2e150ae51e8fcf400e7f6d353c14eff8695cb94a7b",
+      "968d835cd04b10533c5b5af8c0e41bf0154a73782e9446c76f765109223e8679",
+      "99703fe37996bf1638d0a1eeb0dfca25fff3cbf9701e283f43f4f0adb27458ac"
+    ],
+    "2024": [
+      "bda57bcb4f8aae57428979ac4a0f766f67c52c770d85b0e7fcf7237a333704b0",
+      "f9e48a0280cd217d100b6de1112d38a95209b08683c42bf77bf6c658b7fd8303",
+      "1e500a538ec45ddbcb58d9789b5494f8db4f25658eafd01d90f2d09600921665",
+      "45a17a7d996aaf878c9d800c863a8de0c5f2d5654dc9ebf6749d18b2512126a7"
+    ],
+    "2025": [
+      "71d7d02671268f793f13a13d1a8a271cba1241cd9ba28c3a363a3f16ad56acc7",
+      "2cbd73b08fd3f6e3e1e886859cab3a1927b8afe37a9e59210e8aa59b23e747ee",
+      "e89f7fbc1124092c715b722e6d72d9dd1b9d28776ca6888b508fd2831cd705e2",
+      "43a0d5db9fdd196528db33189c6f54adea23ebebe32a9ac959c0fa603a7ce633"
+    ],
+    "2026": [
+      "f7051c5c0c5b605419fcc0e0c13dd90df7803f96dab290554c1ef737433a98b2",
+      "efd137f95a41633d944ef13a78b5442560165eefc99e4d325901134bce11ce2f",
+      "29a29dc9efd055a93e069a0382ac830d98a13274bee655beba69d95cff099713",
+      "b1b08532bd365e5027c0729be191d7bb7ff86f24e4a1bcd088a3175a83e9d785"
+    ]
+  },
+  "schedule_sha256": "96dcc19c887fa4aeb1793ab296136e8859a1977d88bb847920c6601936ab0895",
+  "source_code_sha256": "2cfc2f90b10003321857d8b2d55dc1b3164eb49873d5851d4b4aa201b37a51f5"
+}

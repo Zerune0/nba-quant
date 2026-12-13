@@ -1,0 +1,26 @@
+{
+  "checked": {
+    "game:boundary": {
+      "games": 1318,
+      "states": 4023
+    },
+    "game:boundary:first_half_close": {
+      "games": 808,
+      "states": 1094
+    },
+    "game:midperiod": {
+      "games": 1318,
+      "states": 5272
+    },
+    "game:midperiod:first_half_close": {
+      "games": 980,
+      "states": 1365
+    },
+    "next_period:boundary": {
+      "games": 1318,
+      "states": 3954
+    }
+  },
+  "season": 2026,
+  "predictions_sha256": "ed87450f40a1f77ace523976c27321a091734e19dc17403fdec4d284c4142e11"
+}
