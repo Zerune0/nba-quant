@@ -25,8 +25,8 @@ ROOT=Path(__file__).resolve().parent
 GAMES={'401909286','401909897'}
 
 
-def verified_books(archive, source, points):
-    asset_map,_=contracts(archive,archive/'prior.csv.gz')
+def verified_books(archive, source, points, *, predictions=None, book_archive=None):
+    asset_map,_=contracts(archive,predictions or archive/'prior.csv.gz')
     checkpoints={r['game_id']:{q['period']:q for q in r.get('checkpoints',[])} for r in source[-1]}
     windows=defaultdict(lambda:defaultdict(list))
     for gid,q in points:
@@ -36,9 +36,10 @@ def verified_books(archive, source, points):
         hi=min(when+timedelta(seconds=33),parse_time(point['next_period_source_at'])-timedelta(milliseconds=1))
         for hour in {lo.strftime('%Y-%m-%dT%H'),hi.strftime('%Y-%m-%dT%H')}:
             windows[hour][gid].append((q,lo,hi))
-    receipt=read(archive/'books/receipt.json')
+    book_archive=book_archive or archive/'books'
+    receipt=read(book_archive/'receipt.json')
     hours={h['hour']:h for h in receipt['hours']}
-    cache=archive/'books/cache'
+    cache=book_archive/'cache'
     rebuilt=defaultdict(list)
     evidence=[]
     for hour,ranges in sorted(windows.items()):
@@ -46,6 +47,8 @@ def verified_books(archive, source, points):
         if receipt_hour['gaps'] or not receipt_hour['evidence']:
             raise ValueError('Incomplete native archive hour')
         path=cache/f'{hour}.manifest.json'
+        if not path.exists():
+            path=archive/'market-books'/path.name
         published={r['file']:r for r in read(path)['files']}
         for file in receipt_hour['evidence']:
             name=file['name']

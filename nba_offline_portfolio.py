@@ -10,11 +10,11 @@ from pathlib import Path
 
 from nba_executable_entry_candidate import checked_books,qualify
 from nba_games import parse_time
-from nba_portfolio_forward import levels,run
+from nba_portfolio_forward import levels,run,unit_fee
 from study_sources import digest
 
 ROOT=Path(__file__).resolve().parent
-PRIORITY={'book':0,'checkpoint':1,'settlement':2}
+PRIORITY={'book':0,'opening_fill':1,'checkpoint':2,'settlement':3}
 
 
 def ordered(events):
@@ -26,15 +26,30 @@ def engine(doc, events, through, policy):
                     planned_games=doc['planned_games'],events=events,evaluated_through=through),policy)
 
 
-def reconcile(journal, starting):
+def reconcile(journal, starting, contracts, details=None):
     cash=D(starting)
     inventory=defaultdict(D)
     fees=buys=sells=payout=D(0)
     settled=set()
     for row in journal:
         kind,gid=row['kind'],row['game_id']
-        if kind=='fill':
+        before=inventory.get(gid,D(0))
+        if kind=='opening_fill':
+            quantity,cost,fee=(D(row[k]) for k in ('shares','cost','fees'))
+            if inventory[gid]:
+                raise ValueError('Opening position already exists')
+            buys+=cost-fee
+            fees+=fee
+            cash-=cost
+            inventory[gid]=quantity
+        elif kind=='fill':
             quantity,gross,fee=(D(row[k]) for k in ('shares','gross','fees'))
+            fills=[tuple(map(D,level)) for level in row['levels']]
+            rate=D(contracts[gid]['fee_rate'])
+            if (sum(q for _,q,_ in fills)!=quantity or sum(p*q for p,q,_ in fills)!=gross
+                    or sum(f for _,_,f in fills)!=fee
+                    or any(unit_fee(p,rate)*q!=f for p,q,f in fills)):
+                raise ValueError('Price, quantity or fee fails level-level reconciliation')
             fees+=fee
             if row['side']=='buy':
                 buys+=gross
@@ -55,6 +70,10 @@ def reconcile(journal, starting):
             continue
         if cash!=D(row['cash']) or inventory.get(gid,D(0))<0:
             raise ValueError('Cash or shares differ from execution ledger')
+        if details is not None:
+            details.append(dict(game_id=gid,at=row['at'],kind=kind,side=row.get('side'),
+                                shares_before=str(before),shares_after=str(inventory.get(gid,D(0))),
+                                fee=row.get('fees','0'),cash=str(cash)))
     if any(inventory.values()):
         raise ValueError('Unsettled inventory')
     return {key:str(value) for key,value in dict(starting_cash=D(starting),buys_gross=buys,
@@ -85,15 +104,17 @@ def replay(doc, policy):
             # Replay only the already-admitted prefix to derive the position.
             # The frozen engine remains the sole authority on fills and capital.
             state=engine(doc,actual,event['at'],policy)
-            filled=[r for r in state['journal'] if r['game_id']==gid and r['kind']=='fill']
-            held=sum((D(r['shares'])*(1 if r['side']=='buy' else -1) for r in filled),D(0))
+            filled=[r for r in state['journal'] if r['game_id']==gid and r['kind'] in ('fill','opening_fill')]
+            held=sum((D(r['shares'])*(-1 if r.get('side')=='sell' else 1) for r in filled),D(0))
             contract=doc['contracts'][gid]
             choice=None
             if held:
                 books,reason=checked_books(latest,event,contract,policy,False)
-                signal=next(r for r in state['journal'] if r['kind']=='signal'
-                            and r['event_id']==filled[0]['order_id'])
-                side,=[s for s,t in contract['tokens'].items() if t==signal['token']]
+                opening=filled[0]
+                token=opening['token'] if opening['kind']=='opening_fill' else next(
+                    r['token'] for r in state['journal'] if r['kind']=='signal'
+                    and r['event_id']==opening['order_id'])
+                side,=[s for s,t in contract['tokens'].items() if t==token]
                 if not reason and side not in books:
                     reason='missing_held_side'
                 if not reason:
@@ -112,12 +133,13 @@ def replay(doc, policy):
             if (row['token']!=doc['contracts'][row['game_id']]['tokens'][choice['side']]
                     or row['signal_book_id']!=choice['source_book']):
                 raise ValueError('Execution diverged from the checked side or book')
-    balance=reconcile(report['journal'],policy['starting_cash'])
+    details=[]
+    balance=reconcile(report['journal'],policy['starting_cash'],doc['contracts'],details)
     if (report['ending_cash']!=balance['ending_cash'] or report['fees']!=balance['fees']
             or report['pending_positions'] or report['counts'].get('pending_orders')):
         raise ValueError('Replay did not fully reconcile')
     return dict(scope=doc['scope'],research_only=True,orders_submitted=0,gate_decisions=decisions,
-                reconciliation=balance,portfolio=report)
+                reconciliation=balance,accounting_trace=details,portfolio=report)
 
 
 def encoded(value):

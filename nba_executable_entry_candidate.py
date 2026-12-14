@@ -46,15 +46,23 @@ def qualify(books, checkpoint, contract, policy, mode, paired_only):
     parsed={side:(levels(book['bids'],True)[0][0],levels(book['asks'],False)[0][0])
             for side,book in fresh.items()}
     midpoint={side:(bid+ask)/2 for side,(bid,ask) in parsed.items()}
-    prices=checkpoint['prices']
+    prices=checkpoint.get('prices')
+    absolute=checkpoint.get('entry_p_home')
     residual=0.
-    if mode=='all_periods' or (mode=='q1_only' and checkpoint['period']==1):
+    if absolute is not None:
+        absolute=D(str(absolute))
+        if not absolute.is_finite() or not 0<=absolute<=1:
+            raise ValueError('Invalid absolute entry probability')
+    elif mode=='all_periods' or (mode=='q1_only' and checkpoint['period']==1):
         residual=float(logit(prices['market_plus_score_time'])-logit(prices['raw_market']))
     fee_rate=D(contract['fee_rate'])
     picks=[]
     for side,(_,ask) in parsed.items():
         signed=residual if side=='home' else -residual
-        fair=D(str(float(expit(logit(float(midpoint[side]))+signed))))
+        if absolute is None:
+            fair=D(str(float(expit(logit(float(midpoint[side]))+signed))))
+        else:
+            fair=absolute if side=='home' else 1-absolute
         edge=fair-ask-unit_fee(ask,fee_rate)
         if edge>=D(policy['entry_min_edge']):
             picks.append((edge,side,fair,ask,fresh[side]['id']))

@@ -6,10 +6,23 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from nba_offline_portfolio import reconcile
+
 ROOT=Path(__file__).resolve().parents[1]
 
 
 class OfflinePortfolioTests(unittest.TestCase):
+    def test_native_exit_control_preserves_opening_precision_and_checks_fees(self):
+        acceptance=json.loads((ROOT/'experiments/portfolio-forward/real-portfolio-controls.json').read_bytes())
+        result=acceptance['result']
+        rows=result['portfolio']['journal']
+        contracts={row['game_id']:{'fee_rate':'0.05'} for row in rows}
+        self.assertEqual(reconcile(rows,'1000',contracts),result['reconciliation'])
+        fill=next(r for r in rows if r['kind']=='fill')
+        fill['levels'][0][2]='0'
+        with self.assertRaisesRegex(ValueError,'fee fails'):
+            reconcile(rows,'1000',contracts)
+
     def test_recovery_across_transaction_and_report_cutoffs(self):
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)
