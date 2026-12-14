@@ -1,0 +1,365 @@
+{
+  "as_of_new_york": "2026-12-13",
+  "independent_scoreboard": {
+    "date": "2026-12-13",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261213&limit=100",
+    "sha256": "162e7a3b3da023253a675e3993dcff92d919c32a24eb5e2ab0b51bd40ac8ef02",
+    "requested_at": "2026-12-14T01:57:19.417062+00:00",
+    "received_at": "2026-12-14T01:57:19.594385+00:00"
+  },
+  "merge": {
+    "candidate_games": 95,
+    "batches": [
+      {
+        "first_date": "2026-11-02",
+        "last_date": "2026-11-13",
+        "games": 91,
+        "finals_sha256": "1afc0e202d360423584a2fd69a6166e601a05bd48be33d47741c5495b1928ee0",
+        "books_sha256": "960e88fd90c8df2835b7ee885d75b446a908f81b2bd7aa6df3d6010cda9eec3d"
+      },
+      {
+        "first_date": "2026-12-13",
+        "last_date": "2026-12-13",
+        "games": 4,
+        "finals_sha256": "96b57c3a6348f3028941b7af251a2d3e20b8c02a7a979f764dbdecba8009c69a",
+        "books_sha256": "3984bbe602c4613b490a26ad0f443d6d7435659946737558dbd5a83b5f312ecd"
+      }
+    ],
+    "source_shards": 86,
+    "native_book_rows": 3636,
+    "frozen_policy_sha256": "681cdfd0e73ccf5b9c74f9ccb5d7ab501cfc250abf0cf39d5d8ef2ded3ca53e2"
+  },
+  "coverage": {
+    "candidates": 95,
+    "verified_settlements": 95,
+    "with_pregame_book": 90,
+    "all_three_boundaries": 95,
+    "all_three_signal_books": 65,
+    "all_three_arrival_books": 33,
+    "eligible_for_frozen_replay": 60,
+    "minimum": 100,
+    "additional_required": 40,
+    "replay_gap_counts": {
+      "missing_fresh_native_book": 29,
+      "missing_pregame_book_settlement_or_boundary": 5,
+      "period_model_prefix_invalid": 1
+    }
+  },
+  "newest_batch_rows": [
+    {
+      "game_id": "401910098",
+      "date": "2026-12-13",
+      "settlement_verified": true,
+      "pregame_book": false,
+      "boundary_count": 3,
+      "all_three_signal_books": true,
+      "all_three_arrival_books": true,
+      "periods": [
+        {
+          "period": 1,
+          "decision_at": "2026-12-13T20:36:51+00:00",
+          "signal_books": [
+            {
+              "token": "42725901605884990103812541648327618652707971842664826688242328657281044358590",
+              "file": "2026-12-13T20.sports.nba.parquet",
+              "ordinal": 14178246,
+              "at": "2026-12-13T20:36:49.977000+00:00",
+              "source_at": "2026-12-13T20:36:49.951000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [
+            {
+              "token": "42725901605884990103812541648327618652707971842664826688242328657281044358590",
+              "file": "2026-12-13T20.sports.nba.parquet",
+              "ordinal": 14178247,
+              "at": "2026-12-13T20:36:59.491000+00:00",
+              "source_at": "2026-12-13T20:36:59.473000+00:00"
+            }
+          ],
+          "gap": null,
+          "score_margin": 6
+        },
+        {
+          "period": 2,
+          "decision_at": "2026-12-13T21:09:13+00:00",
+          "signal_books": [
+            {
+              "token": "42725901605884990103812541648327618652707971842664826688242328657281044358590",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12838781,
+              "at": "2026-12-13T21:09:12.459000+00:00",
+              "source_at": "2026-12-13T21:09:12.435000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [
+            {
+              "token": "42725901605884990103812541648327618652707971842664826688242328657281044358590",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12838782,
+              "at": "2026-12-13T21:09:14.801000+00:00",
+              "source_at": "2026-12-13T21:09:14.777000+00:00"
+            }
+          ],
+          "gap": null,
+          "score_margin": 8
+        },
+        {
+          "period": 3,
+          "decision_at": "2026-12-13T21:55:31+00:00",
+          "signal_books": [
+            {
+              "token": "42725901605884990103812541648327618652707971842664826688242328657281044358590",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12839430,
+              "at": "2026-12-13T21:55:27.390000+00:00",
+              "source_at": "2026-12-13T21:55:27.371000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [
+            {
+              "token": "42725901605884990103812541648327618652707971842664826688242328657281044358590",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12839431,
+              "at": "2026-12-13T21:55:33.454000+00:00",
+              "source_at": "2026-12-13T21:55:33.435000+00:00"
+            }
+          ],
+          "gap": null,
+          "score_margin": 14
+        }
+      ],
+      "eligible_for_frozen_replay": false,
+      "replay_gap": "missing_pregame_book_settlement_or_boundary"
+    },
+    {
+      "game_id": "401910099",
+      "date": "2026-12-13",
+      "settlement_verified": true,
+      "pregame_book": false,
+      "boundary_count": 3,
+      "all_three_signal_books": true,
+      "all_three_arrival_books": true,
+      "periods": [
+        {
+          "period": 1,
+          "decision_at": "2026-12-13T21:05:59+00:00",
+          "signal_books": [
+            {
+              "token": "105669152992310593583462441999181415747159714466895534156080999405080128598890",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12837898,
+              "at": "2026-12-13T21:05:54.047000+00:00",
+              "source_at": "2026-12-13T21:05:54.033000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [
+            {
+              "token": "105669152992310593583462441999181415747159714466895534156080999405080128598890",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12837899,
+              "at": "2026-12-13T21:06:08.826000+00:00",
+              "source_at": "2026-12-13T21:06:08.808000+00:00"
+            }
+          ],
+          "gap": null,
+          "score_margin": 1
+        },
+        {
+          "period": 2,
+          "decision_at": "2026-12-13T21:38:48+00:00",
+          "signal_books": [
+            {
+              "token": "105669152992310593583462441999181415747159714466895534156080999405080128598890",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12838061,
+              "at": "2026-12-13T21:38:45.522000+00:00",
+              "source_at": "2026-12-13T21:38:45.496000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [
+            {
+              "token": "105669152992310593583462441999181415747159714466895534156080999405080128598890",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12838062,
+              "at": "2026-12-13T21:38:49.992000+00:00",
+              "source_at": "2026-12-13T21:38:49.980000+00:00"
+            }
+          ],
+          "gap": null,
+          "score_margin": 5
+        },
+        {
+          "period": 3,
+          "decision_at": "2026-12-13T22:25:51+00:00",
+          "signal_books": [
+            {
+              "token": "105669152992310593583462441999181415747159714466895534156080999405080128598890",
+              "file": "2026-12-13T22.sports.nba.parquet",
+              "ordinal": 13597595,
+              "at": "2026-12-13T22:25:50.302000+00:00",
+              "source_at": "2026-12-13T22:25:50.276000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [
+            {
+              "token": "105669152992310593583462441999181415747159714466895534156080999405080128598890",
+              "file": "2026-12-13T22.sports.nba.parquet",
+              "ordinal": 13597596,
+              "at": "2026-12-13T22:26:01.218000+00:00",
+              "source_at": "2026-12-13T22:26:01.201000+00:00"
+            }
+          ],
+          "gap": null,
+          "score_margin": 3
+        }
+      ],
+      "eligible_for_frozen_replay": false,
+      "replay_gap": "missing_pregame_book_settlement_or_boundary"
+    },
+    {
+      "game_id": "401910100",
+      "date": "2026-12-13",
+      "settlement_verified": true,
+      "pregame_book": false,
+      "boundary_count": 3,
+      "all_three_signal_books": true,
+      "all_three_arrival_books": false,
+      "periods": [
+        {
+          "period": 1,
+          "decision_at": "2026-12-13T22:33:38+00:00",
+          "signal_books": [
+            {
+              "token": "98745769883256805245921912267662238750789011694843968759305857121211933783312",
+              "file": "2026-12-13T22.sports.nba.parquet",
+              "ordinal": 13601128,
+              "at": "2026-12-13T22:33:35.463000+00:00",
+              "source_at": "2026-12-13T22:33:35.450000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [],
+          "gap": null,
+          "score_margin": 1
+        },
+        {
+          "period": 2,
+          "decision_at": "2026-12-13T23:05:49+00:00",
+          "signal_books": [
+            {
+              "token": "98745769883256805245921912267662238750789011694843968759305857121211933783312",
+              "file": "2026-12-13T23.sports.nba.parquet",
+              "ordinal": 13494748,
+              "at": "2026-12-13T23:05:43.772000+00:00",
+              "source_at": "2026-12-13T23:05:43.760000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [],
+          "gap": null,
+          "score_margin": 13
+        },
+        {
+          "period": 3,
+          "decision_at": "2026-12-13T23:51:50+00:00",
+          "signal_books": [
+            {
+              "token": "98745769883256805245921912267662238750789011694843968759305857121211933783312",
+              "file": "2026-12-13T23.sports.nba.parquet",
+              "ordinal": 13495263,
+              "at": "2026-12-13T23:51:49.703000+00:00",
+              "source_at": "2026-12-13T23:51:49.691000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [
+            {
+              "token": "98745769883256805245921912267662238750789011694843968759305857121211933783312",
+              "file": "2026-12-13T23.sports.nba.parquet",
+              "ordinal": 13495264,
+              "at": "2026-12-13T23:51:51.439000+00:00",
+              "source_at": "2026-12-13T23:51:51.427000+00:00"
+            }
+          ],
+          "gap": null,
+          "score_margin": 14
+        }
+      ],
+      "eligible_for_frozen_replay": false,
+      "replay_gap": "missing_pregame_book_settlement_or_boundary"
+    },
+    {
+      "game_id": "401910101",
+      "date": "2026-12-13",
+      "settlement_verified": true,
+      "pregame_book": true,
+      "boundary_count": 3,
+      "all_three_signal_books": false,
+      "all_three_arrival_books": false,
+      "periods": [
+        {
+          "period": 1,
+          "decision_at": "2026-12-13T23:34:39+00:00",
+          "signal_books": [
+            {
+              "token": "112036182057531299344898332125539304175860059920845824220187955986602727390540",
+              "file": "2026-12-13T23.sports.nba.parquet",
+              "ordinal": 13492063,
+              "at": "2026-12-13T23:34:37.795000+00:00",
+              "source_at": "2026-12-13T23:34:37.765000+00:00"
+            },
+            {
+              "token": "33314508610931151485183494705143993201849093026264108992264929180677505028016",
+              "file": "2026-12-13T23.sports.nba.parquet",
+              "ordinal": 13491737,
+              "at": "2026-12-13T23:34:37.795000+00:00",
+              "source_at": "2026-12-13T23:34:37.765000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [],
+          "gap": null,
+          "score_margin": 4
+        },
+        {
+          "period": 2,
+          "decision_at": "2026-12-14T00:02:55+00:00",
+          "signal_books": [],
+          "arrival_books_same_side": [],
+          "gap": "no_snapshot_in_window",
+          "score_margin": 2
+        },
+        {
+          "period": 3,
+          "decision_at": "2026-12-14T00:46:22+00:00",
+          "signal_books": [],
+          "arrival_books_same_side": [],
+          "gap": "no_snapshot_in_window",
+          "score_margin": 1
+        }
+      ],
+      "eligible_for_frozen_replay": false,
+      "replay_gap": "missing_fresh_native_book"
+    }
+  ],
+  "not_yet_available": [
+    {
+      "hour": "2026-12-14T00",
+      "games": [
+        "401910101"
+      ],
+      "snapshots": 0,
+      "gaps": [
+        "HTTP Error 404: Not Found"
+      ],
+      "evidence": []
+    }
+  ],
+  "final_archive_retry": {
+    "hour_utc": "2026-12-14T00",
+    "http_status": 404
+  },
+  "frozen_evaluator": {
+    "status": "candidate_floor_not_met",
+    "candidate_games": 95,
+    "scores": null
+  },
+  "automations_paused": 4,
+  "reconstructed_books_included": 0
+}
