@@ -17,7 +17,7 @@ MAX_SKEW = timedelta(seconds=2)
 MAX_COMPLEMENT_GAP = D('.02')
 
 
-def qualify(books, checkpoint, contract, policy, mode, paired_only):
+def checked_books(books, checkpoint, contract, policy, paired_only):
     now=parse_time(checkpoint['at'])
     age=timedelta(seconds=policy['book_max_age_seconds'])
     fresh={side:books[token] for side,token in contract['tokens'].items()
@@ -25,7 +25,7 @@ def qualify(books, checkpoint, contract, policy, mode, paired_only):
            and timedelta(0)<=now-parse_time(books[token]['source_at'])<=age
            and timedelta(0)<now-parse_time(books[token]['at'])<=age}
     if not fresh or (paired_only and len(fresh)!=2):
-        return None,'missing_native_side'
+        return {},'missing_native_side'
     parsed={side:(levels(book['bids'],True)[0][0],levels(book['asks'],False)[0][0])
             for side,book in fresh.items()}
     midpoint={side:(bid+ask)/2 for side,(bid,ask) in parsed.items()}
@@ -33,9 +33,19 @@ def qualify(books, checkpoint, contract, policy, mode, paired_only):
         signed_times=[parse_time(b['at']) for b in fresh.values()]
         source_times=[parse_time(b['source_at']) for b in fresh.values()]
         if abs(signed_times[0]-signed_times[1])>MAX_SKEW or abs(source_times[0]-source_times[1])>MAX_SKEW:
-            return None,'asynchronous_sides'
+            return {},'asynchronous_sides'
         if abs(sum(midpoint.values())-1)>MAX_COMPLEMENT_GAP:
-            return None,'inconsistent_complement'
+            return {},'inconsistent_complement'
+    return fresh,None
+
+
+def qualify(books, checkpoint, contract, policy, mode, paired_only):
+    fresh,reason=checked_books(books,checkpoint,contract,policy,paired_only)
+    if reason:
+        return None,reason
+    parsed={side:(levels(book['bids'],True)[0][0],levels(book['asks'],False)[0][0])
+            for side,book in fresh.items()}
+    midpoint={side:(bid+ask)/2 for side,(bid,ask) in parsed.items()}
     prices=checkpoint['prices']
     residual=0.
     if mode=='all_periods' or (mode=='q1_only' and checkpoint['period']==1):

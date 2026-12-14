@@ -1,0 +1,375 @@
+{
+  "first_run": {
+    "ending_cash": "1001.53769512200000",
+    "ledger_rows": 12,
+    "run_id": "65dd1c01a100743a1fefe9bfbfccce481549224841483a09696841a3527b6eed",
+    "status": "committed"
+  },
+  "restart": {
+    "ending_cash": "1001.53769512200000",
+    "ledger_rows": 12,
+    "run_id": "65dd1c01a100743a1fefe9bfbfccce481549224841483a09696841a3527b6eed",
+    "status": "already_committed"
+  },
+  "sqlite_counts": {
+    "runs": 1,
+    "ledger": 12
+  },
+  "result": {
+    "scope": "Fixed synthetic engineering acceptance; no market-performance claim",
+    "research_only": true,
+    "orders_submitted": 0,
+    "gate_decisions": {
+      "A:10:checkpoint:": {
+        "reason": "eligible",
+        "choice": {
+          "p_home": 0.8999999999999999,
+          "side": "home",
+          "edge": "0.3775049999999999",
+          "signal_ask": "0.51",
+          "source_book": "A:09:book:A-h"
+        }
+      },
+      "B:10:checkpoint:": {
+        "reason": "eligible",
+        "choice": {
+          "p_home": 0.8999999999999999,
+          "side": "home",
+          "edge": "0.3775049999999999",
+          "signal_ask": "0.51",
+          "source_book": "B:09:book:B-h"
+        }
+      },
+      "C:10:checkpoint:": {
+        "reason": "eligible",
+        "choice": {
+          "p_home": 0.8999999999999999,
+          "side": "home",
+          "edge": "0.3775049999999999",
+          "signal_ask": "0.51",
+          "source_book": "C:09:book:C-h"
+        }
+      },
+      "D:10:checkpoint:": {
+        "reason": "eligible",
+        "choice": {
+          "p_home": 0.8999999999999999,
+          "side": "home",
+          "edge": "0.3775049999999999",
+          "signal_ask": "0.51",
+          "source_book": "D:09:book:D-h"
+        }
+      },
+      "E:10:checkpoint:": {
+        "reason": "asynchronous_sides",
+        "choice": null
+      },
+      "A:20:checkpoint:": {
+        "reason": "eligible_exit",
+        "choice": {
+          "p_home": 0.4,
+          "side": "home",
+          "source_book": "A:19:book:A-h"
+        }
+      }
+    },
+    "reconciliation": {
+      "starting_cash": "1000",
+      "buys_gross": "22.0121951200",
+      "sells_gross": "0.6000000000",
+      "fees": "0.56230487800000",
+      "settlement_payout": "23.51219512",
+      "ending_cash": "1001.53769512200000"
+    },
+    "portfolio": {
+      "mode": "historical_period_replay",
+      "planned_games": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "coverage": {
+        "expected_checkpoints": 15,
+        "observed_checkpoints": 5,
+        "missing_checkpoints": 10
+      },
+      "counts": {
+        "observed_checkpoints": 5,
+        "orders": 4,
+        "filled_orders": 4,
+        "partial_orders": 2,
+        "buy_fills": 3,
+        "incomplete_marks": 4,
+        "sell_fills": 1
+      },
+      "net_profit": "1.53769512200000",
+      "fill_rate": 1.0,
+      "max_marked_drawdown": "0.0015406335364488",
+      "max_realized_drawdown": "0.009979785942573317744907689475",
+      "mark_count": 12,
+      "max_open_cost": "22.56249999800000",
+      "max_game_open_cost": "9.99999999900000",
+      "max_reserved_cash": "30",
+      "max_capital_committed": "30",
+      "pending_positions": 0,
+      "fees": "0.56230487800000",
+      "ending_cash": "1001.53769512200000",
+      "journal": [
+        {
+          "kind": "signal",
+          "at": "2026-12-15T01:00:10+00:00",
+          "game_id": "A",
+          "side": "buy",
+          "token": "A-h",
+          "amount": "10",
+          "limit": "0.8699999999999999111821580300",
+          "arrival": "2026-12-15T01:00:11+00:00",
+          "deadline": "2026-12-15T01:00:23+00:00",
+          "event_id": "A:10:checkpoint:",
+          "signal_book_id": "A:09:book:A-h",
+          "source": null
+        },
+        {
+          "kind": "signal",
+          "at": "2026-12-15T01:00:10+00:00",
+          "game_id": "B",
+          "side": "buy",
+          "token": "B-h",
+          "amount": "10",
+          "limit": "0.8699999999999999111821580300",
+          "arrival": "2026-12-15T01:00:11+00:00",
+          "deadline": "2026-12-15T01:00:23+00:00",
+          "event_id": "B:10:checkpoint:",
+          "signal_book_id": "B:09:book:B-h",
+          "source": null
+        },
+        {
+          "kind": "signal",
+          "at": "2026-12-15T01:00:10+00:00",
+          "game_id": "C",
+          "side": "buy",
+          "token": "C-h",
+          "amount": "10",
+          "limit": "0.8699999999999999111821580300",
+          "arrival": "2026-12-15T01:00:11+00:00",
+          "deadline": "2026-12-15T01:00:23+00:00",
+          "event_id": "C:10:checkpoint:",
+          "signal_book_id": "C:09:book:C-h",
+          "source": null
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-12-15T01:00:10+00:00",
+          "game_id": "D",
+          "event_id": "D:10:checkpoint:",
+          "reason": "risk_cap"
+        },
+        {
+          "kind": "fill",
+          "at": "2026-12-15T01:00:11+00:00",
+          "game_id": "A",
+          "side": "buy",
+          "order_id": "A:10:checkpoint:",
+          "book_id": "A:11:book:A-h",
+          "partial": true,
+          "residual": "7.43750000000000",
+          "shares": "5.00000000",
+          "gross": "2.5000000000",
+          "fees": "0.06250000000000",
+          "cash": "997.43750000000000",
+          "delay_price_move": "-0.01",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.50",
+              "5.00000000",
+              "0.06250000000000"
+            ]
+          ]
+        },
+        {
+          "kind": "fill",
+          "at": "2026-12-15T01:00:11+00:00",
+          "game_id": "B",
+          "side": "buy",
+          "order_id": "B:10:checkpoint:",
+          "book_id": "B:11:book:B-h",
+          "partial": false,
+          "residual": "1.00000E-9",
+          "shares": "19.51219512",
+          "gross": "9.7560975600",
+          "fees": "0.24390243900000",
+          "cash": "987.43750000100000",
+          "delay_price_move": "-0.01",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.50",
+              "19.51219512",
+              "0.24390243900000"
+            ]
+          ]
+        },
+        {
+          "kind": "fill",
+          "at": "2026-12-15T01:00:11+00:00",
+          "game_id": "C",
+          "side": "buy",
+          "order_id": "C:10:checkpoint:",
+          "book_id": "C:11:book:C-h",
+          "partial": false,
+          "residual": "1.00000E-9",
+          "shares": "19.51219512",
+          "gross": "9.7560975600",
+          "fees": "0.24390243900000",
+          "cash": "977.43750000200000",
+          "delay_price_move": "-0.01",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.50",
+              "19.51219512",
+              "0.24390243900000"
+            ]
+          ]
+        },
+        {
+          "kind": "signal",
+          "at": "2026-12-15T01:00:20+00:00",
+          "game_id": "A",
+          "side": "sell",
+          "token": "A-h",
+          "amount": "5.00000000",
+          "limit": "0.4200000000000000222044604925",
+          "arrival": "2026-12-15T01:00:21+00:00",
+          "deadline": "2026-12-15T01:00:33+00:00",
+          "event_id": "A:20:checkpoint:",
+          "signal_book_id": "A:19:book:A-h",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-12-15T01:00:21+00:00",
+          "game_id": "A",
+          "side": "sell",
+          "order_id": "A:20:checkpoint:",
+          "book_id": "A:21:book:A-h",
+          "partial": true,
+          "residual": "4.00000000",
+          "shares": "1.00000000",
+          "gross": "0.6000000000",
+          "fees": "0.01200000000000",
+          "cash": "978.02550000200000",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.60",
+              "1.00000000",
+              "0.01200000000000"
+            ]
+          ]
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-12-15T01:00:50+00:00",
+          "game_id": "A",
+          "payout": "1",
+          "shares": "4.00000000",
+          "cash": "982.02550000200000",
+          "source": null
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-12-15T01:00:50+00:00",
+          "game_id": "B",
+          "payout": "0",
+          "shares": "19.51219512",
+          "cash": "982.02550000200000",
+          "source": null
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-12-15T01:00:50+00:00",
+          "game_id": "C",
+          "payout": "1",
+          "shares": "19.51219512",
+          "cash": "1001.53769512200000",
+          "source": null
+        }
+      ],
+      "marked_equity": [
+        {
+          "at": "2026-12-15T01:00:03+00:00",
+          "equity": "1000"
+        },
+        {
+          "at": "2026-12-15T01:00:09+00:00",
+          "equity": "1000"
+        },
+        {
+          "at": "2026-12-15T01:00:09+00:00",
+          "equity": "1000"
+        },
+        {
+          "at": "2026-12-15T01:00:09+00:00",
+          "equity": "1000"
+        },
+        {
+          "at": "2026-12-15T01:00:09+00:00",
+          "equity": "1000"
+        },
+        {
+          "at": "2026-12-15T01:00:09+00:00",
+          "equity": "1000"
+        },
+        {
+          "at": "2026-12-15T01:00:11+00:00",
+          "equity": "999.82502500000000"
+        },
+        {
+          "at": "2026-12-15T01:00:11+00:00",
+          "equity": "999.14219573177560"
+        },
+        {
+          "at": "2026-12-15T01:00:11+00:00",
+          "equity": "998.45936646355120"
+        },
+        {
+          "at": "2026-12-15T01:00:50+00:00",
+          "equity": "1001.53769512200000"
+        },
+        {
+          "at": "2026-12-15T01:00:50+00:00",
+          "equity": "1001.53769512200000"
+        },
+        {
+          "at": "2026-12-15T01:00:50+00:00",
+          "equity": "1001.53769512200000"
+        }
+      ],
+      "realized_equity": [
+        {
+          "at": "2026-12-15T01:00:21+00:00",
+          "equity": "1000.07550000000000"
+        },
+        {
+          "at": "2026-12-15T01:00:50+00:00",
+          "equity": "1002.02550000000000"
+        },
+        {
+          "at": "2026-12-15T01:00:50+00:00",
+          "equity": "992.02550000100000"
+        },
+        {
+          "at": "2026-12-15T01:00:50+00:00",
+          "equity": "1001.53769512200000"
+        }
+      ],
+      "data_gaps": [],
+      "orders_submitted": 0
+    }
+  }
+}

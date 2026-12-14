@@ -1,0 +1,404 @@
+{
+  "scope": "Fixed synthetic engineering acceptance; no market-performance claim",
+  "protocol_sha256": "edd918e1dcbf9a7a93a358ee99aae949ed4a2762d1f09f075fd95cc3dfbaed18",
+  "planned_games": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "contracts": {
+    "A": {
+      "tokens": {
+        "home": "A-h",
+        "away": "A-a"
+      },
+      "fee_rate": ".05"
+    },
+    "B": {
+      "tokens": {
+        "home": "B-h",
+        "away": "B-a"
+      },
+      "fee_rate": ".05"
+    },
+    "C": {
+      "tokens": {
+        "home": "C-h",
+        "away": "C-a"
+      },
+      "fee_rate": ".05"
+    },
+    "D": {
+      "tokens": {
+        "home": "D-h",
+        "away": "D-a"
+      },
+      "fee_rate": ".05"
+    },
+    "E": {
+      "tokens": {
+        "home": "E-h",
+        "away": "E-a"
+      },
+      "fee_rate": ".05"
+    }
+  },
+  "events": [
+    {
+      "id": "A:09:book:A-h",
+      "kind": "book",
+      "game_id": "A",
+      "at": "2026-12-15T01:00:09Z",
+      "token": "A-h",
+      "source_at": "2026-12-15T01:00:09Z",
+      "open": true,
+      "bids": [
+        [
+          ".49",
+          "100"
+        ]
+      ],
+      "asks": [
+        [
+          ".51",
+          "100"
+        ]
+      ]
+    },
+    {
+      "id": "A:10:checkpoint:",
+      "kind": "checkpoint",
+      "game_id": "A",
+      "at": "2026-12-15T01:00:10Z",
+      "period": 1,
+      "exit_p_home": 0.9,
+      "prices": {
+        "raw_market": 0.5,
+        "market_plus_score_time": 0.9
+      }
+    },
+    {
+      "id": "A:11:book:A-h",
+      "kind": "book",
+      "game_id": "A",
+      "at": "2026-12-15T01:00:11Z",
+      "token": "A-h",
+      "source_at": "2026-12-15T01:00:11Z",
+      "open": true,
+      "bids": [
+        [
+          ".49",
+          "20"
+        ]
+      ],
+      "asks": [
+        [
+          ".50",
+          "20"
+        ]
+      ]
+    },
+    {
+      "id": "A:50:settlement:",
+      "kind": "settlement",
+      "game_id": "A",
+      "at": "2026-12-15T01:00:50Z",
+      "payout": {
+        "A-h": "1",
+        "A-a": "0"
+      }
+    },
+    {
+      "id": "B:09:book:B-h",
+      "kind": "book",
+      "game_id": "B",
+      "at": "2026-12-15T01:00:09Z",
+      "token": "B-h",
+      "source_at": "2026-12-15T01:00:09Z",
+      "open": true,
+      "bids": [
+        [
+          ".49",
+          "100"
+        ]
+      ],
+      "asks": [
+        [
+          ".51",
+          "100"
+        ]
+      ]
+    },
+    {
+      "id": "B:10:checkpoint:",
+      "kind": "checkpoint",
+      "game_id": "B",
+      "at": "2026-12-15T01:00:10Z",
+      "period": 1,
+      "exit_p_home": 0.9,
+      "prices": {
+        "raw_market": 0.5,
+        "market_plus_score_time": 0.9
+      }
+    },
+    {
+      "id": "B:11:book:B-h",
+      "kind": "book",
+      "game_id": "B",
+      "at": "2026-12-15T01:00:11Z",
+      "token": "B-h",
+      "source_at": "2026-12-15T01:00:11Z",
+      "open": true,
+      "bids": [
+        [
+          ".49",
+          "100"
+        ]
+      ],
+      "asks": [
+        [
+          ".50",
+          "100"
+        ]
+      ]
+    },
+    {
+      "id": "B:50:settlement:",
+      "kind": "settlement",
+      "game_id": "B",
+      "at": "2026-12-15T01:00:50Z",
+      "payout": {
+        "B-h": "0",
+        "B-a": "1"
+      }
+    },
+    {
+      "id": "C:09:book:C-h",
+      "kind": "book",
+      "game_id": "C",
+      "at": "2026-12-15T01:00:09Z",
+      "token": "C-h",
+      "source_at": "2026-12-15T01:00:09Z",
+      "open": true,
+      "bids": [
+        [
+          ".49",
+          "100"
+        ]
+      ],
+      "asks": [
+        [
+          ".51",
+          "100"
+        ]
+      ]
+    },
+    {
+      "id": "C:10:checkpoint:",
+      "kind": "checkpoint",
+      "game_id": "C",
+      "at": "2026-12-15T01:00:10Z",
+      "period": 1,
+      "exit_p_home": 0.9,
+      "prices": {
+        "raw_market": 0.5,
+        "market_plus_score_time": 0.9
+      }
+    },
+    {
+      "id": "C:11:book:C-h",
+      "kind": "book",
+      "game_id": "C",
+      "at": "2026-12-15T01:00:11Z",
+      "token": "C-h",
+      "source_at": "2026-12-15T01:00:11Z",
+      "open": true,
+      "bids": [
+        [
+          ".49",
+          "100"
+        ]
+      ],
+      "asks": [
+        [
+          ".50",
+          "100"
+        ]
+      ]
+    },
+    {
+      "id": "C:50:settlement:",
+      "kind": "settlement",
+      "game_id": "C",
+      "at": "2026-12-15T01:00:50Z",
+      "payout": {
+        "C-h": "1",
+        "C-a": "0"
+      }
+    },
+    {
+      "id": "D:09:book:D-h",
+      "kind": "book",
+      "game_id": "D",
+      "at": "2026-12-15T01:00:09Z",
+      "token": "D-h",
+      "source_at": "2026-12-15T01:00:09Z",
+      "open": true,
+      "bids": [
+        [
+          ".49",
+          "100"
+        ]
+      ],
+      "asks": [
+        [
+          ".51",
+          "100"
+        ]
+      ]
+    },
+    {
+      "id": "D:10:checkpoint:",
+      "kind": "checkpoint",
+      "game_id": "D",
+      "at": "2026-12-15T01:00:10Z",
+      "period": 1,
+      "exit_p_home": 0.9,
+      "prices": {
+        "raw_market": 0.5,
+        "market_plus_score_time": 0.9
+      }
+    },
+    {
+      "id": "D:50:settlement:",
+      "kind": "settlement",
+      "game_id": "D",
+      "at": "2026-12-15T01:00:50Z",
+      "payout": {
+        "D-h": "1",
+        "D-a": "0"
+      }
+    },
+    {
+      "id": "E:09:book:E-h",
+      "kind": "book",
+      "game_id": "E",
+      "at": "2026-12-15T01:00:09Z",
+      "token": "E-h",
+      "source_at": "2026-12-15T01:00:09Z",
+      "open": true,
+      "bids": [
+        [
+          ".49",
+          "100"
+        ]
+      ],
+      "asks": [
+        [
+          ".51",
+          "100"
+        ]
+      ]
+    },
+    {
+      "id": "E:10:checkpoint:",
+      "kind": "checkpoint",
+      "game_id": "E",
+      "at": "2026-12-15T01:00:10Z",
+      "period": 1,
+      "exit_p_home": 0.9,
+      "prices": {
+        "raw_market": 0.5,
+        "market_plus_score_time": 0.9
+      }
+    },
+    {
+      "id": "E:03:book:E-a",
+      "kind": "book",
+      "game_id": "E",
+      "at": "2026-12-15T01:00:03Z",
+      "token": "E-a",
+      "source_at": "2026-12-15T01:00:03Z",
+      "open": true,
+      "bids": [
+        [
+          ".49",
+          "100"
+        ]
+      ],
+      "asks": [
+        [
+          ".51",
+          "100"
+        ]
+      ]
+    },
+    {
+      "id": "E:50:settlement:",
+      "kind": "settlement",
+      "game_id": "E",
+      "at": "2026-12-15T01:00:50Z",
+      "payout": {
+        "E-h": "1",
+        "E-a": "0"
+      }
+    },
+    {
+      "id": "A:19:book:A-h",
+      "kind": "book",
+      "game_id": "A",
+      "at": "2026-12-15T01:00:19Z",
+      "token": "A-h",
+      "source_at": "2026-12-15T01:00:19Z",
+      "open": true,
+      "bids": [
+        [
+          ".60",
+          "4"
+        ]
+      ],
+      "asks": [
+        [
+          ".62",
+          "4"
+        ]
+      ]
+    },
+    {
+      "id": "A:20:checkpoint:",
+      "kind": "checkpoint",
+      "game_id": "A",
+      "at": "2026-12-15T01:00:20Z",
+      "period": 2,
+      "exit_p_home": 0.4,
+      "prices": {
+        "raw_market": 0.5,
+        "market_plus_score_time": 0.4
+      }
+    },
+    {
+      "id": "A:21:book:A-h",
+      "kind": "book",
+      "game_id": "A",
+      "at": "2026-12-15T01:00:21Z",
+      "token": "A-h",
+      "source_at": "2026-12-15T01:00:21Z",
+      "open": true,
+      "bids": [
+        [
+          ".60",
+          "4"
+        ]
+      ],
+      "asks": [
+        [
+          ".62",
+          "4"
+        ]
+      ]
+    }
+  ],
+  "evaluated_through": "2026-12-15T01:00:59Z"
+}
