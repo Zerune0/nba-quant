@@ -2,7 +2,7 @@ import unittest
 from decimal import Decimal as D
 
 from nba_games import parse_time
-from nba_q2_delta_audit import mirror,replay
+from nba_q2_delta_audit import blind_check,mirror,replay
 
 
 def row(kind,second,ordinal,**fields):
@@ -14,6 +14,55 @@ def row(kind,second,ordinal,**fields):
 
 
 class ReplayTests(unittest.TestCase):
+    def test_same_millisecond_seed_updates_require_recorder_proof(self):
+        initial=row('book',0,1,source_witness='A',sequence=9,
+                    bids=[dict(price=D('.4'),size=D(6))],asks=[dict(price=D('.6'),size=D(6))])
+        newer=row('price_change',0,2,source_witness='A',sequence=10,side='BUY',
+                  price=D('.4'),size=D(9),best_bid=D('.4'),best_ask=D('.6'))
+        seed=dict(file='book.parquet',ordinal=1)
+        start=parse_time('2026-11-05T00:00:01Z')
+        end=parse_time('2026-11-05T00:00:06Z')
+        proven=replay([newer,initial],b'home',seed,start,end,optimize=True)
+        self.assertEqual(proven['terminal_levels']['BUY'],[['0.4','9']])
+        self.assertEqual(proven['terminal_updates'],1)
+        newer['source_witness']='B'
+        ambiguous=replay([newer,initial],b'home',seed,start,end,optimize=True)
+        self.assertIsNone(ambiguous['terminal_levels'])
+        self.assertEqual(ambiguous['issues'],{'same_millisecond_seed_order_unknown':1})
+
+    def test_blind_check_does_not_copy_reference_depth(self):
+        token=(10).to_bytes(32,'big')
+        initial=row('book',0,1,asset_id=token,bids=[dict(price=D('.4'),size=D(6))],
+                    asks=[dict(price=D('.6'),size=D(6))])
+        update=row('price_change',2,2,asset_id=token,side='BUY',price=D('.4'),size=D(9),
+                   best_bid=D('.4'),best_ask=D('.6'))
+        reference=row('book',3,3,asset_id=token,bids=[dict(price=D('.4'),size=D(11))],
+                      asks=[dict(price=D('.6'),size=D(6))])
+        seed=dict(file='book.parquet',ordinal=1)
+        target=dict(file='book.parquet',ordinal=3,token='10')
+        result=blind_check([initial,update,reference],seed,target,optimize=True)
+        self.assertEqual(result['status'],'depth_mismatch')
+        self.assertEqual(result['differing_levels'],1)
+        self.assertTrue(result['same_top'])
+        self.assertFalse(result['same_top_sizes'])
+        reference['bids'][0]['size']=D(9)
+        self.assertEqual(blind_check([initial,update,reference],seed,target,optimize=True)['status'],'depth_exact')
+
+    def test_same_millisecond_snapshot_resets_before_later_delta(self):
+        initial=row('book',0,1,bids=[dict(price=D('.4'),size=D(6))],asks=[dict(price=D('.6'),size=D(6))])
+        reset=row('book',2,3,sequence=20,source_witness='A',
+                  bids=[dict(price=D('.4'),size=D(8))],asks=[dict(price=D('.6'),size=D(6))])
+        delta=row('price_change',2,2,sequence=21,source_witness='A',side='BUY',
+                  price=D('.4'),size=D(12),best_bid=D('.4'),best_ask=D('.6'))
+        seed=dict(file='book.parquet',ordinal=1)
+        start=parse_time('2026-11-05T00:00:01Z')
+        end=parse_time('2026-11-05T00:00:06Z')
+        baseline=replay([initial,delta,reset],b'home',seed,start,end)
+        proven=replay([initial,delta,reset],b'home',seed,start,end,optimize=True)
+        self.assertIsNone(baseline['post_arrival'])
+        self.assertEqual(proven['post_arrival']['levels']['BUY'],[['0.4','12']])
+        self.assertEqual(proven['post_arrival']['seed']['ordinal'],3)
+
     def test_price_change_removes_level_and_agrees_with_native_top(self):
         initial=row('book',0,1,bids=[dict(price=D('.4'),size=D(6)),dict(price=D('.3'),size=D(4))],
                     asks=[dict(price=D('.6'),size=D(6))])
