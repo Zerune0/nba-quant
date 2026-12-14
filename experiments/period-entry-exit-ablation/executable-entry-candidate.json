@@ -1,0 +1,929 @@
+{
+  "scope": "Earlier development replay of isolated intraday entries",
+  "games": 19,
+  "checkpoints": 47,
+  "clock_skew_limit_seconds": 2,
+  "maximum_binary_midpoint_gap": "0.02",
+  "forecast_sha256": "3416dac2b87bf8193229a809eff3d2086d7a57bdac26b40c2c8edea8fcb16618",
+  "protocol_sha256": "e088f2296f5b0b99fe474710cbee56a56d78f83e12787a4dc5a4366a5f933ed6",
+  "policy": {
+    "protocol_version": 1,
+    "batch_dates_et": [
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19"
+    ],
+    "cohort_rule": "Each date use the one game prospectively enrolled for the ongoing NBA live model batch, no retrospective substitution",
+    "forecast": "existing frozen full-game selected event model",
+    "venue": "Polymarket public order book, independent of Polymates",
+    "entry_min_edge": "0.03",
+    "exit_min_bid_above_model": "0.02",
+    "starting_cash": "1000",
+    "single_entry_cash_cap": "10",
+    "single_game_open_cost_cap": "10",
+    "aggregate_open_cost_cap": "30",
+    "book_max_age_seconds": 15,
+    "execution_delay_seconds": 1,
+    "execution_max_wait_seconds": 12,
+    "eligible_periods": [
+      1,
+      2,
+      3
+    ],
+    "max_snapshot_depth_fraction": "0.25",
+    "exit": "At later eligible breaks, sell as much as available when net bid exceeds model probability by the locked margin; no reentry after any entry fill",
+    "marks": "net executable liquidation value, omit marks when complete fresh bid depth cannot be verified",
+    "orders_submitted": 0,
+    "allow_intraday_sell": false,
+    "entry_market_weight": "0"
+  },
+  "arms": {
+    "market_only": {
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      },
+      "checkpoint_decisions": {
+        "401909277:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909280:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909277:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909278:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909281:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909284:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909283:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909280:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909279:q2": {
+          "reason": "inconsistent_complement",
+          "choice": null
+        },
+        "401909281:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909277:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909283:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909282:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909280:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909278:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909279:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909281:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909283:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909282:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909286:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909285:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909286:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909285:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909286:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909285:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909896:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909897:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909898:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909900:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909901:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909899:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909900:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909901:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909902:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909899:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909902:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909900:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909901:q3": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909902:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909905:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909905:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909906:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909906:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909905:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909906:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        }
+      }
+    },
+    "score_time_all": {
+      "signals": 1,
+      "fills": 1,
+      "filled_winners": 1,
+      "fill_rate": 1.0,
+      "fees": "0.31945788955740",
+      "net_profit": "18.47218267264260",
+      "stake_used": "9.99999999735740",
+      "return_on_stake": "1.847218267752405899436250783",
+      "max_realized_drawdown": "0",
+      "journal": [
+        {
+          "kind": "signal",
+          "at": "2026-10-31T23:54:45+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "token": "10884723436295823847490944846420542489324348225113142157523265067026747433452",
+          "amount": "10",
+          "limit": "0.3604197775787723312390653518",
+          "arrival": "2026-10-31T23:54:46+00:00",
+          "deadline": "2026-10-31T23:54:58+00:00",
+          "event_id": "401909897:q3",
+          "signal_book_id": "2026-10-31T23.sports.parquet:10722364",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-10-31T23:54:46.056000+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "order_id": "401909897:q3",
+          "book_id": "2026-10-31T23.sports.parquet:10722378",
+          "partial": false,
+          "residual": "2.64260E-9",
+          "shares": "28.47218267",
+          "gross": "9.6805421078",
+          "fees": "0.31945788955740",
+          "cash": "990.00000000264260",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.34",
+              "28.47218267",
+              "0.31945788955740"
+            ]
+          ]
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-11-01T00:55:56.311144+00:00",
+          "game_id": "401909897",
+          "payout": "1.0",
+          "shares": "28.47218267",
+          "cash": "1018.47218267264260",
+          "source": null
+        }
+      ],
+      "gates": {
+        "insufficient_net_edge": 35,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1,
+        "eligible": 1
+      },
+      "checkpoint_decisions": {
+        "401909277:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909280:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909277:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909278:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909281:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909284:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909283:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909280:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909279:q2": {
+          "reason": "inconsistent_complement",
+          "choice": null
+        },
+        "401909281:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909277:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909283:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909282:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909280:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909278:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909279:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909281:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909283:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909282:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909286:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909285:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909286:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909285:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909286:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909285:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909896:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909897:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909898:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q3": {
+          "reason": "eligible",
+          "choice": {
+            "p_home": 0.6095802224212277,
+            "side": "away",
+            "edge": "0.0391997775787723",
+            "signal_ask": "0.34",
+            "source_book": "2026-10-31T23.sports.parquet:10722364"
+          }
+        },
+        "401909900:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909901:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909899:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909900:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909901:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909902:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909899:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909902:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909900:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909901:q3": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909902:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909905:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909905:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909906:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909906:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909905:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909906:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        }
+      }
+    },
+    "score_time_q1": {
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      },
+      "checkpoint_decisions": {
+        "401909277:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909280:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909277:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909278:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909281:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909284:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909283:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909280:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909279:q2": {
+          "reason": "inconsistent_complement",
+          "choice": null
+        },
+        "401909281:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909277:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909283:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909282:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909280:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909278:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909279:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909281:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909283:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909282:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909286:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909285:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909286:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909285:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909286:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909285:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909896:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909897:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909898:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909900:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909901:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909899:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909900:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909901:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909902:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909899:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909902:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909900:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909901:q3": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909902:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909905:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909905:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909906:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909906:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909905:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909906:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        }
+      }
+    },
+    "score_time_q1_paired": {
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 12,
+        "missing_native_side": 24,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      },
+      "checkpoint_decisions": {
+        "401909277:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909280:q1": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909277:q2": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909278:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909281:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909284:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909283:q1": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909280:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909279:q2": {
+          "reason": "inconsistent_complement",
+          "choice": null
+        },
+        "401909281:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909277:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909283:q2": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909282:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909280:q3": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909278:q3": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909279:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909281:q3": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909283:q3": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909282:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909286:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909285:q1": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909286:q2": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909285:q2": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909286:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909285:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909896:q2": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909897:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909897:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909898:q1": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909897:q3": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909900:q1": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909901:q1": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909899:q1": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909900:q2": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909901:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909902:q1": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909899:q2": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909902:q2": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909900:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909901:q3": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909902:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909905:q1": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909905:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909906:q1": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909906:q2": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909905:q3": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909906:q3": {
+          "reason": "missing_native_side",
+          "choice": null
+        }
+      }
+    }
+  },
+  "orders_submitted": 0
+}

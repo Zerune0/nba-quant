@@ -14,6 +14,10 @@ data/nba-extended-venv/bin/python reproduce_expanded.py --out "data/expanded-rep
 .venv/bin/python reproduce_nba.py --out "data/replay-$(date -u +%Y%m%dT%H%M%SZ)"
 ```
 
+## 离线事件交易回放
+
+使用仓库自带的两场历史样本，可以离线复现盘口异常跳过、限价成交、手续费和兑付。命令和可核对结果见[同侧盘口与执行验收](experiments/period-entry-exit-ablation/EXECUTABLE_ENTRY_CANDIDATE.md)。[盘中退出、部分成交及风险控制](experiments/portfolio-forward/REPORT.md)和[冻结策略四组评估](experiments/period-entry-exit-ablation/REPORT.md)继续使用各自的研究口径。
+
 以下保留原有 Elo 与 Polymates 只读管线的说明和历史验证记录。
 
 ## 一条命令更新研究状态

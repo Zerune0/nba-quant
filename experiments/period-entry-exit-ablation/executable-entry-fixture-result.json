@@ -1,0 +1,230 @@
+{
+  "scope": "Mechanical verification only",
+  "orders_submitted": 0,
+  "fixture_sha256": "e28359f9d58577b1ac392c3900114b1ea27ff49eadb9c5b995f6ed98b07bc7d6",
+  "arms": {
+    "market_only": {
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "asynchronous_sides": 2,
+        "insufficient_net_edge": 4
+      },
+      "checkpoint_decisions": {
+        "401909286:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909286:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909286:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909897:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        }
+      }
+    },
+    "score_time_all": {
+      "signals": 1,
+      "fills": 1,
+      "filled_winners": 1,
+      "fill_rate": 1.0,
+      "fees": "0.31945788955740",
+      "net_profit": "18.47218267264260",
+      "stake_used": "9.99999999735740",
+      "return_on_stake": "1.847218267752405899436250783",
+      "max_realized_drawdown": "0",
+      "journal": [
+        {
+          "kind": "signal",
+          "at": "2026-10-31T23:54:45+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "token": "10884723436295823847490944846420542489324348225113142157523265067026747433452",
+          "amount": "10",
+          "limit": "0.3604197775787723312390653518",
+          "arrival": "2026-10-31T23:54:46+00:00",
+          "deadline": "2026-10-31T23:54:58+00:00",
+          "event_id": "401909897:q3",
+          "signal_book_id": "2026-10-31T23.sports.parquet:10722364",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-10-31T23:54:46.056000+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "order_id": "401909897:q3",
+          "book_id": "2026-10-31T23.sports.parquet:10722378",
+          "partial": false,
+          "residual": "2.64260E-9",
+          "shares": "28.47218267",
+          "gross": "9.6805421078",
+          "fees": "0.31945788955740",
+          "cash": "990.00000000264260",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.34",
+              "28.47218267",
+              "0.31945788955740"
+            ]
+          ]
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-11-01T00:55:56.311144+00:00",
+          "game_id": "401909897",
+          "payout": "1.0",
+          "shares": "28.47218267",
+          "cash": "1018.47218267264260",
+          "source": null
+        }
+      ],
+      "gates": {
+        "asynchronous_sides": 2,
+        "insufficient_net_edge": 3,
+        "eligible": 1
+      },
+      "checkpoint_decisions": {
+        "401909286:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909286:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909286:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909897:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q3": {
+          "reason": "eligible",
+          "choice": {
+            "p_home": 0.6095802224212277,
+            "side": "away",
+            "edge": "0.0391997775787723",
+            "signal_ask": "0.34",
+            "source_book": "2026-10-31T23.sports.parquet:10722364"
+          }
+        }
+      }
+    },
+    "score_time_q1": {
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "asynchronous_sides": 2,
+        "insufficient_net_edge": 4
+      },
+      "checkpoint_decisions": {
+        "401909286:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909286:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909286:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909897:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        }
+      }
+    },
+    "score_time_q1_paired": {
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "asynchronous_sides": 2,
+        "missing_native_side": 2,
+        "insufficient_net_edge": 2
+      },
+      "checkpoint_decisions": {
+        "401909286:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909286:q2": {
+          "reason": "missing_native_side",
+          "choice": null
+        },
+        "401909286:q3": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q1": {
+          "reason": "asynchronous_sides",
+          "choice": null
+        },
+        "401909897:q2": {
+          "reason": "insufficient_net_edge",
+          "choice": null
+        },
+        "401909897:q3": {
+          "reason": "missing_native_side",
+          "choice": null
+        }
+      }
+    }
+  }
+}
