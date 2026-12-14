@@ -1,6 +1,7 @@
 """Replay a fixed, offline portfolio into an idempotent settlement ledger."""
 import argparse
 import json
+import os
 import sqlite3
 import tempfile
 from collections import defaultdict
@@ -123,7 +124,7 @@ def encoded(value):
     return json.dumps(value,sort_keys=True,separators=(',',':'),allow_nan=False)
 
 
-def persist(path, key, result):
+def persist(path, key, result, interrupt_at=None):
     path.parent.mkdir(parents=True,exist_ok=True)
     payload=encoded(result)
     entries=[encoded(row) for row in result['portfolio']['journal']]
@@ -139,6 +140,8 @@ def persist(path, key, result):
         stored=db.execute('SELECT ordinal,event FROM ledger WHERE run_id=? ORDER BY ordinal',(key,)).fetchall()
         if (existing is not None and existing[0]!=payload) or stored!=list(enumerate(entries)):
             raise ValueError('Persisted offline ledger differs from deterministic replay')
+        if interrupt_at=='before_commit':
+            os._exit(75)
     return dict(run_id=key,status='already_committed' if existing else 'committed',ledger_rows=len(stored),
                 ending_cash=result['reconciliation']['ending_cash'])
 
@@ -147,6 +150,8 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--out',type=Path,required=True,help='Directory for the ledger and reproducible output')
     p.add_argument('--fixture',type=Path,default=ROOT/'learning/offline_portfolio_fixture.json')
+    p.add_argument('--interrupt-at',choices=['before_commit','after_commit'],
+                   help='Inject a hard process stop for offline acceptance testing')
     args=p.parse_args()
     proto=ROOT/'experiments/portfolio-forward/protocol.json'
     payload,raw_policy=args.fixture.read_bytes(),proto.read_bytes()
@@ -158,7 +163,9 @@ def main():
     fingerprint={name:digest((ROOT/name).read_bytes()) for name in
                  ('nba_offline_portfolio.py','nba_executable_entry_candidate.py','nba_portfolio_forward.py')}
     key=digest(encoded(dict(input=digest(payload),protocol=digest(raw_policy),implementation=fingerprint)).encode())
-    receipt=persist(args.out/'ledger.sqlite3',key,result)
+    receipt=persist(args.out/'ledger.sqlite3',key,result,args.interrupt_at)
+    if args.interrupt_at=='after_commit':
+        os._exit(75)
     output=args.out/(key+'.json')
     if output.exists():
         if json.loads(output.read_bytes())!=result:

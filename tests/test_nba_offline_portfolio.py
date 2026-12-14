@@ -10,6 +10,20 @@ ROOT=Path(__file__).resolve().parents[1]
 
 
 class OfflinePortfolioTests(unittest.TestCase):
+    def test_recovery_across_transaction_and_report_cutoffs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)
+            command=[sys.executable,str(ROOT/'nba_offline_portfolio.py'),'--out',tmp]
+            for point,expected in (('before_commit',0),('after_commit',12)):
+                stopped=subprocess.run(command+['--interrupt-at',point],capture_output=True)
+                self.assertEqual(stopped.returncode,75,stopped.stderr.decode())
+                with sqlite3.connect(path/'ledger.sqlite3') as database:
+                    self.assertEqual(database.execute('SELECT COUNT(*) FROM ledger').fetchone(),(expected,))
+                self.assertFalse(list(path.glob('*.json')))
+            recovered=json.loads(subprocess.check_output(command,text=True))
+            self.assertEqual((recovered['status'],recovered['ledger_rows']),('already_committed',12))
+            self.assertTrue((path/(recovered['run_id']+'.json')).exists())
+
     def test_restart_preserves_partial_fills_risk_and_cash(self):
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)

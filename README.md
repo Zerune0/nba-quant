@@ -18,6 +18,8 @@ data/nba-extended-venv/bin/python reproduce_expanded.py --out "data/expanded-rep
 
 一键验证盘口检查、仓位风控、部分成交、盘中退出、赛后对账和重启幂等，见[离线组合执行验收](experiments/portfolio-forward/OFFLINE_ACCEPTANCE.md)。
 
+使用已有真实原生盘口和 ESPN 历史档案，在全新环境重算概率并验证提交前后断点恢复，见[真实盘口离线验收](experiments/portfolio-forward/REAL_OFFLINE_ACCEPTANCE.md)。
+
 使用仓库自带的两场历史样本，可以离线复现盘口异常跳过、限价成交、手续费和兑付。命令和可核对结果见[同侧盘口与执行验收](experiments/period-entry-exit-ablation/EXECUTABLE_ENTRY_CANDIDATE.md)。[盘中退出、部分成交及风险控制](experiments/portfolio-forward/REPORT.md)和[冻结策略四组评估](experiments/period-entry-exit-ablation/REPORT.md)继续使用各自的研究口径。
 
 以下保留原有 Elo 与 Polymates 只读管线的说明和历史验证记录。
