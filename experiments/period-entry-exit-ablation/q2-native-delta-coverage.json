@@ -1,0 +1,737 @@
+{
+  "input_coverage_sha256": "5b451617f12dcf89b9167cb48ba0224a4800fcb42b8c4fe1532f7ab11da899be",
+  "games": 30,
+  "checked_arrival_delta_games": 0,
+  "unrecovered_games": 30,
+  "sources": [
+    {
+      "name": "2026-11-03T01.sports.parquet",
+      "sha256": "2c0f3ba29b28dbe5c7f42bb5ef5efbdd4ebb33e9214d9eb1d4611c83bc6c32a0",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-03/01/2026-11-03T01.sports.parquet"
+    },
+    {
+      "name": "2026-11-03T02.sports.parquet",
+      "sha256": "4f4d6c58403d511dcde3921b86f03af3b38d8ecc7d0688b0695615687e237fa2",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-03/02/2026-11-03T02.sports.parquet"
+    },
+    {
+      "name": "2026-11-05T01.sports.p1.parquet",
+      "sha256": "7d2c20957719505ecdfbad07815429a31b67c0d05040b7c5c519f5a6e62659fe",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-05/01/2026-11-05T01.sports.p1.parquet"
+    },
+    {
+      "name": "2026-11-05T01.sports.p2.parquet",
+      "sha256": "ff40f89466aaad3aeae722e8ef4321cc2d2e9123439b7ff54740bcf85089ed90",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-05/01/2026-11-05T01.sports.p2.parquet"
+    },
+    {
+      "name": "2026-11-05T02.sports.p1.parquet",
+      "sha256": "038131f4868034b6c8cb3cd42d0249c72415a34db534e2b8716474c97a5bb3b7",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-05/02/2026-11-05T02.sports.p1.parquet"
+    },
+    {
+      "name": "2026-11-05T02.sports.p2.parquet",
+      "sha256": "0c21d7d8080dd4db8d63722af9d40c74e7a6d95936f450586ece115517755f34",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-05/02/2026-11-05T02.sports.p2.parquet"
+    },
+    {
+      "name": "2026-11-05T03.sports.parquet",
+      "sha256": "b431c5ff61899e6fa4e3d0ea262fb8e86171ad28f40813425aa020d2e3cd8bd9",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-05/03/2026-11-05T03.sports.parquet"
+    },
+    {
+      "name": "2026-11-05T04.sports.parquet",
+      "sha256": "fc34bc9c03a034eac54b7bc86d67cd20da1ff83da169847698f2ee6dfab71bdf",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-05/04/2026-11-05T04.sports.parquet"
+    },
+    {
+      "name": "2026-11-07T01.sports.p1.parquet",
+      "sha256": "7a3c5b37b61c08b941a76bb0ef460ee6f0ab0422774d5510d9a4c73ddf5b8b20",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-07/01/2026-11-07T01.sports.p1.parquet"
+    },
+    {
+      "name": "2026-11-07T01.sports.p2.parquet",
+      "sha256": "b0eb36a151084673b59f10d56d1c48cfc9b9949142c606899735e69332221ab7",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-07/01/2026-11-07T01.sports.p2.parquet"
+    },
+    {
+      "name": "2026-11-07T02.sports.p1.parquet",
+      "sha256": "fa6c18387ae80f1abd2984a4f7464e5f2b1af98f8190786e3e3807e9888cdaa1",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-07/02/2026-11-07T02.sports.p1.parquet"
+    },
+    {
+      "name": "2026-11-07T02.sports.p2.parquet",
+      "sha256": "4c92ffb99034e8ae05d9b56e6a791ce59d622761b18e5aad732c6ac76188c757",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-07/02/2026-11-07T02.sports.p2.parquet"
+    },
+    {
+      "name": "2026-11-08T02.sports.p1.parquet",
+      "sha256": "c565159ce2088373dcf96aeec4d5adeccd66c4789d9d35e35473315a51ec4653",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-08/02/2026-11-08T02.sports.p1.parquet"
+    },
+    {
+      "name": "2026-11-08T02.sports.p2.parquet",
+      "sha256": "1944c5d6a320cc81df74bf6f1e4fea301d764eff0c892603c87f836b74852366",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-08/02/2026-11-08T02.sports.p2.parquet"
+    },
+    {
+      "name": "2026-11-08T04.sports.parquet",
+      "sha256": "14c18a5432a5202dba75453fac9f11062e6e71cdb8dbc6496aaa71379c4f5807",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-08/04/2026-11-08T04.sports.parquet"
+    },
+    {
+      "name": "2026-11-08T21.sports.parquet",
+      "sha256": "25e63afe5afa57266db6fcf456fe548bd333de86794dbc0939884e53c054b612",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-08/21/2026-11-08T21.sports.parquet"
+    },
+    {
+      "name": "2026-11-09T01.sports.parquet",
+      "sha256": "af82083eef58a629266b333f5c82ae9acd711d3c9056d187e779627837edea99",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-09/01/2026-11-09T01.sports.parquet"
+    },
+    {
+      "name": "2026-11-09T02.sports.parquet",
+      "sha256": "97c83543657b9619597cb1b2f1d735ce9d26054ffd297ad02e0ad14333563d8e",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-09/02/2026-11-09T02.sports.parquet"
+    },
+    {
+      "name": "2026-11-10T01.sports.p1.parquet",
+      "sha256": "bd580415c1f206f1d593dd3ab78200a1e52d5dd291cd5e3068fd9f40bbd93877",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-10/01/2026-11-10T01.sports.p1.parquet"
+    },
+    {
+      "name": "2026-11-10T01.sports.p2.parquet",
+      "sha256": "a61d1bd2132e862859f50a8548a461935efb820ab86e5cd2bc4cd04a4572af3c",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-10/01/2026-11-10T01.sports.p2.parquet"
+    },
+    {
+      "name": "2026-11-10T02.sports.p1.parquet",
+      "sha256": "a9cecff1b7532a01866115cfcf618fd3ecc71b6c2652aefdb2a59274dab13b80",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-10/02/2026-11-10T02.sports.p1.parquet"
+    },
+    {
+      "name": "2026-11-10T02.sports.p2.parquet",
+      "sha256": "a51ec78373978e3f011fd6113f0459d13288ced542a6ea81aaed33d77c465293",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-10/02/2026-11-10T02.sports.p2.parquet"
+    },
+    {
+      "name": "2026-11-11T04.sports.parquet",
+      "sha256": "f708e19967e21d26549e115504b75301bf196d00c2e46cb480496d912127c515",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-11/04/2026-11-11T04.sports.parquet"
+    },
+    {
+      "name": "2026-11-12T01.sports.p1.parquet",
+      "sha256": "dfd45ed1d3699a54aa99da0a11671e13cc273bf7d0fb947e85cb2981587764fe",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-12/01/2026-11-12T01.sports.p1.parquet"
+    },
+    {
+      "name": "2026-11-12T01.sports.p2.parquet",
+      "sha256": "99b6c0969e8b0ea3a10f9f22a17e255b39f6e0c1f69c23f86019029434749c0b",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-12/01/2026-11-12T01.sports.p2.parquet"
+    },
+    {
+      "name": "2026-11-13T01.sports.parquet",
+      "sha256": "c015af647c37a2a0305631a11fcc88b135f45e39705eb7b3aecad13cb55a315c",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-13/01/2026-11-13T01.sports.parquet"
+    },
+    {
+      "name": "2026-11-14T02.sports.p1.parquet",
+      "sha256": "115f81c78520b6e9dc05bef4c06a6a1172ef9fa1ef64a5015982c75719429c74",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-14/02/2026-11-14T02.sports.p1.parquet"
+    },
+    {
+      "name": "2026-11-14T02.sports.p2.parquet",
+      "sha256": "0c24e218c98037d542eb10d3f74933b89179e060c358b054cd72e2ad830789ac",
+      "url": "https://dl.pendulumflow.com/v3.1/2026-11-14/02/2026-11-14T02.sports.p2.parquet"
+    }
+  ],
+  "rows": [
+    {
+      "game_id": "401909909",
+      "simulated_arrival_at": "2026-11-03T01:31:27+00:00",
+      "deadline_at": "2026-11-03T01:31:39+00:00",
+      "tokens": {
+        "15281969597610095359893206954304792856317480252853523139884787897484091630895": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909910",
+      "simulated_arrival_at": "2026-11-03T01:38:19+00:00",
+      "deadline_at": "2026-11-03T01:38:31+00:00",
+      "tokens": {
+        "20700556506963563032144685314546342348457380639858366794867305281135973134641": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909911",
+      "simulated_arrival_at": "2026-11-03T01:39:02+00:00",
+      "deadline_at": "2026-11-03T01:39:14+00:00",
+      "tokens": {
+        "8094573615971415809738601402862679795698374972879698946471407058286363393297": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909912",
+      "simulated_arrival_at": "2026-11-03T01:35:55+00:00",
+      "deadline_at": "2026-11-03T01:36:07+00:00",
+      "tokens": {
+        "89855041347820010793087419475538965909483309240078833349205553078290435858703": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "ambiguous_or_invalid_level": 2
+          },
+          "snapshot_controls": []
+        },
+        "51888613100431872807236509865090642482723297677339316568839373461418222323010": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 780
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909915",
+      "simulated_arrival_at": "2026-11-03T02:02:03+00:00",
+      "deadline_at": "2026-11-03T02:02:15+00:00",
+      "tokens": {
+        "83947651506720801679614158389674058702897813391820870402895871308966080087179": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909916",
+      "simulated_arrival_at": "2026-11-03T02:40:01+00:00",
+      "deadline_at": "2026-11-03T02:40:13+00:00",
+      "tokens": {
+        "78635750453856451125056453503076780308444599239660045856657243844528215073584": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909922",
+      "simulated_arrival_at": "2026-11-05T01:26:19+00:00",
+      "deadline_at": "2026-11-05T01:26:31+00:00",
+      "tokens": {
+        "83436244700810646352179480698884311904711499403044596253436523006108354464964": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 2
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909923",
+      "simulated_arrival_at": "2026-11-05T01:06:40+00:00",
+      "deadline_at": "2026-11-05T01:06:52+00:00",
+      "tokens": {
+        "6047234062165900217539830837728281097954840938663134342333674115099735148600": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "ambiguous_or_invalid_level": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909924",
+      "simulated_arrival_at": "2026-11-05T01:33:24+00:00",
+      "deadline_at": "2026-11-05T01:33:36+00:00",
+      "tokens": {
+        "5091006934930200038187948867780775986799547855663506401427306293295866484315": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909925",
+      "simulated_arrival_at": "2026-11-05T01:50:26+00:00",
+      "deadline_at": "2026-11-05T01:50:38+00:00",
+      "tokens": {
+        "98615893786261546194112226668411462993744755737413789888380961434249362713883": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "ambiguous_or_invalid_level": 1
+          },
+          "snapshot_controls": []
+        },
+        "60311970406753118939805438206098403299081744333230681742186874125789272737775": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 384
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909929",
+      "simulated_arrival_at": "2026-11-05T02:05:46+00:00",
+      "deadline_at": "2026-11-05T02:05:58+00:00",
+      "tokens": {
+        "108807623401998070701069252959229689694204473189150385556544222823135918822747": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1,
+            "ambiguous_snapshot_order": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909931",
+      "simulated_arrival_at": "2026-11-05T03:04:24+00:00",
+      "deadline_at": "2026-11-05T03:04:36+00:00",
+      "tokens": {
+        "53146979092751874534354245932556932851200054359489126002194153697093354502036": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909932",
+      "simulated_arrival_at": "2026-11-05T03:12:52+00:00",
+      "deadline_at": "2026-11-05T03:13:04+00:00",
+      "tokens": {
+        "6012978646217867653977357775888242000251174681326839533276158115037925771680": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909933",
+      "simulated_arrival_at": "2026-11-05T04:00:00+00:00",
+      "deadline_at": "2026-11-05T04:00:12+00:00",
+      "tokens": {
+        "110924059666330601079268777580146901602563575207325141184083921396016529167630": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "ambiguous_or_invalid_level": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909287",
+      "simulated_arrival_at": "2026-11-07T01:00:27+00:00",
+      "deadline_at": "2026-11-07T01:00:39+00:00",
+      "tokens": {
+        "108589617052802074806981326576641328372149941641851732485434879148485081033908": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        },
+        "32207961643912237005721009733678708801866453101256449902624170578128750571094": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 942
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909291",
+      "simulated_arrival_at": "2026-11-07T02:08:09+00:00",
+      "deadline_at": "2026-11-07T02:08:21+00:00",
+      "tokens": {
+        "17738982004398511179681739795672463001490109109158945924609690414196729397366": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909940",
+      "simulated_arrival_at": "2026-11-08T02:09:54+00:00",
+      "deadline_at": "2026-11-08T02:10:06+00:00",
+      "tokens": {
+        "98339030638432941172219577059999946323641500652986639802957016688708378530308": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909941",
+      "simulated_arrival_at": "2026-11-08T02:07:29+00:00",
+      "deadline_at": "2026-11-08T02:07:41+00:00",
+      "tokens": {
+        "86675643771306956728469849481480668775917511180774967113102151176262555742195": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "ambiguous_or_invalid_level": 1,
+            "unverifiable_mirror_tick_or_clock": 2
+          },
+          "snapshot_controls": []
+        },
+        "66537882599737940156471066272898803866527274084473053049426291500098109418778": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 712
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909944",
+      "simulated_arrival_at": "2026-11-08T04:19:44+00:00",
+      "deadline_at": "2026-11-08T04:19:56+00:00",
+      "tokens": {
+        "68897843193404181753815578007678743247297634880601563868863681340013595323444": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909945",
+      "simulated_arrival_at": "2026-11-08T21:31:55+00:00",
+      "deadline_at": "2026-11-08T21:32:07+00:00",
+      "tokens": {
+        "31892360732597251906366090738029921088485931726662819938762574367677406002375": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909947",
+      "simulated_arrival_at": "2026-11-09T01:08:22+00:00",
+      "deadline_at": "2026-11-09T01:08:34+00:00",
+      "tokens": {
+        "72951661521570586306276938106991413550414137975378590124874751079920074474086": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        },
+        "102476170213254823050449357051989668944786874963196769218823861625642732888208": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 573
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909949",
+      "simulated_arrival_at": "2026-11-09T02:06:14+00:00",
+      "deadline_at": "2026-11-09T02:06:26+00:00",
+      "tokens": {
+        "33201547299778202190469491121777291119124614005093858688919500689844540635266": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909954",
+      "simulated_arrival_at": "2026-11-10T01:21:26+00:00",
+      "deadline_at": "2026-11-10T01:21:38+00:00",
+      "tokens": {
+        "110171003189838401355141976027397444719414037197423434223089075374324251347207": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 2
+          },
+          "snapshot_controls": []
+        },
+        "10837646896451002583458051786360618183666700778173388905600034330524903063792": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1190
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909955",
+      "simulated_arrival_at": "2026-11-10T01:39:08+00:00",
+      "deadline_at": "2026-11-10T01:39:20+00:00",
+      "tokens": {
+        "13022157493267360807479915968073255707103551764586903852482308683663473631322": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909956",
+      "simulated_arrival_at": "2026-11-10T02:09:09+00:00",
+      "deadline_at": "2026-11-10T02:09:21+00:00",
+      "tokens": {
+        "8849814269275051894519790220330465776213306024539991413510024378147652558027": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "ambiguous_or_invalid_level": 1
+          },
+          "snapshot_controls": []
+        },
+        "101597475915579639442977517771028275658803651103887443948927199391109664859800": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1790
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909957",
+      "simulated_arrival_at": "2026-11-10T02:33:51+00:00",
+      "deadline_at": "2026-11-10T02:34:03+00:00",
+      "tokens": {
+        "58272366432627583374640322002424589039763055311014419863200130653036323274822": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 1,
+            "ambiguous_snapshot_order": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909964",
+      "simulated_arrival_at": "2026-11-11T04:07:26+00:00",
+      "deadline_at": "2026-11-11T04:07:38+00:00",
+      "tokens": {
+        "67492573967655753538890479353149117653413060155589084396503592350534732805703": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "ambiguous_or_invalid_level": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909966",
+      "simulated_arrival_at": "2026-11-12T01:06:00+00:00",
+      "deadline_at": "2026-11-12T01:06:12+00:00",
+      "tokens": {
+        "24487170024008903029016236544026028717300511867664337899898548032773662643768": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "ambiguous_or_invalid_level": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909977",
+      "simulated_arrival_at": "2026-11-13T01:07:47+00:00",
+      "deadline_at": "2026-11-13T01:07:59+00:00",
+      "tokens": {
+        "53740092730143768094692133948678424663191158368723828949936778208526708136600": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "ambiguous_or_invalid_level": 1
+          },
+          "snapshot_controls": []
+        },
+        "54114429336247523084473348408435237872348782895323854829133058677428720193835": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "unverifiable_mirror_tick_or_clock": 410
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    },
+    {
+      "game_id": "401909300",
+      "simulated_arrival_at": "2026-11-14T02:10:11+00:00",
+      "deadline_at": "2026-11-14T02:10:23+00:00",
+      "tokens": {
+        "69983077339239750112434338312136223847931211223617544712666878870022545420357": {
+          "status": "unrecovered",
+          "as_of_arrival": null,
+          "post_arrival": null,
+          "issues": {
+            "ambiguous_or_invalid_level": 1
+          },
+          "snapshot_controls": []
+        }
+      },
+      "recovered": false
+    }
+  ],
+  "orders_submitted": 0,
+  "trading_metrics": null
+}

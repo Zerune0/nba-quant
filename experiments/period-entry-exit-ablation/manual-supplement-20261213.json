@@ -1,0 +1,313 @@
+{
+  "counts": {
+    "candidates": 4,
+    "verified_settlements": 4,
+    "with_pregame_book": 1,
+    "all_three_boundaries": 4,
+    "all_three_signal_books": 2,
+    "all_three_arrival_books": 2,
+    "eligible_for_frozen_replay": 0,
+    "minimum": 100,
+    "additional_required": 100,
+    "replay_gap_counts": {
+      "missing_pregame_book_settlement_or_boundary": 3,
+      "missing_fresh_native_book": 1
+    }
+  },
+  "periods": {
+    "1": {
+      "audited": 4,
+      "signal_books": 3,
+      "arrival_books_same_side": 2
+    },
+    "2": {
+      "audited": 4,
+      "signal_books": 2,
+      "arrival_books_same_side": 2
+    },
+    "3": {
+      "audited": 4,
+      "signal_books": 2,
+      "arrival_books_same_side": 2
+    }
+  },
+  "margin_coverage": {
+    "0_to_5": {
+      "audited": 7,
+      "signal_books": 4,
+      "arrival_books_same_side": 3
+    },
+    "6_to_15": {
+      "audited": 5,
+      "signal_books": 3,
+      "arrival_books_same_side": 3
+    },
+    "16_or_more": {
+      "audited": 0,
+      "signal_books": 0,
+      "arrival_books_same_side": 0
+    }
+  },
+  "rows": [
+    {
+      "game_id": "401910098",
+      "date": "2026-12-13",
+      "settlement_verified": true,
+      "pregame_book": false,
+      "boundary_count": 3,
+      "all_three_signal_books": true,
+      "all_three_arrival_books": true,
+      "periods": [
+        {
+          "period": 1,
+          "decision_at": "2026-12-13T20:36:51+00:00",
+          "signal_books": [
+            {
+              "token": "42725901605884990103812541648327618652707971842664826688242328657281044358590",
+              "file": "2026-12-13T20.sports.nba.parquet",
+              "ordinal": 14178246,
+              "at": "2026-12-13T20:36:49.977000+00:00",
+              "source_at": "2026-12-13T20:36:49.951000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [
+            {
+              "token": "42725901605884990103812541648327618652707971842664826688242328657281044358590",
+              "file": "2026-12-13T20.sports.nba.parquet",
+              "ordinal": 14178247,
+              "at": "2026-12-13T20:36:59.491000+00:00",
+              "source_at": "2026-12-13T20:36:59.473000+00:00"
+            }
+          ],
+          "gap": null,
+          "score_margin": 6
+        },
+        {
+          "period": 2,
+          "decision_at": "2026-12-13T21:09:13+00:00",
+          "signal_books": [
+            {
+              "token": "42725901605884990103812541648327618652707971842664826688242328657281044358590",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12838781,
+              "at": "2026-12-13T21:09:12.459000+00:00",
+              "source_at": "2026-12-13T21:09:12.435000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [
+            {
+              "token": "42725901605884990103812541648327618652707971842664826688242328657281044358590",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12838782,
+              "at": "2026-12-13T21:09:14.801000+00:00",
+              "source_at": "2026-12-13T21:09:14.777000+00:00"
+            }
+          ],
+          "gap": null,
+          "score_margin": 8
+        },
+        {
+          "period": 3,
+          "decision_at": "2026-12-13T21:55:31+00:00",
+          "signal_books": [
+            {
+              "token": "42725901605884990103812541648327618652707971842664826688242328657281044358590",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12839430,
+              "at": "2026-12-13T21:55:27.390000+00:00",
+              "source_at": "2026-12-13T21:55:27.371000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [
+            {
+              "token": "42725901605884990103812541648327618652707971842664826688242328657281044358590",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12839431,
+              "at": "2026-12-13T21:55:33.454000+00:00",
+              "source_at": "2026-12-13T21:55:33.435000+00:00"
+            }
+          ],
+          "gap": null,
+          "score_margin": 14
+        }
+      ],
+      "eligible_for_frozen_replay": false,
+      "replay_gap": "missing_pregame_book_settlement_or_boundary"
+    },
+    {
+      "game_id": "401910099",
+      "date": "2026-12-13",
+      "settlement_verified": true,
+      "pregame_book": false,
+      "boundary_count": 3,
+      "all_three_signal_books": true,
+      "all_three_arrival_books": true,
+      "periods": [
+        {
+          "period": 1,
+          "decision_at": "2026-12-13T21:05:59+00:00",
+          "signal_books": [
+            {
+              "token": "105669152992310593583462441999181415747159714466895534156080999405080128598890",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12837898,
+              "at": "2026-12-13T21:05:54.047000+00:00",
+              "source_at": "2026-12-13T21:05:54.033000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [
+            {
+              "token": "105669152992310593583462441999181415747159714466895534156080999405080128598890",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12837899,
+              "at": "2026-12-13T21:06:08.826000+00:00",
+              "source_at": "2026-12-13T21:06:08.808000+00:00"
+            }
+          ],
+          "gap": null,
+          "score_margin": 1
+        },
+        {
+          "period": 2,
+          "decision_at": "2026-12-13T21:38:48+00:00",
+          "signal_books": [
+            {
+              "token": "105669152992310593583462441999181415747159714466895534156080999405080128598890",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12838061,
+              "at": "2026-12-13T21:38:45.522000+00:00",
+              "source_at": "2026-12-13T21:38:45.496000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [
+            {
+              "token": "105669152992310593583462441999181415747159714466895534156080999405080128598890",
+              "file": "2026-12-13T21.sports.nba.parquet",
+              "ordinal": 12838062,
+              "at": "2026-12-13T21:38:49.992000+00:00",
+              "source_at": "2026-12-13T21:38:49.980000+00:00"
+            }
+          ],
+          "gap": null,
+          "score_margin": 5
+        },
+        {
+          "period": 3,
+          "decision_at": "2026-12-13T22:25:51+00:00",
+          "signal_books": [
+            {
+              "token": "105669152992310593583462441999181415747159714466895534156080999405080128598890",
+              "file": "2026-12-13T22.sports.nba.parquet",
+              "ordinal": 13597595,
+              "at": "2026-12-13T22:25:50.302000+00:00",
+              "source_at": "2026-12-13T22:25:50.276000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [
+            {
+              "token": "105669152992310593583462441999181415747159714466895534156080999405080128598890",
+              "file": "2026-12-13T22.sports.nba.parquet",
+              "ordinal": 13597596,
+              "at": "2026-12-13T22:26:01.218000+00:00",
+              "source_at": "2026-12-13T22:26:01.201000+00:00"
+            }
+          ],
+          "gap": null,
+          "score_margin": 3
+        }
+      ],
+      "eligible_for_frozen_replay": false,
+      "replay_gap": "missing_pregame_book_settlement_or_boundary"
+    },
+    {
+      "game_id": "401910100",
+      "date": "2026-12-13",
+      "settlement_verified": true,
+      "pregame_book": false,
+      "boundary_count": 3,
+      "all_three_signal_books": false,
+      "all_three_arrival_books": false,
+      "periods": [
+        {
+          "period": 1,
+          "decision_at": "2026-12-13T22:33:38+00:00",
+          "signal_books": [
+            {
+              "token": "98745769883256805245921912267662238750789011694843968759305857121211933783312",
+              "file": "2026-12-13T22.sports.nba.parquet",
+              "ordinal": 13601128,
+              "at": "2026-12-13T22:33:35.463000+00:00",
+              "source_at": "2026-12-13T22:33:35.450000+00:00"
+            }
+          ],
+          "arrival_books_same_side": [],
+          "gap": null,
+          "score_margin": 1
+        },
+        {
+          "period": 2,
+          "decision_at": "2026-12-13T23:05:49+00:00",
+          "signal_books": [],
+          "arrival_books_same_side": [],
+          "gap": "no_snapshot_in_window",
+          "score_margin": 13
+        },
+        {
+          "period": 3,
+          "decision_at": "2026-12-13T23:51:50+00:00",
+          "signal_books": [],
+          "arrival_books_same_side": [],
+          "gap": "no_snapshot_in_window",
+          "score_margin": 14
+        }
+      ],
+      "eligible_for_frozen_replay": false,
+      "replay_gap": "missing_pregame_book_settlement_or_boundary"
+    },
+    {
+      "game_id": "401910101",
+      "date": "2026-12-13",
+      "settlement_verified": true,
+      "pregame_book": true,
+      "boundary_count": 3,
+      "all_three_signal_books": false,
+      "all_three_arrival_books": false,
+      "periods": [
+        {
+          "period": 1,
+          "decision_at": "2026-12-13T23:34:39+00:00",
+          "signal_books": [],
+          "arrival_books_same_side": [],
+          "gap": "no_snapshot_in_window",
+          "score_margin": 4
+        },
+        {
+          "period": 2,
+          "decision_at": "2026-12-14T00:02:55+00:00",
+          "signal_books": [],
+          "arrival_books_same_side": [],
+          "gap": "no_snapshot_in_window",
+          "score_margin": 2
+        },
+        {
+          "period": 3,
+          "decision_at": "2026-12-14T00:46:22+00:00",
+          "signal_books": [],
+          "arrival_books_same_side": [],
+          "gap": "no_snapshot_in_window",
+          "score_margin": 1
+        }
+      ],
+      "eligible_for_frozen_replay": false,
+      "replay_gap": "missing_fresh_native_book"
+    }
+  ],
+  "frozen_policy_sha256": "681cdfd0e73ccf5b9c74f9ccb5d7ab501cfc250abf0cf39d5d8ef2ded3ca53e2",
+  "source_sha256": {
+    "predictions": "cfd98cd0a45798042128d2baff289740c6c0cb970ee0be371aa58a64f82b126f",
+    "boundaries": "616584ecf225d490cf629dab2bc0a7d15e0b5cdbf29a786e8e5eafb7d41689d8",
+    "pregame_quotes": "53eebe7e2afc794ad9bcf080466ad05063b2323eb00c3c470c7dfa7d9bc7c3d2"
+  },
+  "trading_metrics": null,
+  "orders_submitted": 0
+}

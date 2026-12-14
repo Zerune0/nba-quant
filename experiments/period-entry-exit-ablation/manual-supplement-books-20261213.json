@@ -1,0 +1,77 @@
+{
+  "candidate_games": 4,
+  "resolved_games": 4,
+  "contract_gaps": [],
+  "hours": [
+    {
+      "hour": "2026-12-13T20",
+      "games": [
+        "401910098"
+      ],
+      "snapshots": 7,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-13T20.sports.nba.parquet",
+          "sha256": "44d9d416ba2a5fbf43aa03343e71931e202f8a3ac88c67513b2956d9e24ad02d",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-13/20/2026-12-13T20.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-13T21",
+      "games": [
+        "401910098",
+        "401910099"
+      ],
+      "snapshots": 32,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-13T21.sports.nba.parquet",
+          "sha256": "24d78f3e1f2f11daf283a8841afe1458b191ada8729aab538911d70fb9fb517b",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-13/21/2026-12-13T21.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-13T22",
+      "games": [
+        "401910099",
+        "401910100"
+      ],
+      "snapshots": 18,
+      "gaps": [],
+      "evidence": [
+        {
+          "name": "2026-12-13T22.sports.nba.parquet",
+          "sha256": "3fb94fe6f90ae6f856f4efc1a3319d579ba9a1cdb4f723f07bda0e99b14cbab8",
+          "url": "https://dl.pendulumflow.com/v3.1/2026-12-13/22/2026-12-13T22.sports.nba.parquet"
+        }
+      ]
+    },
+    {
+      "hour": "2026-12-13T23",
+      "games": [
+        "401910100",
+        "401910101"
+      ],
+      "snapshots": 0,
+      "gaps": [
+        "HTTP Error 404: Not Found"
+      ],
+      "evidence": []
+    },
+    {
+      "hour": "2026-12-14T00",
+      "games": [
+        "401910101"
+      ],
+      "snapshots": 0,
+      "gaps": [
+        "HTTP Error 404: Not Found"
+      ],
+      "evidence": []
+    }
+  ]
+}
