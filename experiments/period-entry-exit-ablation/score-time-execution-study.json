@@ -1,0 +1,1366 @@
+{
+  "scope": "Exploratory earlier development only; isolated intraday buys, no pregame positions",
+  "forecast_sha256": "3416dac2b87bf8193229a809eff3d2086d7a57bdac26b40c2c8edea8fcb16618",
+  "orders_submitted": 0,
+  "scores": {
+    "all": {
+      "raw_market": {
+        "games": 19,
+        "checkpoints": 47,
+        "log_loss": 0.38657638856382465,
+        "brier": 0.12075625000000008,
+        "accuracy": 0.8245614035087725
+      },
+      "market_plus_score_time": {
+        "games": 19,
+        "checkpoints": 47,
+        "log_loss": 0.3794649188728289,
+        "brier": 0.11812846993468028,
+        "accuracy": 0.8421052631578954
+      },
+      "frozen_anchor": {
+        "games": 19,
+        "checkpoints": 47,
+        "log_loss": 0.3894595460057009,
+        "brier": 0.12177907875969202,
+        "accuracy": 0.8421052631578954
+      }
+    },
+    "Q1": {
+      "raw_market": {
+        "games": 16,
+        "checkpoints": 16,
+        "log_loss": 0.606664177514892,
+        "brier": 0.2046086875,
+        "accuracy": 0.625
+      },
+      "market_plus_score_time": {
+        "games": 16,
+        "checkpoints": 16,
+        "log_loss": 0.5794888790484869,
+        "brier": 0.19672212571918532,
+        "accuracy": 0.6875
+      },
+      "frozen_anchor": {
+        "games": 16,
+        "checkpoints": 16,
+        "log_loss": 0.6173979290478259,
+        "brier": 0.20917821945179832,
+        "accuracy": 0.6875
+      }
+    },
+    "Q2": {
+      "raw_market": {
+        "games": 16,
+        "checkpoints": 16,
+        "log_loss": 0.3762971164660861,
+        "brier": 0.110766390625,
+        "accuracy": 0.875
+      },
+      "market_plus_score_time": {
+        "games": 16,
+        "checkpoints": 16,
+        "log_loss": 0.3781266248452396,
+        "brier": 0.11146559984809233,
+        "accuracy": 0.875
+      },
+      "frozen_anchor": {
+        "games": 16,
+        "checkpoints": 16,
+        "log_loss": 0.3787121878190596,
+        "brier": 0.11167767719315089,
+        "accuracy": 0.875
+      }
+    },
+    "Q3": {
+      "raw_market": {
+        "games": 15,
+        "checkpoints": 15,
+        "log_loss": 0.30597914816097066,
+        "brier": 0.09976738333333332,
+        "accuracy": 0.8666666666666667
+      },
+      "market_plus_score_time": {
+        "games": 15,
+        "checkpoints": 15,
+        "log_loss": 0.3158620755174609,
+        "brier": 0.10129240244979898,
+        "accuracy": 0.8666666666666667
+      },
+      "frozen_anchor": {
+        "games": 15,
+        "checkpoints": 15,
+        "log_loss": 0.30706363619687294,
+        "brier": 0.10001577578113231,
+        "accuracy": 0.8666666666666667
+      }
+    },
+    "0_to_5": {
+      "raw_market": {
+        "games": 7,
+        "checkpoints": 11,
+        "log_loss": 0.5026536963548744,
+        "brier": 0.16091428571428573,
+        "accuracy": 0.7142857142857143
+      },
+      "market_plus_score_time": {
+        "games": 7,
+        "checkpoints": 11,
+        "log_loss": 0.535120770445031,
+        "brier": 0.17533359799844014,
+        "accuracy": 0.7142857142857143
+      },
+      "frozen_anchor": {
+        "games": 7,
+        "checkpoints": 11,
+        "log_loss": 0.5362610516114759,
+        "brier": 0.17575107199476273,
+        "accuracy": 0.7142857142857143
+      }
+    },
+    "6_to_15": {
+      "raw_market": {
+        "games": 13,
+        "checkpoints": 25,
+        "log_loss": 0.3993231068991817,
+        "brier": 0.12313590705128206,
+        "accuracy": 0.8205128205128205
+      },
+      "market_plus_score_time": {
+        "games": 13,
+        "checkpoints": 25,
+        "log_loss": 0.3868959314760824,
+        "brier": 0.11787014109910664,
+        "accuracy": 0.8461538461538461
+      },
+      "frozen_anchor": {
+        "games": 13,
+        "checkpoints": 25,
+        "log_loss": 0.4000912900839882,
+        "brier": 0.12278673592222997,
+        "accuracy": 0.8461538461538461
+      }
+    },
+    "16_or_more": {
+      "raw_market": {
+        "games": 9,
+        "checkpoints": 11,
+        "log_loss": 0.32451690732663696,
+        "brier": 0.103209125,
+        "accuracy": 0.8888888888888888
+      },
+      "market_plus_score_time": {
+        "games": 9,
+        "checkpoints": 11,
+        "log_loss": 0.29891705268287505,
+        "brier": 0.09674630895486307,
+        "accuracy": 0.8888888888888888
+      },
+      "frozen_anchor": {
+        "games": 9,
+        "checkpoints": 11,
+        "log_loss": 0.3218324766072706,
+        "brier": 0.10135488573604826,
+        "accuracy": 0.8888888888888888
+      }
+    }
+  },
+  "execution": {
+    "raw_market": {
+      "signals": 1,
+      "fills": 1,
+      "filled_winners": 1,
+      "fill_rate": 1.0,
+      "fees": "0.23437499991360",
+      "net_profit": "8.78004807368640",
+      "stake_used": "9.99999999631360",
+      "return_on_stake": "0.8780048076923076923076923077",
+      "max_realized_drawdown": "0",
+      "journal": [
+        {
+          "kind": "no_trade",
+          "at": "2026-10-30T23:37:21+00:00",
+          "game_id": "401909277",
+          "event_id": "401909277:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:07:30+00:00",
+          "game_id": "401909280",
+          "event_id": "401909280:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:11:01+00:00",
+          "game_id": "401909277",
+          "event_id": "401909277:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:11:30+00:00",
+          "game_id": "401909278",
+          "event_id": "401909278:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:13:55+00:00",
+          "game_id": "401909281",
+          "event_id": "401909281:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:36:17+00:00",
+          "game_id": "401909284",
+          "event_id": "401909284:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:36:22+00:00",
+          "game_id": "401909283",
+          "event_id": "401909283:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:39:49+00:00",
+          "game_id": "401909280",
+          "event_id": "401909280:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:44:31+00:00",
+          "game_id": "401909279",
+          "event_id": "401909279:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:51:10+00:00",
+          "game_id": "401909281",
+          "event_id": "401909281:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:57:59+00:00",
+          "game_id": "401909277",
+          "event_id": "401909277:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:10:32+00:00",
+          "game_id": "401909283",
+          "event_id": "401909283:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:15:59+00:00",
+          "game_id": "401909282",
+          "event_id": "401909282:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:27:44+00:00",
+          "game_id": "401909280",
+          "event_id": "401909280:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:28:17+00:00",
+          "game_id": "401909278",
+          "event_id": "401909278:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:28:21+00:00",
+          "game_id": "401909279",
+          "event_id": "401909279:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:31:55+00:00",
+          "game_id": "401909281",
+          "event_id": "401909281:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:54:07+00:00",
+          "game_id": "401909283",
+          "event_id": "401909283:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T02:02:03+00:00",
+          "game_id": "401909282",
+          "event_id": "401909282:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T02:32:39+00:00",
+          "game_id": "401909286",
+          "side": "buy",
+          "token": "4818280115786594840469169988990123772230759082983751838506931059965200386943",
+          "amount": "10",
+          "limit": "0.5799999999999999866773237045",
+          "arrival": "2026-10-31T02:32:40+00:00",
+          "deadline": "2026-10-31T02:32:52+00:00",
+          "event_id": "401909286:q1",
+          "signal_book_id": "2026-10-31T02.sports.parquet:10732263",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-10-31T02:32:40.272000+00:00",
+          "game_id": "401909286",
+          "side": "buy",
+          "order_id": "401909286:q1",
+          "book_id": "2026-10-31T02.sports.parquet:10732264",
+          "partial": false,
+          "residual": "3.68640E-9",
+          "shares": "18.78004807",
+          "gross": "9.7656249964",
+          "fees": "0.23437499991360",
+          "cash": "990.00000000368640",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.52",
+              "18.78004807",
+              "0.23437499991360"
+            ]
+          ]
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T02:44:04+00:00",
+          "game_id": "401909285",
+          "event_id": "401909285:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T03:03:58+00:00",
+          "game_id": "401909286",
+          "event_id": "401909286:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T03:22:07+00:00",
+          "game_id": "401909285",
+          "event_id": "401909285:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T03:53:11+00:00",
+          "game_id": "401909286",
+          "event_id": "401909286:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T04:11:36+00:00",
+          "game_id": "401909285",
+          "event_id": "401909285:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-10-31T04:49:36.138730+00:00",
+          "game_id": "401909286",
+          "payout": "1.0",
+          "shares": "18.78004807",
+          "cash": "1008.78004807368640",
+          "source": null
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T20:14:39+00:00",
+          "game_id": "401909896",
+          "event_id": "401909896:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T22:36:05+00:00",
+          "game_id": "401909897",
+          "event_id": "401909897:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T23:06:46+00:00",
+          "game_id": "401909897",
+          "event_id": "401909897:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T23:36:59+00:00",
+          "game_id": "401909898",
+          "event_id": "401909898:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T23:54:45+00:00",
+          "game_id": "401909897",
+          "event_id": "401909897:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T00:36:18+00:00",
+          "game_id": "401909900",
+          "event_id": "401909900:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T00:36:34+00:00",
+          "game_id": "401909901",
+          "event_id": "401909901:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T00:39:44+00:00",
+          "game_id": "401909899",
+          "event_id": "401909899:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:08:01+00:00",
+          "game_id": "401909900",
+          "event_id": "401909900:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:08:27+00:00",
+          "game_id": "401909901",
+          "event_id": "401909901:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:08:43+00:00",
+          "game_id": "401909902",
+          "event_id": "401909902:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:14:43+00:00",
+          "game_id": "401909899",
+          "event_id": "401909899:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:38:05+00:00",
+          "game_id": "401909902",
+          "event_id": "401909902:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:49:24+00:00",
+          "game_id": "401909900",
+          "event_id": "401909900:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:56:14+00:00",
+          "game_id": "401909901",
+          "event_id": "401909901:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T02:17:09+00:00",
+          "game_id": "401909902",
+          "event_id": "401909902:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T02:06:34+00:00",
+          "game_id": "401909905",
+          "event_id": "401909905:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T02:35:07+00:00",
+          "game_id": "401909905",
+          "event_id": "401909905:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T02:37:48+00:00",
+          "game_id": "401909906",
+          "event_id": "401909906:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T03:06:54+00:00",
+          "game_id": "401909906",
+          "event_id": "401909906:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T03:22:50+00:00",
+          "game_id": "401909905",
+          "event_id": "401909905:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T03:50:57+00:00",
+          "game_id": "401909906",
+          "event_id": "401909906:q3",
+          "reason": "edge_or_position_rule"
+        }
+      ]
+    },
+    "market_plus_score_time": {
+      "signals": 2,
+      "fills": 2,
+      "filled_winners": 2,
+      "fill_rate": 1.0,
+      "fees": "0.55383288947100",
+      "net_profit": "27.25223074632900",
+      "stake_used": "19.99999999367100",
+      "return_on_stake": "1.362611537747648421120243343",
+      "max_realized_drawdown": "0",
+      "journal": [
+        {
+          "kind": "no_trade",
+          "at": "2026-10-30T23:37:21+00:00",
+          "game_id": "401909277",
+          "event_id": "401909277:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:07:30+00:00",
+          "game_id": "401909280",
+          "event_id": "401909280:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:11:01+00:00",
+          "game_id": "401909277",
+          "event_id": "401909277:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:11:30+00:00",
+          "game_id": "401909278",
+          "event_id": "401909278:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:13:55+00:00",
+          "game_id": "401909281",
+          "event_id": "401909281:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:36:17+00:00",
+          "game_id": "401909284",
+          "event_id": "401909284:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:36:22+00:00",
+          "game_id": "401909283",
+          "event_id": "401909283:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:39:49+00:00",
+          "game_id": "401909280",
+          "event_id": "401909280:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:44:31+00:00",
+          "game_id": "401909279",
+          "event_id": "401909279:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:51:10+00:00",
+          "game_id": "401909281",
+          "event_id": "401909281:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:57:59+00:00",
+          "game_id": "401909277",
+          "event_id": "401909277:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:10:32+00:00",
+          "game_id": "401909283",
+          "event_id": "401909283:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:15:59+00:00",
+          "game_id": "401909282",
+          "event_id": "401909282:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:27:44+00:00",
+          "game_id": "401909280",
+          "event_id": "401909280:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:28:17+00:00",
+          "game_id": "401909278",
+          "event_id": "401909278:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:28:21+00:00",
+          "game_id": "401909279",
+          "event_id": "401909279:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:31:55+00:00",
+          "game_id": "401909281",
+          "event_id": "401909281:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:54:07+00:00",
+          "game_id": "401909283",
+          "event_id": "401909283:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T02:02:03+00:00",
+          "game_id": "401909282",
+          "event_id": "401909282:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T02:32:39+00:00",
+          "game_id": "401909286",
+          "side": "buy",
+          "token": "4818280115786594840469169988990123772230759082983751838506931059965200386943",
+          "amount": "10",
+          "limit": "0.5411096018220559455969009832",
+          "arrival": "2026-10-31T02:32:40+00:00",
+          "deadline": "2026-10-31T02:32:52+00:00",
+          "event_id": "401909286:q1",
+          "signal_book_id": "2026-10-31T02.sports.parquet:10732263",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-10-31T02:32:40.272000+00:00",
+          "game_id": "401909286",
+          "side": "buy",
+          "order_id": "401909286:q1",
+          "book_id": "2026-10-31T02.sports.parquet:10732264",
+          "partial": false,
+          "residual": "3.68640E-9",
+          "shares": "18.78004807",
+          "gross": "9.7656249964",
+          "fees": "0.23437499991360",
+          "cash": "990.00000000368640",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.52",
+              "18.78004807",
+              "0.23437499991360"
+            ]
+          ]
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T02:44:04+00:00",
+          "game_id": "401909285",
+          "event_id": "401909285:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T03:03:58+00:00",
+          "game_id": "401909286",
+          "event_id": "401909286:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T03:22:07+00:00",
+          "game_id": "401909285",
+          "event_id": "401909285:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T03:53:11+00:00",
+          "game_id": "401909286",
+          "event_id": "401909286:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T04:11:36+00:00",
+          "game_id": "401909285",
+          "event_id": "401909285:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-10-31T04:49:36.138730+00:00",
+          "game_id": "401909286",
+          "payout": "1.0",
+          "shares": "18.78004807",
+          "cash": "1008.78004807368640",
+          "source": null
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T20:14:39+00:00",
+          "game_id": "401909896",
+          "event_id": "401909896:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T22:36:05+00:00",
+          "game_id": "401909897",
+          "event_id": "401909897:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T23:06:46+00:00",
+          "game_id": "401909897",
+          "event_id": "401909897:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T23:36:59+00:00",
+          "game_id": "401909898",
+          "event_id": "401909898:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T23:54:45+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "token": "10884723436295823847490944846420542489324348225113142157523265067026747433452",
+          "amount": "10",
+          "limit": "0.3604197775787722202167628893",
+          "arrival": "2026-10-31T23:54:46+00:00",
+          "deadline": "2026-10-31T23:54:58+00:00",
+          "event_id": "401909897:q3",
+          "signal_book_id": "2026-10-31T23.sports.parquet:10722364",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-10-31T23:54:46.056000+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "order_id": "401909897:q3",
+          "book_id": "2026-10-31T23.sports.parquet:10722378",
+          "partial": false,
+          "residual": "2.64260E-9",
+          "shares": "28.47218267",
+          "gross": "9.6805421078",
+          "fees": "0.31945788955740",
+          "cash": "998.78004807632900",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.34",
+              "28.47218267",
+              "0.31945788955740"
+            ]
+          ]
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T00:36:18+00:00",
+          "game_id": "401909900",
+          "event_id": "401909900:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T00:36:34+00:00",
+          "game_id": "401909901",
+          "event_id": "401909901:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T00:39:44+00:00",
+          "game_id": "401909899",
+          "event_id": "401909899:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-11-01T00:55:56.311144+00:00",
+          "game_id": "401909897",
+          "payout": "1.0",
+          "shares": "28.47218267",
+          "cash": "1027.25223074632900",
+          "source": null
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:08:01+00:00",
+          "game_id": "401909900",
+          "event_id": "401909900:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:08:27+00:00",
+          "game_id": "401909901",
+          "event_id": "401909901:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:08:43+00:00",
+          "game_id": "401909902",
+          "event_id": "401909902:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:14:43+00:00",
+          "game_id": "401909899",
+          "event_id": "401909899:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:38:05+00:00",
+          "game_id": "401909902",
+          "event_id": "401909902:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:49:24+00:00",
+          "game_id": "401909900",
+          "event_id": "401909900:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:56:14+00:00",
+          "game_id": "401909901",
+          "event_id": "401909901:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T02:17:09+00:00",
+          "game_id": "401909902",
+          "event_id": "401909902:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T02:06:34+00:00",
+          "game_id": "401909905",
+          "event_id": "401909905:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T02:35:07+00:00",
+          "game_id": "401909905",
+          "event_id": "401909905:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T02:37:48+00:00",
+          "game_id": "401909906",
+          "event_id": "401909906:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T03:06:54+00:00",
+          "game_id": "401909906",
+          "event_id": "401909906:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T03:22:50+00:00",
+          "game_id": "401909905",
+          "event_id": "401909905:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T03:50:57+00:00",
+          "game_id": "401909906",
+          "event_id": "401909906:q3",
+          "reason": "edge_or_position_rule"
+        }
+      ]
+    },
+    "frozen_anchor": {
+      "signals": 2,
+      "fills": 1,
+      "filled_winners": 0,
+      "fill_rate": 0.5,
+      "fees": "0.36144578306250",
+      "net_profit": "-9.99999999806250",
+      "stake_used": "9.99999999806250",
+      "return_on_stake": "-1",
+      "max_realized_drawdown": "0.0099999999980625",
+      "journal": [
+        {
+          "kind": "no_trade",
+          "at": "2026-10-30T23:37:21+00:00",
+          "game_id": "401909277",
+          "event_id": "401909277:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:07:30+00:00",
+          "game_id": "401909280",
+          "event_id": "401909280:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:11:01+00:00",
+          "game_id": "401909277",
+          "event_id": "401909277:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:11:30+00:00",
+          "game_id": "401909278",
+          "event_id": "401909278:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:13:55+00:00",
+          "game_id": "401909281",
+          "event_id": "401909281:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:36:17+00:00",
+          "game_id": "401909284",
+          "event_id": "401909284:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:36:22+00:00",
+          "game_id": "401909283",
+          "event_id": "401909283:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:39:49+00:00",
+          "game_id": "401909280",
+          "event_id": "401909280:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:44:31+00:00",
+          "game_id": "401909279",
+          "event_id": "401909279:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:51:10+00:00",
+          "game_id": "401909281",
+          "event_id": "401909281:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T00:57:59+00:00",
+          "game_id": "401909277",
+          "event_id": "401909277:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:10:32+00:00",
+          "game_id": "401909283",
+          "event_id": "401909283:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:15:59+00:00",
+          "game_id": "401909282",
+          "event_id": "401909282:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:27:44+00:00",
+          "game_id": "401909280",
+          "event_id": "401909280:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:28:17+00:00",
+          "game_id": "401909278",
+          "event_id": "401909278:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:28:21+00:00",
+          "game_id": "401909279",
+          "event_id": "401909279:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:31:55+00:00",
+          "game_id": "401909281",
+          "event_id": "401909281:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T01:54:07+00:00",
+          "game_id": "401909283",
+          "event_id": "401909283:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T02:02:03+00:00",
+          "game_id": "401909282",
+          "event_id": "401909282:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T02:32:39+00:00",
+          "game_id": "401909286",
+          "side": "buy",
+          "token": "10189824864336139918143592888032965818232950207489495645481387309090150217196",
+          "amount": "10",
+          "limit": "0.4256284065711236341833512142",
+          "arrival": "2026-10-31T02:32:40+00:00",
+          "deadline": "2026-10-31T02:32:52+00:00",
+          "event_id": "401909286:q1",
+          "signal_book_id": "2026-10-31T02.sports.parquet:10733177",
+          "source": null
+        },
+        {
+          "kind": "unfilled",
+          "at": "2026-10-31T02:32:52+00:00",
+          "game_id": "401909286",
+          "reason": "arrival_book_timeout",
+          "order_id": "401909286:q1"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T02:44:04+00:00",
+          "game_id": "401909285",
+          "event_id": "401909285:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T03:03:58+00:00",
+          "game_id": "401909286",
+          "event_id": "401909286:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T03:22:07+00:00",
+          "game_id": "401909285",
+          "event_id": "401909285:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T03:53:11+00:00",
+          "game_id": "401909286",
+          "event_id": "401909286:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T04:11:36+00:00",
+          "game_id": "401909285",
+          "event_id": "401909285:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T20:14:39+00:00",
+          "game_id": "401909896",
+          "event_id": "401909896:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T22:36:05+00:00",
+          "game_id": "401909897",
+          "event_id": "401909897:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T23:06:46+00:00",
+          "game_id": "401909897",
+          "event_id": "401909897:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T23:36:59+00:00",
+          "game_id": "401909898",
+          "event_id": "401909898:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-10-31T23:54:45+00:00",
+          "game_id": "401909897",
+          "event_id": "401909897:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T00:36:18+00:00",
+          "game_id": "401909900",
+          "event_id": "401909900:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T00:36:34+00:00",
+          "game_id": "401909901",
+          "event_id": "401909901:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T00:39:44+00:00",
+          "game_id": "401909899",
+          "event_id": "401909899:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:08:01+00:00",
+          "game_id": "401909900",
+          "event_id": "401909900:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "signal",
+          "at": "2026-11-01T01:08:27+00:00",
+          "game_id": "401909901",
+          "side": "buy",
+          "token": "22183552874273987655604058804698233518591101212292482950816762170830193185404",
+          "amount": "10",
+          "limit": "0.2708829878773792154689203926",
+          "arrival": "2026-11-01T01:08:28+00:00",
+          "deadline": "2026-11-01T01:08:40+00:00",
+          "event_id": "401909901:q2",
+          "signal_book_id": "2026-11-01T01.sports.parquet:11083015",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-11-01T01:08:30.853000+00:00",
+          "game_id": "401909901",
+          "side": "buy",
+          "order_id": "401909901:q2",
+          "book_id": "2026-11-01T01.sports.parquet:11083017",
+          "partial": false,
+          "residual": "1.93750E-9",
+          "shares": "38.55421686",
+          "gross": "9.6385542150",
+          "fees": "0.36144578306250",
+          "cash": "990.00000000193750",
+          "delay_price_move": "0.01",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.25",
+              "38.55421686",
+              "0.36144578306250"
+            ]
+          ]
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:08:43+00:00",
+          "game_id": "401909902",
+          "event_id": "401909902:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:14:43+00:00",
+          "game_id": "401909899",
+          "event_id": "401909899:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:38:05+00:00",
+          "game_id": "401909902",
+          "event_id": "401909902:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:49:24+00:00",
+          "game_id": "401909900",
+          "event_id": "401909900:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T01:56:14+00:00",
+          "game_id": "401909901",
+          "event_id": "401909901:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-01T02:17:09+00:00",
+          "game_id": "401909902",
+          "event_id": "401909902:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-11-01T02:45:34.251538+00:00",
+          "game_id": "401909901",
+          "payout": "0.0",
+          "shares": "38.55421686",
+          "cash": "990.00000000193750",
+          "source": null
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T02:06:34+00:00",
+          "game_id": "401909905",
+          "event_id": "401909905:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T02:35:07+00:00",
+          "game_id": "401909905",
+          "event_id": "401909905:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T02:37:48+00:00",
+          "game_id": "401909906",
+          "event_id": "401909906:q1",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T03:06:54+00:00",
+          "game_id": "401909906",
+          "event_id": "401909906:q2",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T03:22:50+00:00",
+          "game_id": "401909905",
+          "event_id": "401909905:q3",
+          "reason": "edge_or_position_rule"
+        },
+        {
+          "kind": "no_trade",
+          "at": "2026-11-02T03:50:57+00:00",
+          "game_id": "401909906",
+          "event_id": "401909906:q3",
+          "reason": "edge_or_position_rule"
+        }
+      ]
+    }
+  }
+}
