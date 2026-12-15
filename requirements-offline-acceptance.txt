@@ -6,3 +6,4 @@ pyarrow==26.0.0
 xgboost==3.1.2
 lightgbm==4.6.0
 threadpoolctl==3.5.0
+pandas==2.2.3
