@@ -1,0 +1,1087 @@
+{
+  "scope": "Retired development cohort, isolated intraday entries",
+  "forecasts_sha256": "3416dac2b87bf8193229a809eff3d2086d7a57bdac26b40c2c8edea8fcb16618",
+  "protocol_sha256": "e088f2296f5b0b99fe474710cbee56a56d78f83e12787a4dc5a4366a5f933ed6",
+  "games": 19,
+  "checkpoints": 47,
+  "trials": [
+    {
+      "model": "market",
+      "edge": "0.02",
+      "stake": "5",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "frozen_blend",
+      "edge": "0.02",
+      "stake": "5",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "score_time",
+      "edge": "0.02",
+      "stake": "5",
+      "signals": 6,
+      "fills": 3,
+      "filled_winners": 1,
+      "fill_rate": 0.5,
+      "fees": "0.50945307936120",
+      "net_profit": "-0.76390866176120",
+      "stake_used": "14.99999999176120",
+      "return_on_stake": "-0.05092724414538529193766668955",
+      "max_realized_drawdown": "0.0049999999969226",
+      "journal": [
+        {
+          "kind": "signal",
+          "at": "2026-10-30T23:37:21+00:00",
+          "game_id": "401909277",
+          "side": "buy",
+          "token": "75330806665932729759151392554667834323805605112407673191500763913086201950162",
+          "amount": "5",
+          "limit": "0.4606375130397654849012667455",
+          "arrival": "2026-10-30T23:37:22+00:00",
+          "deadline": "2026-10-30T23:37:34+00:00",
+          "event_id": "401909277:q1",
+          "signal_book_id": "2026-10-30T23.sports.parquet:10914660",
+          "source": null
+        },
+        {
+          "kind": "unfilled",
+          "at": "2026-10-30T23:37:34+00:00",
+          "game_id": "401909277",
+          "reason": "arrival_book_timeout",
+          "order_id": "401909277:q1"
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T00:36:22+00:00",
+          "game_id": "401909283",
+          "side": "buy",
+          "token": "12815722275323975189503676548002595839458576656110031404623264114557933347009",
+          "amount": "5",
+          "limit": "0.5138998382078241622394898513",
+          "arrival": "2026-10-31T00:36:23+00:00",
+          "deadline": "2026-10-31T00:36:35+00:00",
+          "event_id": "401909283:q1",
+          "signal_book_id": "2026-10-31T00.sports.parquet:12681131",
+          "source": null
+        },
+        {
+          "kind": "unfilled",
+          "at": "2026-10-31T00:36:30.458000+00:00",
+          "game_id": "401909283",
+          "reason": "limit_or_depth",
+          "order_id": "401909283:q1",
+          "book_id": "2026-10-31T00.sports.parquet:12681132"
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T01:27:44+00:00",
+          "game_id": "401909280",
+          "side": "buy",
+          "token": "70524022917994571938493534926761110728180258328880260474032281198955761522686",
+          "amount": "5",
+          "limit": "0.2596221031804628776029630899",
+          "arrival": "2026-10-31T01:27:45+00:00",
+          "deadline": "2026-10-31T01:27:57+00:00",
+          "event_id": "401909280:q3",
+          "signal_book_id": "2026-10-31T01.sports.parquet:12618008",
+          "source": null
+        },
+        {
+          "kind": "unfilled",
+          "at": "2026-10-31T01:27:54.419000+00:00",
+          "game_id": "401909280",
+          "reason": "limit_or_depth",
+          "order_id": "401909280:q3",
+          "book_id": "2026-10-31T01.sports.parquet:12618009"
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T04:11:36+00:00",
+          "game_id": "401909285",
+          "side": "buy",
+          "token": "85921297981817702986653745699455190096018462238288914108740735739471619391902",
+          "amount": "5",
+          "limit": "0.3582308108306871030634965791",
+          "arrival": "2026-10-31T04:11:37+00:00",
+          "deadline": "2026-10-31T04:11:49+00:00",
+          "event_id": "401909285:q3",
+          "signal_book_id": "2026-10-31T04.sports.parquet:9942358",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-10-31T04:11:37.968000+00:00",
+          "game_id": "401909285",
+          "side": "buy",
+          "order_id": "401909285:q3",
+          "book_id": "2026-10-31T04.sports.parquet:9942359",
+          "partial": false,
+          "residual": "3.07740E-9",
+          "shares": "14.23609133",
+          "gross": "4.8402710522",
+          "fees": "0.15972894472260",
+          "cash": "995.00000000307740",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.34",
+              "14.23609133",
+              "0.15972894472260"
+            ]
+          ]
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-10-31T05:07:40.854863+00:00",
+          "game_id": "401909285",
+          "payout": "0.0",
+          "shares": "14.23609133",
+          "cash": "995.00000000307740",
+          "source": null
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T23:54:45+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "token": "10884723436295823847490944846420542489324348225113142157523265067026747433452",
+          "amount": "5",
+          "limit": "0.3704197775787723312390653518",
+          "arrival": "2026-10-31T23:54:46+00:00",
+          "deadline": "2026-10-31T23:54:58+00:00",
+          "event_id": "401909897:q3",
+          "signal_book_id": "2026-10-31T23.sports.parquet:10722364",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-10-31T23:54:46.056000+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "order_id": "401909897:q3",
+          "book_id": "2026-10-31T23.sports.parquet:10722378",
+          "partial": false,
+          "residual": "3.07740E-9",
+          "shares": "14.23609133",
+          "gross": "4.8402710522",
+          "fees": "0.15972894472260",
+          "cash": "990.00000000615480",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.34",
+              "14.23609133",
+              "0.15972894472260"
+            ]
+          ]
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-11-01T00:55:56.311144+00:00",
+          "game_id": "401909897",
+          "payout": "1.0",
+          "shares": "14.23609133",
+          "cash": "1004.23609133615480",
+          "source": null
+        },
+        {
+          "kind": "signal",
+          "at": "2026-11-02T03:22:50+00:00",
+          "game_id": "401909905",
+          "side": "buy",
+          "token": "5844592537397953372044159626799182765349815724511060996622500809621166520102",
+          "amount": "5",
+          "limit": "0.2263515034494423439070942550",
+          "arrival": "2026-11-02T03:22:51+00:00",
+          "deadline": "2026-11-02T03:23:03+00:00",
+          "event_id": "401909905:q3",
+          "signal_book_id": "2026-11-02T03.sports.parquet:8357525",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-11-02T03:22:53.789000+00:00",
+          "game_id": "401909905",
+          "side": "buy",
+          "order_id": "401909905:q3",
+          "book_id": "2026-11-02T03.sports.parquet:8357526",
+          "partial": false,
+          "residual": "2.08400E-9",
+          "shares": "22.90478480",
+          "gross": "4.8100048080",
+          "fees": "0.18999518991600",
+          "cash": "999.23609133823880",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.21",
+              "22.90478480",
+              "0.18999518991600"
+            ]
+          ]
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-11-02T04:12:34.295699+00:00",
+          "game_id": "401909905",
+          "payout": "0.0",
+          "shares": "22.90478480",
+          "cash": "999.23609133823880",
+          "source": null
+        }
+      ],
+      "gates": {
+        "eligible": 6,
+        "insufficient_net_edge": 30,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "score_time_q1",
+      "edge": "0.02",
+      "stake": "5",
+      "signals": 2,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": 0.0,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [
+        {
+          "kind": "signal",
+          "at": "2026-10-30T23:37:21+00:00",
+          "game_id": "401909277",
+          "side": "buy",
+          "token": "75330806665932729759151392554667834323805605112407673191500763913086201950162",
+          "amount": "5",
+          "limit": "0.4606375130397654849012667455",
+          "arrival": "2026-10-30T23:37:22+00:00",
+          "deadline": "2026-10-30T23:37:34+00:00",
+          "event_id": "401909277:q1",
+          "signal_book_id": "2026-10-30T23.sports.parquet:10914660",
+          "source": null
+        },
+        {
+          "kind": "unfilled",
+          "at": "2026-10-30T23:37:34+00:00",
+          "game_id": "401909277",
+          "reason": "arrival_book_timeout",
+          "order_id": "401909277:q1"
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T00:36:22+00:00",
+          "game_id": "401909283",
+          "side": "buy",
+          "token": "12815722275323975189503676548002595839458576656110031404623264114557933347009",
+          "amount": "5",
+          "limit": "0.5138998382078241622394898513",
+          "arrival": "2026-10-31T00:36:23+00:00",
+          "deadline": "2026-10-31T00:36:35+00:00",
+          "event_id": "401909283:q1",
+          "signal_book_id": "2026-10-31T00.sports.parquet:12681131",
+          "source": null
+        },
+        {
+          "kind": "unfilled",
+          "at": "2026-10-31T00:36:30.458000+00:00",
+          "game_id": "401909283",
+          "reason": "limit_or_depth",
+          "order_id": "401909283:q1",
+          "book_id": "2026-10-31T00.sports.parquet:12681132"
+        }
+      ],
+      "gates": {
+        "eligible": 2,
+        "insufficient_net_edge": 34,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "market",
+      "edge": "0.02",
+      "stake": "10",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "frozen_blend",
+      "edge": "0.02",
+      "stake": "10",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "score_time",
+      "edge": "0.02",
+      "stake": "10",
+      "signals": 6,
+      "fills": 3,
+      "filled_winners": 1,
+      "fill_rate": 0.5,
+      "fees": "1.01890615902975",
+      "net_profit": "-1.52781732272975",
+      "stake_used": "29.99999999272975",
+      "return_on_stake": "-0.05092724410333345988140866956",
+      "max_realized_drawdown": "0.0099999999973574",
+      "journal": [
+        {
+          "kind": "signal",
+          "at": "2026-10-30T23:37:21+00:00",
+          "game_id": "401909277",
+          "side": "buy",
+          "token": "75330806665932729759151392554667834323805605112407673191500763913086201950162",
+          "amount": "10",
+          "limit": "0.4606375130397654849012667455",
+          "arrival": "2026-10-30T23:37:22+00:00",
+          "deadline": "2026-10-30T23:37:34+00:00",
+          "event_id": "401909277:q1",
+          "signal_book_id": "2026-10-30T23.sports.parquet:10914660",
+          "source": null
+        },
+        {
+          "kind": "unfilled",
+          "at": "2026-10-30T23:37:34+00:00",
+          "game_id": "401909277",
+          "reason": "arrival_book_timeout",
+          "order_id": "401909277:q1"
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T00:36:22+00:00",
+          "game_id": "401909283",
+          "side": "buy",
+          "token": "12815722275323975189503676548002595839458576656110031404623264114557933347009",
+          "amount": "10",
+          "limit": "0.5138998382078241622394898513",
+          "arrival": "2026-10-31T00:36:23+00:00",
+          "deadline": "2026-10-31T00:36:35+00:00",
+          "event_id": "401909283:q1",
+          "signal_book_id": "2026-10-31T00.sports.parquet:12681131",
+          "source": null
+        },
+        {
+          "kind": "unfilled",
+          "at": "2026-10-31T00:36:30.458000+00:00",
+          "game_id": "401909283",
+          "reason": "limit_or_depth",
+          "order_id": "401909283:q1",
+          "book_id": "2026-10-31T00.sports.parquet:12681132"
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T01:27:44+00:00",
+          "game_id": "401909280",
+          "side": "buy",
+          "token": "70524022917994571938493534926761110728180258328880260474032281198955761522686",
+          "amount": "10",
+          "limit": "0.2596221031804628776029630899",
+          "arrival": "2026-10-31T01:27:45+00:00",
+          "deadline": "2026-10-31T01:27:57+00:00",
+          "event_id": "401909280:q3",
+          "signal_book_id": "2026-10-31T01.sports.parquet:12618008",
+          "source": null
+        },
+        {
+          "kind": "unfilled",
+          "at": "2026-10-31T01:27:54.419000+00:00",
+          "game_id": "401909280",
+          "reason": "limit_or_depth",
+          "order_id": "401909280:q3",
+          "book_id": "2026-10-31T01.sports.parquet:12618009"
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T04:11:36+00:00",
+          "game_id": "401909285",
+          "side": "buy",
+          "token": "85921297981817702986653745699455190096018462238288914108740735739471619391902",
+          "amount": "10",
+          "limit": "0.3582308108306871030634965791",
+          "arrival": "2026-10-31T04:11:37+00:00",
+          "deadline": "2026-10-31T04:11:49+00:00",
+          "event_id": "401909285:q3",
+          "signal_book_id": "2026-10-31T04.sports.parquet:9942358",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-10-31T04:11:37.968000+00:00",
+          "game_id": "401909285",
+          "side": "buy",
+          "order_id": "401909285:q3",
+          "book_id": "2026-10-31T04.sports.parquet:9942359",
+          "partial": false,
+          "residual": "2.64260E-9",
+          "shares": "28.47218267",
+          "gross": "9.6805421078",
+          "fees": "0.31945788955740",
+          "cash": "990.00000000264260",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.34",
+              "28.47218267",
+              "0.31945788955740"
+            ]
+          ]
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-10-31T05:07:40.854863+00:00",
+          "game_id": "401909285",
+          "payout": "0.0",
+          "shares": "28.47218267",
+          "cash": "990.00000000264260",
+          "source": null
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T23:54:45+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "token": "10884723436295823847490944846420542489324348225113142157523265067026747433452",
+          "amount": "10",
+          "limit": "0.3704197775787723312390653518",
+          "arrival": "2026-10-31T23:54:46+00:00",
+          "deadline": "2026-10-31T23:54:58+00:00",
+          "event_id": "401909897:q3",
+          "signal_book_id": "2026-10-31T23.sports.parquet:10722364",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-10-31T23:54:46.056000+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "order_id": "401909897:q3",
+          "book_id": "2026-10-31T23.sports.parquet:10722378",
+          "partial": false,
+          "residual": "2.64260E-9",
+          "shares": "28.47218267",
+          "gross": "9.6805421078",
+          "fees": "0.31945788955740",
+          "cash": "980.00000000528520",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.34",
+              "28.47218267",
+              "0.31945788955740"
+            ]
+          ]
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-11-01T00:55:56.311144+00:00",
+          "game_id": "401909897",
+          "payout": "1.0",
+          "shares": "28.47218267",
+          "cash": "1008.47218267528520",
+          "source": null
+        },
+        {
+          "kind": "signal",
+          "at": "2026-11-02T03:22:50+00:00",
+          "game_id": "401909905",
+          "side": "buy",
+          "token": "5844592537397953372044159626799182765349815724511060996622500809621166520102",
+          "amount": "10",
+          "limit": "0.2263515034494423439070942550",
+          "arrival": "2026-11-02T03:22:51+00:00",
+          "deadline": "2026-11-02T03:23:03+00:00",
+          "event_id": "401909905:q3",
+          "signal_book_id": "2026-11-02T03.sports.parquet:8357525",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-11-02T03:22:53.789000+00:00",
+          "game_id": "401909905",
+          "side": "buy",
+          "order_id": "401909905:q3",
+          "book_id": "2026-11-02T03.sports.parquet:8357526",
+          "partial": false,
+          "residual": "1.98505E-9",
+          "shares": "45.80956961",
+          "gross": "9.6200096181",
+          "fees": "0.37999037991495",
+          "cash": "998.47218267727025",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.21",
+              "45.80956961",
+              "0.37999037991495"
+            ]
+          ]
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-11-02T04:12:34.295699+00:00",
+          "game_id": "401909905",
+          "payout": "0.0",
+          "shares": "45.80956961",
+          "cash": "998.47218267727025",
+          "source": null
+        }
+      ],
+      "gates": {
+        "eligible": 6,
+        "insufficient_net_edge": 30,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "score_time_q1",
+      "edge": "0.02",
+      "stake": "10",
+      "signals": 2,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": 0.0,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [
+        {
+          "kind": "signal",
+          "at": "2026-10-30T23:37:21+00:00",
+          "game_id": "401909277",
+          "side": "buy",
+          "token": "75330806665932729759151392554667834323805605112407673191500763913086201950162",
+          "amount": "10",
+          "limit": "0.4606375130397654849012667455",
+          "arrival": "2026-10-30T23:37:22+00:00",
+          "deadline": "2026-10-30T23:37:34+00:00",
+          "event_id": "401909277:q1",
+          "signal_book_id": "2026-10-30T23.sports.parquet:10914660",
+          "source": null
+        },
+        {
+          "kind": "unfilled",
+          "at": "2026-10-30T23:37:34+00:00",
+          "game_id": "401909277",
+          "reason": "arrival_book_timeout",
+          "order_id": "401909277:q1"
+        },
+        {
+          "kind": "signal",
+          "at": "2026-10-31T00:36:22+00:00",
+          "game_id": "401909283",
+          "side": "buy",
+          "token": "12815722275323975189503676548002595839458576656110031404623264114557933347009",
+          "amount": "10",
+          "limit": "0.5138998382078241622394898513",
+          "arrival": "2026-10-31T00:36:23+00:00",
+          "deadline": "2026-10-31T00:36:35+00:00",
+          "event_id": "401909283:q1",
+          "signal_book_id": "2026-10-31T00.sports.parquet:12681131",
+          "source": null
+        },
+        {
+          "kind": "unfilled",
+          "at": "2026-10-31T00:36:30.458000+00:00",
+          "game_id": "401909283",
+          "reason": "limit_or_depth",
+          "order_id": "401909283:q1",
+          "book_id": "2026-10-31T00.sports.parquet:12681132"
+        }
+      ],
+      "gates": {
+        "eligible": 2,
+        "insufficient_net_edge": 34,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "market",
+      "edge": "0.03",
+      "stake": "5",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "frozen_blend",
+      "edge": "0.03",
+      "stake": "5",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "score_time",
+      "edge": "0.03",
+      "stake": "5",
+      "signals": 1,
+      "fills": 1,
+      "filled_winners": 1,
+      "fill_rate": 1.0,
+      "fees": "0.15972894472260",
+      "net_profit": "9.23609133307740",
+      "stake_used": "4.99999999692260",
+      "return_on_stake": "1.847218267752405899436250783",
+      "max_realized_drawdown": "0",
+      "journal": [
+        {
+          "kind": "signal",
+          "at": "2026-10-31T23:54:45+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "token": "10884723436295823847490944846420542489324348225113142157523265067026747433452",
+          "amount": "5",
+          "limit": "0.3604197775787723312390653518",
+          "arrival": "2026-10-31T23:54:46+00:00",
+          "deadline": "2026-10-31T23:54:58+00:00",
+          "event_id": "401909897:q3",
+          "signal_book_id": "2026-10-31T23.sports.parquet:10722364",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-10-31T23:54:46.056000+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "order_id": "401909897:q3",
+          "book_id": "2026-10-31T23.sports.parquet:10722378",
+          "partial": false,
+          "residual": "3.07740E-9",
+          "shares": "14.23609133",
+          "gross": "4.8402710522",
+          "fees": "0.15972894472260",
+          "cash": "995.00000000307740",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.34",
+              "14.23609133",
+              "0.15972894472260"
+            ]
+          ]
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-11-01T00:55:56.311144+00:00",
+          "game_id": "401909897",
+          "payout": "1.0",
+          "shares": "14.23609133",
+          "cash": "1009.23609133307740",
+          "source": null
+        }
+      ],
+      "gates": {
+        "insufficient_net_edge": 35,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1,
+        "eligible": 1
+      }
+    },
+    {
+      "model": "score_time_q1",
+      "edge": "0.03",
+      "stake": "5",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "market",
+      "edge": "0.03",
+      "stake": "10",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "frozen_blend",
+      "edge": "0.03",
+      "stake": "10",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "score_time",
+      "edge": "0.03",
+      "stake": "10",
+      "signals": 1,
+      "fills": 1,
+      "filled_winners": 1,
+      "fill_rate": 1.0,
+      "fees": "0.31945788955740",
+      "net_profit": "18.47218267264260",
+      "stake_used": "9.99999999735740",
+      "return_on_stake": "1.847218267752405899436250783",
+      "max_realized_drawdown": "0",
+      "journal": [
+        {
+          "kind": "signal",
+          "at": "2026-10-31T23:54:45+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "token": "10884723436295823847490944846420542489324348225113142157523265067026747433452",
+          "amount": "10",
+          "limit": "0.3604197775787723312390653518",
+          "arrival": "2026-10-31T23:54:46+00:00",
+          "deadline": "2026-10-31T23:54:58+00:00",
+          "event_id": "401909897:q3",
+          "signal_book_id": "2026-10-31T23.sports.parquet:10722364",
+          "source": null
+        },
+        {
+          "kind": "fill",
+          "at": "2026-10-31T23:54:46.056000+00:00",
+          "game_id": "401909897",
+          "side": "buy",
+          "order_id": "401909897:q3",
+          "book_id": "2026-10-31T23.sports.parquet:10722378",
+          "partial": false,
+          "residual": "2.64260E-9",
+          "shares": "28.47218267",
+          "gross": "9.6805421078",
+          "fees": "0.31945788955740",
+          "cash": "990.00000000264260",
+          "delay_price_move": "0.00",
+          "depth_price_move": "0.00",
+          "levels": [
+            [
+              "0.34",
+              "28.47218267",
+              "0.31945788955740"
+            ]
+          ]
+        },
+        {
+          "kind": "settlement",
+          "at": "2026-11-01T00:55:56.311144+00:00",
+          "game_id": "401909897",
+          "payout": "1.0",
+          "shares": "28.47218267",
+          "cash": "1018.47218267264260",
+          "source": null
+        }
+      ],
+      "gates": {
+        "insufficient_net_edge": 35,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1,
+        "eligible": 1
+      }
+    },
+    {
+      "model": "score_time_q1",
+      "edge": "0.03",
+      "stake": "10",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "market",
+      "edge": "0.04",
+      "stake": "5",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "frozen_blend",
+      "edge": "0.04",
+      "stake": "5",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "score_time",
+      "edge": "0.04",
+      "stake": "5",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "score_time_q1",
+      "edge": "0.04",
+      "stake": "5",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "market",
+      "edge": "0.04",
+      "stake": "10",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "frozen_blend",
+      "edge": "0.04",
+      "stake": "10",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "score_time",
+      "edge": "0.04",
+      "stake": "10",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    },
+    {
+      "model": "score_time_q1",
+      "edge": "0.04",
+      "stake": "10",
+      "signals": 0,
+      "fills": 0,
+      "filled_winners": 0,
+      "fill_rate": null,
+      "fees": "0",
+      "net_profit": "0",
+      "stake_used": "0",
+      "return_on_stake": null,
+      "max_realized_drawdown": null,
+      "journal": [],
+      "gates": {
+        "insufficient_net_edge": 36,
+        "asynchronous_sides": 10,
+        "inconsistent_complement": 1
+      }
+    }
+  ],
+  "selected_parameters": null,
+  "orders_submitted": 0
+}
