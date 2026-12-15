@@ -1,0 +1,94 @@
+"""Audit earlier native-book entries under fixed conservative execution scenarios."""
+import argparse
+from decimal import Decimal as D
+from pathlib import Path
+
+from nba_executable_entry_candidate import candidate
+from nba_period_compare import observations,prepare,read
+from nba_portfolio_forward import levels,unit_fee
+from nba_score_time_execution_study import event_inputs
+from study_sources import digest,record
+
+SCENARIOS=(
+    ('reference',1,'0.05','0.25'),
+    ('conservative',3,'0.05','0.10'),
+    ('very_conservative',5,'0.075','0.05'),
+    ('severe',10,'0.10','0.025'),
+)
+LAST_DATE='2026-10-29'
+
+
+def evidence(result,events,contracts,depth,edge):
+    by_id={e['id']:e for e in events}
+    journal=result['journal']
+    outcomes={r['order_id']:r for r in journal if r['kind'] in ('fill','unfilled')}
+    audited=[]
+    for signal in (r for r in journal if r['kind']=='signal'):
+        outcome=outcomes[signal['event_id']]
+        gid=signal['game_id']
+        limit=D(signal['limit'])
+        fee_rate=D(contracts[gid]['fee_rate'])
+        quote=dict(game_id=gid,decision_at=signal['at'],order_id=signal['event_id'],
+                   arrival=signal['arrival'],limit=str(limit),status=outcome['kind'],
+                   reason=outcome.get('reason'))
+        if outcome.get('book_id'):
+            book=by_id[outcome['book_id']]
+            asks=levels(book['asks'],False)
+            best=asks[0][0]
+            unit_cost=best+unit_fee(best,fee_rate)
+            quote.update(book_id=book['id'],quote_received_at=book['at'],
+                         arrival_ask=str(best),arrival_best_all_in=str(unit_cost),
+                         net_edge_at_best=str(limit+D(edge)-unit_cost),
+                         above_required_edge=str(limit-unit_cost),
+                         admissible_displayed_shares=str(sum(q for p,q in asks
+                                                            if p+unit_fee(p,fee_rate)<=limit)),
+                         depth_fraction=depth)
+        audited.append(quote)
+    return audited
+
+
+def study(args):
+    protocol=read(args.protocol)
+    spec={**read(Path(protocol['intraday_rules'])),'allow_intraday_sell':False,'entry_market_weight':'0'}
+    a=args.archive
+    inputs=prepare(a,a/'prior.csv.gz',a/'boundaries.json',a/'books/hours',a/'pregame-quotes.json')
+    dates={g['game_id']:g['date'] for g in read(a/'independent-finals.json')['games']}
+    excluded={r['game_id'] for r in read(args.excluded)['predictions']}
+    model_path=Path(protocol['checkpoint_model'])
+    model=read(model_path)
+    mask={gid for gid,day in dates.items() if day<=LAST_DATE}
+    if mask&excluded:
+        raise ValueError('Earlier cohort overlaps the previously evaluated games')
+    probes=[]
+    for boundary in inputs[-1]:
+        gid=boundary['game_id']
+        if gid not in mask or len(inputs[0].get(gid,{}))!=2 or 'checkpoints' not in boundary:
+            continue
+        p=observations(gid,a/'summaries'/f'{gid}.json',boundary,model,inputs[1][gid])
+        for q in boundary['checkpoints']:
+            probes.append(dict(game_id=gid,date=dates[gid],period=q['period'],entry_p_home=p[q['period']]))
+    widest={**spec,'execution_delay_seconds':max(delay for _,delay,_,_ in SCENARIOS)}
+    if protocol['source_latency_seconds']+widest['execution_delay_seconds']+spec['execution_max_wait_seconds']>protocol['archive_book_window_after_boundary_seconds']:
+        raise ValueError('Scenario falls outside native snapshot coverage')
+    contracts,events,_=event_inputs(probes,inputs,a/'summaries',protocol,widest)
+    trials=[]
+    for label,delay,fee,depth in SCENARIOS:
+        policy={**spec,'execution_delay_seconds':delay,'max_snapshot_depth_fraction':depth}
+        fees={gid:{**c,'fee_rate':fee} for gid,c in contracts.items()}
+        result=candidate(events,fees,policy,'market',False)
+        trials.append(dict(scenario=label,delay=delay,fee_rate=fee,depth=depth,
+                           order_evidence=evidence(result,events,fees,depth,spec['entry_min_edge']),
+                           **{k:v for k,v in result.items() if k!='checkpoint_decisions'}))
+        print(label,result['signals'],result['fills'],result['net_profit'])
+    record(args.out,dict(scope='Earlier native execution audit with prior-season event model',
+                         model_sha256=digest(model_path.read_bytes()),
+                         excluded_sha256=digest(args.excluded.read_bytes()),games=len(contracts),
+                         checkpoints=len(probes),registered_last_date=LAST_DATE,scenarios=trials,
+                         selected_parameters=None,orders_submitted=0))
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    for name in ('archive','protocol','excluded','out'):
+        parser.add_argument(name,type=Path)
+    study(parser.parse_args())

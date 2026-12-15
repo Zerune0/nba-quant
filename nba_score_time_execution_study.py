@@ -38,7 +38,7 @@ def event_inputs(rows, inputs, summaries, protocol, policy):
         if not FIRST<=row['date']<=LAST or gid not in states:
             raise ValueError('Out-of-scope earlier checkpoint')
         sides=contracts[gid]
-        if gid not in raw:
+        if 'entry_p_home' not in row and gid not in raw:
             raw[gid]=observations(gid,summaries/f'{gid}.json',states[gid],model,priors[gid])
         point=next(p for p in states[gid]['checkpoints'] if p['period']==q)
         at=parse_time(point['source_at'])+delay
@@ -48,9 +48,14 @@ def event_inputs(rows, inputs, summaries, protocol, policy):
             definitions[gid]=dict(tokens={side:r['token'] for side,r in sides.items()},fee_rate=protocol['fee_rate_scenario'])
             events.append(dict(id=f'{gid}:settlement',kind='settlement',game_id=gid,at=close.isoformat(),
                                payout={r['token']:str(r['payout']) for r in sides.values()}))
-        p=row['predictions']
-        p['frozen_anchor']=.25*raw[gid][q]+.75*row['p_market']
-        events.append(dict(id=f'{gid}:q{q}',kind='checkpoint',game_id=gid,at=at.isoformat(),period=q,prices=p))
+        event=dict(id=f'{gid}:q{q}',kind='checkpoint',game_id=gid,at=at.isoformat(),period=q)
+        if 'entry_p_home' in row:
+            event['entry_p_home']=row['entry_p_home']
+        else:
+            p=row['predictions']
+            p['frozen_anchor']=.25*raw[gid][q]+.75*row['p_market']
+            event['prices']=p
+        events.append(event)
         for book in books.get((gid,q),[]):
             stamp=parse_time(book['at'])
             if stamp==at or stamp>cutoff or stamp>=close:
