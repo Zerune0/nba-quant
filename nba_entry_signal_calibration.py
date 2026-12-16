@@ -82,7 +82,7 @@ def audit(result,events,contracts,policy):
 
 
 def study(args):
-    contracts,events,points,base,model=earlier_inputs(args)
+    contracts,events,points,base,model=earlier_inputs(args,later_replay=args.later_replay)
     policy={**base,'execution_delay_seconds':3,'max_snapshot_depth_fraction':'0.10'}
     anchored_events=shrink(events,contracts,policy)
     arms={}
@@ -101,8 +101,11 @@ def study(args):
         same_signals.append({**r,'market_shrinkage':p})
     paired={name:score(same_signals,name) for name in
             ('model_probability','same_side_market_mid','market_shrinkage')}
-    record(args.out,dict(scope='Previously explored early games; fixed illustrative weight, no selection',
+    scope=('Retrospective replication on previously explored later dates' if args.later_replay
+           else 'Previously explored early games; fixed illustrative weight, no selection')
+    record(args.out,dict(scope=scope,
                          games=len(contracts),checkpoints=len(points),weight=MODEL_WEIGHT,
+                         cohort_dates=sorted({r['date'] for r in points}),
                          model_sha256=digest(model.read_bytes()),policy=policy,arms=arms,
                          common_original_signal_scores=paired,common_original_signal_rows=same_signals,
                          selected_parameters=None,orders_submitted=0))
@@ -114,4 +117,5 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     for name in ('archive','protocol','excluded','out'):
         p.add_argument(name,type=Path)
+    p.add_argument('--later-replay',action='store_true',help='Reuse the previously explored comparison dates')
     study(p.parse_args())

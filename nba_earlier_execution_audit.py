@@ -69,18 +69,24 @@ def evidence(result,events,contracts,depth,edge,max_age):
     return audited
 
 
-def earlier_inputs(args):
+def earlier_inputs(args, *, later_replay=False):
     protocol=read(args.protocol)
     spec={**read(Path(protocol['intraday_rules'])),'allow_intraday_sell':False,'entry_market_weight':'0'}
     a=args.archive
     inputs=prepare(a,a/'prior.csv.gz',a/'boundaries.json',a/'books/hours',a/'pregame-quotes.json')
     dates={g['game_id']:g['date'] for g in read(a/'independent-finals.json')['games']}
-    excluded={r['game_id'] for r in read(args.excluded)['predictions']}
+    comparison_rows=read(args.excluded)['predictions']
+    excluded={r['game_id'] for r in comparison_rows}
+    comparison_points={(r['game_id'],r['period']) for r in comparison_rows}
     model_path=Path(protocol['checkpoint_model'])
     model=read(model_path)
     mask={gid for gid,day in dates.items() if day<=LAST_DATE}
     if mask&excluded:
         raise ValueError('Earlier cohort overlaps the previously evaluated games')
+    if later_replay:
+        if any(dates.get(r['game_id'])!=r['date'] or r['date']<=LAST_DATE for r in comparison_rows):
+            raise ValueError('Later comparison rows have conflicting dates')
+        mask=excluded
     probes=[]
     for boundary in inputs[-1]:
         gid=boundary['game_id']
@@ -88,7 +94,11 @@ def earlier_inputs(args):
             continue
         p=observations(gid,a/'summaries'/f'{gid}.json',boundary,model,inputs[1][gid])
         for q in boundary['checkpoints']:
+            if later_replay and (gid,q['period']) not in comparison_points:
+                continue
             probes.append(dict(game_id=gid,date=dates[gid],period=q['period'],entry_p_home=p[q['period']]))
+    if later_replay and {(r['game_id'],r['period']) for r in probes}!=comparison_points:
+        raise ValueError('Later cohort does not have every registered forecast checkpoint')
     widest={**spec,'execution_delay_seconds':max(delay for _,delay,_,_ in SCENARIOS)}
     if protocol['source_latency_seconds']+widest['execution_delay_seconds']+spec['execution_max_wait_seconds']>protocol['archive_book_window_after_boundary_seconds']:
         raise ValueError('Scenario falls outside native snapshot coverage')
