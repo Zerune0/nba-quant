@@ -53,7 +53,8 @@
           "arrival": "2026-10-29T00:23:13+00:00",
           "limit": "0.1919334251211981523521643567",
           "status": "unfilled",
-          "reason": "arrival_book_timeout"
+          "reason": "arrival_book_timeout",
+          "archive_gap": "no_same_side_update_in_window"
         },
         {
           "game_id": "401909887",
@@ -62,7 +63,8 @@
           "arrival": "2026-10-29T00:38:05+00:00",
           "limit": "0.3004828713885235580427490731",
           "status": "unfilled",
-          "reason": "arrival_book_timeout"
+          "reason": "arrival_book_timeout",
+          "archive_gap": "no_same_side_update_in_window"
         },
         {
           "game_id": "401909886",
@@ -522,7 +524,8 @@
           "arrival": "2026-10-29T00:23:15+00:00",
           "limit": "0.1919334251211981523521643567",
           "status": "unfilled",
-          "reason": "arrival_book_timeout"
+          "reason": "arrival_book_timeout",
+          "archive_gap": "no_same_side_update_in_window"
         },
         {
           "game_id": "401909887",
@@ -531,7 +534,8 @@
           "arrival": "2026-10-29T00:38:07+00:00",
           "limit": "0.3004828713885235580427490731",
           "status": "unfilled",
-          "reason": "arrival_book_timeout"
+          "reason": "arrival_book_timeout",
+          "archive_gap": "no_same_side_update_in_window"
         },
         {
           "game_id": "401909886",
@@ -540,7 +544,8 @@
           "arrival": "2026-10-29T01:13:51+00:00",
           "limit": "0.5570141670701760627792964442",
           "status": "unfilled",
-          "reason": "arrival_book_timeout"
+          "reason": "arrival_book_timeout",
+          "archive_gap": "no_same_side_update_in_window"
         },
         {
           "game_id": "401909891",
@@ -953,7 +958,8 @@
           "arrival": "2026-10-29T00:23:17+00:00",
           "limit": "0.1919334251211981523521643567",
           "status": "unfilled",
-          "reason": "arrival_book_timeout"
+          "reason": "arrival_book_timeout",
+          "archive_gap": "no_same_side_update_in_window"
         },
         {
           "game_id": "401909887",
@@ -962,7 +968,8 @@
           "arrival": "2026-10-29T00:38:09+00:00",
           "limit": "0.3004828713885235580427490731",
           "status": "unfilled",
-          "reason": "arrival_book_timeout"
+          "reason": "arrival_book_timeout",
+          "archive_gap": "no_same_side_update_in_window"
         },
         {
           "game_id": "401909886",
@@ -971,7 +978,8 @@
           "arrival": "2026-10-29T01:13:53+00:00",
           "limit": "0.5570141670701760627792964442",
           "status": "unfilled",
-          "reason": "arrival_book_timeout"
+          "reason": "arrival_book_timeout",
+          "archive_gap": "no_same_side_update_in_window"
         },
         {
           "game_id": "401909891",
@@ -1304,7 +1312,8 @@
           "arrival": "2026-10-29T00:07:49+00:00",
           "limit": "0.5679998635335144752112057631",
           "status": "unfilled",
-          "reason": "arrival_book_timeout"
+          "reason": "arrival_book_timeout",
+          "archive_gap": "no_same_side_update_in_window"
         },
         {
           "game_id": "401909884",
@@ -1313,7 +1322,8 @@
           "arrival": "2026-10-29T00:23:22+00:00",
           "limit": "0.1919334251211981523521643567",
           "status": "unfilled",
-          "reason": "arrival_book_timeout"
+          "reason": "arrival_book_timeout",
+          "archive_gap": "no_same_side_update_in_window"
         },
         {
           "game_id": "401909887",
@@ -1322,7 +1332,8 @@
           "arrival": "2026-10-29T00:38:14+00:00",
           "limit": "0.3004828713885235580427490731",
           "status": "unfilled",
-          "reason": "arrival_book_timeout"
+          "reason": "arrival_book_timeout",
+          "archive_gap": "no_same_side_update_in_window"
         },
         {
           "game_id": "401909886",
@@ -1331,7 +1342,8 @@
           "arrival": "2026-10-29T01:13:58+00:00",
           "limit": "0.5570141670701760627792964442",
           "status": "unfilled",
-          "reason": "arrival_book_timeout"
+          "reason": "arrival_book_timeout",
+          "archive_gap": "no_same_side_update_in_window"
         },
         {
           "game_id": "401909891",

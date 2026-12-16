@@ -90,6 +90,7 @@ def replay(doc, policy):
     actual=[]
     latest={}
     decisions={}
+    potential_inventory=set()
     for event in events:
         kind,gid=event['kind'],event['game_id']
         if kind=='book':
@@ -100,11 +101,13 @@ def replay(doc, policy):
             else:
                 bids,asks=levels(event['bids'],True),levels(event['asks'],False)
                 latest[token]={**event,'open':event['open'] and bool(bids and asks and bids[0][0]<asks[0][0])}
+        elif kind=='opening_fill':
+            potential_inventory.add(gid)
         elif kind=='checkpoint':
             # Replay only the already-admitted prefix to derive the position.
             # The frozen engine remains the sole authority on fills and capital.
-            state=engine(doc,actual,event['at'],policy)
-            filled=[r for r in state['journal'] if r['game_id']==gid and r['kind'] in ('fill','opening_fill')]
+            journal=engine(doc,actual,event['at'],policy)['journal'] if gid in potential_inventory else ()
+            filled=[r for r in journal if r['game_id']==gid and r['kind'] in ('fill','opening_fill')]
             held=sum((D(r['shares'])*(-1 if r.get('side')=='sell' else 1) for r in filled),D(0))
             contract=doc['contracts'][gid]
             choice=None
@@ -112,7 +115,7 @@ def replay(doc, policy):
                 books,reason=checked_books(latest,event,contract,policy,False)
                 opening=filled[0]
                 token=opening['token'] if opening['kind']=='opening_fill' else next(
-                    r['token'] for r in state['journal'] if r['kind']=='signal'
+                    r['token'] for r in journal if r['kind']=='signal'
                     and r['event_id']==opening['order_id'])
                 side,=[s for s,t in contract['tokens'].items() if t==token]
                 if not reason and side not in books:
@@ -124,6 +127,7 @@ def replay(doc, policy):
             decisions[event['id']]=dict(reason=reason or 'eligible_exit',choice=choice)
             if choice is None:
                 continue
+            potential_inventory.add(gid)
             event={**event,'p_home':choice['p_home']}
         actual.append(event)
     report=engine(doc,actual,doc['evaluated_through'],policy)

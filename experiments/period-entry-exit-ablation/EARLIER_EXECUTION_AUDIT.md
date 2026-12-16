@@ -20,3 +20,5 @@
 [逐笔核验](earlier-execution-audit.json)
 
     python nba_earlier_execution_audit.py EARLY_ARCHIVE experiments/period-historical-execution/protocol.json experiments/period-entry-exit-ablation/market-calibration-ablation.json OUTPUT.json
+
+补充诊断把超时细分为同侧窗口无原生快照、源时间未满足要求、盘口无效和执行引擎的其他拒绝。四个情景分别有 2、3、3、4 笔超时，均属于等待窗口内缺同侧原生快照。同一个订单可能在多个情景重复出现。加入诊断前后的逐笔账本完全一致。
