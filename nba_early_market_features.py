@@ -59,7 +59,7 @@ def states(raw, gid, last_index, ratings):
                        recover_lineups=True,actor_evidence=True))
 
 
-def collect(archive, predictions, book_dir, ratings, *, extra_features=None):
+def collect(archive, predictions, book_dir, ratings, *, extra_features=None, context_features=None):
     finals = {g['game_id']:g for g in read(archive/'independent-finals.json')['games']}
     if not finals or any(not FIRST<=g['date']<=LAST for g in finals.values()):
         raise ValueError('Inputs exceed the pre-registered earlier sample')
@@ -115,11 +115,14 @@ def collect(archive, predictions, book_dir, ratings, *, extra_features=None):
                 if extra_features:
                     data=json.loads(raw)
                     vector.extend(extra_features(state,data['header'],data['plays'][:q['index']+1]))
+                extra={}
+                if context_features:
+                    extra=context_features(finals[gid],full[:q['index']+1])
                 rows.append(dict(game_id=gid,date=finals[gid]['date'],period=period,
                                  y=int(teams[gid]['home']['payout']),p_market=home,
                                  features=vector,
                                  score=list(state['score']),lineup=state['on_court'],
-                                 book_file=book['file'],book_ordinal=book['ordinal']))
+                                 book_file=book['file'],book_ordinal=book['ordinal'],**extra))
                 break
             else:
                 gaps.append(dict(game_id=gid,period=period,reason='fresh_market_missing'))
