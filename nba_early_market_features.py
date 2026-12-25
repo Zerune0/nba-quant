@@ -59,7 +59,7 @@ def states(raw, gid, last_index, ratings):
                        recover_lineups=True,actor_evidence=True))
 
 
-def collect(archive, predictions, book_dir, ratings):
+def collect(archive, predictions, book_dir, ratings, *, extra_features=None):
     finals = {g['game_id']:g for g in read(archive/'independent-finals.json')['games']}
     if not finals or any(not FIRST<=g['date']<=LAST for g in finals.values()):
         raise ValueError('Inputs exceed the pre-registered earlier sample')
@@ -110,10 +110,14 @@ def collect(archive, predictions, book_dir, ratings):
                 remaining=(4-period)*720
                 margin=state['score'][0]-state['score'][1]
                 known=bool(state['on_court'])
+                vector=[margin/np.sqrt(remaining/60),remaining/2160,
+                        state['lineup_margin'] if known else 0,int(known)]
+                if extra_features:
+                    data=json.loads(raw)
+                    vector.extend(extra_features(state,data['header'],data['plays'][:q['index']+1]))
                 rows.append(dict(game_id=gid,date=finals[gid]['date'],period=period,
                                  y=int(teams[gid]['home']['payout']),p_market=home,
-                                 features=[margin/np.sqrt(remaining/60),remaining/2160,
-                                           state['lineup_margin'] if known else 0,int(known)],
+                                 features=vector,
                                  score=list(state['score']),lineup=state['on_court'],
                                  book_file=book['file'],book_ordinal=book['ordinal']))
                 break
