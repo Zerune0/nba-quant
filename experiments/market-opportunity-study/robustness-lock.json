@@ -1,0 +1,64 @@
+{
+  "scope": "Post-failure exploratory robustness; earlier-days selection, later dates already explored",
+  "recipe": "offset_75",
+  "quantity": "ridge",
+  "recipe_validation": {
+    "market": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.4209579670355631,
+      "brier": 0.13150805,
+      "accuracy": 0.8222222222222223
+    },
+    "offset_25": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.40964311829529304,
+      "brier": 0.1265319530479464,
+      "accuracy": 0.888888888888889
+    },
+    "offset_50": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.4024249578530194,
+      "brier": 0.12349404129647353,
+      "accuracy": 0.8666666666666667
+    },
+    "offset_75": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.3991236924244477,
+      "brier": 0.12222604072194682,
+      "accuracy": 0.8666666666666667
+    },
+    "sports_10": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.42636936927971597,
+      "brier": 0.133706142069461,
+      "accuracy": 0.8222222222222223
+    },
+    "sports_25": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.4349099894226616,
+      "brier": 0.1372134723210454,
+      "accuracy": 0.8222222222222223
+    },
+    "sports_50": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.45042273287467566,
+      "brier": 0.1436120902814176,
+      "accuracy": 0.8
+    }
+  },
+  "quantity_validation_mae": {
+    "ridge": 0.39024739255472235,
+    "forest": 0.4116115074504713
+  },
+  "training_through": "2026-10-29",
+  "forecasts_sha256": "36950424937f2d20cbb7fa47b545efdf8420c235bb3185e5281890da846ce46a",
+  "probes_sha256": "9084de1f2683640bacc00e58b24d2b3686b4d03dd2fae6217ec75e0883d6b212",
+  "orders_submitted": 0
+}

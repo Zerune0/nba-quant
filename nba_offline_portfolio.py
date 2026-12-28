@@ -122,6 +122,8 @@ def replay(doc, policy):
                     reason='missing_held_side'
                 if not reason:
                     choice=dict(p_home=event['exit_p_home'],side=side,source_book=books[side]['id'])
+            elif policy.get('research_dynamic_risk') and not event.get('research_entry_allowed',True):
+                reason='research_opportunity_gate'
             else:
                 choice,reason=qualify(latest,event,contract,policy,'all_periods',False)
             decisions[event['id']]=dict(reason=reason or 'eligible_exit',choice=choice)

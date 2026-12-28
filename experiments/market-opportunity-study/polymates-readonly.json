@@ -1,0 +1,10 @@
+{
+  "method": "GET",
+  "url": "https://polymates-api-3px2gz5ida-ue.a.run.app/api/events?tag=nba&limit=1&offset=0",
+  "checked_at": "2026-12-28T12:00:15.368596+00:00",
+  "authenticated": false,
+  "orders_submitted": 0,
+  "http_status": 503,
+  "error": "HTTP error",
+  "depth_execution_verified": false
+}

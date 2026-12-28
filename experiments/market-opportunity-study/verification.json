@@ -1,0 +1,27 @@
+{
+  "reconciled_ledgers": 385,
+  "development_games": 38,
+  "probe_labels": 4144,
+  "independent": {
+    "eligible": 62,
+    "minimum": 100,
+    "scores": null,
+    "status": "blocked_by_sample_floor",
+    "source_sha256": "b458b8ae6ef951f78b43aa9fdaa713d2f4e69017a6cde9c8b532422783473975"
+  },
+  "candidate_acceptance": {
+    "status": "rejected",
+    "later_net_profit": -105.13579828541936,
+    "profit_factor": 0.2990946780636531,
+    "bootstrap_interval": [
+      -299.99999997874295,
+      64.21962834736189
+    ],
+    "production_selection": null
+  },
+  "platform": {
+    "http_status": 503,
+    "depth_execution_verified": false
+  },
+  "orders_submitted": 0
+}

@@ -1,0 +1,63 @@
+{
+  "scope": "Prequential development selection only",
+  "residual": "offset",
+  "execution": "linear",
+  "value": "linear",
+  "selected": [
+    "0.08",
+    "50",
+    "none",
+    0.0,
+    3,
+    null,
+    null
+  ],
+  "training_through": "2026-10-29",
+  "rule": "Positive worst-case net profit minus $1000 times worst settlement drawdown; minimum 2 buys in both scenarios; otherwise abstain",
+  "residual_validation": {
+    "market": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.4209579670355631,
+      "brier": 0.13150805,
+      "accuracy": 0.8222222222222223
+    },
+    "offset": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.39951199164102263,
+      "brier": 0.12253926443258752,
+      "accuracy": 0.8666666666666667
+    },
+    "lightgbm": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.45955760094818593,
+      "brier": 0.1482938198708314,
+      "accuracy": 0.8222222222222223
+    },
+    "catboost": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.45976149917144543,
+      "brier": 0.14557664886249605,
+      "accuracy": 0.8444444444444444
+    },
+    "mlp": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.6860467917462272,
+      "brier": 0.19115021820537012,
+      "accuracy": 0.7444444444444444
+    }
+  },
+  "opportunity_validation": {
+    "fill_linear": 0.2173423479705646,
+    "fill_forest": 0.2574845461212187,
+    "value_linear": 0.6397460928729382,
+    "value_forest": 0.773574468815166
+  },
+  "forecasts_sha256": "36950424937f2d20cbb7fa47b545efdf8420c235bb3185e5281890da846ce46a",
+  "probes_sha256": "9084de1f2683640bacc00e58b24d2b3686b4d03dd2fae6217ec75e0883d6b212",
+  "orders_submitted": 0
+}
