@@ -79,8 +79,10 @@ def game_rows(path, eligible):
     return result
 
 
-def build(schedule,context,players,pregame,*, live_state=None, expanded=False, comparison=False):
+def build(schedule,context,players,pregame,*, live_state=None, expanded=False, comparison=False, years=(2023,2024,2025,2026), prior_override=None, rotation_observer=None, through=None):
     schedule_games=json.loads(schedule.read_bytes())['games']
+    if through is not None:
+        schedule_games=[g for g in schedule_games if g['date']<=through]
     totals=defaultdict(lambda:np.zeros(3))
     year_totals={2022:defaultdict(lambda:np.zeros(3))}
     past_games={g['game_id'] for g in schedule_games if g['season']==2022 and g['status']=='final'}
@@ -93,7 +95,7 @@ def build(schedule,context,players,pregame,*, live_state=None, expanded=False, c
     period_history=defaultdict(lambda:np.zeros(2))
     corpus,audit={},{}
     hashes={'initial_player_box':digest(opening_box.read_bytes())}
-    for year in (2023,2024,2025,2026):
+    for year in years:
         current=defaultdict(lambda:np.zeros(3))
         rotations=defaultdict(lambda:deque(maxlen=5))
         games=[g for g in schedule_games if g['status']=='final' and g['season']==year]
@@ -102,8 +104,11 @@ def build(schedule,context,players,pregame,*, live_state=None, expanded=False, c
         roster=context/f'game_rosters_{year}.parquet'
         box=players/f'player_box_{year}.parquet'
         pre=pregame/f'predictions-{year}.csv.gz'
-        with gzip.open(pre,'rt') as f:
-            priors={r['game_id']:float(r['all_reference']) for r in csv.DictReader(f)}
+        if prior_override is None:
+            with gzip.open(pre,'rt') as f:
+                priors={r['game_id']:float(r['all_reference']) for r in csv.DictReader(f)}
+        else:
+            priors={g['game_id']:prior_override[g['game_id']] for g in games if g['game_id'] in prior_override}
         events=game_rows(pbp,{g['game_id'] for g in games if g['game_id'] in priors})
         chosen=set(events) if expanded else set(sorted(events,key=lambda k:digest(k.encode()))[:300])
         boxes=box_rows(box)
@@ -156,6 +161,8 @@ def build(schedule,context,players,pregame,*, live_state=None, expanded=False, c
                     return {str(d):player_features(sides,bank,current,rotations,lineup).tolist()
                             for d,bank in weighted.items()}
                 projected=player_vector()
+                if rotation_observer is not None:
+                    rotation_observer(g, rotations)
                 lineup_features={}
                 for q,s in ends.items():
                     if q>=4 and s['score'][0]!=s['score'][1]:
@@ -202,7 +209,7 @@ def build(schedule,context,players,pregame,*, live_state=None, expanded=False, c
         corpus[year]=dict(boundary=boundaries,dynamic=dynamic)
         audit[year]=dict(counts=n,boundary=len(boundaries),dynamic=len(dynamic),
                          dynamic_games=len({r[0] for r in dynamic}))
-        hashes[year]={k:digest(v.read_bytes()) for k,v in dict(pbp=pbp,roster=roster,box=box,pregame=pre).items()}
+        hashes[year]={k:digest(v.read_bytes()) for k,v in dict(pbp=pbp,roster=roster,box=box,**({'pregame':pre} if prior_override is None else {})).items()}
     if live_state is not None:
         live_state.update(totals=totals,period_history=period_history,year_totals=year_totals)
     return corpus,audit,hashes

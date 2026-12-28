@@ -1,0 +1,49 @@
+{
+  "scope": "Early development selection; no production change",
+  "selected": null,
+  "screen": [
+    "market",
+    "logistic",
+    "mlp",
+    "probit",
+    "xgboost"
+  ],
+  "rule": "minimum two fills in base and stress, maximize worst net profit minus 1000 times worst realized drawdown; abstain if nonpositive",
+  "training_through": "2026-10-29",
+  "forecasts_sha256": "36950424937f2d20cbb7fa47b545efdf8420c235bb3185e5281890da846ce46a",
+  "policy": {
+    "protocol_version": 1,
+    "batch_dates_et": [
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19"
+    ],
+    "cohort_rule": "Each date use the one game prospectively enrolled for the ongoing NBA live model batch, no retrospective substitution",
+    "forecast": "existing frozen full-game selected event model",
+    "venue": "Polymarket public order book, independent of Polymates",
+    "entry_min_edge": "0.03",
+    "exit_min_bid_above_model": "0.02",
+    "starting_cash": "1000",
+    "single_entry_cash_cap": "10",
+    "single_game_open_cost_cap": "10",
+    "aggregate_open_cost_cap": "30",
+    "book_max_age_seconds": 15,
+    "execution_delay_seconds": 3,
+    "execution_max_wait_seconds": 12,
+    "eligible_periods": [
+      1,
+      2,
+      3
+    ],
+    "max_snapshot_depth_fraction": "0.10",
+    "exit": "At later eligible breaks, sell as much as available when net bid exceeds model probability by the locked margin; no reentry after any entry fill",
+    "marks": "net executable liquidation value, omit marks when complete fresh bid depth cannot be verified",
+    "orders_submitted": 0,
+    "entry_market_weight": "0",
+    "allow_intraday_sell": false
+  },
+  "orders_submitted": 0
+}

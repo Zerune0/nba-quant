@@ -1,0 +1,17 @@
+{
+  "development_games": 38,
+  "checkpoints": 100,
+  "models": 22,
+  "market_baseline": 1,
+  "reconciled_ledgers": 232,
+  "freeze_selected": null,
+  "independent_acceptance": {
+    "status": "blocked_by_sample_floor",
+    "eligible": 62,
+    "minimum": 100,
+    "additional_required": 38,
+    "source_sha256": "b458b8ae6ef951f78b43aa9fdaa713d2f4e69017a6cde9c8b532422783473975",
+    "scores": null
+  },
+  "orders_submitted": 0
+}
