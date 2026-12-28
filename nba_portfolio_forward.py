@@ -221,13 +221,17 @@ def run(doc,spec):
                 elif game not in entered and spec.get('allow_intraday_buy',True):
                     prob=entry_p if side=='home' else 1-entry_p
                     best=levels(book['asks'],False)[0][0]
-                    limit=prob-D(spec['entry_min_edge'])
+                    limit=prob-D(e.get('research_entry_edge',spec['entry_min_edge']) if spec.get('research_dynamic_risk') else spec['entry_min_edge'])
                     net=limit-best-unit_fee(best,rate)
                     if net>=0:
                         reserved=sum(o['amount'] for o in pending.values() if o['side']=='buy')
                         deployed=sum(o['cost'] for o in positions.values())
                         available=min(cash-reserved,D(spec['single_entry_cash_cap']),D(spec['single_game_open_cost_cap']),
                                       D(spec['aggregate_open_cost_cap'])-deployed-reserved)
+                        if spec.get('research_dynamic_risk') and 'research_kelly_fraction' in spec:
+                            cost=best+unit_fee(best,rate)
+                            fraction=D(spec['research_kelly_fraction'])
+                            available=min(available,cash*fraction*max(D(0),(prob-cost)/(1-cost))) if cost<1 else D(0)
                         if available>=QUANTUM:
                             candidates.append((net,token,'buy',available,limit,book,best))
                         else:

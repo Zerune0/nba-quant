@@ -64,7 +64,7 @@ def qualify(books, checkpoint, contract, policy, mode, paired_only):
         else:
             fair=absolute if side=='home' else 1-absolute
         edge=fair-ask-unit_fee(ask,fee_rate)
-        if edge>=D(policy['entry_min_edge']):
+        if edge>=D(checkpoint.get('research_entry_edge',policy['entry_min_edge']) if policy.get('research_dynamic_risk') else policy['entry_min_edge']):
             picks.append((edge,side,fair,ask,fresh[side]['id']))
     if not picks:
         return None,'insufficient_net_edge'
