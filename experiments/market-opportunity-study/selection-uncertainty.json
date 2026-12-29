@@ -1,0 +1,3723 @@
+{
+  "scope": "Early development diagnostic; no later scoring or production selection",
+  "source_sha256": "c812d0bb984596177fd624b4a565674f9cc520634a1e0eaf47c442b55fb2d69f",
+  "games": 15,
+  "trials": 190,
+  "bootstrap_draws": 5000,
+  "simultaneous_correction": 333.4421746995971,
+  "positive_simultaneous_candidates": 0,
+  "sensitivity": [
+    {
+      "stake_cap": 5,
+      "minimum_nonzero_games": 2,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 5,
+      "minimum_nonzero_games": 3,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 5,
+      "minimum_nonzero_games": 5,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 5,
+      "minimum_nonzero_games": 8,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 5,
+      "minimum_nonzero_games": 10,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 10,
+      "minimum_nonzero_games": 2,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 10,
+      "minimum_nonzero_games": 3,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 10,
+      "minimum_nonzero_games": 5,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 10,
+      "minimum_nonzero_games": 8,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 10,
+      "minimum_nonzero_games": 10,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 20,
+      "minimum_nonzero_games": 2,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 20,
+      "minimum_nonzero_games": 3,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 20,
+      "minimum_nonzero_games": 5,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 20,
+      "minimum_nonzero_games": 8,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 20,
+      "minimum_nonzero_games": 10,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 50,
+      "minimum_nonzero_games": 2,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 50,
+      "minimum_nonzero_games": 3,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 50,
+      "minimum_nonzero_games": 5,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 50,
+      "minimum_nonzero_games": 8,
+      "eligible": 0
+    },
+    {
+      "stake_cap": 50,
+      "minimum_nonzero_games": 10,
+      "eligible": 0
+    }
+  ],
+  "rows": [
+    {
+      "config": [
+        "0.01",
+        "5",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 24.643057888407103,
+      "stress_profit": 23.8026570559571,
+      "simultaneous_lower": [
+        -308.79911681119,
+        -309.63951764364003
+      ],
+      "minimum_filled_games": 7,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.01",
+        "5",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 24.643057888407103,
+      "stress_profit": 23.8026570559571,
+      "simultaneous_lower": [
+        -308.79911681119,
+        -309.63951764364003
+      ],
+      "minimum_filled_games": 7,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.01",
+        "5",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 0.3636608573636506,
+      "stress_profit": 0.2315920849230011,
+      "simultaneous_lower": [
+        -333.07851384223346,
+        -333.2105826146741
+      ],
+      "minimum_filled_games": 2,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.01",
+        "10",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 42.11151016735715,
+      "stress_profit": 40.609567303926376,
+      "simultaneous_lower": [
+        -291.33066453223995,
+        -292.8326073956707
+      ],
+      "minimum_filled_games": 6,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.01",
+        "10",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 42.11151016735715,
+      "stress_profit": 40.609567303926376,
+      "simultaneous_lower": [
+        -291.33066453223995,
+        -292.8326073956707
+      ],
+      "minimum_filled_games": 6,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.01",
+        "10",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 0.7273217170019493,
+      "stress_profit": 0.4631841720079777,
+      "simultaneous_lower": [
+        -332.7148529825952,
+        -332.97899052758913
+      ],
+      "minimum_filled_games": 2,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.01",
+        "20",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 84.22302034721774,
+      "stress_profit": 81.21913461512877,
+      "simultaneous_lower": [
+        -249.21915435237935,
+        -252.22304008446832
+      ],
+      "minimum_filled_games": 6,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.01",
+        "20",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 84.22302034721774,
+      "stress_profit": 81.21913461512877,
+      "simultaneous_lower": [
+        -249.21915435237935,
+        -252.22304008446832
+      ],
+      "minimum_filled_games": 6,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.01",
+        "20",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 1.4546434362785448,
+      "stress_profit": 0.9263683440159554,
+      "simultaneous_lower": [
+        -331.98753126331854,
+        -332.51580635558116
+      ],
+      "minimum_filled_games": 2,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.01",
+        "50",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 210.30574904279496,
+      "stress_profit": 201.9483465364155,
+      "simultaneous_lower": [
+        -123.13642565680215,
+        -131.4938281631816
+      ],
+      "minimum_filled_games": 6,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.01",
+        "50",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 210.30574904279496,
+      "stress_profit": 201.9483465364155,
+      "simultaneous_lower": [
+        -123.13642565680215,
+        -131.4938281631816
+      ],
+      "minimum_filled_games": 6,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.01",
+        "50",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 3.6366085941083455,
+      "stress_profit": 2.3159208651530605,
+      "simultaneous_lower": [
+        -329.80556610548877,
+        -331.126253834444
+      ],
+      "minimum_filled_games": 2,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.02",
+        "5",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 29.643057885656702,
+      "stress_profit": 28.802657054399496,
+      "simultaneous_lower": [
+        -303.7991168139404,
+        -304.6395176451976
+      ],
+      "minimum_filled_games": 6,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.02",
+        "5",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 29.643057885656702,
+      "stress_profit": 28.802657054399496,
+      "simultaneous_lower": [
+        -303.7991168139404,
+        -304.6395176451976
+      ],
+      "minimum_filled_games": 6,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.02",
+        "5",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 5.363660854613251,
+      "stress_profit": 5.231592083365401,
+      "simultaneous_lower": [
+        -328.07851384498383,
+        -328.2105826162317
+      ],
+      "minimum_filled_games": 1,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.02",
+        "10",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 52.11151016475715,
+      "stress_profit": 50.609567303762375,
+      "simultaneous_lower": [
+        -281.33066453483997,
+        -282.8326073958347
+      ],
+      "minimum_filled_games": 5,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.02",
+        "10",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 52.11151016475715,
+      "stress_profit": 50.609567303762375,
+      "simultaneous_lower": [
+        -281.33066453483997,
+        -282.8326073958347
+      ],
+      "minimum_filled_games": 5,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.02",
+        "10",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 10.727321714401949,
+      "stress_profit": 10.463184171843977,
+      "simultaneous_lower": [
+        -322.71485298519514,
+        -322.9789905277531
+      ],
+      "minimum_filled_games": 1,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.02",
+        "20",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 104.22302034491854,
+      "stress_profit": 101.21913461480077,
+      "simultaneous_lower": [
+        -229.21915435467855,
+        -232.22304008479634
+      ],
+      "minimum_filled_games": 5,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.02",
+        "20",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 104.22302034491854,
+      "stress_profit": 101.21913461480077,
+      "simultaneous_lower": [
+        -229.21915435467855,
+        -232.22304008479634
+      ],
+      "minimum_filled_games": 5,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.02",
+        "20",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 21.454643433979346,
+      "stress_profit": 20.926368343687955,
+      "simultaneous_lower": [
+        -311.98753126561775,
+        -312.51580635590915
+      ],
+      "minimum_filled_games": 1,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.02",
+        "50",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 260.30574904139814,
+      "stress_profit": 251.9483465355955,
+      "simultaneous_lower": [
+        -73.13642565819896,
+        -81.4938281640016
+      ],
+      "minimum_filled_games": 5,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.02",
+        "50",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 260.30574904139814,
+      "stress_profit": 251.9483465355955,
+      "simultaneous_lower": [
+        -73.13642565819896,
+        -81.4938281640016
+      ],
+      "minimum_filled_games": 5,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.02",
+        "50",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 53.636608592711546,
+      "stress_profit": 52.31592086433306,
+      "simultaneous_lower": [
+        -279.8055661068856,
+        -281.12625383526404
+      ],
+      "minimum_filled_games": 1,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.03",
+        "5",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 29.643057885656702,
+      "stress_profit": 28.802657054399496,
+      "simultaneous_lower": [
+        -303.7991168139404,
+        -304.6395176451976
+      ],
+      "minimum_filled_games": 6,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.03",
+        "5",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 29.643057885656702,
+      "stress_profit": 28.802657054399496,
+      "simultaneous_lower": [
+        -303.7991168139404,
+        -304.6395176451976
+      ],
+      "minimum_filled_games": 6,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.03",
+        "5",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 5.363660854613251,
+      "stress_profit": 5.231592083365401,
+      "simultaneous_lower": [
+        -328.07851384498383,
+        -328.2105826162317
+      ],
+      "minimum_filled_games": 1,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.03",
+        "10",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 52.11151016475715,
+      "stress_profit": 50.609567303762375,
+      "simultaneous_lower": [
+        -281.33066453483997,
+        -282.8326073958347
+      ],
+      "minimum_filled_games": 5,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.03",
+        "10",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 52.11151016475715,
+      "stress_profit": 50.609567303762375,
+      "simultaneous_lower": [
+        -281.33066453483997,
+        -282.8326073958347
+      ],
+      "minimum_filled_games": 5,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.03",
+        "10",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 10.727321714401949,
+      "stress_profit": 10.463184171843977,
+      "simultaneous_lower": [
+        -322.71485298519514,
+        -322.9789905277531
+      ],
+      "minimum_filled_games": 1,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.03",
+        "20",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 104.22302034491854,
+      "stress_profit": 101.21913461480077,
+      "simultaneous_lower": [
+        -229.21915435467855,
+        -232.22304008479634
+      ],
+      "minimum_filled_games": 5,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.03",
+        "20",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 104.22302034491854,
+      "stress_profit": 101.21913461480077,
+      "simultaneous_lower": [
+        -229.21915435467855,
+        -232.22304008479634
+      ],
+      "minimum_filled_games": 5,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.03",
+        "20",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 21.454643433979346,
+      "stress_profit": 20.926368343687955,
+      "simultaneous_lower": [
+        -311.98753126561775,
+        -312.51580635590915
+      ],
+      "minimum_filled_games": 1,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.03",
+        "50",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 260.30574904139814,
+      "stress_profit": 251.9483465355955,
+      "simultaneous_lower": [
+        -73.13642565819896,
+        -81.4938281640016
+      ],
+      "minimum_filled_games": 5,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.03",
+        "50",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 260.30574904139814,
+      "stress_profit": 251.9483465355955,
+      "simultaneous_lower": [
+        -73.13642565819896,
+        -81.4938281640016
+      ],
+      "minimum_filled_games": 5,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.03",
+        "50",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 53.636608592711546,
+      "stress_profit": 52.31592086433306,
+      "simultaneous_lower": [
+        -279.8055661068856,
+        -281.12625383526404
+      ],
+      "minimum_filled_games": 1,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.05",
+        "5",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 29.643057885656702,
+      "stress_profit": 28.802657054399496,
+      "simultaneous_lower": [
+        -303.7991168139404,
+        -304.6395176451976
+      ],
+      "minimum_filled_games": 6,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.05",
+        "5",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 29.643057885656702,
+      "stress_profit": 28.802657054399496,
+      "simultaneous_lower": [
+        -303.7991168139404,
+        -304.6395176451976
+      ],
+      "minimum_filled_games": 6,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.05",
+        "5",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 5.363660854613251,
+      "stress_profit": 5.231592083365401,
+      "simultaneous_lower": [
+        -328.07851384498383,
+        -328.2105826162317
+      ],
+      "minimum_filled_games": 1,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.05",
+        "10",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 52.11151016475715,
+      "stress_profit": 50.609567303762375,
+      "simultaneous_lower": [
+        -281.33066453483997,
+        -282.8326073958347
+      ],
+      "minimum_filled_games": 5,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.05",
+        "10",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 52.11151016475715,
+      "stress_profit": 50.609567303762375,
+      "simultaneous_lower": [
+        -281.33066453483997,
+        -282.8326073958347
+      ],
+      "minimum_filled_games": 5,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.05",
+        "10",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 10.727321714401949,
+      "stress_profit": 10.463184171843977,
+      "simultaneous_lower": [
+        -322.71485298519514,
+        -322.9789905277531
+      ],
+      "minimum_filled_games": 1,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.05",
+        "20",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 104.22302034491854,
+      "stress_profit": 101.21913461480077,
+      "simultaneous_lower": [
+        -229.21915435467855,
+        -232.22304008479634
+      ],
+      "minimum_filled_games": 5,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.05",
+        "20",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 104.22302034491854,
+      "stress_profit": 101.21913461480077,
+      "simultaneous_lower": [
+        -229.21915435467855,
+        -232.22304008479634
+      ],
+      "minimum_filled_games": 5,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.05",
+        "20",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 21.454643433979346,
+      "stress_profit": 20.926368343687955,
+      "simultaneous_lower": [
+        -311.98753126561775,
+        -312.51580635590915
+      ],
+      "minimum_filled_games": 1,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.05",
+        "50",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 260.30574904139814,
+      "stress_profit": 251.9483465355955,
+      "simultaneous_lower": [
+        -73.13642565819896,
+        -81.4938281640016
+      ],
+      "minimum_filled_games": 5,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.05",
+        "50",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 260.30574904139814,
+      "stress_profit": 251.9483465355955,
+      "simultaneous_lower": [
+        -73.13642565819896,
+        -81.4938281640016
+      ],
+      "minimum_filled_games": 5,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.05",
+        "50",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 53.636608592711546,
+      "stress_profit": 52.31592086433306,
+      "simultaneous_lower": [
+        -279.8055661068856,
+        -281.12625383526404
+      ],
+      "minimum_filled_games": 1,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "5",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 29.4903613324311,
+      "stress_profit": 28.776991351333898,
+      "simultaneous_lower": [
+        -303.951813367166,
+        -304.6651833482632
+      ],
+      "minimum_filled_games": 4,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.08",
+        "5",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 29.4903613324311,
+      "stress_profit": 28.776991351333898,
+      "simultaneous_lower": [
+        -303.951813367166,
+        -304.6651833482632
+      ],
+      "minimum_filled_games": 4,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.08",
+        "5",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 5.363660854613251,
+      "stress_profit": 5.231592083365401,
+      "simultaneous_lower": [
+        -328.07851384498383,
+        -328.2105826162317
+      ],
+      "minimum_filled_games": 1,
+      "stake": 5.0
+    },
+    {
+      "config": [
+        "0.08",
+        "10",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 48.25340097390661,
+      "stress_profit": 47.09079855027952,
+      "simultaneous_lower": [
+        -285.1887737256905,
+        -286.35137614931756
+      ],
+      "minimum_filled_games": 4,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.08",
+        "10",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 48.25340097390661,
+      "stress_profit": 47.09079855027952,
+      "simultaneous_lower": [
+        -285.1887737256905,
+        -286.35137614931756
+      ],
+      "minimum_filled_games": 4,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.08",
+        "10",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 10.727321714401949,
+      "stress_profit": 10.463184171843977,
+      "simultaneous_lower": [
+        -322.71485298519514,
+        -322.9789905277531
+      ],
+      "minimum_filled_games": 1,
+      "stake": 10.0
+    },
+    {
+      "config": [
+        "0.08",
+        "20",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 96.50680195186857,
+      "stress_profit": 94.1815970925959,
+      "simultaneous_lower": [
+        -236.93537274772854,
+        -239.2605776070012
+      ],
+      "minimum_filled_games": 4,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.08",
+        "20",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 96.50680195186857,
+      "stress_profit": 94.1815970925959,
+      "simultaneous_lower": [
+        -236.93537274772854,
+        -239.2605776070012
+      ],
+      "minimum_filled_games": 4,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.08",
+        "20",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 21.454643433979346,
+      "stress_profit": 20.926368343687955,
+      "simultaneous_lower": [
+        -311.98753126561775,
+        -312.51580635590915
+      ],
+      "minimum_filled_games": 1,
+      "stake": 20.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "both",
+        0.0,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 53.636608592711546,
+      "stress_profit": 52.31592086433306,
+      "simultaneous_lower": [
+        -279.8055661068856,
+        -281.12625383526404
+      ],
+      "minimum_filled_games": 1,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        null,
+        null
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        null,
+        "0.01"
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        null,
+        "0.03"
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        null,
+        "0.05"
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        "0.1",
+        null
+      ],
+      "normal_profit": 132.59303539036745,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -200.84913930922966,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        "0.1",
+        "0.01"
+      ],
+      "normal_profit": 132.59303539036745,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -200.84913930922966,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        "0.1",
+        "0.03"
+      ],
+      "normal_profit": 132.59303539036745,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -200.84913930922966,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        "0.1",
+        "0.05"
+      ],
+      "normal_profit": 132.59303539036745,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -200.84913930922966,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        "0.25",
+        null
+      ],
+      "normal_profit": 175.06657002687317,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -158.37560467272394,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        "0.25",
+        "0.01"
+      ],
+      "normal_profit": 175.06657002687317,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -158.37560467272394,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        "0.25",
+        "0.03"
+      ],
+      "normal_profit": 175.06657002687317,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -158.37560467272394,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        "0.25",
+        "0.05"
+      ],
+      "normal_profit": 175.06657002687317,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -158.37560467272394,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        "0.5",
+        null
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        "0.5",
+        "0.01"
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        "0.5",
+        "0.03"
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        1,
+        "0.5",
+        "0.05"
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        null,
+        "0.01"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        null,
+        "0.03"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        null,
+        "0.05"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        "0.1",
+        null
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        "0.1",
+        "0.01"
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        "0.1",
+        "0.03"
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        "0.1",
+        "0.05"
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        "0.25",
+        null
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        "0.25",
+        "0.01"
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        "0.25",
+        "0.03"
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        "0.25",
+        "0.05"
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        "0.5",
+        null
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        "0.5",
+        "0.01"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        "0.5",
+        "0.03"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        3,
+        "0.5",
+        "0.05"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        null,
+        null
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        null,
+        "0.01"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        null,
+        "0.03"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        null,
+        "0.05"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        "0.1",
+        null
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        "0.1",
+        "0.01"
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        "0.1",
+        "0.03"
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        "0.1",
+        "0.05"
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        "0.25",
+        null
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        "0.25",
+        "0.01"
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        "0.25",
+        "0.03"
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        "0.25",
+        "0.05"
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        "0.5",
+        null
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        "0.5",
+        "0.01"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        "0.5",
+        "0.03"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        5,
+        "0.5",
+        "0.05"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        null,
+        null
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        null,
+        "0.01"
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        null,
+        "0.03"
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        null,
+        "0.05"
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        "0.1",
+        null
+      ],
+      "normal_profit": 111.89137504791503,
+      "stress_profit": 101.53906887929608,
+      "simultaneous_lower": [
+        -221.55079965168207,
+        -231.90310582030102
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        "0.1",
+        "0.01"
+      ],
+      "normal_profit": 111.89137504791503,
+      "stress_profit": 101.53906887929608,
+      "simultaneous_lower": [
+        -221.55079965168207,
+        -231.90310582030102
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        "0.1",
+        "0.03"
+      ],
+      "normal_profit": 111.89137504791503,
+      "stress_profit": 101.53906887929608,
+      "simultaneous_lower": [
+        -221.55079965168207,
+        -231.90310582030102
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        "0.1",
+        "0.05"
+      ],
+      "normal_profit": 111.89137504791503,
+      "stress_profit": 101.53906887929608,
+      "simultaneous_lower": [
+        -221.55079965168207,
+        -231.90310582030102
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        "0.25",
+        null
+      ],
+      "normal_profit": 186.69452889749573,
+      "stress_profit": 169.8632839526202,
+      "simultaneous_lower": [
+        -146.74764580210137,
+        -163.5788907469769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        "0.25",
+        "0.01"
+      ],
+      "normal_profit": 186.69452889749573,
+      "stress_profit": 169.8632839526202,
+      "simultaneous_lower": [
+        -146.74764580210137,
+        -163.5788907469769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        "0.25",
+        "0.03"
+      ],
+      "normal_profit": 186.69452889749573,
+      "stress_profit": 169.8632839526202,
+      "simultaneous_lower": [
+        -146.74764580210137,
+        -163.5788907469769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        "0.25",
+        "0.05"
+      ],
+      "normal_profit": 186.69452889749573,
+      "stress_profit": 169.8632839526202,
+      "simultaneous_lower": [
+        -146.74764580210137,
+        -163.5788907469769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        "0.5",
+        null
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        "0.5",
+        "0.01"
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        "0.5",
+        "0.03"
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.0,
+        10,
+        "0.5",
+        "0.05"
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.5,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 53.636608592711546,
+      "stress_profit": 52.31592086433306,
+      "simultaneous_lower": [
+        -279.8055661068856,
+        -281.12625383526404
+      ],
+      "minimum_filled_games": 1,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "none",
+        0.75,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 0.0,
+      "stress_profit": 0.0,
+      "simultaneous_lower": [
+        -333.4421746995971,
+        -333.4421746995971
+      ],
+      "minimum_filled_games": 0,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        null,
+        null
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        null,
+        "0.01"
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        null,
+        "0.03"
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        null,
+        "0.05"
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        "0.1",
+        null
+      ],
+      "normal_profit": 132.59303539036745,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -200.84913930922966,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        "0.1",
+        "0.01"
+      ],
+      "normal_profit": 132.59303539036745,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -200.84913930922966,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        "0.1",
+        "0.03"
+      ],
+      "normal_profit": 132.59303539036745,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -200.84913930922966,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        "0.1",
+        "0.05"
+      ],
+      "normal_profit": 132.59303539036745,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -200.84913930922966,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        "0.25",
+        null
+      ],
+      "normal_profit": 175.06657002687317,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -158.37560467272394,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        "0.25",
+        "0.01"
+      ],
+      "normal_profit": 175.06657002687317,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -158.37560467272394,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        "0.25",
+        "0.03"
+      ],
+      "normal_profit": 175.06657002687317,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -158.37560467272394,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        "0.25",
+        "0.05"
+      ],
+      "normal_profit": 175.06657002687317,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -158.37560467272394,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        "0.5",
+        null
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        "0.5",
+        "0.01"
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        "0.5",
+        "0.03"
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        1,
+        "0.5",
+        "0.05"
+      ],
+      "normal_profit": 183.4421747207789,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -149.9999999788182,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        null,
+        "0.01"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        null,
+        "0.03"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        null,
+        "0.05"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        "0.1",
+        null
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        "0.1",
+        "0.01"
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        "0.1",
+        "0.03"
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        "0.1",
+        "0.05"
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        "0.25",
+        null
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        "0.25",
+        "0.01"
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        "0.25",
+        "0.03"
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        "0.25",
+        "0.05"
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        "0.5",
+        null
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        "0.5",
+        "0.01"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        "0.5",
+        "0.03"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        3,
+        "0.5",
+        "0.05"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        null,
+        null
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        null,
+        "0.01"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        null,
+        "0.03"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        null,
+        "0.05"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        "0.1",
+        null
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        "0.1",
+        "0.01"
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        "0.1",
+        "0.03"
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        "0.1",
+        "0.05"
+      ],
+      "normal_profit": 144.5758790832289,
+      "stress_profit": 137.92076775325592,
+      "simultaneous_lower": [
+        -188.8662956163682,
+        -195.5214069463412
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        "0.25",
+        null
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        "0.25",
+        "0.01"
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        "0.25",
+        "0.03"
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        "0.25",
+        "0.05"
+      ],
+      "normal_profit": 208.23628446020513,
+      "stress_profit": 200.17869367249395,
+      "simultaneous_lower": [
+        -125.20589023939198,
+        -133.26348102710315
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        "0.5",
+        null
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        "0.5",
+        "0.01"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        "0.5",
+        "0.03"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        5,
+        "0.5",
+        "0.05"
+      ],
+      "normal_profit": 241.2670048674835,
+      "stress_profit": 235.45399271755102,
+      "simultaneous_lower": [
+        -92.1751698321136,
+        -97.98818198204609
+      ],
+      "minimum_filled_games": 3,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        null,
+        null
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        null,
+        "0.01"
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        null,
+        "0.03"
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        null,
+        "0.05"
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        "0.1",
+        null
+      ],
+      "normal_profit": 111.89137504791503,
+      "stress_profit": 101.53906887929608,
+      "simultaneous_lower": [
+        -221.55079965168207,
+        -231.90310582030102
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        "0.1",
+        "0.01"
+      ],
+      "normal_profit": 111.89137504791503,
+      "stress_profit": 101.53906887929608,
+      "simultaneous_lower": [
+        -221.55079965168207,
+        -231.90310582030102
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        "0.1",
+        "0.03"
+      ],
+      "normal_profit": 111.89137504791503,
+      "stress_profit": 101.53906887929608,
+      "simultaneous_lower": [
+        -221.55079965168207,
+        -231.90310582030102
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        "0.1",
+        "0.05"
+      ],
+      "normal_profit": 111.89137504791503,
+      "stress_profit": 101.53906887929608,
+      "simultaneous_lower": [
+        -221.55079965168207,
+        -231.90310582030102
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        "0.25",
+        null
+      ],
+      "normal_profit": 186.69452889749573,
+      "stress_profit": 169.8632839526202,
+      "simultaneous_lower": [
+        -146.74764580210137,
+        -163.5788907469769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        "0.25",
+        "0.01"
+      ],
+      "normal_profit": 186.69452889749573,
+      "stress_profit": 169.8632839526202,
+      "simultaneous_lower": [
+        -146.74764580210137,
+        -163.5788907469769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        "0.25",
+        "0.03"
+      ],
+      "normal_profit": 186.69452889749573,
+      "stress_profit": 169.8632839526202,
+      "simultaneous_lower": [
+        -146.74764580210137,
+        -163.5788907469769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        "0.25",
+        "0.05"
+      ],
+      "normal_profit": 186.69452889749573,
+      "stress_profit": 169.8632839526202,
+      "simultaneous_lower": [
+        -146.74764580210137,
+        -163.5788907469769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        "0.5",
+        null
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        "0.5",
+        "0.01"
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        "0.5",
+        "0.03"
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.0,
+        10,
+        "0.5",
+        "0.05"
+      ],
+      "normal_profit": 209.03058532001074,
+      "stress_profit": 196.7574841954202,
+      "simultaneous_lower": [
+        -124.41158937958636,
+        -136.6846905041769
+      ],
+      "minimum_filled_games": 4,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.5,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 53.636608592711546,
+      "stress_profit": 52.31592086433306,
+      "simultaneous_lower": [
+        -279.8055661068856,
+        -281.12625383526404
+      ],
+      "minimum_filled_games": 1,
+      "stake": 50.0
+    },
+    {
+      "config": [
+        "0.08",
+        "50",
+        "fill",
+        0.75,
+        3,
+        null,
+        null
+      ],
+      "normal_profit": 0.0,
+      "stress_profit": 0.0,
+      "simultaneous_lower": [
+        -333.4421746995971,
+        -333.4421746995971
+      ],
+      "minimum_filled_games": 0,
+      "stake": 50.0
+    }
+  ]
+}

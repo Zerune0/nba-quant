@@ -65,3 +65,11 @@ python verify_market_opportunity_study.py "$f" "$e/probes.json" "$e/development-
 ```
 
 依赖使用既有历史研究依赖与CatBoost，保留初始模型和研究风控开关，生产规则原样。
+
+## 6. 参数多重比较的补充诊断
+
+只读取15场前段开发期190组正常和压力结果，以同一组比赛重抽样5000次保留跨策略及成本情景相关性。用所有380组利润估计的最大自助偏差构造近似同步单侧95%下界。修正量333.44美元，所有候选在两成本情景同时为正的下界数量为0。进一步比较5/10/20/50美元仓位上限、2/3/5/8/10场非零损益门槛，20种组合均无通过者。该诊断不重新计算后段收益，不能替代独立测试，原冻结候选失败结论不变。
+
+```sh
+python nba_selection_uncertainty.py experiments/market-opportunity-study/results.json /tmp/selection-uncertainty.json
+```
