@@ -1,0 +1,14 @@
+{
+  "paired_token_paths": 26,
+  "paired_games": 21,
+  "paired_median_absolute_move": {
+    "1": 0.0050000000000000044,
+    "3": 0.010000000000000009,
+    "5": 0.012499999999999983,
+    "10": 0.010000000000000009,
+    "20": 0.010000000000000009
+  },
+  "reconciled_ledgers": 37,
+  "independent_scores": null,
+  "orders_submitted": 0
+}

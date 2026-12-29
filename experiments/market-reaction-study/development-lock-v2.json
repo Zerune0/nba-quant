@@ -1,0 +1,45 @@
+{
+  "scope": "Retired development only; no independent scoring",
+  "probability_choice": "market",
+  "trade_choice": null,
+  "validation": {
+    "market": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.4209579670355631,
+      "brier": 0.13150805,
+      "accuracy": 0.8222222222222223
+    },
+    "fixed25": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.43622365282078784,
+      "brier": 0.13773938640397942,
+      "accuracy": 0.8222222222222223
+    },
+    "fixed50": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.45277250776789185,
+      "brier": 0.1446536633189196,
+      "accuracy": 0.8
+    },
+    "adaptive10": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.42688489347731184,
+      "brier": 0.13373722936886295,
+      "accuracy": 0.8222222222222223
+    },
+    "adaptive100": {
+      "games": 15,
+      "checkpoints": 42,
+      "log_loss": 0.43476859650166005,
+      "brier": 0.13717009685284964,
+      "accuracy": 0.8222222222222223
+    }
+  },
+  "training_through": "2026-10-29",
+  "forecasts_sha256": "36950424937f2d20cbb7fa47b545efdf8420c235bb3185e5281890da846ce46a",
+  "orders_submitted": 0
+}
